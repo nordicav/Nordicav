@@ -235,7 +235,7 @@ th small{display:block;font-weight:400;color:var(--muted);font-size:12px}
     <div class="card-h">
       <span class="lbl">Omvärldsbevakning</span>
       <h2 id="ny-h">Senaste från branschen</h2>
-      <p class="sub">Produkter och nyheter från alla tillverkare, oavsett din vy. Bara det tillverkaren själv har meddelat, aldrig rykten. Svep för fler. Poster ligger kvar 90 dagar.</p>
+      <p class="sub">En sak per tillverkare, den senaste, oavsett din vy. Bara det tillverkaren själv har meddelat, aldrig rykten. Svep för fler. Poster byts ut när något nyare kommer och försvinner efter 90 dagar.</p>
     </div>
     <div class="car"><ul class="list" id="nylist"><li class="muted">Läser in data…</li></ul></div>
     <p class="fine pad" id="nyempty" hidden>Inget nytt här sedan ditt förra besök.</p>
@@ -389,8 +389,8 @@ th small{display:block;font-weight:400;color:var(--muted);font-size:12px}
     /* jämförelse */
 
     /* nytt och kommande */
-    var nl=document.getElementById('nylist');nl.textContent='';var shown=0;
-    (D.upcoming||[]).slice().sort(function(a,b){return a.date<b.date?1:a.date>b.date?-1:0}).slice(0,16).forEach(function(u){
+    var nl=document.getElementById('nylist');nl.textContent='';var shown=0,sv1={};
+    (D.upcoming||[]).slice().sort(function(a,b){return a.date<b.date?1:a.date>b.date?-1:0}).filter(function(u){var ag=(new Date(D.updated)-new Date(u.date))/864e5;if((u.status==='launched'||u.status==='news')&&ag>90)return false;if(sv1[u.m])return false;sv1[u.m]=1;return true}).slice(0,16).forEach(function(u){
       var age=(new Date(D.updated)-new Date(u.date))/864e5;
       if((u.status==='launched'||u.status==='news')&&age>90)return;
       var li=el('li');li.setAttribute('data-v',u.m);li.setAttribute('data-date',u.date);var top=el('span');
