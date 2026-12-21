@@ -39,8 +39,8 @@ header.bar{background:var(--bar);margin:0 calc(-1*max(16px,env(safe-area-inset-l
 header.bar .wrap{display:flex;align-items:center;gap:20px;min-height:64px;flex-wrap:wrap;padding-block:8px}
 .logo{font-weight:700;font-size:20px;letter-spacing:-.02em;color:#fff}
 .logo i{color:var(--bar-accent);font-style:normal}
-.logo .di{position:relative;display:inline-block}
-.logo .di::after{content:"";position:absolute;left:50%;top:.2em;width:.2em;height:.2em;margin-left:-.1em;border-radius:50%;background:var(--bar-accent)}
+.logo .di{display:inline-block;width:.15em;height:.53em;margin:0 .035em;background:currentColor;position:relative}
+.logo .di::after{content:"";position:absolute;left:50%;bottom:calc(100% + .09em);width:.19em;height:.19em;margin-left:-.095em;border-radius:50%;background:var(--bar-accent)}
 nav{display:flex;gap:18px;flex-wrap:wrap;font-size:14px;font-weight:500}
 nav a{color:var(--bar-ink);text-decoration:none}
 nav a:hover{text-decoration:underline}
@@ -105,6 +105,10 @@ details.sum ul{list-style:none;margin:8px 0 0;padding:0;display:flex;flex-direct
 details.sum li{display:flex;gap:8px;align-items:flex-start;color:var(--ink)}
 details.sum li .chip{flex:none;font-size:11px;padding:1px 8px}
 details.sum p{margin:6px 0 0;color:var(--muted)}
+details.ma{margin-top:6px;font-size:13px;border-left:2px solid var(--accent);padding-left:10px}
+details.ma summary{cursor:pointer;font-weight:600;color:var(--accent-ink)}
+details.ma p{margin:6px 0 0;color:var(--ink)}
+.srcl{font-size:11px;text-transform:uppercase;letter-spacing:.06em;color:var(--muted)}
 [hidden]{display:none!important}
 .view{padding-bottom:6px}
 .filters{padding-top:2px}
@@ -161,7 +165,7 @@ th small{display:block;font-weight:400;color:var(--muted);font-size:12px}
 </head>
 <body>
 <header class="bar"><div class="wrap">
-  <div class="logo" aria-label="NordicAV">Nord<span class="di" aria-hidden="true">&#305;</span><span aria-hidden="true">cAV</span><i aria-hidden="true">.</i></div>
+  <div class="logo" aria-label="NordicAV">Nord<span class="di" aria-hidden="true"></span><span aria-hidden="true">cAV</span><i aria-hidden="true">.</i></div>
   <nav aria-label="Huvudmeny"><a href="#vy">Min vy</a><a href="#firmware">Firmware</a><a href="#kommande">Nytt</a><a href="#partner">Företag</a><a href="#slapp">Alla släpp</a><a href="#sakerhet">Säkerhet</a><a href="#ise">ISE</a><a href="#event">Event</a><a href="#hur">Hur data hämtas</a></nav>
   <div class="stamp" id="stamp">Version 0.2</div>
 </div></header>
@@ -275,23 +279,7 @@ th small{display:block;font-weight:400;color:var(--muted);font-size:12px}
 
   <section id="nytt" aria-labelledby="nytt-h" style="display:flex;flex-direction:column;gap:14px">
     <div style="display:flex;flex-direction:column;gap:4px"><span class="lbl">Nytt i branschen</span><h2 id="nytt-h">Att hålla koll på</h2></div>
-    <div class="notes">
-      <article class="card note">
-        <span class="chip auto" style="align-self:flex-start">Logitech</span>
-        <h3>CollabOS 1.14 drogs tillbaka för Rally Bar i Google Meet</h3>
-        <p>Googles releasenoter beskriver att Rally Bar och Rally Bar Mini sattes tillbaka från 1.14.180 till 1.13.127, och att bildflimmer kan uppstå med RightSight 2 på 1.14 och senare. <a href="https://knowledge.workspace.google.com/admin/meet-hardware/whats-new-in-google-meet-hardware?hl=id">Källa (Google)</a></p>
-      </article>
-      <article class="card note">
-        <span class="chip auto" style="align-self:flex-start">Neat</span>
-        <h3>Stable-uppdateringar rullas nu ut per Pulse-organisation</h3>
-        <p>Neat har ändrat hur Stable-kanalen levereras. Uppdateringar schemaläggs per Neat Pulse-tenant i stället för till alla samtidigt. Kolla "Neat OS Roadmap" i Pulse för ditt datum. <a href="https://support.neat.no/?p=10565">Källa (Neat)</a></p>
-      </article>
-      <article class="card note">
-        <span class="chip auto" style="align-self:flex-start">Cisco</span>
-        <h3>Peripheral-nätverket får egen MAC-adress i RoomOS oktober</h3>
-        <p>Efter uppgraderingen syns enheten som två klienter för switchar och Cisco ISE. Regler som bygger på den gamla adressen behöver ses över. <a href="https://help.webex.com/en-us/llygcp/Known-and-Resolved-Issues-in-RoomOS">Källa (Webex)</a></p>
-      </article>
-    </div>
+    <div class="notes" id="notes"></div>
   </section>
 
   <section id="hur" aria-labelledby="hur-h" style="display:flex;flex-direction:column;gap:14px">
@@ -347,6 +335,24 @@ th small{display:block;font-weight:400;color:var(--muted);font-size:12px}
     var tg=document.getElementById('toggleAll'),open=false;
     tg.addEventListener('click',function(){open=!open;document.querySelectorAll('details.sum').forEach(function(x){x.open=open});tg.textContent=open?'Dölj alla sammanfattningar':'Visa alla sammanfattningar'});
 
+    /* vad betyder det */
+    var MS={reviewed:'granskad',ai_generated:'AI-skriven, ej granskad',needs_review:'behöver granskas'};
+    function maBlocks(o,host){
+      if(!o.meaning||!o.action)return;
+      var st=MS[o.meaning_status]||MS.needs_review;
+      [['Vad betyder det?',o.meaning],['Åtgärd',o.action]].forEach(function(x){
+        var d=el('details','ma');var s=el('summary',null,x[0]+' ');s.appendChild(el('span','rv','(NordicAV bedömning, '+st+')'));d.appendChild(s);d.appendChild(el('p',null,x[1]));host.appendChild(d)});
+    }
+    var nt=document.getElementById('notes');
+    (D.notes||[]).forEach(function(o){
+      var a=el('article','card note');var c=el('span','chip auto',o.m);c.style.alignSelf='flex-start';a.appendChild(c);
+      a.appendChild(el('h3',null,o.title));
+      a.appendChild(el('span','srcl','Tillverkarens information'));
+      var p=el('p',null,o.source_fact+' ');
+      if(o.source&&/^https:\/\//.test(o.source.url)){var l=el('a',null,'Källa ('+o.source.label+')');l.href=o.source.url;p.appendChild(l)}
+      a.appendChild(p);maBlocks(o,a);nt.appendChild(a);
+    });
+
     /* säkerhet */
     var sec=document.getElementById('sec');sec.textContent='';
     var kevLi=el('li');kevLi.id='kevli';sec.appendChild(kevLi);
@@ -357,7 +363,7 @@ th small{display:block;font-weight:400;color:var(--muted);font-size:12px}
       if(KV){var seen={};ids.forEach(function(id){if(seen[id])return;seen[id]=1;var c=KV.checked&&KV.checked[id];if(!c)return;
         var ch=el('span','chip k '+(c.in?(s.kevTone==='neutral'?'warn':'crit'):'ok'),c.in?id+': i CISA KEV sedan '+sd(c.added)+(c.ransom==='Known'?', ransomware känd':''):id+': ej i CISA KEV');
         ch.title=id;top.appendChild(ch)})}
-      li.appendChild(top);li.appendChild(el('b',null,s.title));var dd=el('span','d');dd.innerHTML=s.html;li.appendChild(dd);sec.appendChild(li);
+      li.appendChild(top);li.appendChild(el('b',null,s.title));var dd=el('span','d');dd.innerHTML=s.html;li.appendChild(dd);maBlocks(s,li);sec.appendChild(li);
     });
     function renderKev(vis){
       kevLi.textContent='';
