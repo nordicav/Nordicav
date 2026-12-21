@@ -233,12 +233,12 @@ th small{display:block;font-weight:400;color:var(--muted);font-size:12px}
 
   <section class="card" id="kommande" aria-labelledby="ny-h">
     <div class="card-h">
-      <span class="lbl">Nytt och kommande</span>
-      <h2 id="ny-h">Senaste produkter</h2>
-      <p class="sub">Bara det tillverkaren själv har meddelat, aldrig rykten. Svep för fler. Lanserade produkter ligger kvar 90 dagar, aviserade utan nyhet på 180 dagar märks "Kontrollera".</p>
+      <span class="lbl">Omvärldsbevakning</span>
+      <h2 id="ny-h">Senaste från branschen</h2>
+      <p class="sub">Produkter och nyheter från alla tillverkare, oavsett din vy. Bara det tillverkaren själv har meddelat, aldrig rykten. Svep för fler. Poster ligger kvar 90 dagar.</p>
     </div>
     <div class="car"><ul class="list" id="nylist"><li class="muted">Läser in data…</li></ul></div>
-    <p class="fine pad" id="nyempty" hidden>Inga produktnyheter för de leverantörer du har valt. <a href="#vy" id="nyall">Visa alla leverantörer</a></p>
+    <p class="fine pad" id="nyempty" hidden>Inget nytt här sedan ditt förra besök.</p>
     <div class="carnav" id="carnav" hidden><button type="button" id="carp" aria-label="Föregående">‹</button><span id="carc" class="muted"></span><button type="button" id="carn" aria-label="Nästa">›</button></div>
   </section>
 
@@ -390,10 +390,10 @@ th small{display:block;font-weight:400;color:var(--muted);font-size:12px}
 
     /* nytt och kommande */
     var nl=document.getElementById('nylist');nl.textContent='';var shown=0;
-    (D.upcoming||[]).slice().sort(function(a,b){return a.date<b.date?1:a.date>b.date?-1:0}).slice(0,12).forEach(function(u){
+    (D.upcoming||[]).slice().sort(function(a,b){return a.date<b.date?1:a.date>b.date?-1:0}).slice(0,16).forEach(function(u){
       var age=(new Date(D.updated)-new Date(u.date))/864e5;
-      if(u.status==='launched'&&age>90)return;
-      var li=el('li');li.setAttribute('data-m',u.m);li.setAttribute('data-date',u.date);var top=el('span');
+      if((u.status==='launched'||u.status==='news')&&age>90)return;
+      var li=el('li');li.setAttribute('data-v',u.m);li.setAttribute('data-date',u.date);var top=el('span');
       top.appendChild(el('span','chip auto',D.upcomingStatus[u.status]));
       if((u.status==='announced'||u.status==='ise')&&age>180)top.appendChild(el('span','chip warn k','Kontrollera'));
       li.appendChild(top);li.appendChild(el('b',null,(N[u.m]||u.m)+' '+u.product));
@@ -475,7 +475,7 @@ th small{display:block;font-weight:400;color:var(--muted);font-size:12px}
       var nh=document.getElementById('nyhint'),n=0;
       R.forEach(function(r){var isNew=!!seenPrev&&r.sort.replace('-00','-01')>seenPrev&&vis(r.m);r.el.classList.toggle('isnew',isNew);var old=r.el.querySelector('.newchip');if(isNew&&!old){var c=el('span','chip crit k newchip','Nytt sedan ditt förra besök');r.el.querySelector('small').appendChild(c)}if(!isNew&&old)old.remove();if(isNew)n++});
       var nProd=0,nSec=0;
-      nl.querySelectorAll('li[data-date]').forEach(function(li){var nw=!!seenPrev&&li.getAttribute('data-date')>seenPrev&&vis(li.getAttribute('data-m'));li.setAttribute('data-new',nw?'1':'0');if(nw)nProd++});
+      nl.querySelectorAll('li[data-date]').forEach(function(li){var nw=!!seenPrev&&li.getAttribute('data-date')>seenPrev&&vis(li.getAttribute('data-v'));li.setAttribute('data-new',nw?'1':'0');if(nw)nProd++});
       if(KV&&seenPrev)KV.items.forEach(function(i){if(i.added>seenPrev&&vis(i.m))nSec++});
       R.forEach(function(r){r.el.setAttribute('data-new',r.el.classList.contains('isnew')?'1':'0')});
       if(onlyNew){document.querySelectorAll('#feed li,#nylist li[data-date]').forEach(function(x){if(x.getAttribute('data-new')!=='1')x.hidden=true})}
