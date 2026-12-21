@@ -166,7 +166,7 @@ th small{display:block;font-weight:400;color:var(--muted);font-size:12px}
 <body>
 <header class="bar"><div class="wrap">
   <div class="logo" aria-label="NordicAV">Nord<span class="di" aria-hidden="true"></span><span aria-hidden="true">cAV</span><i aria-hidden="true">.</i></div>
-  <nav aria-label="Huvudmeny"><a href="#vy">Min vy</a><a href="#firmware">Firmware</a><a href="#kommande">Nytt</a><a href="#partner">Företag</a><a href="#slapp">Alla släpp</a><a href="#sakerhet">Säkerhet</a><a href="#ise">ISE</a><a href="#event">Event</a><a href="#hur">Hur data hämtas</a></nav>
+  <nav aria-label="Huvudmeny"><a href="#vy">Min vy</a><a href="#firmware">Firmware</a><a href="#kommande">Nytt</a><a href="#partner">Företag</a><a href="#slapp">Historik</a><a href="#sakerhet">Säkerhet</a><a href="#ise">ISE</a><a href="#event">Event</a><a href="#hur">Hur data hämtas</a></nav>
   <div class="stamp" id="stamp">Version 0.2</div>
 </div></header>
 
@@ -181,7 +181,7 @@ th small{display:block;font-weight:400;color:var(--muted);font-size:12px}
     <div class="card-h">
       <span class="lbl">Din vy</span>
       <h2 id="vy-h">Visa det som rör dig</h2>
-      <p class="sub">Tryck på en eller flera leverantörer så filtreras firmware, släpplistan och säkerhetsläget efter dem. Valet sparas bara i den här webbläsaren.</p>
+      <p class="sub">Tryck på en eller flera leverantörer så filtreras firmware, historiken och säkerhetsläget efter dem. Valet sparas bara i den här webbläsaren.</p>
     </div>
     <div class="q"><input type="search" id="q" placeholder="Sök produkt, version eller CVE" aria-label="Sök"><button type="button" class="tb" id="dgb">Veckosammanfattning</button></div>
     <div class="filters" id="vf" role="group" aria-label="Filtrera på tillverkare"></div>
@@ -255,7 +255,7 @@ th small{display:block;font-weight:400;color:var(--muted);font-size:12px}
 
   <section class="card" id="slapp" aria-labelledby="sl-h">
     <div class="card-h">
-      <span class="lbl">Alla släpp</span>
+      <span class="lbl">Firmwarehistorik</span>
       <h2 id="sl-h">Firmware i datumordning</h2>
       <p class="sub">Varje version vi har läst med datum, nyast först. Listan är inte komplett: äldre versioner och produkter vi inte har läst saknas. Följer din vy. <a href="feed.xml">Atom-flöde</a> för alla släpp.</p>
     </div>
