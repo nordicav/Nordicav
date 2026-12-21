@@ -135,7 +135,11 @@ details.mine summary{cursor:pointer;font-weight:600;color:var(--accent-ink);font
 .ise a{color:var(--bar-accent)}
 .q{display:flex;gap:10px;flex-wrap:wrap;padding:0 20px 12px;align-items:center}
 .q input[type=search]{flex:1 1 240px;min-width:0;height:40px;border-radius:10px;border:1px solid var(--line);background:var(--bg);color:var(--ink);padding:0 12px;font:400 14px var(--font-body)}
-#nyhint{margin:0;padding:0 20px 12px;font-size:14px}
+#nyhint{margin:0;padding:0 20px 12px;font-size:14px;display:flex;flex-wrap:wrap;align-items:center;gap:8px 14px}
+#nyhint[hidden]{display:none}
+#nyhint .nsum{display:flex;flex-wrap:wrap;gap:6px}
+#nyhint .nsum a{text-decoration:none}
+#nyhint .onl{display:inline-flex;align-items:center;gap:6px;cursor:pointer}
 #dg{display:block;width:calc(100% - 40px);margin:0 20px 16px;min-height:140px;border-radius:10px;border:1px solid var(--line);background:var(--bg);color:var(--ink);padding:10px;font:13px/1.5 ui-monospace,Menlo,Consolas,monospace}
 .muted{color:var(--muted)}
 .chip.k{margin-left:6px;white-space:normal;border-radius:12px;max-width:100%}
@@ -382,7 +386,7 @@ th small{display:block;font-weight:400;color:var(--muted);font-size:12px}
     (D.upcoming||[]).slice().sort(function(a,b){return a.date<b.date?1:a.date>b.date?-1:0}).slice(0,12).forEach(function(u){
       var age=(new Date(D.updated)-new Date(u.date))/864e5;
       if(u.status==='launched'&&age>90)return;
-      var li=el('li');li.setAttribute('data-m',u.m);var top=el('span');
+      var li=el('li');li.setAttribute('data-m',u.m);li.setAttribute('data-date',u.date);var top=el('span');
       top.appendChild(el('span','chip auto',D.upcomingStatus[u.status]));
       if((u.status==='announced'||u.status==='ise')&&age>180)top.appendChild(el('span','chip warn k','Kontrollera'));
       li.appendChild(top);li.appendChild(el('b',null,(N[u.m]||u.m)+' '+u.product));
@@ -449,7 +453,7 @@ th small{display:block;font-weight:400;color:var(--muted);font-size:12px}
 
     /* vy */
     var mine=arr('radar.mine'),ise=arr('radar.ise'),view=mine.length?'min':'alla',qv='';
-    var seenPrev=ld('radar.seen');if(typeof seenPrev!=='string')seenPrev=null;
+    var onlyNew=false;var seenPrev=ld('radar.seen');if(typeof seenPrev!=='string')seenPrev=null;
     var vf=document.getElementById('vf'),mp=document.getElementById('mp'),ip=document.getElementById('ise-pick');
     function vis(k){if(view==='alla')return true;if(view==='min')return mine.length?mine.indexOf(k)>-1:true;return k===view}
     function apply(){
@@ -462,7 +466,18 @@ th small{display:block;font-weight:400;color:var(--muted);font-size:12px}
       if(window.radarCarUpd)window.radarCarUpd();
       var nh=document.getElementById('nyhint'),n=0;
       R.forEach(function(r){var isNew=!!seenPrev&&r.sort.replace('-00','-01')>seenPrev&&vis(r.m);r.el.classList.toggle('isnew',isNew);var old=r.el.querySelector('.newchip');if(isNew&&!old){var c=el('span','chip crit k newchip','Nytt sedan ditt förra besök');r.el.querySelector('small').appendChild(c)}if(!isNew&&old)old.remove();if(isNew)n++});
-      if(seenPrev){nh.hidden=false;nh.innerHTML='';nh.appendChild(document.createTextNode(n?'Nytt för din vy sedan ditt förra besök ('+sd(seenPrev)+'): '+n+' släpp. ':'Inget nytt för din vy sedan ditt förra besök ('+sd(seenPrev)+'). '));if(n){var a=el('a',null,'Visa i släpplistan');a.href='#slapp';nh.appendChild(a)}}
+      var nProd=0,nSec=0;
+      nl.querySelectorAll('li[data-date]').forEach(function(li){var nw=!!seenPrev&&li.getAttribute('data-date')>seenPrev&&vis(li.getAttribute('data-m'));li.setAttribute('data-new',nw?'1':'0');if(nw)nProd++});
+      if(KV&&seenPrev)KV.items.forEach(function(i){if(i.added>seenPrev&&vis(i.m))nSec++});
+      R.forEach(function(r){r.el.setAttribute('data-new',r.el.classList.contains('isnew')?'1':'0')});
+      if(onlyNew){document.querySelectorAll('#feed li,#nylist li[data-date]').forEach(function(x){if(x.getAttribute('data-new')!=='1')x.hidden=true})}
+      if(seenPrev){nh.hidden=false;nh.textContent='';var tot=n+nProd+nSec;
+        nh.appendChild(el('b',null,tot?tot+(tot===1?' ny sak':' nya saker')+' i din vy sedan '+sd(seenPrev):'Inget nytt i din vy sedan '+sd(seenPrev)));
+        var cs=el('span','nsum');
+        [[nSec,'Säkerhet','crit','#sakerhet'],[n,'Firmware','warn','#slapp'],[nProd,'Produktnyheter','auto','#kommande']].forEach(function(c){if(!c[0])return;var a=el('a','chip '+c[2],c[1]+' '+c[0]);a.href=c[3];cs.appendChild(a)});
+        nh.appendChild(cs);
+        if(tot){var lb=el('label','onl');var cb=el('input');cb.type='checkbox';cb.id='onlynew';cb.checked=onlyNew;cb.addEventListener('change',function(){onlyNew=cb.checked;apply()});lb.appendChild(cb);lb.appendChild(el('span',null,'Visa endast nytt'));nh.appendChild(lb)}
+      }
     }
     function btn(f,label,cls){var b=el('button',cls||null,label);b.type='button';b.setAttribute('data-f',f);b.setAttribute('aria-pressed','false');b.addEventListener('click',function(){if(f==='alla'||f==='min'){view=f;apply();return}var i=mine.indexOf(f);if(i>-1)mine.splice(i,1);else{mine.push(f);if(window.radarStat)window.radarStat('vy',f)}sv('radar.mine',mine);view=mine.length?'min':'alla';mp.textContent='';buildMine();buildBar();buildIse()});return b}
     function buildBar(){vf.textContent='';vf.appendChild(btn('alla','Alla'));vf.appendChild(btn('min','Min vy ('+mine.length+')','mine'));V.forEach(function(g){g[1].forEach(function(v){vf.appendChild(btn(v[0],v[1]))})});apply()}
