@@ -238,6 +238,7 @@ th small{display:block;font-weight:400;color:var(--muted);font-size:12px}
       <p class="sub">Bara det tillverkaren själv har meddelat, aldrig rykten. Svep för fler. Lanserade produkter ligger kvar 90 dagar, aviserade utan nyhet på 180 dagar märks "Kontrollera".</p>
     </div>
     <div class="car"><ul class="list" id="nylist"><li class="muted">Läser in data…</li></ul></div>
+    <p class="fine pad" id="nyempty" hidden>Inga produktnyheter för de leverantörer du har valt. <a href="#vy" id="nyall">Visa alla leverantörer</a></p>
     <div class="carnav" id="carnav" hidden><button type="button" id="carp" aria-label="Föregående">‹</button><span id="carc" class="muted"></span><button type="button" id="carn" aria-label="Nästa">›</button></div>
   </section>
 
@@ -470,6 +471,7 @@ th small{display:block;font-weight:400;color:var(--muted);font-size:12px}
       vf.querySelectorAll('button').forEach(function(b){var f=b.getAttribute('data-f');b.setAttribute('aria-pressed',(f==='alla'||f==='min')?(f===view?'true':'false'):(view==='min'&&mine.indexOf(f)>-1?'true':'false'))});
       renderKev(vis);
       if(window.radarCarUpd)window.radarCarUpd();
+      var ne=document.getElementById('nyempty');if(ne){var vc=nl.querySelectorAll('li[data-date]:not([hidden])').length;ne.hidden=vc>0||!nl.querySelector('li[data-date]')}
       var nh=document.getElementById('nyhint'),n=0;
       R.forEach(function(r){var isNew=!!seenPrev&&r.sort.replace('-00','-01')>seenPrev&&vis(r.m);r.el.classList.toggle('isnew',isNew);var old=r.el.querySelector('.newchip');if(isNew&&!old){var c=el('span','chip crit k newchip','Nytt sedan ditt förra besök');r.el.querySelector('small').appendChild(c)}if(!isNew&&old)old.remove();if(isNew)n++});
       var nProd=0,nSec=0;
@@ -490,6 +492,7 @@ th small{display:block;font-weight:400;color:var(--muted);font-size:12px}
     function box(group,key,label,list,onchg){var l=el('label');var i=el('input');i.type='checkbox';i.id=group+'-'+key;i.checked=list.indexOf(key)>-1;i.addEventListener('change',function(){var p=list.indexOf(key);if(i.checked&&p<0)list.push(key);if(!i.checked&&p>-1)list.splice(p,1);onchg()});l.appendChild(i);l.appendChild(el('span',null,label));return l}
     function buildMine(){V.forEach(function(g){var d=el('div');d.appendChild(el('h3',null,g[0]));g[1].forEach(function(v){d.appendChild(box('m',v[0],v[1],mine,function(){sv('radar.mine',mine);if(view==='alla'&&mine.length===1)view='min';buildBar();buildIse()}))});mp.appendChild(d)})}
     function buildIse(){ip.textContent='';V.forEach(function(g){var items=g[1].filter(function(v){return EX[v[0]]});if(!items.length)return;var d=el('div');d.appendChild(el('h3',null,g[0]));items.forEach(function(v){d.appendChild(box('i',v[0],v[1]+' · stand '+EX[v[0]],ise,function(){sv('radar.ise',ise)}))});ip.appendChild(d)})}
+    var na=document.getElementById('nyall');if(na)na.addEventListener('click',function(){view='alla';qv='';document.getElementById('q').value='';apply()});
     document.getElementById('q').addEventListener('input',function(e){qv=e.target.value;apply()});
     buildBar();buildMine();buildIse();
     sv('radar.seen',D.updated);
