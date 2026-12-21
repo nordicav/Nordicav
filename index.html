@@ -39,6 +39,8 @@ header.bar{background:var(--bar);margin:0 calc(-1*max(16px,env(safe-area-inset-l
 header.bar .wrap{display:flex;align-items:center;gap:20px;min-height:64px;flex-wrap:wrap;padding-block:8px}
 .logo{font-weight:700;font-size:20px;letter-spacing:-.02em;color:#fff}
 .logo i{color:var(--bar-accent);font-style:normal}
+.logo .di{position:relative;display:inline-block}
+.logo .di::after{content:"";position:absolute;left:50%;top:.2em;width:.2em;height:.2em;margin-left:-.1em;border-radius:50%;background:var(--bar-accent)}
 nav{display:flex;gap:18px;flex-wrap:wrap;font-size:14px;font-weight:500}
 nav a{color:var(--bar-ink);text-decoration:none}
 nav a:hover{text-decoration:underline}
@@ -77,6 +79,13 @@ td small{display:block;color:var(--muted);font-size:12px}
 .list li{display:flex;flex-direction:column;gap:3px;border-top:1px solid var(--line);padding-top:14px}
 .list li:first-child{border-top:0;padding-top:0}
 .list b{font-weight:600}
+#nylist{flex-direction:row;overflow-x:auto;scroll-snap-type:x mandatory;gap:12px;padding-bottom:12px;scrollbar-width:thin}
+#nylist li{flex:0 0 min(320px,82%);min-width:0;scroll-snap-align:start;border:1px solid var(--line);border-radius:12px;padding:14px;background:var(--bg)}
+#nylist li:first-child{border-top:1px solid var(--line);padding-top:14px}
+#nylist li.muted{flex-basis:100%;border:0}
+.carnav{display:flex;align-items:center;justify-content:center;gap:14px;padding:0 20px 18px}
+.carnav button{font:inherit;font-size:20px;line-height:1;width:40px;height:40px;border-radius:50%;border:1px solid var(--line);background:var(--bg);color:var(--fg);cursor:pointer}
+.carnav button:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
 .list span.d{font-size:13px;color:var(--muted)}
 .ev{display:grid;grid-template-columns:84px 1fr;gap:14px}
 .ev .date{font-family:var(--font-display);font-weight:600;font-size:17px;line-height:1.2}
@@ -148,8 +157,8 @@ th small{display:block;font-weight:400;color:var(--muted);font-size:12px}
 </head>
 <body>
 <header class="bar"><div class="wrap">
-  <div class="logo">NordicAV<i>.</i></div>
-  <nav aria-label="Huvudmeny"><a href="#vy">Min vy</a><a href="#firmware">Firmware</a><a href="#jamfor">Jämförelse</a><a href="#kommande">Kommande</a><a href="#eol">Utgående</a><a href="#partner">Företag</a><a href="#slapp">Alla släpp</a><a href="#sakerhet">Säkerhet</a><a href="#ise">ISE</a><a href="#event">Event</a><a href="#hur">Hur data hämtas</a></nav>
+  <div class="logo" aria-label="NordicAV">Nord<span class="di" aria-hidden="true">&#305;</span><span aria-hidden="true">cAV</span><i aria-hidden="true">.</i></div>
+  <nav aria-label="Huvudmeny"><a href="#vy">Min vy</a><a href="#firmware">Firmware</a><a href="#kommande">Nytt</a><a href="#partner">Företag</a><a href="#slapp">Alla släpp</a><a href="#sakerhet">Säkerhet</a><a href="#ise">ISE</a><a href="#event">Event</a><a href="#hur">Hur data hämtas</a></nav>
   <div class="stamp" id="stamp">Version 0.2</div>
 </div></header>
 
@@ -164,7 +173,7 @@ th small{display:block;font-weight:400;color:var(--muted);font-size:12px}
     <div class="card-h">
       <span class="lbl">Din vy</span>
       <h2 id="vy-h">Visa det som rör dig</h2>
-      <p class="sub">Välj dina leverantörer så filtreras firmware, släpplistan och säkerhetsläget efter dem. Valet sparas bara i den här webbläsaren.</p>
+      <p class="sub">Tryck på en eller flera leverantörer så filtreras firmware, släpplistan och säkerhetsläget efter dem. Valet sparas bara i den här webbläsaren.</p>
     </div>
     <div class="q"><input type="search" id="q" placeholder="Sök produkt, version eller CVE" aria-label="Sök"><button type="button" class="tb" id="dgb">Veckosammanfattning</button></div>
     <div class="filters" id="vf" role="group" aria-label="Filtrera på tillverkare"></div>
@@ -214,31 +223,14 @@ th small{display:block;font-weight:400;color:var(--muted);font-size:12px}
     </div>
   </div>
 
-  <section class="card" id="jamfor" aria-labelledby="jf-h">
-    <div class="card-h">
-      <span class="lbl">Jämförelse</span>
-      <h2 id="jf-h">Videobars: plattform och firmware sida vid sida</h2>
-      <p class="sub">Bara det vi har läst i tillverkarnas noter. "Ej läst" betyder att uppgiften saknas hos oss, inte att den inte finns. Kamera- och ljudspecifikationer ingår inte, eftersom vi inte har verifierat dem.</p>
-    </div>
-    <div class="tw"><table class="cmp" id="cmp"></table></div>
-  </section>
-
   <section class="card" id="kommande" aria-labelledby="ny-h">
     <div class="card-h">
       <span class="lbl">Nytt och kommande</span>
-      <h2 id="ny-h">Produkter som lanseras eller får stöd</h2>
-      <p class="sub">Bara det tillverkaren själv har meddelat, aldrig rykten. Tre regler håller listan aktuell: en lanserad produkt ligger kvar 90 dagar och flyttar sedan till släpplistan, en aviserad produkt utan ny uppgift på 180 dagar märks "Kontrollera", och tillverkarnas nyhetssidor och ISE-listan kontrolleras varje natt.</p>
+      <h2 id="ny-h">Senaste produkter</h2>
+      <p class="sub">Bara det tillverkaren själv har meddelat, aldrig rykten. Svep för fler. Lanserade produkter ligger kvar 90 dagar, aviserade utan nyhet på 180 dagar märks "Kontrollera".</p>
     </div>
-    <ul class="list" id="nylist"><li class="muted">Läser in data…</li></ul>
-  </section>
-
-  <section class="card" id="eol" aria-labelledby="eol-h">
-    <div class="card-h">
-      <span class="lbl">Livscykel</span>
-      <h2 id="eol-h">Utgående och utgångna produkter</h2>
-      <p class="sub">Produkter som slutat säljas eller får slutstöd. Säkerhetspatchar kan ibland dyka upp även för dem, så ha koll på installerad bas. Statusen är tillverkarens egen och följer din vy.</p>
-    </div>
-    <ul class="list" id="eolist"><li class="muted">Läser in data…</li></ul>
+    <div class="car"><ul class="list" id="nylist"><li class="muted">Läser in data…</li></ul></div>
+    <div class="carnav" id="carnav" hidden><button type="button" id="carp" aria-label="Föregående">‹</button><span id="carc" class="muted"></span><button type="button" id="carn" aria-label="Nästa">›</button></div>
   </section>
 
   <section class="card" id="partner" aria-labelledby="pt-h">
@@ -384,13 +376,10 @@ th small{display:block;font-weight:400;color:var(--muted);font-size:12px}
     function ago(iso,days){var t=new Date(iso+'T00:00:00Z');t.setUTCDate(t.getUTCDate()-days);return t.toISOString().slice(0,10)}
 
     /* jämförelse */
-    var cmp=document.getElementById('cmp'),C=D.compare;
-    var th='<thead><tr>'+C.cols.map(function(c){return '<th scope="col">'+esc(c)+'</th>'}).join('')+'</tr></thead>';
-    cmp.innerHTML=th+'<tbody>'+C.rows.map(function(r){return '<tr>'+r.map(function(c,i){var v=c===null?'<span class="na">ej läst</span>':esc(c);return i===0?'<th scope="row">'+v+'</th>':'<td data-l="'+esc(C.cols[i])+'">'+v+'</td>'}).join('')+'</tr>'}).join('')+'</tbody>';
 
     /* nytt och kommande */
     var nl=document.getElementById('nylist');nl.textContent='';var shown=0;
-    (D.upcoming||[]).forEach(function(u){
+    (D.upcoming||[]).slice().sort(function(a,b){return a.date<b.date?1:a.date>b.date?-1:0}).slice(0,12).forEach(function(u){
       var age=(new Date(D.updated)-new Date(u.date))/864e5;
       if(u.status==='launched'&&age>90)return;
       var li=el('li');li.setAttribute('data-m',u.m);var top=el('span');
@@ -400,6 +389,17 @@ th small{display:block;font-weight:400;color:var(--muted);font-size:12px}
       var dd=el('span','d');dd.innerHTML=esc(u.note)+' '+u.src;li.appendChild(dd);nl.appendChild(li);shown++;
     });
     if(!shown)nl.appendChild(el('li','muted','Inga bekräftade nyheter just nu.'));
+    (function(){
+      var nav=document.getElementById('carnav'),cc=document.getElementById('carc');
+      function vis2(){return [].filter.call(nl.children,function(x){return !x.hidden&&!x.classList.contains('muted')})}
+      function upd(){var v=vis2();nav.hidden=v.length<2;if(!v.length)return;var w=v[0].offsetWidth+12,i=Math.min(v.length,Math.round(nl.scrollLeft/w)+1);cc.textContent=i+' av '+v.length}
+      function go(d){var v=vis2();if(!v.length)return;var w=v[0].offsetWidth+12;nl.scrollBy({left:d*w,behavior:'smooth'})}
+      document.getElementById('carp').addEventListener('click',function(){go(-1)});
+      document.getElementById('carn').addEventListener('click',function(){go(1)});
+      nl.addEventListener('scroll',upd);window.addEventListener('resize',upd);nl.addEventListener('keydown',function(e){if(e.key==='ArrowRight')go(1);if(e.key==='ArrowLeft')go(-1)});
+      nl.tabIndex=0;nl.setAttribute('aria-label','Senaste produkter, svep i sidled');
+      setTimeout(upd,0);window.radarCarUpd=upd;
+    })();
 
     /* partners */
     (function(){
@@ -427,8 +427,8 @@ th small{display:block;font-weight:400;color:var(--muted);font-size:12px}
     })();
 
     /* utgående */
-    var eol=document.getElementById('eolist');eol.textContent='';
-    (D.eol||[]).forEach(function(e){
+    var eol=document.getElementById('eolist');
+    if(eol)(D.eol||[]).forEach(function(e){
       var li=el('li');li.setAttribute('data-m',e.m);
       var top=el('span');top.appendChild(el('span','chip '+(e.status==='eos'||e.status==='cert'?'warn':e.status==='eol'?'crit':'auto'),D.eolStatus[e.status]));
       li.appendChild(top);li.appendChild(el('b',null,(N[e.m]||e.m)+': '+e.items.join('; ')));
@@ -457,17 +457,18 @@ th small{display:block;font-weight:400;color:var(--muted);font-size:12px}
       document.querySelectorAll('[data-m]').forEach(function(e){var ok=vis(e.getAttribute('data-m'));if(ok&&q)ok=e.textContent.toLowerCase().indexOf(q)>-1;e.hidden=!ok});
       document.querySelectorAll('tr.grp').forEach(function(g){var n=g.nextElementSibling,any=false;while(n&&!n.classList.contains('grp')){if(!n.hidden)any=true;n=n.nextElementSibling}g.hidden=!any});
       document.getElementById('hint').hidden=!(view==='min'&&!mine.length);
-      vf.querySelectorAll('button').forEach(function(b){b.setAttribute('aria-pressed',b.getAttribute('data-f')===view?'true':'false')});
+      vf.querySelectorAll('button').forEach(function(b){var f=b.getAttribute('data-f');b.setAttribute('aria-pressed',(f==='alla'||f==='min')?(f===view?'true':'false'):(view==='min'&&mine.indexOf(f)>-1?'true':'false'))});
       renderKev(vis);
+      if(window.radarCarUpd)window.radarCarUpd();
       var nh=document.getElementById('nyhint'),n=0;
       R.forEach(function(r){var isNew=!!seenPrev&&r.sort.replace('-00','-01')>seenPrev&&vis(r.m);r.el.classList.toggle('isnew',isNew);var old=r.el.querySelector('.newchip');if(isNew&&!old){var c=el('span','chip crit k newchip','Nytt sedan ditt förra besök');r.el.querySelector('small').appendChild(c)}if(!isNew&&old)old.remove();if(isNew)n++});
       if(seenPrev){nh.hidden=false;nh.innerHTML='';nh.appendChild(document.createTextNode(n?'Nytt för din vy sedan ditt förra besök ('+sd(seenPrev)+'): '+n+' släpp. ':'Inget nytt för din vy sedan ditt förra besök ('+sd(seenPrev)+'). '));if(n){var a=el('a',null,'Visa i släpplistan');a.href='#slapp';nh.appendChild(a)}}
     }
-    function btn(f,label,cls){var b=el('button',cls||null,label);b.type='button';b.setAttribute('data-f',f);b.setAttribute('aria-pressed','false');b.addEventListener('click',function(){view=f;apply();if(window.radarStat&&f!=='alla'&&f!=='min')window.radarStat('vy',f)});return b}
+    function btn(f,label,cls){var b=el('button',cls||null,label);b.type='button';b.setAttribute('data-f',f);b.setAttribute('aria-pressed','false');b.addEventListener('click',function(){if(f==='alla'||f==='min'){view=f;apply();return}var i=mine.indexOf(f);if(i>-1)mine.splice(i,1);else{mine.push(f);if(window.radarStat)window.radarStat('vy',f)}sv('radar.mine',mine);view=mine.length?'min':'alla';mp.textContent='';buildMine();buildBar();buildIse()});return b}
     function buildBar(){vf.textContent='';vf.appendChild(btn('alla','Alla'));vf.appendChild(btn('min','Min vy ('+mine.length+')','mine'));V.forEach(function(g){g[1].forEach(function(v){vf.appendChild(btn(v[0],v[1]))})});apply()}
     function box(group,key,label,list,onchg){var l=el('label');var i=el('input');i.type='checkbox';i.id=group+'-'+key;i.checked=list.indexOf(key)>-1;i.addEventListener('change',function(){var p=list.indexOf(key);if(i.checked&&p<0)list.push(key);if(!i.checked&&p>-1)list.splice(p,1);onchg()});l.appendChild(i);l.appendChild(el('span',null,label));return l}
     function buildMine(){V.forEach(function(g){var d=el('div');d.appendChild(el('h3',null,g[0]));g[1].forEach(function(v){d.appendChild(box('m',v[0],v[1],mine,function(){sv('radar.mine',mine);if(view==='alla'&&mine.length===1)view='min';buildBar();buildIse()}))});mp.appendChild(d)})}
-    function buildIse(){ip.textContent='';V.forEach(function(g){var items=g[1].filter(function(v){return !mine.length||mine.indexOf(v[0])>-1});if(!items.length)return;var d=el('div');d.appendChild(el('h3',null,g[0]));items.forEach(function(v){d.appendChild(box('i',v[0],v[1]+(EX[v[0]]?' · stand '+EX[v[0]]:' · ej funnen i listan'),ise,function(){sv('radar.ise',ise)}))});ip.appendChild(d)})}
+    function buildIse(){ip.textContent='';V.forEach(function(g){var items=g[1].filter(function(v){return EX[v[0]]&&(!mine.length||mine.indexOf(v[0])>-1)});if(!items.length)return;var d=el('div');d.appendChild(el('h3',null,g[0]));items.forEach(function(v){d.appendChild(box('i',v[0],v[1]+' · stand '+EX[v[0]],ise,function(){sv('radar.ise',ise)}))});ip.appendChild(d)})}
     document.getElementById('q').addEventListener('input',function(e){qv=e.target.value;apply()});
     buildBar();buildMine();buildIse();
     sv('radar.seen',D.updated);
