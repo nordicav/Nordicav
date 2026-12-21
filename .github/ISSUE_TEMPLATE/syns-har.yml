@@ -1,0 +1,55 @@
+name: Syns här (AV-företag)
+description: Anmäl ert företag till NordicAVs partnerlista. Gratis. Vi granskar innan det publiceras.
+title: "Syns här: "
+labels: ["partner-anmälan"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Skriv bara uppgifter om företaget. **Lägg inte in personnamn, e-post eller telefonnummer**, eftersom ärenden på GitHub är offentliga. Posten visas som "egen anmälan, ej verifierad".
+  - type: input
+    id: foretag
+    attributes: { label: Företag, placeholder: Exempel AV AB }
+    validations: { required: true }
+  - type: input
+    id: webb
+    attributes: { label: Webbplats, placeholder: "https://exempel.se" }
+    validations: { required: true }
+  - type: input
+    id: ort
+    attributes: { label: Huvudort, placeholder: Göteborg }
+    validations: { required: true }
+  - type: dropdown
+    id: typ
+    attributes:
+      label: Typ av verksamhet
+      options: [AV-integratör, Återförsäljare, Distributör, Serviceföretag, Utbildare]
+    validations: { required: true }
+  - type: checkboxes
+    id: tillverkare
+    attributes:
+      label: Tillverkare ni arbetar med (valfritt)
+      options:
+        - label: Cisco
+        - label: Crestron
+        - label: Yealink
+        - label: Poly
+        - label: Logitech
+        - label: Neat
+        - label: Shure
+        - label: Sennheiser
+        - label: Biamp
+        - label: Q-SYS
+        - label: Kramer
+        - label: Extron
+        - label: AMX
+        - label: LG
+        - label: Samsung
+        - label: Lenovo
+  - type: checkboxes
+    id: samtycke
+    attributes:
+      label: Bekräftelse
+      options:
+        - label: Jag får företräda företaget och uppgifterna får publiceras på NordicAV. Jag har inte skrivit personuppgifter.
+          required: true

@@ -1,0 +1,13 @@
+name: Ta bort eller ändra företag
+description: Ta bort ert företag från partnerlistan eller ändra uppgifter.
+title: "Ta bort: "
+labels: ["partner-borttag"]
+body:
+  - type: input
+    id: foretag
+    attributes: { label: Företagsnamn som det står i listan }
+    validations: { required: true }
+  - type: dropdown
+    id: vad
+    attributes: { label: Vad vill ni, options: [Ta bort, Ändra uppgifter] }
+    validations: { required: true }
