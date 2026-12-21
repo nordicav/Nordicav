@@ -1,0 +1,41 @@
+{
+ "date": "2026-12-21",
+ "changes": [
+  {
+   "key": "yealink-windows-lists",
+   "vendor": "Yealink",
+   "url": "https://support.yealink.com/",
+   "first_run": true
+  },
+  {
+   "key": "yealink-eos",
+   "vendor": "Yealink",
+   "url": "https://support.yealink.com/categories/video-conferencing-product/01985e29c13c770bbc41c9e7fed61696",
+   "first_run": true
+  },
+  {
+   "key": "qsys-designer",
+   "vendor": "Q-SYS",
+   "url": "https://help.qsys.com/Content/Q-Sys_Designer/QDS_Release_Notes.htm",
+   "first_run": true
+  },
+  {
+   "key": "neat-releases",
+   "vendor": "Neat",
+   "url": "https://support.neat.no/c/software-updates/",
+   "first_run": true
+  },
+  {
+   "key": "logitech-rallybar",
+   "vendor": "Logitech",
+   "url": "https://hub.sync.logitech.com/rallybar/post/collabos-2-2-0-2-2-166-pDLzDkPODOppW3d",
+   "first_run": true
+  }
+ ],
+ "unreadable": {
+  "kramer-latest": "Page.goto: Timeout 60000ms exceeded.\nCall log:\n  - navigating to \"https://k.kramerav.com/support/downloads.asp\", waiting until \"networkidle\"\n",
+  "cisco-room-status": "Page.goto: Timeout 60000ms exceeded.\nCall log:\n  - navigating to \"https://www.cisco.com/c/en/us/support/collaboration-endpoints/spark-room-kit-series/series.htm",
+  "cisco-desk-board-status": "Page.goto: Timeout 60000ms exceeded.\nCall log:\n  - navigating to \"https://www.cisco.com/c/en/us/support/collaboration-endpoints/desktop-collaboration-experience",
+  "poly-4x": "Page.goto: Timeout 60000ms exceeded.\nCall log:\n  - navigating to \"https://h30434.www3.hp.com/t5/Poly-Video-Conferencing-Knowledge-Base/tkb-p/VideoKB\", waiting u"
+ }
+}
