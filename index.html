@@ -396,7 +396,7 @@ th small{display:block;font-weight:400;color:var(--muted);font-size:12px}
       var li=el('li');li.setAttribute('data-v',u.m);li.setAttribute('data-date',u.date);var top=el('span');
       top.appendChild(el('span','chip auto',D.upcomingStatus[u.status]));
       if((u.status==='announced'||u.status==='ise')&&age>180)top.appendChild(el('span','chip warn k','Kontrollera'));
-      li.appendChild(top);li.appendChild(el('b',null,(N[u.m]||u.m)+' '+u.product));
+      li.appendChild(top);var vn=N[u.m]||u.m;li.appendChild(el('b',null,u.product.toLowerCase().indexOf(vn.toLowerCase())===0?u.product:vn+' '+u.product));
       var dd=el('span','d');dd.innerHTML=esc(u.note)+' '+u.src;li.appendChild(dd);nl.appendChild(li);shown++;
     });
     if(!shown)nl.appendChild(el('li','muted','Inga bekräftade nyheter just nu.'));
