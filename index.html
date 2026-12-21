@@ -258,7 +258,7 @@ th small{display:block;font-weight:400;color:var(--muted);font-size:12px}
       <span class="lbl">Mässa</span>
       <h2 id="ise-h">ISE 2027 i Barcelona</h2>
       <div class="cd" id="cd">2–5 februari</div>
-      <p>ISE är mässan där många tillverkare i NordicAV visar nästa generation. Använd den här listan för att samla vilka av dina leverantörer du vill hinna med, och uppdatera demoutrustningen innan resan.</p>
+      <p>ISE är mässan där många tillverkare i NordicAV visar nästa generation. Listan visar alla leverantörer i NordicAV som finns i utställarlistan, också de du inte använder idag. Kryssa i dem du vill hinna med, för nya kontakter såväl som gamla.</p>
       <p>Datum 2–5 februari 2027 bekräftade på <a href="https://www.iseurope.org/">iseurope.org</a> 21 dec. Mässans zoner Unified Comms, Collaboration, EdTech samt Multi-Technology, AV Infrastructure and Control är de som oftast rör mötesrum. Crestron har en keynote tillsammans med FC Barcelona.</p>
       <p class="fine">Standnummer hämtade 21 dec 2026 ur ISE 2027:s utställarlista (1 644 utställare) och kan ändras. Extron och Smartsign hittades inte i listan, men sökningen kan ha missat dem. Vilka produkter och firmwareversioner som visas är inte inläst än.</p>
     </div>
@@ -468,7 +468,7 @@ th small{display:block;font-weight:400;color:var(--muted);font-size:12px}
     function buildBar(){vf.textContent='';vf.appendChild(btn('alla','Alla'));vf.appendChild(btn('min','Min vy ('+mine.length+')','mine'));V.forEach(function(g){g[1].forEach(function(v){vf.appendChild(btn(v[0],v[1]))})});apply()}
     function box(group,key,label,list,onchg){var l=el('label');var i=el('input');i.type='checkbox';i.id=group+'-'+key;i.checked=list.indexOf(key)>-1;i.addEventListener('change',function(){var p=list.indexOf(key);if(i.checked&&p<0)list.push(key);if(!i.checked&&p>-1)list.splice(p,1);onchg()});l.appendChild(i);l.appendChild(el('span',null,label));return l}
     function buildMine(){V.forEach(function(g){var d=el('div');d.appendChild(el('h3',null,g[0]));g[1].forEach(function(v){d.appendChild(box('m',v[0],v[1],mine,function(){sv('radar.mine',mine);if(view==='alla'&&mine.length===1)view='min';buildBar();buildIse()}))});mp.appendChild(d)})}
-    function buildIse(){ip.textContent='';V.forEach(function(g){var items=g[1].filter(function(v){return EX[v[0]]&&(!mine.length||mine.indexOf(v[0])>-1)});if(!items.length)return;var d=el('div');d.appendChild(el('h3',null,g[0]));items.forEach(function(v){d.appendChild(box('i',v[0],v[1]+' · stand '+EX[v[0]],ise,function(){sv('radar.ise',ise)}))});ip.appendChild(d)})}
+    function buildIse(){ip.textContent='';V.forEach(function(g){var items=g[1].filter(function(v){return EX[v[0]]});if(!items.length)return;var d=el('div');d.appendChild(el('h3',null,g[0]));items.forEach(function(v){d.appendChild(box('i',v[0],v[1]+' · stand '+EX[v[0]],ise,function(){sv('radar.ise',ise)}))});ip.appendChild(d)})}
     document.getElementById('q').addEventListener('input',function(e){qv=e.target.value;apply()});
     buildBar();buildMine();buildIse();
     sv('radar.seen',D.updated);
