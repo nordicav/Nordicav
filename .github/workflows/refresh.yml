@@ -1,0 +1,29 @@
+name: Uppdatera NordicAV
+on:
+  schedule:
+    - cron: '23 2 * * *'     # varje natt 02.23 UTC
+  workflow_dispatch: {}      # knapp för att köra direkt
+permissions:
+  contents: write
+concurrency: radar-refresh
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: '3.12' }
+      - name: Kolla alla källor
+        run: |
+          pip install playwright
+          python -m playwright install --with-deps chromium
+          python scripts/refresh_all.py
+      - name: Bygg flöde
+        run: python scripts/build_feed.py
+      - name: Spara ändringar
+        run: |
+          git config user.name "radar-bot"
+          git config user.email "radar-bot@users.noreply.github.com"
+          git add data.json kev.json feed.xml watch.json changes.json
+          if git diff --cached --quiet; then echo "Inget nytt"; else git commit -m "Automatisk uppdatering $(date -u +%F)"; git push; fi

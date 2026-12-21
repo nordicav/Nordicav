@@ -1,0 +1,35 @@
+name: Godkänn partner
+on:
+  issues:
+    types: [labeled]
+permissions:
+  contents: write
+  issues: write
+jobs:
+  add:
+    # Körs bara när ägaren lägger etiketten "godkänd" på en partner-anmälan.
+    if: github.event.label.name == 'godkänd' && contains(github.event.issue.labels.*.name, 'partner-anmälan')
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: '3.12' }
+      - name: Lägg till i partners.json
+        id: add
+        env:
+          ISSUE_BODY: ${{ github.event.issue.body }}
+        run: |
+          set +e
+          python scripts/add_partner.py | tee result.txt
+          echo "rc=${PIPESTATUS[0]}" >> "$GITHUB_OUTPUT"
+      - name: Spara
+        if: steps.add.outputs.rc == '0'
+        run: |
+          git config user.name "radar-bot"; git config user.email "radar-bot@users.noreply.github.com"
+          git add partners.json; git commit -m "Ny partner från ärende #${{ github.event.issue.number }}"; git push
+      - name: Svara och stäng
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh issue comment ${{ github.event.issue.number }} --body "$(cat result.txt)"
+          gh issue close ${{ github.event.issue.number }}
