@@ -1,0 +1,296 @@
+#!/usr/bin/env python3
+"""Bygger statiska leverantörssidor (leverantor/<namn>/), leverantörsindex, sitemap.xml och robots.txt ur data.json och kev.json.
+Uppdaterar också länklistan och titeln i index.html. Använder bara standardbiblioteket. Körs efter build_feed.py:
+    python3 scripts/build_pages.py
+Sidor för leverantörer där ingen version är läst får noindex så att sökmotorer inte ser tomma sidor."""
+import json, os, re, html, datetime
+
+root = os.path.join(os.path.dirname(os.path.abspath(__file__)), '..')
+D = json.load(open(os.path.join(root, 'data.json'), encoding='utf-8'))
+try:
+    KV = json.load(open(os.path.join(root, 'kev.json'), encoding='utf-8'))
+except Exception:
+    KV = None
+BASE = D.get('site', {}).get('url', 'https://nordicav.github.io/Nordicav/').rstrip('/') + '/'
+UPD = D['updated']
+MON = {'jan': 1, 'feb': 2, 'mar': 3, 'apr': 4, 'maj': 5, 'jun': 6, 'jul': 7, 'aug': 8, 'sep': 9, 'okt': 10, 'nov': 11, 'dec': 12}
+MONN = ['jan', 'feb', 'mar', 'apr', 'maj', 'jun', 'jul', 'aug', 'sep', 'okt', 'nov', 'dec']
+
+
+def esc(s):
+    return html.escape(str(s), quote=True)
+
+
+def slug(s):
+    s = s.lower()
+    for a, b in (('å', 'a'), ('ä', 'a'), ('ö', 'o'), ('é', 'e')):
+        s = s.replace(a, b)
+    return re.sub(r'[^a-z0-9]+', '-', s).strip('-')
+
+
+def pdate(s):
+    s = (s or '').lower()
+    m = re.search(r'(\d{1,2})\s+(jan|feb|mar|apr|maj|jun|jul|aug|sep|okt|nov|dec)\w*\s+(\d{4})', s)
+    if m:
+        return datetime.date(int(m.group(3)), MON[m.group(2)], int(m.group(1)))
+    m = re.search(r'(jan|feb|mar|apr|maj|jun|jul|aug|sep|okt|nov|dec)\w*\s+(\d{4})', s)
+    if m:
+        return datetime.date(int(m.group(2)), MON[m.group(1)], 15)
+    return None
+
+
+def sd(iso):
+    y, mo, d = iso.split('-')
+    return '%d %s %s' % (int(d), MONN[int(mo) - 1], y)
+
+
+def strip(s):
+    return re.sub(r'\s+', ' ', re.sub(r'<[^>]+>', ' ', s or '')).strip()
+
+
+def split_who(who):
+    m = re.match(r'(.*?)<small>(.*)</small>', who, re.S)
+    return (strip(m.group(1)), strip(m.group(2))) if m else (strip(who), '')
+
+
+UPDD = datetime.date.fromisoformat(UPD)
+NEWCUT = UPDD - datetime.timedelta(days=14)
+N = {}
+GROUP = {}
+for g, lst in D['vendors']:
+    for k, lab in lst:
+        N[k] = lab
+        GROUP[k] = g
+EX = D.get('ise', {})
+K = {'sak': ('Säkerhet', 'crit'), 'drift': ('Påverkar drift', 'warn'), 'nytt': ('Nytt', 'auto'), 'fix': ('Rättat', 'ok')}
+
+CSS = """
+:root{--bg:#F4F5F3;--surface:#fff;--ink:#12171D;--muted:#4A5560;--line:#DCDFDA;--accent:#0E7C6B;--accent-ink:#0A5E51;--accent-soft:#E2F1EE;--bar:#12171D;--bar-ink:#E8ECEF;--bar-accent:#5EEAD4;--crit:#B42318;--crit-soft:#FDECEA;--warn:#9A5B00;--warn-soft:#FFF3DC;--ok:#067647;--ok-soft:#E6F6EC;--font-body:Inter,system-ui,-apple-system,"Segoe UI",sans-serif;--font-display:Newsreader,Georgia,"Times New Roman",serif}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#0E1216;--surface:#161C22;--ink:#ECEFF1;--muted:#A5AFB8;--line:#2A333B;--accent:#5EEAD4;--accent-ink:#7FF0DE;--accent-soft:#12302C;--bar:#0A0D10;--crit:#FF8A80;--crit-soft:#3A1916;--warn:#F5B35C;--warn-soft:#352610;--ok:#5AD08A;--ok-soft:#10301E;color-scheme:dark}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.55 var(--font-body);padding:0 max(16px,env(safe-area-inset-right,0px)) 0 max(16px,env(safe-area-inset-left,0px))}
+a{color:var(--accent-ink)}
+a:focus-visible,summary:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+.wrap{max-width:980px;margin:0 auto}
+header.bar{background:var(--bar);margin:0 calc(-1*max(16px,env(safe-area-inset-left,0px)));padding:0 max(16px,env(safe-area-inset-left,0px))}
+header.bar .wrap{display:flex;align-items:center;gap:20px;min-height:60px;flex-wrap:wrap;padding-block:8px}
+.logo{font-weight:700;font-size:20px;letter-spacing:-.02em;color:#fff;text-decoration:none}
+.logo i{color:var(--bar-accent);font-style:normal}
+.logo .di{display:inline-block;width:.15em;height:.53em;margin:0 .035em;background:currentColor;position:relative}
+.logo .di::after{content:"";position:absolute;left:50%;bottom:calc(100% + .09em);width:.19em;height:.19em;margin-left:-.095em;border-radius:50%;background:var(--bar-accent)}
+header.bar nav{display:flex;gap:18px;flex-wrap:wrap;font-size:14px;font-weight:500}
+header.bar nav a{color:var(--bar-ink);text-decoration:none}
+main{display:flex;flex-direction:column;gap:26px;padding-block:24px 56px}
+.crumbs{font-size:13px;color:var(--muted)}
+h1,h2,h3{font-family:var(--font-display);font-weight:600;margin:0;text-wrap:balance}
+h1{font-size:clamp(28px,5vw,40px);line-height:1.12}
+h2{font-size:clamp(21px,3vw,26px);line-height:1.2}
+h3{font-size:19px;line-height:1.25}
+.lead{margin:0;color:var(--muted);max-width:68ch}
+.lbl{font-size:12px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--accent-ink)}
+.chip{display:inline-block;padding:2px 10px;border-radius:999px;font-size:12px;font-weight:600;white-space:nowrap}
+.auto{background:var(--accent-soft);color:var(--accent-ink)}.warn{background:var(--warn-soft);color:var(--warn)}.crit{background:var(--crit-soft);color:var(--crit)}.ok{background:var(--ok-soft);color:var(--ok)}
+.card{background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:18px 20px;min-width:0}
+.card.new{border-color:var(--accent);box-shadow:0 0 0 1px var(--accent)}
+.grid{display:grid;gap:14px;grid-template-columns:repeat(auto-fit,minmax(min(100%,420px),1fr))}
+.small{font-size:13px;color:var(--muted);margin:2px 0 0}
+dl.kv{display:grid;grid-template-columns:auto 1fr;gap:4px 14px;margin:12px 0 0}
+dl.kv dt{font-size:12px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:var(--muted)}
+dl.kv dd{margin:0;min-width:0;overflow-wrap:anywhere}
+dl.kv small{display:block;color:var(--muted);font-size:12px}
+.chips{display:flex;gap:6px;flex-wrap:wrap;margin-top:10px}
+details{margin-top:10px;font-size:13px}
+details summary{cursor:pointer;font-weight:600;color:var(--accent-ink)}
+details ul{list-style:none;margin:8px 0 0;padding:0;display:flex;flex-direction:column;gap:8px}
+details li{display:flex;gap:8px;align-items:flex-start}
+details li .chip{flex:none;font-size:11px;padding:1px 8px}
+ul.plain{list-style:none;margin:0;padding:0;display:flex;flex-direction:column}
+ul.plain li{display:flex;flex-direction:column;gap:2px;padding:12px 0;border-top:1px solid var(--line)}
+ul.plain li:first-child{border-top:0;padding-top:0}
+ul.plain b{font-weight:600}
+.row2{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.2fr);gap:4px 16px}
+@media (max-width:640px){.row2{grid-template-columns:minmax(0,1fr)}}
+.fine{font-size:12px;color:var(--muted);max-width:80ch;margin:0}
+.vlist{columns:2 220px;column-gap:24px;list-style:none;margin:0;padding:0}
+.vlist li{break-inside:avoid;padding:3px 0}
+.empty{color:var(--muted)}
+"""
+
+
+def head(title, desc, path, robots=None, ld=None, depth=2):
+    rel = '../' * depth
+    url = BASE + path
+    h = ['<!doctype html><html lang="sv"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">',
+         '<title>%s</title>' % esc(title), '<meta name="description" content="%s">' % esc(desc),
+         '<link rel="canonical" href="%s">' % esc(url)]
+    if robots:
+        h.append('<meta name="robots" content="%s">' % robots)
+    h += ['<meta property="og:type" content="website"><meta property="og:locale" content="sv_SE"><meta property="og:site_name" content="NordicAV">',
+          '<meta property="og:title" content="%s"><meta property="og:description" content="%s"><meta property="og:url" content="%s">' % (esc(title), esc(desc), esc(url)),
+          '<link rel="alternate" type="application/atom+xml" title="NordicAV, nya släpp" href="%sfeed.xml">' % rel,
+          '<link rel="stylesheet" href="%ssida.css">' % ('../' if depth == 2 else '')]
+    if ld:
+        h.append('<script type="application/ld+json">%s</script>' % json.dumps(ld, ensure_ascii=False).replace('<', '\\u003c'))
+    h.append('</head><body>')
+    h.append('<header class="bar"><div class="wrap"><a class="logo" href="%s" aria-label="NordicAV, startsidan">Nord<span class="di" aria-hidden="true"></span><span aria-hidden="true">cAV</span><i aria-hidden="true">.</i></a>'
+             '<nav aria-label="Huvudmeny"><a href="%s">Startsidan</a><a href="%s">Alla leverantörer</a><a href="%s#sakerhet">Säkerhet</a></nav></div></header><main class="wrap">'
+             % (rel, rel, ('../' if depth == 2 else '') , rel))
+    return ''.join(h)
+
+
+FOOT = ('<p class="fine">Uppgifterna är hämtade från tillverkarnas publika sidor och sammanfattningarna är AI-skrivna och inte granskade. Läs alltid tillverkarens egen release note innan du uppdaterar. '
+        'NordicAV tar med professionell mötesrumsutrustning, inte konsumentprodukter. Data uppdaterad %s.</p></main></body></html>' % sd(UPD))
+
+
+def vendor_page(k):
+    name = N[k]
+    rows_all = [r for r in D['rows'] if r['m'] == k]
+    rows = [r for r in rows_all if not r['id'].endswith('-prev')]
+    prev = [r for r in rows_all if r['id'].endswith('-prev')]
+    read = [r for r in rows if not r['ver'].startswith('Ingen version')]
+    for r in rows:
+        r['_d'] = pdate(r['date'])
+        r['_new'] = bool(r['_d'] and r['_d'] >= NEWCUT and not r['ver'].startswith('Ingen version'))
+    srt = sorted(rows, key=lambda r: (r['ver'].startswith('Ingen version'), -(r['_d'].toordinal() if r['_d'] else 0)))
+    prods = [p for p in D.get('products', []) if p['m'] == k]
+    rels = sorted([x for x in D['releases'] if x['m'] == k], key=lambda x: x['sort'], reverse=True)
+    kev = [i for i in (KV['items'] if KV else []) if i.get('m') == k]
+    news = [u for u in D.get('upcoming', []) if u['m'] == k]
+    eol = [e for e in D.get('eol', []) if e['m'] == k]
+    sec = [s for s in D.get('security', []) if s.get('m') == k]
+    anynew = any(r['_new'] for r in rows)
+    latest = srt[0] if read else None
+    title = ('%s firmware och release notes: senaste versioner | NordicAV' % name) if read else ('%s: produkter och firmware | NordicAV' % name)
+    if latest:
+        who0 = split_who(latest['who'])[0]
+        desc = '%s: senaste kända version %s%s. Produkter, firmware, release notes, säkerhetsläge och nyheter samlade för tekniker i Norden.' % (name, latest['ver'], (' (' + latest['date'] + ')') if latest['_d'] else '')
+    else:
+        desc = '%s: produkter och firmware för mötesrum. NordicAV har ännu inte läst någon version från tillverkaren.' % name
+    path = 'leverantor/%s/' % slug(k)
+    ld = {'@context': 'https://schema.org', '@type': 'BreadcrumbList', 'itemListElement': [
+        {'@type': 'ListItem', 'position': 1, 'name': 'NordicAV', 'item': BASE},
+        {'@type': 'ListItem', 'position': 2, 'name': 'Leverantörer', 'item': BASE + 'leverantor/'},
+        {'@type': 'ListItem', 'position': 3, 'name': name, 'item': BASE + path}]}
+    o = [head(title, desc, path, None if read else 'noindex,follow', ld)]
+    o.append('<p class="crumbs"><a href="../../">NordicAV</a> / <a href="../">Leverantörer</a> / %s</p>' % esc(name))
+    o.append('<section><span class="lbl">%s</span><h1>%s firmware och produkter</h1>' % (esc(GROUP[k]), esc(name)))
+    if read:
+        o.append('<p class="lead">Senaste kända version: <b>%s</b>%s. NordicAV har läst %d av %d spår för %s. %s</p>' % (
+            esc(latest['ver']), (', ' + esc(latest['date'])) if latest['_d'] else '', len(read), len(rows), esc(name),
+            ('Det finns nya uppgifter de senaste två veckorna.' if anynew else 'Inget nytt de senaste två veckorna.')))
+    else:
+        o.append('<p class="lead">NordicAV har inte läst någon version från %s ännu. Produkterna nedan är listade, men utan versionsuppgifter. Använd tillverkarens egen sida för nuvarande firmware.</p>' % esc(name))
+    if k in EX:
+        o.append('<p class="small">ISE 2027, Barcelona: stand %s.</p>' % esc(EX[k]))
+    o.append('</section>')
+    # spår
+    o.append('<section><h2>Senaste versioner%s</h2><div class="grid">' % (', nyast först' if len(srt) > 1 else ''))
+    for r in srt:
+        t, dsc = split_who(r['who'])
+        unread = r['ver'].startswith('Ingen version')
+        o.append('<article class="card%s" id="%s"><h3>%s</h3>%s' % (' new' if r['_new'] else '', esc(r['id']), esc(t), ('<p class="small">%s</p>' % esc(dsc)) if dsc else ''))
+        o.append('<dl class="kv"><dt>Version</dt><dd><b>%s</b>%s</dd><dt>Datum</dt><dd>%s</dd><dt>Källa</dt><dd>%s</dd></dl>' % (
+            esc(r['ver']), ('<small>%s</small>' % esc(r['verNote'])) if r.get('verNote') else '', esc(r['date']), r['src']))
+        chips = []
+        if r['_new']:
+            chips.append('<span class="chip ok">Nytt senaste två veckorna</span>')
+        chips.append('<span class="chip %s">%s</span>' % ('auto' if r['st'] == 'auto' else 'warn', 'Automatiskt hämtad' if r['st'] == 'auto' else 'Behöver kontrolleras'))
+        o.append('<div class="chips">%s</div>' % ''.join(chips))
+        if r.get('sum'):
+            o.append('<details><summary>Sammanfattning (AI-skriven, ej granskad)</summary><ul>%s</ul></details>' % ''.join(
+                '<li><span class="chip %s">%s</span><span>%s</span></li>' % (K[a][1], K[a][0], esc(b)) for a, b in r['sum']))
+        o.append('</article>')
+    o.append('</div></section>')
+    # produkter
+    if prods:
+        byid = {r['id']: r for r in rows_all}
+        o.append('<section><h2>Produkter och deras firmware</h2><div class="card"><ul class="plain">')
+        for p in sorted(prods, key=lambda p: (p['stream'] is None, p['name'])):
+            st = byid.get(p['stream']) if p['stream'] else None
+            if st and not st['ver'].startswith('Ingen version'):
+                ver = '<a href="#%s">%s</a>%s' % (esc(st['id']), esc(st['ver']), (', ' + esc(st['date'])) if st['_d'] else '')
+            else:
+                ver = '<span class="empty">Version inte läst för just den här produkten</span>'
+            o.append('<li><div class="row2"><div><b>%s</b><div class="small">%s</div></div><div>%s</div></div></li>' % (esc(p['name']), esc(p['kind']), ver))
+        o.append('</ul></div></section>')
+    # historik
+    if rels or prev:
+        o.append('<section><h2>Versionshistorik</h2><div class="card"><ul class="plain">')
+        for x in rels:
+            o.append('<li><span class="small">%s</span><a href="%s" rel="noopener">%s</a></li>' % (esc(x['date']), esc(x['url']), esc(x['text'])))
+        for r in prev:
+            o.append('<li><span class="small">%s</span><span>%s %s</span></li>' % (esc(r['date']), esc(r['ver']), r['src']))
+        o.append('</ul><p class="small">Listan är inte komplett: äldre versioner och produkter vi inte har läst saknas.</p></div></section>')
+    # säkerhet
+    if kev or sec:
+        o.append('<section id="sakerhet"><h2>Säkerhet</h2><div class="card"><ul class="plain">')
+        for s in sec:
+            o.append('<li><b>%s</b><span class="small">%s</span></li>' % (esc(s['title']), esc(strip(s['html']))))
+        for i in sorted(kev, key=lambda i: i['added'], reverse=True)[:10]:
+            o.append('<li><b>%s %s</b><span class="small">%s, tillagd i CISA:s lista över utnyttjade sårbarheter %s</span></li>' % (esc(i['cve']), esc(i['product']), esc(i.get('vendor', name)), esc(sd(i['added']))))
+        o.append('</ul>%s</div></section>' % ('<p class="small" style="margin-top:10px">CISA KEV hämtad %s.</p>' % esc(sd(KV['fetched_at'])) if KV and kev else ''))
+    if news:
+        o.append('<section><h2>Nyheter från tillverkaren</h2><div class="card"><ul class="plain">')
+        for u in sorted(news, key=lambda u: u['date'], reverse=True):
+            o.append('<li><b>%s</b><span class="small">%s %s</span></li>' % (esc(u['product']), esc(u['note']), u['src']))
+        o.append('</ul></div></section>')
+    if eol:
+        o.append('<section><h2>Utgående produkter</h2><div class="card"><ul class="plain">')
+        for e in eol:
+            o.append('<li><b>%s</b><span class="small">%s %s</span></li>' % (esc('; '.join(e['items'])), esc(e['note']), e.get('src', '')))
+        o.append('</ul></div></section>')
+    o.append(FOOT)
+    return ''.join(o), bool(read), (latest['_d'] if latest else None), anynew, (latest['ver'] if latest else '')
+
+
+def build():
+    out = os.path.join(root, 'leverantor')
+    os.makedirs(out, exist_ok=True)
+    open(os.path.join(out, 'sida.css'), 'w', encoding='utf-8').write(CSS.strip() + '\n')
+    info = {}
+    for g, lst in D['vendors']:
+        for k, _ in lst:
+            page, idx, dt, nw, ver = vendor_page(k)
+            d = os.path.join(out, slug(k))
+            os.makedirs(d, exist_ok=True)
+            open(os.path.join(d, 'index.html'), 'w', encoding='utf-8').write(page)
+            info[k] = (idx, dt, nw, ver)
+    # leverantörsindex
+    o = [head('Leverantörer av mötesrumsutrustning: firmware och release notes | NordicAV',
+              'Alla leverantörer i NordicAV: videobars, kameror, ljud, styrsystem, plattformar, rumsbokning och hanteringsverktyg, med senaste kända firmware.', 'leverantor/', None,
+              {'@context': 'https://schema.org', '@type': 'CollectionPage', 'name': 'Leverantörer', 'url': BASE + 'leverantor/'}, depth=1)]
+    o.append('<p class="crumbs"><a href="../">NordicAV</a> / Leverantörer</p><section><span class="lbl">Översikt</span><h1>Leverantörer och deras firmware</h1><p class="lead">Välj en tillverkare för att se produkter, senaste versioner, release notes och säkerhetsläge. Sidor där vi ännu inte har läst någon version är markerade.</p></section>')
+    newest = sorted([(v[1], k) for k, v in info.items() if v[1]], reverse=True)[:8]
+    if newest:
+        o.append('<section><h2>Senast uppdaterade</h2><div class="card"><ul class="plain">')
+        for dt, k in newest:
+            o.append('<li><b><a href="%s/">%s</a>%s</b><span class="small">%s, %s</span></li>' % (slug(k), esc(N[k]), ' <span class="chip ok">Nytt</span>' if info[k][2] else '', esc(info[k][3]), esc(sd(dt.isoformat()))))
+        o.append('</ul></div></section>')
+    for g, lst in D['vendors']:
+        o.append('<section><h2>%s</h2><div class="card"><ul class="vlist">' % esc(g))
+        for k, lab in lst:
+            o.append('<li><a href="%s/">%s</a>%s</li>' % (slug(k), esc(lab), '' if info[k][0] else ' <span class="small">inte läst</span>'))
+        o.append('</ul></div></section>')
+    o.append(FOOT)
+    open(os.path.join(out, 'index.html'), 'w', encoding='utf-8').write(''.join(o))
+    # sitemap och robots
+    urls = [(BASE, UPD), (BASE + 'leverantor/', UPD)] + [(BASE + 'leverantor/%s/' % slug(k), UPD) for k, v in info.items() if v[0]]
+    sm = '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' + ''.join(
+        '<url><loc>%s</loc><lastmod>%s</lastmod></url>\n' % (esc(u), m) for u, m in urls) + '</urlset>\n'
+    open(os.path.join(root, 'sitemap.xml'), 'w', encoding='utf-8').write(sm)
+    open(os.path.join(root, 'robots.txt'), 'w', encoding='utf-8').write('User-agent: *\nAllow: /\nSitemap: %ssitemap.xml\n' % BASE)
+    # startsidan: titel och länklista
+    ip = os.path.join(root, 'index.html')
+    if os.path.exists(ip):
+        s = open(ip, encoding='utf-8').read()
+        s = re.sub(r'<title>[^<]*</title>', '<title>NordicAV: firmware, säkerhet och nyheter för mötesrum i Norden</title>', s, count=1)
+        links = '<!--VLINKS--><h2 id="vl-h">Leverantörer och firmware</h2><p class="sub">En sida per tillverkare med produkter, senaste versioner och release notes.</p><ul class="vlist">' + ''.join(
+            '<li><a href="%sleverantor/%s/">%s</a></li>' % (BASE, slug(k), esc(lab)) for g, lst in D['vendors'] for k, lab in lst) + '</ul><!--/VLINKS-->'
+        if '<!--VLINKS-->' in s:
+            s = re.sub(r'<!--VLINKS-->.*?<!--/VLINKS-->', lambda m: links, s, flags=re.S)
+        open(ip, 'w', encoding='utf-8').write(s)
+    print('Byggde %d leverantörssidor, %d indexerbara.' % (len(info), sum(1 for v in info.values() if v[0])))
+
+
+if __name__ == '__main__':
+    build()
