@@ -2,8 +2,8 @@
  "fetched_at": "2026-12-22",
  "source": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
  "catalog_version": "2026.12.22",
- "catalog_released": "2026-12-22T15:13:22.7987Z",
- "total_entries": 1861,
+ "catalog_released": "2026-12-22T17:44:22.387Z",
+ "total_entries": 1863,
  "filter": "Leverantör och produkt, se refresh/refresh_kev.py",
  "clean": [
   "Neat",
@@ -57,16 +57,34 @@
    "added": "2026-10-27",
    "product": "Google Brotli"
   },
+  "CVE-2026-124953": {
+   "in": false
+  },
   "CVE-2026-142748": {
    "in": true,
    "added": "2026-12-09",
    "product": "Microsoft .NET Framework",
    "ransom": "Known"
   },
+  "CVE-2026-151113": {
+   "in": false
+  },
+  "CVE-2026-156446": {
+   "in": false
+  },
+  "CVE-2026-156447": {
+   "in": false
+  },
   "CVE-2026-156448": {
    "in": false
   },
   "CVE-2026-156449": {
+   "in": false
+  },
+  "CVE-2026-156450": {
+   "in": false
+  },
+  "CVE-2026-156451": {
    "in": false
   },
   "CVE-2026-20119": {
@@ -95,7 +113,7 @@
  },
  "items": [
   {
-   "m": "Crestron",
+   "m": "Neat",
    "vendor": "Microsoft",
    "product": ".NET Framework",
    "cve": "CVE-2026-142748",
@@ -125,7 +143,7 @@
    "ransom": "Unknown"
   },
   {
-   "m": "Cisco",
+   "m": "Neat",
    "vendor": "Google",
    "product": "Brotli",
    "cve": "CVE-2026-111497",
