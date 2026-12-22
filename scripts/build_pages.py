@@ -204,12 +204,18 @@ def vendor_page(k):
     if prods:
         byid = {r['id']: r for r in rows_all}
         o.append('<section><h2>Produkter och deras firmware</h2><div class="card"><ul class="plain">')
-        for p in sorted(prods, key=lambda p: (p['stream'] is None, p['name'])):
-            st = byid.get(p['stream']) if p['stream'] else None
-            if st and not st['ver'].startswith('Ingen version'):
+        for p in sorted(prods, key=lambda p: (p.get('stream') is None and not p.get('ver'), p['name'])):
+            st = byid.get(p.get('stream')) if p.get('stream') else None
+            if p.get('ver'):
+                ver = '<b>%s</b>%s%s%s' % (esc(p['ver']), (', ' + esc(p['date'])) if p.get('date') else '',
+                                           (' ' + p['src']) if p.get('src') else '',
+                                           ('<div class="small">%s</div>' % esc(p['note'])) if p.get('note') else '')
+            elif st and not st['ver'].startswith('Ingen version'):
                 ver = '<a href="#%s">%s</a>%s' % (esc(st['id']), esc(st['ver']), (', ' + esc(st['date'])) if st['_d'] else '')
             else:
                 ver = '<span class="empty">Version inte läst för just den här produkten</span>'
+            if not p.get('ver') and p.get('note'):
+                ver += '<div class="small">%s</div>' % esc(p['note'])
             o.append('<li><div class="row2"><div><b>%s</b><div class="small">%s</div></div><div>%s</div></div></li>' % (esc(p['name']), esc(p['kind']), ver))
         o.append('</ul></div></section>')
     # historik
