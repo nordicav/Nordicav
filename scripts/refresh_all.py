@@ -5,6 +5,7 @@
 3. Skriver ändringar till changes.json och lägger en post i flödet märkt "Behöver kontrolleras". Ändrar aldrig befintliga rader.
 Källor som inte går att läsa (bot-kontroll, inloggning, annat fel) listas i changes.json under 'unreadable'. Då har inget kollats, och det står tydligt."""
 import json, os, subprocess, sys, datetime
+import status
 root = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 TODAY = datetime.date.today().isoformat()
 SV = ['jan','feb','mar','apr','maj','jun','jul','aug','sep','okt','nov','dec']
@@ -64,6 +65,11 @@ def main():
     dp = os.path.join(root, 'data.json'); d = json.load(open(dp, encoding='utf-8'))
     # Ändringar på en källa är interna signaler. De sparas i changes.json och läggs inte in i firmwarehistoriken.
     d['updated'] = TODAY
+    print('Konflikter firmwarelista/bulletin:', status.apply_conflicts(d))
+    h = status.health(d, bad, SOURCES)
+    print('Källhälsa:', ', '.join('%s %d' % (c, sum(1 for v in h.values() if v['status'] == c)) for c in ('green', 'yellow', 'red')))
+    for k, v in h.items():
+        print({'green': '🟢', 'yellow': '🟡', 'red': '🔴'}[v['status']], k, '-', v['reason'])
     json.dump(d, open(dp, 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
     run('build_feed.py')
     print('Ändringar:', len(changes), '| Ej läsbara:', len(bad), list(bad))

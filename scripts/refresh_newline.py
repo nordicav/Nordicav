@@ -2,6 +2,7 @@
 """Läser Newline Europes Tech Notes och uppdaterar Newline-produkterna i data.json, en version per modellserie.
 Kan sidan inte läsas, eller hittas för få serier, ändras ingenting."""
 import json, os, re, datetime
+import status
 root = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 URL = 'https://newline-interactive.com/eu/tech-notes/'
 SRC = '<a href="%s">Newline Europe, Tech Notes</a>' % URL
@@ -37,6 +38,8 @@ JS = r"""async () => {
 def parse_date(s):
     """Datum som ÅÅÅÅ-MM-DD, eller None om sidan inte anger dag, månad och år."""
     s = s.strip()
+    w = re.match(r'(\d{1,2})(?:st|nd|rd|th)? ([A-Z][a-z]+) (\d{4})', s)
+    if w: s = '%s %s %s' % (w[2], w[1], w[3])
     m = re.match(r'(\d{1,2})[./](\d{1,2})[./](\d{4})', s)
     if m: y, mo, da = int(m[3]), int(m[2]), int(m[1])
     else:
@@ -66,7 +69,8 @@ def apply(d, found, today):
         ver, iso = found[name]
         date = '%d %s %s' % (int(iso[8:]), SV[int(iso[5:7]) - 1], iso[:4]) if iso else None
         p = dict(name=name, kind='OPS-dator' if name.startswith('OPS') else 'Interaktiv skärm', stream=None, m='Newline', ver=ver,
-                 note='Datum enligt Newline Europe.' if iso else 'Newline anger inget fullständigt datum för versionen.', src=SRC)
+                 note='Datum enligt Newline Europe.' if iso else 'Datum ej angivet av tillverkaren.', src=SRC)
+        status.record('Newline', name, URL, 'tech_notes', ver, iso)
         if date: p['date'] = date
         add.append(p)
         if old.get(name, {}).get('ver') != ver: new += 1
@@ -90,7 +94,9 @@ def main():
             found = pick(pg.evaluate(JS)); b.close()
         if len(found) < 15: raise RuntimeError('bara %d serier hittade' % len(found))
     except Exception as e:
+        status.fail('Newline', 'Alla serier', URL, 'tech_notes', e)
         print('Newline ej läst -', str(e)[:200]); return
+    prov = status.load(status.PROV, {}); prov.pop('Newline|Alla serier|tech_notes', None); status.save(status.PROV, prov)
     new = apply(d, found, datetime.date.today().isoformat())
     json.dump(d, open(path, 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
     print('Newline: %d serier lästa, %d nya versioner' % (len(found), new))

@@ -2,6 +2,7 @@
 """Läser Shures firmwarearkiv med en riktig webbläsare (Playwright) och lägger till nya mötesrumsrelease i data.json.
 Lägger bara till poster. Tar aldrig bort eller ändrar befintliga. Misslyckas den, ändras ingenting."""
 import json, os, re, sys, datetime
+import status
 root = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 URL = 'https://www.shure.com/en-US/support/downloads/software-firmware-archive?size=n_100_n&sort-field=versionreleasedate&sort-direction=desc'
 MEETING = re.compile(r'MXA|P300|IntelliMix|Designer|MXN|ANIUSB|ANI4|ANI22', re.I)
@@ -28,7 +29,10 @@ def fetch_text():
 def main():
     text = open(sys.argv[sys.argv.index('--file') + 1], encoding='utf-8').read() if '--file' in sys.argv else fetch_text()
     items = [x for x in parse(text) if MEETING.search(x['name'])]
+    for x in items:
+        status.record('Shure', x['name'].split(' - ')[0].strip(), URL.split('?')[0], 'firmware_archive', x['ver'], x['iso'])
     if not items:
+        status.fail('Shure', 'Firmwarearkivet', URL.split('?')[0], 'firmware_archive', 'inga rader lästes')
         print('Shure: inga rader lästes, ingenting ändras'); return 1
     path = os.path.join(root, 'data.json'); d = json.load(open(path, encoding='utf-8'))
     have = {(r['m'], r['sort'], r['text']) for r in d['releases']}

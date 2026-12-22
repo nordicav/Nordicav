@@ -44,4 +44,7 @@ out = dict(fetched_at=datetime.date.today().isoformat(), source='https://www.cis
            filter='Leverantör och produkt, se refresh/refresh_kev.py', clean=[k for k in VEND if k not in hit],
            checked=checked, items=sorted(items.values(), key=lambda x: x['added'], reverse=True))
 json.dump(out, open(os.path.join(root, 'kev.json'), 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
+import status
+for x in out['items']:
+    status.record(x['m'], x['product'] + ' ' + x['cve'], out['source'], 'cisa_kev', '', x['added'])
 print('kev.json:', len(out['items']), 'poster,', len(checked), 'kontrollerade CVE,', 'utan träff:', ', '.join(out['clean']))

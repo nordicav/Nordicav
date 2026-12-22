@@ -3,6 +3,7 @@
 Varje produkt har egen version. Ett nummer för en produkt får aldrig användas för en annan.
 Kan en sida inte läsas lämnas den produkten orörd."""
 import json, os, re, datetime
+import status
 root = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 BASE = 'https://support.yealink.com/products/video-conferencing-product/'
 # rad-id, produktnamn i data.json, visningsnamn, sida
@@ -144,8 +145,10 @@ def read_eos(b, d, today):
             hit = newest(pg.evaluate(EOS_JS, slug))
             if not hit: raise RuntimeError('ingen version hittad')
             hits[name] = hit
+            status.record('Yealink', name, BASE + page, 'firmware_list', hit[0], hit[1])
         except Exception as e:
             failed.append('%s: %s' % (name, str(e).split('\n')[0][:60]))
+            status.fail('Yealink', name, BASE + page, 'firmware_list', e)
     pg.close()
     per = {n: hits.pop(n) for n, _ in PERIPH if n in hits}
     print('Yealink tillbehör: %d av %d sidor lästa, %d nya poster' % (len(per), len(PERIPH), apply_periph(d, per, today)))
@@ -168,8 +171,10 @@ def main():
                 hit = newest(pg.evaluate(JS, page.split('/')[0]))
                 if not hit: raise RuntimeError('ingen version hittad')
                 read += 1; new += apply(d, rid, pname, label, *hit, today)
+                status.record('Yealink', pname, BASE + page, 'firmware_list', hit[0], hit[1])
             except Exception as e:
                 failed.append('%s: %s' % (label, str(e)[:100]))
+                status.fail('Yealink', pname, BASE + page, 'firmware_list', e)
             pg.close()
         eos = read_eos(b, d, today)
         b.close()

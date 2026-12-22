@@ -13,6 +13,10 @@ except Exception:
     KV = None
 BASE = D.get('site', {}).get('url', 'https://nordicav.github.io/Nordicav/').rstrip('/') + '/'
 UPD = D['updated']
+try:
+    PROV = json.load(open(os.path.join(root, 'provenance.json'), encoding='utf-8'))
+except Exception:
+    PROV = {}
 MON = {'jan': 1, 'feb': 2, 'mar': 3, 'apr': 4, 'maj': 5, 'jun': 6, 'jul': 7, 'aug': 8, 'sep': 9, 'okt': 10, 'nov': 11, 'dec': 12}
 MONN = ['jan', 'feb', 'mar', 'apr', 'maj', 'jun', 'jul', 'aug', 'sep', 'okt', 'nov', 'dec']
 
@@ -110,6 +114,14 @@ ul.plain b{font-weight:600}
 .row2{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.2fr);gap:4px 16px}
 @media (max-width:640px){.row2{grid-template-columns:minmax(0,1fr)}}
 .fine{font-size:12px;color:var(--muted);max-width:80ch;margin:0}
+.cfl{margin-top:8px;padding:8px 10px;border-radius:8px;background:var(--warn-soft);font-size:13px}
+.cfl b{display:block;color:var(--warn)}
+.unv{margin-top:4px;font-size:13px;color:var(--warn)}
+.row2>div,.ds li>span{min-width:0;overflow-wrap:anywhere}
+.ds i{display:inline-block;width:10px;height:10px;border-radius:50%;margin-right:8px;background:var(--muted)}
+.ds li.d-ok i{background:var(--ok)}
+.ds li.d-warn i{background:#D99000}
+.ds li.d-off i{background:transparent;border:2px solid var(--muted)}
 .vlist{columns:2 220px;column-gap:24px;list-style:none;margin:0;padding:0}
 .vlist li{break-inside:avoid;padding:3px 0}
 .empty{color:var(--muted)}
@@ -141,6 +153,42 @@ FOOT = ('<p class="fine">Uppgifterna är hämtade från tillverkarnas publika si
         'AVradar tar med professionell mötesrumsutrustning, inte konsumentprodukter. Data uppdaterad %s.</p></main></body></html>' % sd(UPD))
 
 
+def conflict_box(c):
+    return '<div class="cfl"><b>Att se upp med</b>%s %s <a href="%s" rel="noopener">Bulletin</a></div>' % (esc(c['text']), esc(c.get('extra', '')), esc(c['url']))
+
+
+def data_status(k, rows, eol, news, sec, kev):
+    """Visar bara grönt när nattkörningen faktiskt har läst uppgiften."""
+    def last(kind):
+        return max((e['fetched_date'] for e in PROV.values() if e['manufacturer'] == k and e['source_type'] in kind and e.get('fetched_date') and e['verification_status'] != 'read_failed'), default=None)
+    failed = [e for e in PROV.values() if e['manufacturer'] == k and e['source_type'] != 'cisa_kev' and e['verification_status'] == 'read_failed']
+    fw = last(('firmware_list', 'tech_notes'))
+    arch = last(('firmware_archive',))
+    hand = any(not r['ver'].startswith('Ingen version') for r in rows)
+    if fw:
+        manual = ' Vissa rader är inlästa manuellt.' if any(not r.get('checked') and not r['ver'].startswith('Ingen version') for r in rows) else ''
+        miss = ' Ej läsbara senast: %d.' % len(failed) if failed else ''
+        f = ('warn' if failed else 'ok', 'Kontrolleras varje natt', 'Senast %s.%s%s' % (sd(fw), miss, manual))
+    elif arch:
+        f = ('warn', 'Delvis automatisk', 'Releaselistan kontrolleras varje natt, senast %s. Tabellraderna uppdateras manuellt.' % sd(arch))
+    elif k == 'Allsee':
+        f = ('off', 'Automatisk firmwarekontroll: ej tillgänglig', 'Ingen offentlig firmwarelista hittad.')
+    elif hand:
+        f = ('warn', 'Inläst manuellt', 'Kontrolleras inte automatiskt. Öppna källan för aktuell version.')
+    else:
+        f = ('off', 'Inte läst', 'Ingen version är inläst.')
+    kv = KV['fetched_at'] if KV else None
+    if kv and (sec or kev):
+        s = ('warn', 'Delvis kontrollerad', 'CISA:s lista över utnyttjade sårbarheter kontrolleras varje natt, senast %s. Tillverkarens egna besked läses manuellt.' % sd(kv))
+    else:
+        s = ('off', 'Inte fullständigt kontrollerad', 'Tillverkarens egna besked är inte inlästa. Att inget visas betyder inte att inget finns.')
+    man = lambda x: ('warn', 'Inläst manuellt', 'Kontrolleras inte automatiskt.') if x else ('off', 'Inte inläst', '')
+    cert = [e for e in eol if e.get('status') == 'cert']
+    out = [('Firmware', f), ('Säkerhet', s), ('Livscykel', man([e for e in eol if e.get('status') != 'cert'])), ('Certifiering', man(cert)), ('Produktnyheter', man(news))]
+    return '<section><h2>Datastatus</h2><div class="card"><ul class="plain ds">%s</ul></div></section>' % ''.join(
+        '<li class="d-%s"><span><i aria-hidden="true"></i><b>%s</b> %s</span><span class="small">%s</span></li>' % (c, a, esc(t), esc(x)) for a, (c, t, x) in out)
+
+
 def vendor_page(k):
     name = N[k]
     rows_all = [r for r in D['rows'] if r['m'] == k]
@@ -162,7 +210,7 @@ def vendor_page(k):
     title = ('%s firmware och release notes: senaste versioner | AVradar' % name) if read else ('%s: produkter och firmware | AVradar' % name)
     if latest:
         who0 = split_who(latest['who'])[0]
-        desc = '%s: senaste kända version %s%s. Produkter, firmware, release notes, säkerhetsläge och nyheter samlade för tekniker.' % (name, latest['ver'], (' (' + latest['date'] + ')') if latest['_d'] else '')
+        desc = '%s: senast publicerade version %s%s. Produkter, firmware, release notes, säkerhetsläge och nyheter samlade för tekniker.' % (name, latest['ver'], (' (' + latest['date'] + ')') if latest['_d'] else '')
     else:
         desc = '%s: produkter och firmware för mötesrum. AVradar har ännu inte läst någon version från tillverkaren.' % name
     path = 'leverantor/%s/' % slug(k)
@@ -174,7 +222,7 @@ def vendor_page(k):
     o.append('<p class="crumbs"><a href="../../">AVradar</a> / <a href="../">Leverantörer</a> / %s</p>' % esc(name))
     o.append('<section><span class="lbl">%s</span><h1>%s firmware och produkter</h1>' % (esc(GROUP[k]), esc(name)))
     if read:
-        o.append('<p class="lead">Senaste kända version: <b>%s</b>%s. AVradar har läst %d av %d spår för %s. %s</p>' % (
+        o.append('<p class="lead">Senast publicerade version: <b>%s</b>%s. AVradar har läst %d av %d spår för %s. %s</p>' % (
             esc(latest['ver']), (', ' + esc(latest['date'])) if latest['_d'] else '', len(read), len(rows), esc(name),
             ('Det finns nya uppgifter de senaste två veckorna.' if anynew else 'Inget nytt de senaste två veckorna.')))
     else:
@@ -182,6 +230,7 @@ def vendor_page(k):
     if k in EX:
         o.append('<p class="small">ISE 2027, Barcelona: stand %s.</p>' % esc(EX[k]))
     o.append('</section>')
+    o.append(data_status(k, rows_all, eol, news, sec, kev))
     # spår
     o.append('<section><h2>Senaste versioner%s</h2><div class="grid">' % (', nyast först' if len(srt) > 1 else ''))
     for r in srt:
@@ -190,10 +239,14 @@ def vendor_page(k):
         o.append('<article class="card%s" id="%s"><h3>%s</h3>%s' % (' new' if r['_new'] else '', esc(r['id']), esc(t), ('<p class="small">%s</p>' % esc(dsc)) if dsc else ''))
         o.append('<dl class="kv"><dt>Version</dt><dd><b>%s</b>%s</dd><dt>Datum</dt><dd>%s</dd><dt>Källa</dt><dd>%s</dd></dl>' % (
             esc(r['ver']), ('<small>%s</small>' % esc(r['verNote'])) if r.get('verNote') else '', esc(r['date']), r['src']))
+        if r.get('conflict'):
+            o.append(conflict_box(r['conflict']))
         chips = []
         if r['_new']:
             chips.append('<span class="chip ok">Nytt senaste två veckorna</span>')
-        chips.append('<span class="chip %s">%s</span>' % ('auto' if r['st'] == 'auto' else 'warn', 'Automatiskt hämtad' if r['st'] == 'auto' else 'Behöver kontrolleras'))
+        chips.append('<span class="chip %s">%s</span>' % ('auto' if r['st'] == 'auto' else 'warn', 'Hämtad från källan' if r['st'] == 'auto' else 'Behöver kontrolleras'))
+        if r.get('checked'):
+            chips.append('<span class="small">Kontrollerad %s</span>' % esc(sd(r['checked'])))
         o.append('<div class="chips">%s</div>' % ''.join(chips))
         if r.get('sum'):
             o.append('<details><summary>Sammanfattning (AI-skriven, ej granskad)</summary><ul>%s</ul></details>' % ''.join(
@@ -211,11 +264,16 @@ def vendor_page(k):
                                            (' ' + p['src']) if p.get('src') else '',
                                            ('<div class="small">%s</div>' % esc(p['note'])) if p.get('note') else '')
             elif st and not st['ver'].startswith('Ingen version'):
-                ver = '<a href="#%s">%s</a>%s' % (esc(st['id']), esc(st['ver']), (', ' + esc(st['date'])) if st['_d'] else '')
+                os_name = re.match(r'(RoomOS \d+)', st['ver'])
+                ver = 'Senast publicerad: <a href="#%s">%s</a>%s<div class="unv">%s</div>' % (
+                    esc(st['id']), esc(st['ver']), (', ' + esc(st['date'])) if st['_d'] else '',
+                    esc('Enhetsspecifikt stöd för %s är ännu inte verifierat.' % (os_name.group(1) if os_name else 'den versionen')))
             else:
                 ver = '<span class="empty">Version inte läst för just den här produkten</span>'
             if not p.get('ver') and p.get('note'):
                 ver += '<div class="small">%s</div>' % esc(p['note'])
+            if p.get('conflict'):
+                ver += conflict_box(p['conflict'])
             o.append('<li><div class="row2"><div><b>%s</b><div class="small">%s</div></div><div>%s</div></div></li>' % (esc(p['name']), esc(p['kind']), ver))
         o.append('</ul></div></section>')
     # historik
