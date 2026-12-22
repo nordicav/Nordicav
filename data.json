@@ -387,12 +387,11 @@
    "g": "hw",
    "m": "Poly",
    "who": "Poly (HP)<small>Studio X30, X50, X70, G7500</small>",
-   "ver": "PolyOS 4.7.0 (4.7.0-466077)",
-   "verNote": "Poly VideoOS 5.0.0-418922 finns för Studio X32, X52, X72 och G62 (Teams och Device Mode). Utgivningsdatum inte läst. Äldre modeller (X30, X50, X70, G7500) stöds inte av 5.0.",
-   "date": "Jun 2026",
-   "dateNote": "Läst 21 dec 2026, men nyare release kan finnas",
-   "st": "warn",
-   "src": "<a href=\"https://h30434.www3.hp.com/t5/Poly-Video-Conferencing-Knowledge-Base/Software-Software-Studio-G62-amp-Studio-X32-Studio-X52-and/ta-p/9670975\">HP Support Community</a>",
+   "ver": "PolyOS 4.7.2 (4.7.2-480045)",
+   "verNote": "Även för G62 och Studio X32, X52, X72. För dem finns också PolyOS 5.1.0, som inte kan backas. X30, X50, X70 och G7500 stöds inte av 5.x.",
+   "date": "Nov 2026",
+   "st": "auto",
+   "src": "<a href=\"https://h30434.www3.hp.com/t5/Poly-Video-Conferencing-Knowledge-Base/Software-Studio-G62-amp-Studio-X32-Studio-X52-and-Studio-X72/ta-p/9742401\">HP, release 4.7.2</a>, <a href=\"https://h30434.www3.hp.com/t5/Poly-Video-Conferencing-Knowledge-Base/Software-Studio-G62-amp-Studio-X32-Studio-X52-and-Studio-X72/ta-p/9742419\">5.1.0</a>",
    "sum": null,
    "reviewed": false
   },
@@ -2508,6 +2507,22 @@
    "date": "27 nov 2026",
    "st": "auto",
    "url": "https://support.yealink.com/products/video-conferencing-product/roomsensor-pro/01985eae34e77329875e5b745c63b9da?resourceType=1"
+  },
+  {
+   "m": "Poly",
+   "text": "PolyOS 4.7.2 (480045)",
+   "sort": "2026-11-20",
+   "date": "20 nov 2026",
+   "st": "auto",
+   "url": "https://h30434.www3.hp.com/t5/Poly-Video-Conferencing-Knowledge-Base/Software-Studio-G62-amp-Studio-X32-Studio-X52-and-Studio-X72/ta-p/9742401"
+  },
+  {
+   "m": "Poly",
+   "text": "PolyOS 5.1.0 (448936), G62 och X32/X52/X72",
+   "sort": "2026-11-20",
+   "date": "20 nov 2026",
+   "st": "auto",
+   "url": "https://h30434.www3.hp.com/t5/Poly-Video-Conferencing-Knowledge-Base/Software-Studio-G62-amp-Studio-X32-Studio-X52-and-Studio-X72/ta-p/9742419"
   }
  ],
  "security": [
@@ -3362,80 +3377,80 @@
    "kind": "Videobar",
    "stream": "poly-polyos",
    "m": "Poly",
-   "ver": "PolyOS 4.7.0 (4.7.0-466077)",
-   "date": "jun 2026",
-   "src": "<a href=\"https://h30434.www3.hp.com/t5/Poly-Video-Conferencing-Knowledge-Base/Software-Software-Studio-G62-amp-Studio-X32-Studio-X52-and/ta-p/9670975\">HP Support Community</a>",
-   "note": "Microsoft hade i juni 2026 inte lagt utgåvan i Teams Admin Center, så Poly avråder då från uppdatering för Teams-läge."
+   "ver": "PolyOS 4.7.2 (4.7.2-480045)",
+   "date": "nov 2026",
+   "src": "<a href=\"https://h30434.www3.hp.com/t5/Poly-Video-Conferencing-Knowledge-Base/Software-Studio-G62-amp-Studio-X32-Studio-X52-and-Studio-X72/ta-p/9742401\">HP release</a>",
+   "note": "PolyOS 5.x stöds inte på den här modellen."
   },
   {
    "name": "Poly Studio X32",
    "kind": "Videobar",
    "stream": "poly-polyos",
    "m": "Poly",
-   "ver": "PolyOS 4.7.0 (4.7.0-466077)",
-   "date": "jun 2026",
-   "src": "<a href=\"https://h30434.www3.hp.com/t5/Poly-Video-Conferencing-Knowledge-Base/Software-Software-Studio-G62-amp-Studio-X32-Studio-X52-and/ta-p/9670975\">HP Support Community</a>",
-   "note": "VideoOS 5.0.0-418922 (Android 13) finns för Teams och Device Mode. Det är en enkelriktad uppgradering, ingen nedgradering till 4.x. Kräver 4.6.0 först. HP-sidan är daterad 05-06-2026 (datumformat oklart). Poly TC10 går till TCOS 7.0.0. Kolla vilken som gäller för er enhet."
+   "ver": "PolyOS 5.1.0 (5.1.0-448936)",
+   "date": "nov 2026",
+   "src": "<a href=\"https://h30434.www3.hp.com/t5/Poly-Video-Conferencing-Knowledge-Base/Software-Studio-G62-amp-Studio-X32-Studio-X52-and-Studio-X72/ta-p/9742419\">HP release</a>",
+   "note": "Envägsuppgradering: kan inte backas till 4.x. Gäller Microsoft Teams, Zoom Rooms och Device Mode. PolyOS 4.7.2-480045 finns för dem som stannar på 4.x."
   },
   {
    "name": "Poly Studio X50",
    "kind": "Videobar",
    "stream": "poly-polyos",
    "m": "Poly",
-   "ver": "PolyOS 4.7.0 (4.7.0-466077)",
-   "date": "jun 2026",
-   "src": "<a href=\"https://h30434.www3.hp.com/t5/Poly-Video-Conferencing-Knowledge-Base/Software-Software-Studio-G62-amp-Studio-X32-Studio-X52-and/ta-p/9670975\">HP Support Community</a>",
-   "note": "Microsoft hade i juni 2026 inte lagt utgåvan i Teams Admin Center, så Poly avråder då från uppdatering för Teams-läge."
+   "ver": "PolyOS 4.7.2 (4.7.2-480045)",
+   "date": "nov 2026",
+   "src": "<a href=\"https://h30434.www3.hp.com/t5/Poly-Video-Conferencing-Knowledge-Base/Software-Studio-G62-amp-Studio-X32-Studio-X52-and-Studio-X72/ta-p/9742401\">HP release</a>",
+   "note": "PolyOS 5.x stöds inte på den här modellen."
   },
   {
    "name": "Poly Studio X52",
    "kind": "Videobar",
    "stream": "poly-polyos",
    "m": "Poly",
-   "ver": "PolyOS 4.7.0 (4.7.0-466077)",
-   "date": "jun 2026",
-   "src": "<a href=\"https://h30434.www3.hp.com/t5/Poly-Video-Conferencing-Knowledge-Base/Software-Software-Studio-G62-amp-Studio-X32-Studio-X52-and/ta-p/9670975\">HP Support Community</a>",
-   "note": "VideoOS 5.0.0-418922 (Android 13) finns för Teams och Device Mode. Det är en enkelriktad uppgradering, ingen nedgradering till 4.x. Kräver 4.6.0 först. HP-sidan är daterad 05-06-2026 (datumformat oklart). Poly TC10 går till TCOS 7.0.0. Kolla vilken som gäller för er enhet."
+   "ver": "PolyOS 5.1.0 (5.1.0-448936)",
+   "date": "nov 2026",
+   "src": "<a href=\"https://h30434.www3.hp.com/t5/Poly-Video-Conferencing-Knowledge-Base/Software-Studio-G62-amp-Studio-X32-Studio-X52-and-Studio-X72/ta-p/9742419\">HP release</a>",
+   "note": "Envägsuppgradering: kan inte backas till 4.x. Gäller Microsoft Teams, Zoom Rooms och Device Mode. PolyOS 4.7.2-480045 finns för dem som stannar på 4.x."
   },
   {
    "name": "Poly Studio X70",
    "kind": "Videobar",
    "stream": "poly-polyos",
    "m": "Poly",
-   "ver": "PolyOS 4.7.0 (4.7.0-466077)",
-   "date": "jun 2026",
-   "src": "<a href=\"https://h30434.www3.hp.com/t5/Poly-Video-Conferencing-Knowledge-Base/Software-Software-Studio-G62-amp-Studio-X32-Studio-X52-and/ta-p/9670975\">HP Support Community</a>",
-   "note": "Microsoft hade i juni 2026 inte lagt utgåvan i Teams Admin Center, så Poly avråder då från uppdatering för Teams-läge."
+   "ver": "PolyOS 4.7.2 (4.7.2-480045)",
+   "date": "nov 2026",
+   "src": "<a href=\"https://h30434.www3.hp.com/t5/Poly-Video-Conferencing-Knowledge-Base/Software-Studio-G62-amp-Studio-X32-Studio-X52-and-Studio-X72/ta-p/9742401\">HP release</a>",
+   "note": "PolyOS 5.x stöds inte på den här modellen."
   },
   {
    "name": "Poly Studio X72",
    "kind": "Videobar",
    "stream": "poly-polyos",
    "m": "Poly",
-   "ver": "PolyOS 4.7.0 (4.7.0-466077)",
-   "date": "jun 2026",
-   "src": "<a href=\"https://h30434.www3.hp.com/t5/Poly-Video-Conferencing-Knowledge-Base/Software-Software-Studio-G62-amp-Studio-X32-Studio-X52-and/ta-p/9670975\">HP Support Community</a>",
-   "note": "VideoOS 5.0.0-418922 (Android 13) finns för Teams och Device Mode. Det är en enkelriktad uppgradering, ingen nedgradering till 4.x. Kräver 4.6.0 först. HP-sidan är daterad 05-06-2026 (datumformat oklart). Poly TC10 går till TCOS 7.0.0. Kolla vilken som gäller för er enhet."
+   "ver": "PolyOS 5.1.0 (5.1.0-448936)",
+   "date": "nov 2026",
+   "src": "<a href=\"https://h30434.www3.hp.com/t5/Poly-Video-Conferencing-Knowledge-Base/Software-Studio-G62-amp-Studio-X32-Studio-X52-and-Studio-X72/ta-p/9742419\">HP release</a>",
+   "note": "Envägsuppgradering: kan inte backas till 4.x. Gäller Microsoft Teams, Zoom Rooms och Device Mode. PolyOS 4.7.2-480045 finns för dem som stannar på 4.x."
   },
   {
    "name": "Poly G7500",
    "kind": "Rumssystem",
    "stream": "poly-polyos",
    "m": "Poly",
-   "ver": "PolyOS 4.7.0 (4.7.0-466077)",
-   "date": "jun 2026",
-   "src": "<a href=\"https://h30434.www3.hp.com/t5/Poly-Video-Conferencing-Knowledge-Base/Software-Software-Studio-G62-amp-Studio-X32-Studio-X52-and/ta-p/9670975\">HP Support Community</a>",
-   "note": "Microsoft hade i juni 2026 inte lagt utgåvan i Teams Admin Center, så Poly avråder då från uppdatering för Teams-läge."
+   "ver": "PolyOS 4.7.2 (4.7.2-480045)",
+   "date": "nov 2026",
+   "src": "<a href=\"https://h30434.www3.hp.com/t5/Poly-Video-Conferencing-Knowledge-Base/Software-Studio-G62-amp-Studio-X32-Studio-X52-and-Studio-X72/ta-p/9742401\">HP release</a>",
+   "note": "PolyOS 5.x stöds inte på den här modellen."
   },
   {
    "name": "Poly Studio G62",
    "kind": "Rumssystem",
    "stream": "poly-polyos",
    "m": "Poly",
-   "ver": "PolyOS 4.7.0 (4.7.0-466077)",
-   "date": "jun 2026",
-   "src": "<a href=\"https://h30434.www3.hp.com/t5/Poly-Video-Conferencing-Knowledge-Base/Software-Software-Studio-G62-amp-Studio-X32-Studio-X52-and/ta-p/9670975\">HP Support Community</a>",
-   "note": "VideoOS 5.0.0-418922 (Android 13) finns för Teams och Device Mode. Det är en enkelriktad uppgradering, ingen nedgradering till 4.x. Kräver 4.6.0 först. HP-sidan är daterad 05-06-2026 (datumformat oklart). Poly TC10 går till TCOS 7.0.0. Kolla vilken som gäller för er enhet."
+   "ver": "PolyOS 5.1.0 (5.1.0-448936)",
+   "date": "nov 2026",
+   "src": "<a href=\"https://h30434.www3.hp.com/t5/Poly-Video-Conferencing-Knowledge-Base/Software-Studio-G62-amp-Studio-X32-Studio-X52-and-Studio-X72/ta-p/9742419\">HP release</a>",
+   "note": "Envägsuppgradering: kan inte backas till 4.x. Gäller Microsoft Teams, Zoom Rooms och Device Mode. PolyOS 4.7.2-480045 finns för dem som stannar på 4.x."
   },
   {
    "name": "MeetingBoard Pro",
