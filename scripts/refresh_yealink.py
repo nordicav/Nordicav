@@ -61,7 +61,7 @@ def newest(links):
     """Högsta versionen bland länkarna 'Namn 1.2.3.4 - Firmware & Release Note ÅÅÅÅ-MM-DD'."""
     found = []
     for href, text in links:
-        m = re.search(r'(\d+\.\d+\.\d+\.\d+) - Firmware & Release Note\s*(\d{4}-\d\d-\d\d)', text)
+        m = re.search(r'(\d+\.\d+\.\d+\.\d+)(?:\.rom)? - Firmware & Release Note.*?(\d{4}-\d\d-\d\d)', text)
         if m: found.append((num(m.group(1)), m.group(1), m.group(2), href))
     return max(found)[1:] if found else None
 
@@ -101,10 +101,39 @@ def apply_eos(d, hits, today):
         e['note'] = base + (' Ny firmware under %s enligt produktsidorna: %s.' % (year, got) if got else '') + ' Kontrollerad %s.' % sv_date(today)
     return new
 
+# Tillbehör (paneler, sensorer, styrplattor) med egen firmware
+PERIPH = [
+    ('MTouch Plus / E2 / MShare E2', 'mtouch-plus/01985ea5b87e775f81a506768c58d208'),
+    ('MTouch Plus-MB', 'mtouch-plus-mb/019b4f0866d775e5aa6b843578eb5413'),
+    ('MTouch Plus-EXT', 'mtouch-plus-ext/01985ea7ab187c278b0725f74548fa89'),
+    ('CTP25', 'ctp25/01985ea6e8ee75c7bc68a537d5efe6b3'),
+    ('CTP18', 'ctp18/0199273f8f9278219facbfe723ebcd51'),
+    ('RoomPanel Plus E2', 'roompanel-plus-e2/0198ab6d8d1d7a8d9daa1f5fb290bf86'),
+    ('RoomPanel E2', 'roompanel-e2/0198ab6d46677286b58a9ceb59d84193'),
+    ('MeetingDisplay', 'meetingdisplay/0199177092c1768aa89ee7892ed76e4b'),
+    ('RoomCast E2', 'roomcast-e2/01985ea47a5b7348a0b6da18fd6b4b1c'),
+    ('RoomSensor Pro', 'roomsensor-pro/01985eae34e77329875e5b745c63b9da'),
+    ('RoomSensor', 'roomsensor/01985eae935d7586a2527e629d4de58c'),
+]
+
+def apply_periph(d, hits, today):
+    new = 0
+    for name, (ver, iso, url) in hits.items():
+        text = '%s %s' % (name, ver)
+        if iso[:4] >= today[:4] and not any(r['m'] == 'Yealink' and r['text'] == text for r in d['releases']):
+            d['releases'].append(dict(m='Yealink', text=text, sort=iso, date=sv_date(iso), st='auto', url=url)); new += 1
+        p = next((p for p in d['products'] if p['m'] == 'Yealink' and p['name'] == name), None)
+        if not p:
+            p = dict(name=name, kind='Tillbehör', stream=None, m='Yealink', note='Firmware enligt Yealinks produktsida.',
+                     src='<a href="https://support.yealink.com/categories/video-conferencing-product/01985e29c13c770bbc41c9e7fed61696">Yealink Support</a>')
+            d['products'].append(p)
+        p.update(ver=ver, date=sv_date(iso))
+    return new
+
 def read_eos(b, d, today):
     hits, failed = {}, []
     pg = b.new_page()
-    for name, page in EOS:
+    for name, page in EOS + PERIPH:
         try:
             resp = pg.goto(BASE + page + '?resourceType=1', wait_until='domcontentloaded', timeout=45000)
             if resp and resp.status in (401, 403, 429): raise RuntimeError('HTTP %d' % resp.status)
@@ -118,9 +147,12 @@ def read_eos(b, d, today):
         except Exception as e:
             failed.append('%s: %s' % (name, str(e).split('\n')[0][:60]))
     pg.close()
+    per = {n: hits.pop(n) for n, _ in PERIPH if n in hits}
+    print('Yealink tillbehör: %d av %d sidor lästa, %d nya poster' % (len(per), len(PERIPH), apply_periph(d, per, today)))
+    failed = [f for f in failed if f.split(':')[0] in dict(EOS)]
     new = apply_eos(d, hits, today) if len(hits) >= 20 else 0
     print('Yealink EOS: %d av %d sidor lästa, %d nya poster%s' % (len(hits), len(EOS), new, ', ej lästa: ' + ', '.join(f.split(':')[0] for f in failed) if failed else ''))
-    return len(hits) >= 20
+    return len(hits) >= 20 or bool(per)
 
 def main():
     from playwright.sync_api import sync_playwright
