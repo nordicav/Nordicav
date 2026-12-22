@@ -9,7 +9,7 @@ def iso(s):
     y, m, dd = s.split('-')
     return f"{y}-{m}-{dd if dd != '00' else '01'}T00:00:00Z"
 out = ['<?xml version="1.0" encoding="utf-8"?>', '<feed xmlns="http://www.w3.org/2005/Atom">',
-       '<title>NordicAV mötesrum: alla släpp</title>', '<id>tag:radar,2026:releases</id>',
+       '<title>AVradar mötesrum: alla släpp</title>', '<id>tag:radar,2026:releases</id>',
        f"<updated>{d['updated']}T00:00:00Z</updated>"]
 for r in rel:
     t = f"{names.get(r['m'], r['m'])}: {r['text']}"

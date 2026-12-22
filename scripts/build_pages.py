@@ -76,8 +76,7 @@ header.bar{background:var(--bar);margin:0 calc(-1*max(16px,env(safe-area-inset-l
 header.bar .wrap{display:flex;align-items:center;gap:20px;min-height:60px;flex-wrap:wrap;padding-block:8px}
 .logo{font-weight:700;font-size:20px;letter-spacing:-.02em;color:#fff;text-decoration:none}
 .logo i{color:var(--bar-accent);font-style:normal}
-.logo .di{display:inline-block;width:.15em;height:.53em;margin:0 .035em;background:currentColor;position:relative}
-.logo .di::after{content:"";position:absolute;left:50%;bottom:calc(100% + .09em);width:.19em;height:.19em;margin-left:-.095em;border-radius:50%;background:var(--bar-accent)}
+.logo .rd{font-weight:400}
 header.bar nav{display:flex;gap:18px;flex-wrap:wrap;font-size:14px;font-weight:500}
 header.bar nav a{color:var(--bar-ink);text-decoration:none}
 main{display:flex;flex-direction:column;gap:26px;padding-block:24px 56px}
@@ -125,21 +124,21 @@ def head(title, desc, path, robots=None, ld=None, depth=2):
          '<link rel="canonical" href="%s">' % esc(url)]
     if robots:
         h.append('<meta name="robots" content="%s">' % robots)
-    h += ['<meta property="og:type" content="website"><meta property="og:locale" content="sv_SE"><meta property="og:site_name" content="NordicAV">',
+    h += ['<meta property="og:type" content="website"><meta property="og:locale" content="sv_SE"><meta property="og:site_name" content="AVradar">',
           '<meta property="og:title" content="%s"><meta property="og:description" content="%s"><meta property="og:url" content="%s">' % (esc(title), esc(desc), esc(url)),
-          '<link rel="alternate" type="application/atom+xml" title="NordicAV, nya släpp" href="%sfeed.xml">' % rel,
+          '<link rel="alternate" type="application/atom+xml" title="AVradar, nya släpp" href="%sfeed.xml">' % rel,
           '<link rel="stylesheet" href="%ssida.css">' % ('../' if depth == 2 else '')]
     if ld:
         h.append('<script type="application/ld+json">%s</script>' % json.dumps(ld, ensure_ascii=False).replace('<', '\\u003c'))
     h.append('</head><body>')
-    h.append('<header class="bar"><div class="wrap"><a class="logo" href="%s" aria-label="NordicAV, startsidan">Nord<span class="di" aria-hidden="true"></span><span aria-hidden="true">cAV</span><i aria-hidden="true">.</i></a>'
+    h.append('<header class="bar"><div class="wrap"><a class="logo" href="%s" aria-label="AVradar, startsidan"><span aria-hidden="true">AV</span><span class="rd" aria-hidden="true">radar</span><i aria-hidden="true">.</i></a>'
              '<nav aria-label="Huvudmeny"><a href="%s">Startsidan</a><a href="%s">Alla leverantörer</a><a href="%s#sakerhet">Säkerhet</a></nav></div></header><main class="wrap">'
              % (rel, rel, ('../' if depth == 2 else '') , rel))
     return ''.join(h)
 
 
 FOOT = ('<p class="fine">Uppgifterna är hämtade från tillverkarnas publika sidor och sammanfattningarna är AI-skrivna och inte granskade. Läs alltid tillverkarens egen release note innan du uppdaterar. '
-        'NordicAV tar med professionell mötesrumsutrustning, inte konsumentprodukter. Data uppdaterad %s.</p></main></body></html>' % sd(UPD))
+        'AVradar tar med professionell mötesrumsutrustning, inte konsumentprodukter. Data uppdaterad %s.</p></main></body></html>' % sd(UPD))
 
 
 def vendor_page(k):
@@ -160,26 +159,26 @@ def vendor_page(k):
     sec = [s for s in D.get('security', []) if s.get('m') == k]
     anynew = any(r['_new'] for r in rows)
     latest = srt[0] if read else None
-    title = ('%s firmware och release notes: senaste versioner | NordicAV' % name) if read else ('%s: produkter och firmware | NordicAV' % name)
+    title = ('%s firmware och release notes: senaste versioner | AVradar' % name) if read else ('%s: produkter och firmware | AVradar' % name)
     if latest:
         who0 = split_who(latest['who'])[0]
-        desc = '%s: senaste kända version %s%s. Produkter, firmware, release notes, säkerhetsläge och nyheter samlade för tekniker i Norden.' % (name, latest['ver'], (' (' + latest['date'] + ')') if latest['_d'] else '')
+        desc = '%s: senaste kända version %s%s. Produkter, firmware, release notes, säkerhetsläge och nyheter samlade för tekniker.' % (name, latest['ver'], (' (' + latest['date'] + ')') if latest['_d'] else '')
     else:
-        desc = '%s: produkter och firmware för mötesrum. NordicAV har ännu inte läst någon version från tillverkaren.' % name
+        desc = '%s: produkter och firmware för mötesrum. AVradar har ännu inte läst någon version från tillverkaren.' % name
     path = 'leverantor/%s/' % slug(k)
     ld = {'@context': 'https://schema.org', '@type': 'BreadcrumbList', 'itemListElement': [
-        {'@type': 'ListItem', 'position': 1, 'name': 'NordicAV', 'item': BASE},
+        {'@type': 'ListItem', 'position': 1, 'name': 'AVradar', 'item': BASE},
         {'@type': 'ListItem', 'position': 2, 'name': 'Leverantörer', 'item': BASE + 'leverantor/'},
         {'@type': 'ListItem', 'position': 3, 'name': name, 'item': BASE + path}]}
     o = [head(title, desc, path, None if read else 'noindex,follow', ld)]
-    o.append('<p class="crumbs"><a href="../../">NordicAV</a> / <a href="../">Leverantörer</a> / %s</p>' % esc(name))
+    o.append('<p class="crumbs"><a href="../../">AVradar</a> / <a href="../">Leverantörer</a> / %s</p>' % esc(name))
     o.append('<section><span class="lbl">%s</span><h1>%s firmware och produkter</h1>' % (esc(GROUP[k]), esc(name)))
     if read:
-        o.append('<p class="lead">Senaste kända version: <b>%s</b>%s. NordicAV har läst %d av %d spår för %s. %s</p>' % (
+        o.append('<p class="lead">Senaste kända version: <b>%s</b>%s. AVradar har läst %d av %d spår för %s. %s</p>' % (
             esc(latest['ver']), (', ' + esc(latest['date'])) if latest['_d'] else '', len(read), len(rows), esc(name),
             ('Det finns nya uppgifter de senaste två veckorna.' if anynew else 'Inget nytt de senaste två veckorna.')))
     else:
-        o.append('<p class="lead">NordicAV har inte läst någon version från %s ännu. Produkterna nedan är listade, men utan versionsuppgifter. Använd tillverkarens egen sida för nuvarande firmware.</p>' % esc(name))
+        o.append('<p class="lead">AVradar har inte läst någon version från %s ännu. Produkterna nedan är listade, men utan versionsuppgifter. Använd tillverkarens egen sida för nuvarande firmware.</p>' % esc(name))
     if k in EX:
         o.append('<p class="small">ISE 2027, Barcelona: stand %s.</p>' % esc(EX[k]))
     o.append('</section>')
@@ -256,10 +255,10 @@ def build():
             open(os.path.join(d, 'index.html'), 'w', encoding='utf-8').write(page)
             info[k] = (idx, dt, nw, ver)
     # leverantörsindex
-    o = [head('Leverantörer av mötesrumsutrustning: firmware och release notes | NordicAV',
-              'Alla leverantörer i NordicAV: videobars, kameror, ljud, styrsystem, plattformar, rumsbokning och hanteringsverktyg, med senaste kända firmware.', 'leverantor/', None,
+    o = [head('Leverantörer av mötesrumsutrustning: firmware och release notes | AVradar',
+              'Alla leverantörer i AVradar: videobars, kameror, ljud, styrsystem, plattformar, rumsbokning och hanteringsverktyg, med senaste kända firmware.', 'leverantor/', None,
               {'@context': 'https://schema.org', '@type': 'CollectionPage', 'name': 'Leverantörer', 'url': BASE + 'leverantor/'}, depth=1)]
-    o.append('<p class="crumbs"><a href="../">NordicAV</a> / Leverantörer</p><section><span class="lbl">Översikt</span><h1>Leverantörer och deras firmware</h1><p class="lead">Välj en tillverkare för att se produkter, senaste versioner, release notes och säkerhetsläge. Sidor där vi ännu inte har läst någon version är markerade.</p></section>')
+    o.append('<p class="crumbs"><a href="../">AVradar</a> / Leverantörer</p><section><span class="lbl">Översikt</span><h1>Leverantörer och deras firmware</h1><p class="lead">Välj en tillverkare för att se produkter, senaste versioner, release notes och säkerhetsläge. Sidor där vi ännu inte har läst någon version är markerade.</p></section>')
     newest = sorted([(v[1], k) for k, v in info.items() if v[1]], reverse=True)[:8]
     if newest:
         o.append('<section><h2>Senast uppdaterade</h2><div class="card"><ul class="plain">')
@@ -283,7 +282,7 @@ def build():
     ip = os.path.join(root, 'index.html')
     if os.path.exists(ip):
         s = open(ip, encoding='utf-8').read()
-        s = re.sub(r'<title>[^<]*</title>', '<title>NordicAV: firmware, säkerhet och nyheter för mötesrum i Norden</title>', s, count=1)
+        s = re.sub(r'<title>[^<]*</title>', '<title>AVradar: firmware, säkerhet och nyheter för mötesrum</title>', s, count=1)
         links = '<!--VLINKS--><h2 id="vl-h">Leverantörer och firmware</h2><p class="sub">En sida per tillverkare med produkter, senaste versioner och release notes.</p><ul class="vlist">' + ''.join(
             '<li><a href="%sleverantor/%s/">%s</a></li>' % (BASE, slug(k), esc(lab)) for g, lst in D['vendors'] for k, lab in lst) + '</ul><!--/VLINKS-->'
         if '<!--VLINKS-->' in s:
