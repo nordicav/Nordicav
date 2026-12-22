@@ -360,24 +360,24 @@
    "g": "hw",
    "m": "Logitech",
    "who": "Logitech<small>Rally Bar, Rally Bar Mini</small>",
-   "ver": "CollabOS 2.2.0 (2.2.166)",
+   "ver": "CollabOS 2.3 (2.3.82)",
    "verNote": "",
-   "date": "Datum ej bekräftat",
-   "dateNote": "Sidan anger inget datum",
+   "date": "18 dec 2026",
+   "dateNote": "",
    "st": "auto",
-   "src": "<a href=\"https://hub.sync.logitech.com/rallybar/post/collabos-2-2-0-2-2-166-pDLzDkPODOppW3d\">Logitech Hub</a>",
+   "src": "<a href=\"https://hub.sync.logitech.com/rallybar/post/collabos-2-3-2-3-82-NF1ePsOCl8sorDB\">Logitech Hub</a>",
    "sum": [
     [
      "nytt",
-     "Stöd för Rally AI Camera."
+     "Uppdaterar ansluten Logitech Extend. Regionala inställningar kan ändras från Sync, fast ”hem”-läge för kameran och nya API:er för certifikat."
     ],
     [
      "drift",
-     "Teams Rooms på Android uppdateras till 1449/1.0.96.2026142702. Zoom Rooms Appliance till 7.1.5. Google Meet får beläggningsräkning i Google Admin."
+     "Teams Rooms på Android 1449/1.0.96.2026264504. Zoom Rooms Appliance 7.2.0."
     ],
     [
      "fix",
-     "Rättar att Logitech Extend visades som frånkopplad i Sync efter uppdatering, att Rally Camera hamnade i fel hemposition och att en dubblett av Tap Cat5e Kit dök upp i Sync. Rättar också förvrängt ljud de första 20 sekunderna vid HDMI-IN-delning i Google Meet."
+     "Rättar bland annat validering av servercertifikat vid 802.1x och ett skärmdelningsfel med HP EliteBook 8 G1i via Tap Cat5e Kit."
     ]
    ],
    "reviewed": false
@@ -1447,11 +1447,51 @@
  "releases": [
   {
    "m": "Kramer",
+   "text": "Ändring upptäckt på källan (kramer-latest). Läs sidan: 12/22/2026 KDS-17-LITE Version: 2.4.15",
+   "sort": "2026-12-22",
+   "date": "22 dec 2026",
+   "st": "warn",
+   "url": "https://k.kramerav.com/support/downloads.asp"
+  },
+  {
+   "m": "Kramer",
    "text": "KDS-17EN, KDS-17DEC, KDS-17EN-SW2 2.4.15",
    "sort": "2026-12-20",
    "date": "20 dec 2026",
    "st": "auto",
    "url": "https://k.kramerav.com/support/downloads.asp"
+  },
+  {
+   "m": "Eptura",
+   "text": "Device Hub 3.54.0",
+   "sort": "2026-12-19",
+   "date": "19 dec 2026",
+   "st": "auto",
+   "url": "https://knowledge.eptura.com/Engage/Whats_New/Screens_and_devices"
+  },
+  {
+   "m": "Logitech",
+   "text": "Rally Bar och Rally Bar Mini CollabOS 2.3 (2.3.82)",
+   "sort": "2026-12-18",
+   "date": "18 dec 2026",
+   "st": "auto",
+   "url": "https://hub.sync.logitech.com/rallybar/post/collabos-2-3-2-3-82-NF1ePsOCl8sorDB"
+  },
+  {
+   "m": "Logitech",
+   "text": "Rally Bar Huddle CollabOS 2.3 (2.3.59)",
+   "sort": "2026-12-18",
+   "date": "18 dec 2026",
+   "st": "auto",
+   "url": "https://hub.sync.logitech.com/rallybarhuddle/post/collabos-2-3-2-3-59-qLjAHHbp9CttoU8"
+  },
+  {
+   "m": "Logitech",
+   "text": "Rally Board 65 CollabOS 2.3 (2.3.64)",
+   "sort": "2026-12-18",
+   "date": "18 dec 2026",
+   "st": "auto",
+   "url": "https://hub.sync.logitech.com/rallyboard65/post/collabos-2-3-2-3-64-srfwwdPJiRDOaWV"
   },
   {
    "m": "Kramer",
@@ -1470,6 +1510,30 @@
    "url": "https://k.kramerav.com/support/downloads.asp"
   },
   {
+   "m": "Shure",
+   "text": "Designer 6.11.2",
+   "sort": "2026-12-16",
+   "date": "16 dec 2026",
+   "st": "auto",
+   "url": "https://www.shure.com/en-US/support/downloads/software-firmware-archive"
+  },
+  {
+   "m": "Huddly",
+   "text": "L1 och S1 2.0.7",
+   "sort": "2026-12-14",
+   "date": "14 dec 2026",
+   "st": "auto",
+   "url": "https://www.huddly.com/software-releases/"
+  },
+  {
+   "m": "GoBright",
+   "text": "Custom Resource Booking",
+   "sort": "2026-12-11",
+   "date": "11 dec 2026",
+   "st": "auto",
+   "url": "https://gobright.com/help-center/release-notes-updates/"
+  },
+  {
    "m": "Microsoft",
    "text": "Teams Rooms Windows 5.7.208.0",
    "sort": "2026-12-10",
@@ -1478,12 +1542,68 @@
    "url": "https://learn.microsoft.com/en-us/microsoftteams/rooms/rooms-release-note?tabs=Windows"
   },
   {
+   "m": "Eptura",
+   "text": "Sensorintegration 1.0.14",
+   "sort": "2026-12-09",
+   "date": "9 dec 2026",
+   "st": "auto",
+   "url": "https://knowledge.eptura.com/Engage/Whats_New/Screens_and_devices"
+  },
+  {
+   "m": "Yealink",
+   "text": "Windows-lösningen V40.0.0 (MCore 4, SmartVision 80, AVHub m.fl.)",
+   "sort": "2026-12-08",
+   "date": "8 dec 2026",
+   "st": "auto",
+   "url": "https://support.yealink.com/docs/firmware-version-matching-list/v40-0-0-matching-list/32122ec83c9545e2a8935fa001716a18"
+  },
+  {
+   "m": "Barco",
+   "text": "ClickShare CX-50 2.27.3.5",
+   "sort": "2026-12-08",
+   "date": "8 dec 2026",
+   "st": "auto",
+   "url": "https://www.barco.com/en/support/software/R3306680"
+  },
+  {
+   "m": "Cisco",
+   "text": "RoomOS 27.1.1.5",
+   "sort": "2026-12-08",
+   "date": "8 dec 2026",
+   "st": "auto",
+   "url": "https://help.webex.com/article/6ger7db/What-s-New-in-RoomOS"
+  },
+  {
+   "m": "Neat",
+   "text": "Neat OS 26.6.5",
+   "sort": "2026-12-05",
+   "date": "5 dec 2026",
+   "st": "auto",
+   "url": "https://support.neat.no/article/neat-devices-version-26-6-5-release-notes/"
+  },
+  {
+   "m": "Logitech",
+   "text": "Rally Bar 2 CollabOS 2.3 (2.3.69)",
+   "sort": "2026-12-02",
+   "date": "2 dec 2026",
+   "st": "auto",
+   "url": "https://hub.sync.logitech.com/rally-bar-2/post/collabos-2-3-2-3-69-Yt9LXlVbduZ2aBb"
+  },
+  {
    "m": "Extron",
    "text": "IPCP Pro xi 1.14.0001-b006",
    "sort": "2026-12-01",
    "date": "1 dec 2026",
    "st": "auto",
    "url": "https://www.extron.com/download/download-center/?material=44"
+  },
+  {
+   "m": "Shure",
+   "text": "MXN-5 takhögtalare 6.11.0",
+   "sort": "2026-12-01",
+   "date": "1 dec 2026",
+   "st": "auto",
+   "url": "https://www.shure.com/en-US/support/downloads/software-firmware-archive"
   },
   {
    "m": "Biamp",
@@ -1502,24 +1622,72 @@
    "url": "https://learn.microsoft.com/en-us/microsoftteams/rooms/rooms-release-note?tabs=Android"
   },
   {
-   "m": "Shure",
-   "text": "Designer 6.11.2",
-   "sort": "2026-12-16",
-   "date": "16 dec 2026",
+   "m": "Yealink",
+   "text": "Avisering: A40 kan misslyckas med firmwareuppdatering (fix 289.320.0.94)",
+   "sort": "2026-11-27",
+   "date": "27 nov 2026",
    "st": "auto",
-   "url": "https://www.shure.com/en-US/support/downloads/software-firmware-archive"
+   "url": "https://support.yealink.com/docs/known-issue/a40-insufficient-memory-causing-firmware-upgrade-failure-announcement/073b281e4ebd435d8191dda40d5d4b4e"
   },
   {
-   "m": "Shure",
-   "text": "MXN-5 takhögtalare 6.11.0",
-   "sort": "2026-12-01",
-   "date": "1 dec 2026",
+   "m": "Pexip",
+   "text": "Infinity v42.1",
+   "sort": "2026-11-24",
+   "date": "24 nov 2026",
    "st": "auto",
-   "url": "https://www.shure.com/en-US/support/downloads/software-firmware-archive"
+   "url": "https://www.pexip.com/help-center/platform-download"
+  },
+  {
+   "m": "Pexip",
+   "text": "Teams Connector v42.1",
+   "sort": "2026-11-24",
+   "date": "24 nov 2026",
+   "st": "auto",
+   "url": "https://www.pexip.com/help-center/platform-download"
   },
   {
    "m": "Shure",
    "text": "MXA901, MXA902, MXA920, MXA925 6.11.0.97, MXA710 6.11.0.77, MXA320 6.11.0.51, P300-V2-IMX 6.11.0.82",
+   "sort": "2026-11-23",
+   "date": "23 nov 2026",
+   "st": "auto",
+   "url": "https://www.shure.com/en-US/support/downloads/software-firmware-archive"
+  },
+  {
+   "m": "Shure",
+   "text": "ANIUSB-C 6.11.0",
+   "sort": "2026-11-23",
+   "date": "23 nov 2026",
+   "st": "auto",
+   "url": "https://www.shure.com/en-US/support/downloads/software-firmware-archive"
+  },
+  {
+   "m": "Shure",
+   "text": "ANIUSB-MATRIX 6.11.0.79",
+   "sort": "2026-11-23",
+   "date": "23 nov 2026",
+   "st": "auto",
+   "url": "https://www.shure.com/en-US/support/downloads/software-firmware-archive"
+  },
+  {
+   "m": "Shure",
+   "text": "MXN5W-C Networked Loudspeaker 6.11.0.89",
+   "sort": "2026-11-23",
+   "date": "23 nov 2026",
+   "st": "auto",
+   "url": "https://www.shure.com/en-US/support/downloads/software-firmware-archive"
+  },
+  {
+   "m": "Shure",
+   "text": "MXN-AMP 6.11.0.53",
+   "sort": "2026-11-23",
+   "date": "23 nov 2026",
+   "st": "auto",
+   "url": "https://www.shure.com/en-US/support/downloads/software-firmware-archive"
+  },
+  {
+   "m": "Shure",
+   "text": "MXN-6 6.11.0.89",
    "sort": "2026-11-23",
    "date": "23 nov 2026",
    "st": "auto",
@@ -1534,30 +1702,6 @@
    "url": "https://www.shure.com/en-US/support/downloads/software-firmware-archive"
   },
   {
-   "m": "Shure",
-   "text": "Designer och SystemAPI 6.11.1",
-   "sort": "2026-11-18",
-   "date": "18 nov 2026",
-   "st": "auto",
-   "url": "https://www.shure.com/en-US/support/downloads/software-firmware-archive"
-  },
-  {
-   "m": "Shure",
-   "text": "IntelliMix Bar Pro Kit 1.5.0",
-   "sort": "2026-11-09",
-   "date": "9 nov 2026",
-   "st": "auto",
-   "url": "https://www.shure.com/en-US/support/downloads/software-firmware-archive"
-  },
-  {
-   "m": "Shure",
-   "text": "MXA925 och P300-IMX 6.11.0, Designer 6.11.0",
-   "sort": "2026-10-16",
-   "date": "16 okt 2026",
-   "st": "auto",
-   "url": "https://www.shure.com/en-US/support/downloads/software-firmware-archive"
-  },
-  {
    "m": "Q-SYS",
    "text": "Q-SYS v10.5.2",
    "sort": "2026-11-19",
@@ -1566,12 +1710,44 @@
    "url": "https://help.qsys.com/Content/Q-Sys_Designer/QDS_Release_Notes.htm"
   },
   {
-   "m": "Biamp",
-   "text": "Tesira 5.7.2, OpenSSH-uppdatering",
-   "sort": "2026-11-00",
-   "date": "nov 2026",
+   "m": "Barco",
+   "text": "ClickShare CX-50 2.27.2.2",
+   "sort": "2026-11-19",
+   "date": "19 nov 2026",
    "st": "auto",
-   "url": "https://support.biamp.com/Tesira/Miscellaneous/Tesira_release_notes"
+   "url": "https://www.barco.com/en/support/software/R3306680"
+  },
+  {
+   "m": "Shure",
+   "text": "IntelliMix® Room 6.11.1",
+   "sort": "2026-11-19",
+   "date": "19 nov 2026",
+   "st": "auto",
+   "url": "https://www.shure.com/en-US/support/downloads/software-firmware-archive"
+  },
+  {
+   "m": "Shure",
+   "text": "Designer och SystemAPI 6.11.1",
+   "sort": "2026-11-18",
+   "date": "18 nov 2026",
+   "st": "auto",
+   "url": "https://www.shure.com/en-US/support/downloads/software-firmware-archive"
+  },
+  {
+   "m": "Yealink",
+   "text": "UVC86 E2 353.410.0.85 (Windows-lösning)",
+   "sort": "2026-11-13",
+   "date": "13 nov 2026",
+   "st": "auto",
+   "url": "https://support.yealink.com/products/video-conferencing-product/uvc86-e2/019cb77a9b9f7a0db29bedded7fa1df2"
+  },
+  {
+   "m": "Shure",
+   "text": "IntelliMix Bar Pro Kit 1.5.0",
+   "sort": "2026-11-09",
+   "date": "9 nov 2026",
+   "st": "auto",
+   "url": "https://www.shure.com/en-US/support/downloads/software-firmware-archive"
   },
   {
    "m": "Cisco",
@@ -1590,12 +1766,100 @@
    "url": "https://k.kramerav.com/support/download.asp?f=63630"
   },
   {
+   "m": "Huddly",
+   "text": "Crew 2.0.7",
+   "sort": "2026-11-02",
+   "date": "2 nov 2026",
+   "st": "auto",
+   "url": "https://www.huddly.com/software-releases/"
+  },
+  {
+   "m": "Biamp",
+   "text": "Tesira 5.7.2, OpenSSH-uppdatering",
+   "sort": "2026-11-00",
+   "date": "nov 2026",
+   "st": "auto",
+   "url": "https://support.biamp.com/Tesira/Miscellaneous/Tesira_release_notes"
+  },
+  {
+   "m": "Evoko",
+   "text": "Naso 4.0.116",
+   "sort": "2026-11-00",
+   "date": "nov 2026",
+   "st": "auto",
+   "url": "https://support.biamp.com/Evoko/Naso/Naso_Firmware_Release_Notes"
+  },
+  {
+   "m": "Yealink",
+   "text": "Windows-lösningen V35.2.0",
+   "sort": "2026-10-30",
+   "date": "30 okt 2026",
+   "st": "auto",
+   "url": "https://support.yealink.com/docs/firmware-version-matching-list/v35-2-0-matching-list/938718d825b64da4965690ceb7abea34"
+  },
+  {
    "m": "Cisco",
    "text": "RoomOS 26.10.1.8",
    "sort": "2026-10-27",
    "date": "27 okt 2026",
    "st": "auto",
    "url": "https://help.webex.com/en-us/article/6ger7db/What's-New-in-RoomOS"
+  },
+  {
+   "m": "Q-SYS",
+   "text": "Q-SYS v10.5.1",
+   "sort": "2026-10-27",
+   "date": "27 okt 2026",
+   "st": "auto",
+   "url": "https://help.qsys.com/Content/Q-Sys_Designer/QDS_Release_Notes.htm"
+  },
+  {
+   "m": "Huddly",
+   "text": "C1 2.0.6",
+   "sort": "2026-10-27",
+   "date": "27 okt 2026",
+   "st": "auto",
+   "url": "https://www.huddly.com/software-releases/"
+  },
+  {
+   "m": "GoBright",
+   "text": "Advanced Gateway firmware 1.1.2",
+   "sort": "2026-10-20",
+   "date": "20 okt 2026",
+   "st": "auto",
+   "url": "https://gobright.com/help-center/release-notes-updates/"
+  },
+  {
+   "m": "Shure",
+   "text": "MXA925 och P300-IMX 6.11.0, Designer 6.11.0",
+   "sort": "2026-10-16",
+   "date": "16 okt 2026",
+   "st": "auto",
+   "url": "https://www.shure.com/en-US/support/downloads/software-firmware-archive"
+  },
+  {
+   "m": "Shure",
+   "text": "P300-V2-IMX IntelliMix Audio Conferencing Processor 6.11.0",
+   "sort": "2026-10-16",
+   "date": "16 okt 2026",
+   "st": "auto",
+   "url": "https://www.shure.com/en-US/support/downloads/software-firmware-archive"
+  },
+  {
+   "m": "Shure",
+   "text": "IntelliMix® Room 6.11.0",
+   "sort": "2026-10-16",
+   "date": "16 okt 2026",
+   "st": "auto",
+   "url": "https://www.shure.com/en-US/support/downloads/software-firmware-archive"
+  },
+  {
+   "m": "GoBright",
+   "text": "Multi Gateway firmware 5.16.4, TLS 1.3",
+   "sort": "2026-10-02",
+   "date": "2 okt 2026",
+   "st": "auto",
+   "url": "https://gobright.com/help-center/release-notes-updates/"
   },
   {
    "m": "Biamp",
@@ -1606,6 +1870,62 @@
    "url": "https://support.biamp.com/Parl%C3%A9/Miscellaneous/Parl%C3%A9_Conferencing_Bars_Firmware_release_notes"
   },
   {
+   "m": "Q-SYS",
+   "text": "Q-SYS v10.5.0",
+   "sort": "2026-09-29",
+   "date": "29 sep 2026",
+   "st": "auto",
+   "url": "https://help.qsys.com/Content/Q-Sys_Designer/QDS_Release_Notes.htm"
+  },
+  {
+   "m": "Shure",
+   "text": "MXA901 6.11.0",
+   "sort": "2026-09-23",
+   "date": "23 sep 2026",
+   "st": "auto",
+   "url": "https://www.shure.com/en-US/support/downloads/software-firmware-archive"
+  },
+  {
+   "m": "Shure",
+   "text": "MXA710 6.11.0",
+   "sort": "2026-09-23",
+   "date": "23 sep 2026",
+   "st": "auto",
+   "url": "https://www.shure.com/en-US/support/downloads/software-firmware-archive"
+  },
+  {
+   "m": "Shure",
+   "text": "MXA320 6.11.0",
+   "sort": "2026-09-23",
+   "date": "23 sep 2026",
+   "st": "auto",
+   "url": "https://www.shure.com/en-US/support/downloads/software-firmware-archive"
+  },
+  {
+   "m": "Shure",
+   "text": "ANIUSB-MATRIX 6.11.0",
+   "sort": "2026-09-23",
+   "date": "23 sep 2026",
+   "st": "auto",
+   "url": "https://www.shure.com/en-US/support/downloads/software-firmware-archive"
+  },
+  {
+   "m": "Shure",
+   "text": "MXA920 6.11.0",
+   "sort": "2026-09-23",
+   "date": "23 sep 2026",
+   "st": "auto",
+   "url": "https://www.shure.com/en-US/support/downloads/software-firmware-archive"
+  },
+  {
+   "m": "Shure",
+   "text": "MXN5W-C Networked Loudspeaker 6.11.0",
+   "sort": "2026-09-23",
+   "date": "23 sep 2026",
+   "st": "auto",
+   "url": "https://www.shure.com/en-US/support/downloads/software-firmware-archive"
+  },
+  {
    "m": "Yealink",
    "text": "Android-serien 331.320.0.64",
    "sort": "2026-09-18",
@@ -1614,8 +1934,24 @@
    "url": "https://support.yealink.com/docs/meetingboard-pro/meetingboard-pro-331-320-0-64-firmware-release-note/ccad99a50eb24584b43b5cac9eb5ba03"
   },
   {
+   "m": "Neat",
+   "text": "Neat OS 26.3.0",
+   "sort": "2026-09-05",
+   "date": "5 sep 2026",
+   "st": "auto",
+   "url": "https://support.neat.no/article/neat-devices-version-26-3-0/"
+  },
+  {
    "m": "Kramer",
    "text": "VIA Setup, Mac och Windows 1.0.0.184",
+   "sort": "2026-08-27",
+   "date": "27 aug 2026",
+   "st": "auto",
+   "url": "https://k.kramerav.com/support/downloads.asp"
+  },
+  {
+   "m": "Kramer",
+   "text": "VIA Setup-klient 1.0.0.184 (Windows och Mac)",
    "sort": "2026-08-27",
    "date": "27 aug 2026",
    "st": "auto",
@@ -1628,6 +1964,30 @@
    "date": "25 aug 2026",
    "st": "auto",
    "url": "https://k.kramerav.com/support/downloads.asp"
+  },
+  {
+   "m": "Kramer",
+   "text": "VIA VSM Server 4.2.1.401",
+   "sort": "2026-08-25",
+   "date": "25 aug 2026",
+   "st": "auto",
+   "url": "https://k.kramerav.com/support/downloads.asp"
+  },
+  {
+   "m": "Eptura",
+   "text": "Room Screen-appen 1.1.5",
+   "sort": "2026-08-12",
+   "date": "12 aug 2026",
+   "st": "auto",
+   "url": "https://knowledge.eptura.com/Engage/Whats_New/Screens_and_devices"
+  },
+  {
+   "m": "Zoom",
+   "text": "Rooms Controller 7.1.5 (Windows, macOS, Linux)",
+   "sort": "2026-08-03",
+   "date": "3 aug 2026",
+   "st": "auto",
+   "url": "https://devforum.zoom.us/c/changelog/zoom-rooms-controller/208"
   },
   {
    "m": "Biamp",
@@ -1654,12 +2014,28 @@
    "url": "https://k.kramerav.com/support/downloads.asp"
   },
   {
+   "m": "Pexip",
+   "text": "Enhanced Room Management v1.0.13",
+   "sort": "2026-06-02",
+   "date": "2 jun 2026",
+   "st": "auto",
+   "url": "https://www.pexip.com/help-center/platform-download"
+  },
+  {
    "m": "Biamp",
    "text": "Tesira 5.7.0, Workplace Control på TesiraFORTÉ X",
    "sort": "2026-06-00",
    "date": "jun 2026",
    "st": "auto",
    "url": "https://support.biamp.com/Tesira/Miscellaneous/Tesira_release_notes"
+  },
+  {
+   "m": "Neat",
+   "text": "Neat OS 26.2.0 (Pad Pro och Board 32)",
+   "sort": "2026-05-16",
+   "date": "16 maj 2026",
+   "st": "auto",
+   "url": "https://support.neat.no/article/neat-devices-version-26-2-0-release-notes-for-neat-pad-pro-and-neat-board-32/"
   },
   {
    "m": "Biamp",
@@ -1718,6 +2094,30 @@
    "url": "https://support.biamp.com/Parl%C3%A9/Miscellaneous/Parl%C3%A9_Conferencing_Bars_Firmware_release_notes"
   },
   {
+   "m": "Evoko",
+   "text": "Evoko Home 2.9.1",
+   "sort": "2026-02-00",
+   "date": "feb 2026",
+   "st": "auto",
+   "url": "https://support.biamp.com/Evoko/Liso/Evoko_Liso_Software_and_Firmware/Evoko_Home_Software_Release_Notes"
+  },
+  {
+   "m": "Yealink",
+   "text": "RoomCast E2 333.320.0.17",
+   "sort": "2025-11-19",
+   "date": "19 nov 2025",
+   "st": "auto",
+   "url": "https://support.yealink.com/products/video-conferencing-product/roomcast-e2/01985ea47a5b7348a0b6da18fd6b4b1c"
+  },
+  {
+   "m": "Jabra",
+   "text": "PanaCast 50 9.3.6 Value Pack 6 SR1",
+   "sort": "2025-10-01",
+   "date": "1 okt 2025",
+   "st": "auto",
+   "url": "https://www.jabra.com/support/release-notes/release-note-jabra-panacast-50"
+  },
+  {
    "m": "Sennheiser",
    "text": "TeamConnect Ceiling Medium 1.6.0",
    "sort": "2025-08-12",
@@ -1740,377 +2140,51 @@
    "date": "12 aug 2024",
    "st": "warn",
    "url": "https://sennheiser.com/globalassets/digizuite/48016-en-tcc2-firmware-v1.8.8-release-notes-en.pdf"
-  },
-  {
-   "m": "Neat",
-   "text": "Neat OS 26.3.0",
-   "sort": "2026-09-05",
-   "date": "5 sep 2026",
-   "st": "auto",
-   "url": "https://support.neat.no/article/neat-devices-version-26-3-0/"
-  },
-  {
-   "m": "Q-SYS",
-   "text": "Q-SYS v10.5.1",
-   "sort": "2026-10-27",
-   "date": "27 okt 2026",
-   "st": "auto",
-   "url": "https://help.qsys.com/Content/Q-Sys_Designer/QDS_Release_Notes.htm"
-  },
-  {
-   "m": "Q-SYS",
-   "text": "Q-SYS v10.5.0",
-   "sort": "2026-09-29",
-   "date": "29 sep 2026",
-   "st": "auto",
-   "url": "https://help.qsys.com/Content/Q-Sys_Designer/QDS_Release_Notes.htm"
-  },
-  {
-   "m": "Yealink",
-   "text": "Windows-lösningen V40.0.0 (MCore 4, SmartVision 80, AVHub m.fl.)",
-   "sort": "2026-12-08",
-   "date": "8 dec 2026",
-   "st": "auto",
-   "url": "https://support.yealink.com/docs/firmware-version-matching-list/v40-0-0-matching-list/32122ec83c9545e2a8935fa001716a18"
-  },
-  {
-   "m": "Yealink",
-   "text": "Avisering: A40 kan misslyckas med firmwareuppdatering (fix 289.320.0.94)",
-   "sort": "2026-11-27",
-   "date": "27 nov 2026",
-   "st": "auto",
-   "url": "https://support.yealink.com/docs/known-issue/a40-insufficient-memory-causing-firmware-upgrade-failure-announcement/073b281e4ebd435d8191dda40d5d4b4e"
-  },
-  {
-   "m": "Yealink",
-   "text": "Windows-lösningen V35.2.0",
-   "sort": "2026-10-30",
-   "date": "30 okt 2026",
-   "st": "auto",
-   "url": "https://support.yealink.com/docs/firmware-version-matching-list/v35-2-0-matching-list/938718d825b64da4965690ceb7abea34"
-  },
-  {
-   "m": "Yealink",
-   "text": "RoomCast E2 333.320.0.17",
-   "sort": "2025-11-19",
-   "date": "19 nov 2025",
-   "st": "auto",
-   "url": "https://support.yealink.com/products/video-conferencing-product/roomcast-e2/01985ea47a5b7348a0b6da18fd6b4b1c"
-  },
-  {
-   "m": "Yealink",
-   "text": "UVC86 E2 353.410.0.85 (Windows-lösning)",
-   "sort": "2026-11-13",
-   "date": "13 nov 2026",
-   "st": "auto",
-   "url": "https://support.yealink.com/products/video-conferencing-product/uvc86-e2/019cb77a9b9f7a0db29bedded7fa1df2"
-  },
-  {
-   "m": "Kramer",
-   "text": "VIA Setup-klient 1.0.0.184 (Windows och Mac)",
-   "sort": "2026-08-27",
-   "date": "27 aug 2026",
-   "st": "auto",
-   "url": "https://k.kramerav.com/support/downloads.asp"
-  },
-  {
-   "m": "Kramer",
-   "text": "VIA VSM Server 4.2.1.401",
-   "sort": "2026-08-25",
-   "date": "25 aug 2026",
-   "st": "auto",
-   "url": "https://k.kramerav.com/support/downloads.asp"
-  },
-  {
-   "m": "Neat",
-   "text": "Neat OS 26.2.0 (Pad Pro och Board 32)",
-   "sort": "2026-05-16",
-   "date": "16 maj 2026",
-   "st": "auto",
-   "url": "https://support.neat.no/article/neat-devices-version-26-2-0-release-notes-for-neat-pad-pro-and-neat-board-32/"
-  },
-  {
-   "m": "Neat",
-   "text": "Neat OS 26.6.5",
-   "sort": "2026-12-05",
-   "date": "5 dec 2026",
-   "st": "auto",
-   "url": "https://support.neat.no/article/neat-devices-version-26-6-5-release-notes/"
-  },
-  {
-   "m": "Pexip",
-   "text": "Infinity v42.1",
-   "sort": "2026-11-24",
-   "date": "24 nov 2026",
-   "st": "auto",
-   "url": "https://www.pexip.com/help-center/platform-download"
-  },
-  {
-   "m": "Pexip",
-   "text": "Teams Connector v42.1",
-   "sort": "2026-11-24",
-   "date": "24 nov 2026",
-   "st": "auto",
-   "url": "https://www.pexip.com/help-center/platform-download"
-  },
-  {
-   "m": "Pexip",
-   "text": "Enhanced Room Management v1.0.13",
-   "sort": "2026-06-02",
-   "date": "2 jun 2026",
-   "st": "auto",
-   "url": "https://www.pexip.com/help-center/platform-download"
-  },
-  {
-   "m": "Barco",
-   "text": "ClickShare CX-50 2.27.3.5",
-   "sort": "2026-12-08",
-   "date": "8 dec 2026",
-   "st": "auto",
-   "url": "https://www.barco.com/en/support/software/R3306680"
-  },
-  {
-   "m": "Huddly",
-   "text": "L1 och S1 2.0.7",
-   "sort": "2026-12-14",
-   "date": "14 dec 2026",
-   "st": "auto",
-   "url": "https://www.huddly.com/software-releases/"
-  },
-  {
-   "m": "Huddly",
-   "text": "Crew 2.0.7",
-   "sort": "2026-11-02",
-   "date": "2 nov 2026",
-   "st": "auto",
-   "url": "https://www.huddly.com/software-releases/"
-  },
-  {
-   "m": "Huddly",
-   "text": "C1 2.0.6",
-   "sort": "2026-10-27",
-   "date": "27 okt 2026",
-   "st": "auto",
-   "url": "https://www.huddly.com/software-releases/"
-  },
-  {
-   "m": "Barco",
-   "text": "ClickShare CX-50 2.27.2.2",
-   "sort": "2026-11-19",
-   "date": "19 nov 2026",
-   "st": "auto",
-   "url": "https://www.barco.com/en/support/software/R3306680"
-  },
-  {
-   "m": "Zoom",
-   "text": "Rooms Controller 7.1.5 (Windows, macOS, Linux)",
-   "sort": "2026-08-03",
-   "date": "3 aug 2026",
-   "st": "auto",
-   "url": "https://devforum.zoom.us/c/changelog/zoom-rooms-controller/208"
-  },
-  {
-   "m": "Jabra",
-   "text": "PanaCast 50 9.3.6 Value Pack 6 SR1",
-   "sort": "2025-10-01",
-   "date": "1 okt 2025",
-   "st": "auto",
-   "url": "https://www.jabra.com/support/release-notes/release-note-jabra-panacast-50"
-  },
-  {
-   "m": "GoBright",
-   "text": "Custom Resource Booking",
-   "sort": "2026-12-11",
-   "date": "11 dec 2026",
-   "st": "auto",
-   "url": "https://gobright.com/help-center/release-notes-updates/"
-  },
-  {
-   "m": "GoBright",
-   "text": "Advanced Gateway firmware 1.1.2",
-   "sort": "2026-10-20",
-   "date": "20 okt 2026",
-   "st": "auto",
-   "url": "https://gobright.com/help-center/release-notes-updates/"
-  },
-  {
-   "m": "GoBright",
-   "text": "Multi Gateway firmware 5.16.4, TLS 1.3",
-   "sort": "2026-10-02",
-   "date": "2 okt 2026",
-   "st": "auto",
-   "url": "https://gobright.com/help-center/release-notes-updates/"
-  },
-  {
-   "m": "Eptura",
-   "text": "Device Hub 3.54.0",
-   "sort": "2026-12-19",
-   "date": "19 dec 2026",
-   "st": "auto",
-   "url": "https://knowledge.eptura.com/Engage/Whats_New/Screens_and_devices"
-  },
-  {
-   "m": "Eptura",
-   "text": "Sensorintegration 1.0.14",
-   "sort": "2026-12-09",
-   "date": "9 dec 2026",
-   "st": "auto",
-   "url": "https://knowledge.eptura.com/Engage/Whats_New/Screens_and_devices"
-  },
-  {
-   "m": "Eptura",
-   "text": "Room Screen-appen 1.1.5",
-   "sort": "2026-08-12",
-   "date": "12 aug 2026",
-   "st": "auto",
-   "url": "https://knowledge.eptura.com/Engage/Whats_New/Screens_and_devices"
-  },
-  {
-   "m": "Evoko",
-   "text": "Naso 4.0.116",
-   "sort": "2026-11-00",
-   "date": "nov 2026",
-   "st": "auto",
-   "url": "https://support.biamp.com/Evoko/Naso/Naso_Firmware_Release_Notes"
-  },
-  {
-   "m": "Evoko",
-   "text": "Evoko Home 2.9.1",
-   "sort": "2026-02-00",
-   "date": "feb 2026",
-   "st": "auto",
-   "url": "https://support.biamp.com/Evoko/Liso/Evoko_Liso_Software_and_Firmware/Evoko_Home_Software_Release_Notes"
-  },
-  {
-   "m": "Cisco",
-   "text": "RoomOS 27.1.1.5",
-   "sort": "2026-12-08",
-   "date": "8 dec 2026",
-   "st": "auto",
-   "url": "https://help.webex.com/article/6ger7db/What-s-New-in-RoomOS"
-  },
-  {
-   "m": "Shure",
-   "text": "ANIUSB-C 6.11.0",
-   "sort": "2026-11-23",
-   "date": "23 nov 2026",
-   "st": "auto",
-   "url": "https://www.shure.com/en-US/support/downloads/software-firmware-archive"
-  },
-  {
-   "m": "Shure",
-   "text": "ANIUSB-MATRIX 6.11.0.79",
-   "sort": "2026-11-23",
-   "date": "23 nov 2026",
-   "st": "auto",
-   "url": "https://www.shure.com/en-US/support/downloads/software-firmware-archive"
-  },
-  {
-   "m": "Shure",
-   "text": "MXN5W-C Networked Loudspeaker 6.11.0.89",
-   "sort": "2026-11-23",
-   "date": "23 nov 2026",
-   "st": "auto",
-   "url": "https://www.shure.com/en-US/support/downloads/software-firmware-archive"
-  },
-  {
-   "m": "Shure",
-   "text": "MXN-AMP 6.11.0.53",
-   "sort": "2026-11-23",
-   "date": "23 nov 2026",
-   "st": "auto",
-   "url": "https://www.shure.com/en-US/support/downloads/software-firmware-archive"
-  },
-  {
-   "m": "Shure",
-   "text": "MXN-6 6.11.0.89",
-   "sort": "2026-11-23",
-   "date": "23 nov 2026",
-   "st": "auto",
-   "url": "https://www.shure.com/en-US/support/downloads/software-firmware-archive"
-  },
-  {
-   "m": "Shure",
-   "text": "IntelliMix® Room 6.11.1",
-   "sort": "2026-11-19",
-   "date": "19 nov 2026",
-   "st": "auto",
-   "url": "https://www.shure.com/en-US/support/downloads/software-firmware-archive"
-  },
-  {
-   "m": "Shure",
-   "text": "P300-V2-IMX IntelliMix Audio Conferencing Processor 6.11.0",
-   "sort": "2026-10-16",
-   "date": "16 okt 2026",
-   "st": "auto",
-   "url": "https://www.shure.com/en-US/support/downloads/software-firmware-archive"
-  },
-  {
-   "m": "Shure",
-   "text": "IntelliMix® Room 6.11.0",
-   "sort": "2026-10-16",
-   "date": "16 okt 2026",
-   "st": "auto",
-   "url": "https://www.shure.com/en-US/support/downloads/software-firmware-archive"
-  },
-  {
-   "m": "Shure",
-   "text": "MXA901 6.11.0",
-   "sort": "2026-09-23",
-   "date": "23 sep 2026",
-   "st": "auto",
-   "url": "https://www.shure.com/en-US/support/downloads/software-firmware-archive"
-  },
-  {
-   "m": "Shure",
-   "text": "MXA710 6.11.0",
-   "sort": "2026-09-23",
-   "date": "23 sep 2026",
-   "st": "auto",
-   "url": "https://www.shure.com/en-US/support/downloads/software-firmware-archive"
-  },
-  {
-   "m": "Shure",
-   "text": "MXA320 6.11.0",
-   "sort": "2026-09-23",
-   "date": "23 sep 2026",
-   "st": "auto",
-   "url": "https://www.shure.com/en-US/support/downloads/software-firmware-archive"
-  },
-  {
-   "m": "Shure",
-   "text": "ANIUSB-MATRIX 6.11.0",
-   "sort": "2026-09-23",
-   "date": "23 sep 2026",
-   "st": "auto",
-   "url": "https://www.shure.com/en-US/support/downloads/software-firmware-archive"
-  },
-  {
-   "m": "Shure",
-   "text": "MXA920 6.11.0",
-   "sort": "2026-09-23",
-   "date": "23 sep 2026",
-   "st": "auto",
-   "url": "https://www.shure.com/en-US/support/downloads/software-firmware-archive"
-  },
-  {
-   "m": "Shure",
-   "text": "MXN5W-C Networked Loudspeaker 6.11.0",
-   "sort": "2026-09-23",
-   "date": "23 sep 2026",
-   "st": "auto",
-   "url": "https://www.shure.com/en-US/support/downloads/software-firmware-archive"
-  },
-  {
-   "m": "Kramer",
-   "text": "Ändring upptäckt på källan (kramer-latest). Läs sidan: 12/22/2026 KDS-17-LITE Version: 2.4.15",
-   "sort": "2026-12-22",
-   "date": "22 dec 2026",
-   "st": "warn",
-   "url": "https://k.kramerav.com/support/downloads.asp"
   }
  ],
  "security": [
+  {
+   "m": "Yealink",
+   "st": "auto",
+   "chip": "Automatiskt hämtad",
+   "title": "Yealink MeetingBar A40 och CTP25: kritisk sårbarhet i filöverföringen (CVSS 9,6)",
+   "html": "Publicerad 14 dec 2026, uppdaterad 21 dec. Filöverföringstjänsten begränsar inte sökvägar, så känslig information kan läsas och filer skrivas över (CVE-2026-156447). Två relaterade brister gäller CTP25:s gränssnitt (CVE-2026-156450 och CVE-2026-156451, CVSS 6,8). Rättat i A40 289.320.0.106 och CTP25 311.320.0.137. <a href=\"https://www.yealink.com/en/trust-center/security-bulletins/arbitrary-file-read-and-write-vulnerability-in-file-transfer-of-yealink-devices\">Yealink, filöverföring</a>"
+  },
+  {
+   "m": "Yealink",
+   "st": "auto",
+   "chip": "Automatiskt hämtad",
+   "title": "Yealink PA20 och WPP30: brist i USB-gränssnittet (CVSS 7,6)",
+   "html": "CVE-2026-156446, publicerad 14 dec 2026. Kräver åtkomst till USB-värdsidan. Tillbehören har ingen egen firmware, så värdenheten måste uppdateras. <a href=\"https://www.yealink.com/en/trust-center/security-bulletins/improper-input-validation-vulnerability-in-usb-hid-of-yealink-pa20\">Yealinks bulletin med värdversioner</a>"
+  },
+  {
+   "m": "Logitech",
+   "st": "auto",
+   "chip": "Automatiskt hämtad",
+   "title": "Logitech Rally Bar och Mini: fyra sårbarheter rättade i CollabOS 2.2.C",
+   "html": "CVE-2026-124953 till 124956, medelhög allvarlighet. Kräver att angriparen är fysiskt nära under installationen och har åtkomst till företagsnätet. Rättade i 2.2.C (2.2.189), 1 dec 2026. <a href=\"https://hub.sync.logitech.com/rallybar/post/collabos-2-2-c-2-2-189-cJGIulZEPufuOA8\">Logitech Hub</a>"
+  },
+  {
+   "m": "Neat",
+   "st": "auto",
+   "chip": "Automatiskt hämtad",
+   "title": "Neat: sårbarheten i Brotli påverkar alla Neat OS-enheter före 26.6.3",
+   "html": "CVE-2026-111497 finns i CISA:s lista över utnyttjade sårbarheter. Neat har inte sett att den utnyttjats mot Neat-enheter. Enligt beskedet från 2 nov kommer rättningen i Neat OS 26.6.3. Aktuell stabil version är 26.6.5. <a href=\"https://support.neat.no/article/security-advisory-november-2026-brotli-decoder-vulnerability-cve-2026-111497-affecting-neat-devices/\">Neat, säkerhetsbesked</a>"
+  },
+  {
+   "m": "Neat",
+   "st": "auto",
+   "chip": "Automatiskt hämtad",
+   "title": "Neat: NemesIIS (CVE-2026-142748) påverkar inte Neat",
+   "html": "Neats besked 11 dec 2026: varken enheterna eller Neat Pulse använder den drabbade tekniken. Egna Windows-servrar med ASP.NET kan behöva Microsofts uppdatering. <a href=\"https://support.neat.no/article/security-advisory-december-2026-neat-statement-on-the-nemesiis-net-framework-vulnerability/\">Neat, besked</a>"
+  },
+  {
+   "m": "Barco",
+   "st": "auto",
+   "chip": "Automatiskt hämtad",
+   "title": "Barco ClickShare: fem PHP-CVE bedöms inte utnyttjbara",
+   "html": "CVE-2026-151113, 150630, 151070, 150691 och 128988. Enligt Barcos första bedömning är C- och CX-serien inte praktiskt exponerade, och Hub Core och Pro påverkas inte. Uppdaterad 21 dec 2026. <a href=\"https://www.barco.com/en/support/knowledge-base/16367-clickshare-php-vulnerabilities-cve-2026-151113-cve-2026-150630-cve-2026-151070-cve-2026-150691-cve-2026-128988\">Barco KB 16367</a>"
+  },
   {
    "m": "Yealink",
    "st": "auto",
@@ -2854,49 +2928,50 @@
    "kind": "Videobar",
    "stream": "logitech-collabos",
    "m": "Logitech",
-   "ver": "CollabOS 2.2.0 (2.2.166)",
-   "date": "7 okt 2026",
-   "src": "<a href=\"https://hub.sync.logitech.com/rallybar/post/collabos-2-2-0-2-2-166-pDLzDkPODOppW3d\">Logitech Hub</a>",
-   "note": "Samma utgåva för Rally Bar Mini. Stöder nu Rally AI Camera."
+   "ver": "CollabOS 2.3 (2.3.82)",
+   "date": "18 dec 2026",
+   "src": "<a href=\"https://hub.sync.logitech.com/rallybar/post/collabos-2-3-2-3-82-NF1ePsOCl8sorDB\">Logitech Hub</a>",
+   "note": "Samma utgåva för Rally Bar Mini. Kan uppdatera ansluten Logitech Extend."
   },
   {
    "name": "Rally Bar Mini",
    "kind": "Videobar",
    "stream": "logitech-collabos",
    "m": "Logitech",
-   "ver": "CollabOS 2.2.0 (2.2.166)",
-   "date": "7 okt 2026",
-   "src": "<a href=\"https://hub.sync.logitech.com/rallybar/post/collabos-2-2-0-2-2-166-pDLzDkPODOppW3d\">Logitech Hub</a>"
+   "ver": "CollabOS 2.3 (2.3.82)",
+   "date": "18 dec 2026",
+   "src": "<a href=\"https://hub.sync.logitech.com/rallybar/post/collabos-2-3-2-3-82-NF1ePsOCl8sorDB\">Logitech Hub</a>",
+   "note": "Samma utgåva för Rally Bar. Kan uppdatera ansluten Logitech Extend."
   },
   {
    "name": "Rally Bar 2",
    "kind": "Videobar",
    "stream": null,
    "m": "Logitech",
-   "ver": "CollabOS 2.2.0 (2.2.92)",
-   "date": "21 okt 2026",
-   "src": "<a href=\"https://hub.sync.logitech.com/rally-bar-2/post/collabos-2-2-92-SCZkI8ZB6HvAWNa\">Logitech Hub</a>",
-   "note": "Datum är sidans publiceringstid. Sidan anger inget eget utgivningsdatum."
+   "ver": "CollabOS 2.3 (2.3.69)",
+   "date": "2 dec 2026",
+   "src": "<a href=\"https://hub.sync.logitech.com/rally-bar-2/post/collabos-2-3-2-3-69-Yt9LXlVbduZ2aBb\">Logitech Hub</a>",
+   "note": "Lägger till Speaker Boost."
   },
   {
    "name": "Rally Bar Huddle",
    "kind": "Videobar",
    "stream": null,
    "m": "Logitech",
-   "ver": "CollabOS 1.13 (1.13.121)",
-   "date": "19 sep 2024",
-   "src": "<a href=\"https://hub.sync.logitech.com/rallybarhuddle/post/collabos-1-13-121-l2MleEajph5bX9L\">Logitech Hub</a>",
-   "note": "Senaste utgåvan jag hittat för Huddle. Kan finnas en nyare som inte kom med i sökningen."
+   "ver": "CollabOS 2.3 (2.3.59)",
+   "date": "18 dec 2026",
+   "src": "<a href=\"https://hub.sync.logitech.com/rallybarhuddle/post/collabos-2-3-2-3-59-qLjAHHbp9CttoU8\">Logitech Hub</a>",
+   "note": "Kan uppdatera ansluten Logitech Extend."
   },
   {
    "name": "Rally Board 65",
    "kind": "Skärm",
    "stream": null,
    "m": "Logitech",
-   "ver": "CollabOS 2.1.0 (2.1.255)",
-   "date": "7 jul 2026",
-   "src": "<a href=\"https://hub.sync.logitech.com/rallyboard65/post/collabos-2-1-0-2-1-255-E0c1k4dVEiSgRka\">Logitech Hub</a>",
-   "note": "Sidans publiceringsdatum. Nyare utgåva inte kontrollerad."
+   "ver": "CollabOS 2.3 (2.3.64)",
+   "date": "18 dec 2026",
+   "src": "<a href=\"https://hub.sync.logitech.com/rallyboard65/post/collabos-2-3-2-3-64-srfwwdPJiRDOaWV\">Logitech Hub</a>",
+   "note": "Lägger till Speaker Boost och Sync Auto Provisioning."
   },
   {
    "name": "Poly Studio X30",
@@ -2916,7 +2991,7 @@
    "ver": "PolyOS 4.7.0 (4.7.0-466077)",
    "date": "jun 2026",
    "src": "<a href=\"https://h30434.www3.hp.com/t5/Poly-Video-Conferencing-Knowledge-Base/Software-Software-Studio-G62-amp-Studio-X32-Studio-X52-and/ta-p/9670975\">HP Support Community</a>",
-   "note": "Kan även få VideoOS 5.0 (Teams och Device Mode). Microsoft hade i juni 2026 inte lagt utgåvan i Teams Admin Center, så Poly avråder då från uppdatering för Teams-läge."
+   "note": "VideoOS 5.0.0-418922 (Android 13) finns för Teams och Device Mode. Det är en enkelriktad uppgradering, ingen nedgradering till 4.x. Kräver 4.6.0 först. HP-sidan är daterad 05-06-2026 (datumformat oklart). Poly TC10 går till TCOS 7.0.0. Kolla vilken som gäller för er enhet."
   },
   {
    "name": "Poly Studio X50",
@@ -2936,7 +3011,7 @@
    "ver": "PolyOS 4.7.0 (4.7.0-466077)",
    "date": "jun 2026",
    "src": "<a href=\"https://h30434.www3.hp.com/t5/Poly-Video-Conferencing-Knowledge-Base/Software-Software-Studio-G62-amp-Studio-X32-Studio-X52-and/ta-p/9670975\">HP Support Community</a>",
-   "note": "Kan även få VideoOS 5.0. Microsoft hade i juni 2026 inte lagt utgåvan i Teams Admin Center, så Poly avråder då från uppdatering för Teams-läge."
+   "note": "VideoOS 5.0.0-418922 (Android 13) finns för Teams och Device Mode. Det är en enkelriktad uppgradering, ingen nedgradering till 4.x. Kräver 4.6.0 först. HP-sidan är daterad 05-06-2026 (datumformat oklart). Poly TC10 går till TCOS 7.0.0. Kolla vilken som gäller för er enhet."
   },
   {
    "name": "Poly Studio X70",
@@ -2956,7 +3031,7 @@
    "ver": "PolyOS 4.7.0 (4.7.0-466077)",
    "date": "jun 2026",
    "src": "<a href=\"https://h30434.www3.hp.com/t5/Poly-Video-Conferencing-Knowledge-Base/Software-Software-Studio-G62-amp-Studio-X32-Studio-X52-and/ta-p/9670975\">HP Support Community</a>",
-   "note": "Kan även få VideoOS 5.0. Microsoft hade i juni 2026 inte lagt utgåvan i Teams Admin Center, så Poly avråder då från uppdatering för Teams-läge."
+   "note": "VideoOS 5.0.0-418922 (Android 13) finns för Teams och Device Mode. Det är en enkelriktad uppgradering, ingen nedgradering till 4.x. Kräver 4.6.0 först. HP-sidan är daterad 05-06-2026 (datumformat oklart). Poly TC10 går till TCOS 7.0.0. Kolla vilken som gäller för er enhet."
   },
   {
    "name": "Poly G7500",
@@ -2976,7 +3051,7 @@
    "ver": "PolyOS 4.7.0 (4.7.0-466077)",
    "date": "jun 2026",
    "src": "<a href=\"https://h30434.www3.hp.com/t5/Poly-Video-Conferencing-Knowledge-Base/Software-Software-Studio-G62-amp-Studio-X32-Studio-X52-and/ta-p/9670975\">HP Support Community</a>",
-   "note": "Kan även få VideoOS 5.0. Microsoft hade i juni 2026 inte lagt utgåvan i Teams Admin Center, så Poly avråder då från uppdatering för Teams-läge."
+   "note": "VideoOS 5.0.0-418922 (Android 13) finns för Teams och Device Mode. Det är en enkelriktad uppgradering, ingen nedgradering till 4.x. Kräver 4.6.0 först. HP-sidan är daterad 05-06-2026 (datumformat oklart). Poly TC10 går till TCOS 7.0.0. Kolla vilken som gäller för er enhet."
   },
   {
    "name": "MeetingBoard Pro",
@@ -3425,15 +3500,17 @@
    "kind": "Trådlös presentation",
    "stream": "barco-clickshare",
    "m": "Barco",
-   "note": "Version enligt vår nattliga läsning av Barcos CX-50-sida. En cachad kopia visade 2.26.0.7 (12 maj 2026), så kontrollera mot Barcos sida."
+   "note": "Version enligt Barcos CX-50-sida. Release 2.27.3.5 (8 dec 2026) åtgärdar bl.a. att Base Unit kan sluta svara under Google Cast/utökad delning, samt CVE-2026-111497 och CVE-2026-106070 (Barcos release notes)."
   },
   {
    "name": "ClickShare CX-50 Gen2",
    "kind": "Trådlös presentation",
    "stream": null,
    "m": "Barco",
-   "note": "Egen firmwaresida finns (R3307902). Cachad kopia visade 2.26.0.7 (12 maj 2026), ingen färsk version bekräftad.",
-   "src": "<a href=\"https://www.barco.com/support/software/R3307902\">Barco</a>"
+   "note": "Läst direkt på Barcos sida 22 dec 2026. Åtgärdar bl.a. att Base Unit kan sluta svara under Google Cast/utökad delning och AirPlay-fel, samt CVE-2026-111497 och CVE-2026-106070.",
+   "src": "<a href=\"https://www.barco.com/en/support/software/R3307902\">Barco CX-50 Gen2 firmware</a>",
+   "ver": "2.27.3.5",
+   "date": "8 dec 2026"
   },
   {
    "name": "ClickShare Bar Core och Bar Pro",
@@ -3590,7 +3667,7 @@
    "m": "Zoom"
   },
   {
-   "name": "Google Meet-hårdvara (ChromeOS)",
+   "name": "Google Meet-rum (programvara på ChromeOS-enheter)",
    "kind": "Rumssystem",
    "stream": "google-meet-hw",
    "m": "Google Meet"
@@ -4843,7 +4920,7 @@
    "m": "Clevertouch",
    "date": "28 aug 2026",
    "src": "<a href=\"https://clevertouch.zendesk.com/hc/en-gb/categories/360002514758-Clevertouch-Interactive-Displays\">Clevertouch support</a>",
-   "note": "Clevertouch anger inget versionsnummer i release notes, bara datum. Uppgraderar till Android 16."
+   "note": "Release notes daterade 28 aug 2026. Clevertouch anger inget versionsnummer i release notes, bara datum. Uppgraderar till Android 16."
   },
   {
    "name": "Impact Lux (1 och 2)",
@@ -4852,7 +4929,7 @@
    "m": "Clevertouch",
    "date": "6 jan 2026",
    "src": "<a href=\"https://clevertouch.zendesk.com/hc/en-gb/categories/360002514758-Clevertouch-Interactive-Displays\">Clevertouch support</a>",
-   "note": "Clevertouch anger inget versionsnummer i release notes, bara datum."
+   "note": "Release notes daterade 6 jan 2026. Clevertouch anger inget versionsnummer i release notes, bara datum."
   },
   {
    "name": "UX Pro Edge",
@@ -4861,7 +4938,7 @@
    "m": "Clevertouch",
    "date": "28 nov 2024",
    "src": "<a href=\"https://clevertouch.zendesk.com/hc/en-gb/categories/360002514758-Clevertouch-Interactive-Displays\">Clevertouch support</a>",
-   "note": "Clevertouch anger inget versionsnummer i release notes, bara datum. Senaste release notes är från 2024."
+   "note": "Release notes daterade 28 nov 2024. Clevertouch anger inget versionsnummer i release notes, bara datum. Senaste release notes är från 2024."
   },
   {
    "name": "Q Ultra-serien",
