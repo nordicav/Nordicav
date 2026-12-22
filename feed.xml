@@ -2,13 +2,20 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
 <title>NordicAV mötesrum: alla släpp</title>
 <id>tag:radar,2026:releases</id>
-<updated>2026-12-21T00:00:00Z</updated>
+<updated>2026-12-22T00:00:00Z</updated>
 <entry>
 <title>Kramer: KDS-17EN, KDS-17DEC, KDS-17EN-SW2 2.4.15</title>
 <id>tag:radar,2026:Kramer:KDS-17EN, KDS-17DEC, KDS-17EN-SW2 2.4.15:2026-12-20</id>
 <updated>2026-12-20T00:00:00Z</updated>
 <link href="https://k.kramerav.com/support/downloads.asp"/>
 <summary>20 dec 2026. Automatiskt hämtad.</summary>
+</entry>
+<entry>
+<title>Eptura (Condeco): Device Hub 3.54.0</title>
+<id>tag:radar,2026:Eptura:Device Hub 3.54.0:2026-12-19</id>
+<updated>2026-12-19T00:00:00Z</updated>
+<link href="https://knowledge.eptura.com/Engage/Whats_New/Screens_and_devices"/>
+<summary>19 dec 2026. Automatiskt hämtad.</summary>
 </entry>
 <entry>
 <title>Kramer: FC-6 2.19.63036</title>
@@ -32,6 +39,20 @@
 <summary>16 dec 2026. Automatiskt hämtad.</summary>
 </entry>
 <entry>
+<title>Huddly: L1 och S1 2.0.7</title>
+<id>tag:radar,2026:Huddly:L1 och S1 2.0.7:2026-12-14</id>
+<updated>2026-12-14T00:00:00Z</updated>
+<link href="https://www.huddly.com/software-releases/"/>
+<summary>14 dec 2026. Automatiskt hämtad.</summary>
+</entry>
+<entry>
+<title>GoBright: Custom Resource Booking</title>
+<id>tag:radar,2026:GoBright:Custom Resource Booking:2026-12-11</id>
+<updated>2026-12-11T00:00:00Z</updated>
+<link href="https://gobright.com/help-center/release-notes-updates/"/>
+<summary>11 dec 2026. Automatiskt hämtad.</summary>
+</entry>
+<entry>
 <title>Teams Rooms: Teams Rooms Windows 5.7.208.0</title>
 <id>tag:radar,2026:Microsoft:Teams Rooms Windows 5.7.208.0:2026-12-10</id>
 <updated>2026-12-10T00:00:00Z</updated>
@@ -39,10 +60,24 @@
 <summary>10 dec 2026. Automatiskt hämtad.</summary>
 </entry>
 <entry>
+<title>Eptura (Condeco): Sensorintegration 1.0.14</title>
+<id>tag:radar,2026:Eptura:Sensorintegration 1.0.14:2026-12-09</id>
+<updated>2026-12-09T00:00:00Z</updated>
+<link href="https://knowledge.eptura.com/Engage/Whats_New/Screens_and_devices"/>
+<summary>9 dec 2026. Automatiskt hämtad.</summary>
+</entry>
+<entry>
 <title>Yealink: Windows-lösningen V40.0.0 (MCore 4, SmartVision 80, AVHub m.fl.)</title>
 <id>tag:radar,2026:Yealink:Windows-lösningen V40.0.0 (MCore 4, SmartVision 80, AVHub m.fl.):2026-12-08</id>
 <updated>2026-12-08T00:00:00Z</updated>
 <link href="https://support.yealink.com/docs/firmware-version-matching-list/v40-0-0-matching-list/32122ec83c9545e2a8935fa001716a18"/>
+<summary>8 dec 2026. Automatiskt hämtad.</summary>
+</entry>
+<entry>
+<title>Barco ClickShare: ClickShare CX-50 2.27.3.5</title>
+<id>tag:radar,2026:Barco:ClickShare CX-50 2.27.3.5:2026-12-08</id>
+<updated>2026-12-08T00:00:00Z</updated>
+<link href="https://www.barco.com/en/support/software/R3306680"/>
 <summary>8 dec 2026. Automatiskt hämtad.</summary>
 </entry>
 <entry>
@@ -109,15 +144,15 @@
 <summary>23 nov 2026. Automatiskt hämtad.</summary>
 </entry>
 <entry>
-<title>Shure: ANIUSB-MATRIX 6.11.0.79</title>
-<id>tag:radar,2026:Shure:ANIUSB-MATRIX 6.11.0.79:2026-11-23</id>
+<title>Shure: ANIUSB-C 6.11.0</title>
+<id>tag:radar,2026:Shure:ANIUSB-C 6.11.0:2026-11-23</id>
 <updated>2026-11-23T00:00:00Z</updated>
 <link href="https://www.shure.com/en-US/support/downloads/software-firmware-archive"/>
 <summary>23 nov 2026. Automatiskt hämtad.</summary>
 </entry>
 <entry>
-<title>Shure: ANIUSB-C 6.11.0</title>
-<id>tag:radar,2026:Shure:ANIUSB-C 6.11.0:2026-11-23</id>
+<title>Shure: ANIUSB-MATRIX 6.11.0.79</title>
+<id>tag:radar,2026:Shure:ANIUSB-MATRIX 6.11.0.79:2026-11-23</id>
 <updated>2026-11-23T00:00:00Z</updated>
 <link href="https://www.shure.com/en-US/support/downloads/software-firmware-archive"/>
 <summary>23 nov 2026. Automatiskt hämtad.</summary>
@@ -155,6 +190,13 @@
 <id>tag:radar,2026:Q-SYS:Q-SYS v10.5.2:2026-11-19</id>
 <updated>2026-11-19T00:00:00Z</updated>
 <link href="https://help.qsys.com/Content/Q-Sys_Designer/QDS_Release_Notes.htm"/>
+<summary>19 nov 2026. Automatiskt hämtad.</summary>
+</entry>
+<entry>
+<title>Barco ClickShare: ClickShare CX-50 2.27.2.2</title>
+<id>tag:radar,2026:Barco:ClickShare CX-50 2.27.2.2:2026-11-19</id>
+<updated>2026-11-19T00:00:00Z</updated>
+<link href="https://www.barco.com/en/support/software/R3306680"/>
 <summary>19 nov 2026. Automatiskt hämtad.</summary>
 </entry>
 <entry>
@@ -200,10 +242,24 @@
 <summary>2 nov 2026. Automatiskt hämtad.</summary>
 </entry>
 <entry>
+<title>Huddly: Crew 2.0.7</title>
+<id>tag:radar,2026:Huddly:Crew 2.0.7:2026-11-02</id>
+<updated>2026-11-02T00:00:00Z</updated>
+<link href="https://www.huddly.com/software-releases/"/>
+<summary>2 nov 2026. Automatiskt hämtad.</summary>
+</entry>
+<entry>
 <title>Biamp: Tesira 5.7.2, OpenSSH-uppdatering</title>
 <id>tag:radar,2026:Biamp:Tesira 5.7.2, OpenSSH-uppdatering:2026-11-00</id>
 <updated>2026-11-01T00:00:00Z</updated>
 <link href="https://support.biamp.com/Tesira/Miscellaneous/Tesira_release_notes"/>
+<summary>nov 2026. Automatiskt hämtad.</summary>
+</entry>
+<entry>
+<title>Evoko (Biamp): Naso 4.0.116</title>
+<id>tag:radar,2026:Evoko:Naso 4.0.116:2026-11-00</id>
+<updated>2026-11-01T00:00:00Z</updated>
+<link href="https://support.biamp.com/Evoko/Naso/Naso_Firmware_Release_Notes"/>
 <summary>nov 2026. Automatiskt hämtad.</summary>
 </entry>
 <entry>
@@ -228,6 +284,20 @@
 <summary>27 okt 2026. Automatiskt hämtad.</summary>
 </entry>
 <entry>
+<title>Huddly: C1 2.0.6</title>
+<id>tag:radar,2026:Huddly:C1 2.0.6:2026-10-27</id>
+<updated>2026-10-27T00:00:00Z</updated>
+<link href="https://www.huddly.com/software-releases/"/>
+<summary>27 okt 2026. Automatiskt hämtad.</summary>
+</entry>
+<entry>
+<title>GoBright: Advanced Gateway firmware 1.1.2</title>
+<id>tag:radar,2026:GoBright:Advanced Gateway firmware 1.1.2:2026-10-20</id>
+<updated>2026-10-20T00:00:00Z</updated>
+<link href="https://gobright.com/help-center/release-notes-updates/"/>
+<summary>20 okt 2026. Automatiskt hämtad.</summary>
+</entry>
+<entry>
 <title>Shure: MXA925 och P300-IMX 6.11.0, Designer 6.11.0</title>
 <id>tag:radar,2026:Shure:MXA925 och P300-IMX 6.11.0, Designer 6.11.0:2026-10-16</id>
 <updated>2026-10-16T00:00:00Z</updated>
@@ -247,6 +317,13 @@
 <updated>2026-10-16T00:00:00Z</updated>
 <link href="https://www.shure.com/en-US/support/downloads/software-firmware-archive"/>
 <summary>16 okt 2026. Automatiskt hämtad.</summary>
+</entry>
+<entry>
+<title>GoBright: Multi Gateway firmware 5.16.4, TLS 1.3</title>
+<id>tag:radar,2026:GoBright:Multi Gateway firmware 5.16.4, TLS 1.3:2026-10-02</id>
+<updated>2026-10-02T00:00:00Z</updated>
+<link href="https://gobright.com/help-center/release-notes-updates/"/>
+<summary>2 okt 2026. Automatiskt hämtad.</summary>
 </entry>
 <entry>
 <title>Biamp: Parlé-bars 1.10.1</title>
@@ -347,6 +424,20 @@
 <summary>25 aug 2026. Automatiskt hämtad.</summary>
 </entry>
 <entry>
+<title>Eptura (Condeco): Room Screen-appen 1.1.5</title>
+<id>tag:radar,2026:Eptura:Room Screen-appen 1.1.5:2026-08-12</id>
+<updated>2026-08-12T00:00:00Z</updated>
+<link href="https://knowledge.eptura.com/Engage/Whats_New/Screens_and_devices"/>
+<summary>12 aug 2026. Automatiskt hämtad.</summary>
+</entry>
+<entry>
+<title>Zoom Rooms: Rooms Controller 7.1.5 (Windows, macOS, Linux)</title>
+<id>tag:radar,2026:Zoom:Rooms Controller 7.1.5 (Windows, macOS, Linux):2026-08-03</id>
+<updated>2026-08-03T00:00:00Z</updated>
+<link href="https://devforum.zoom.us/c/changelog/zoom-rooms-controller/208"/>
+<summary>3 aug 2026. Automatiskt hämtad.</summary>
+</entry>
+<entry>
 <title>Biamp: Tesira 5.7.1, OpenSSH-uppdatering</title>
 <id>tag:radar,2026:Biamp:Tesira 5.7.1, OpenSSH-uppdatering:2026-08-00</id>
 <updated>2026-08-01T00:00:00Z</updated>
@@ -438,11 +529,25 @@
 <summary>feb 2026. Automatiskt hämtad.</summary>
 </entry>
 <entry>
+<title>Evoko (Biamp): Evoko Home 2.9.1</title>
+<id>tag:radar,2026:Evoko:Evoko Home 2.9.1:2026-02-00</id>
+<updated>2026-02-01T00:00:00Z</updated>
+<link href="https://support.biamp.com/Evoko/Liso/Evoko_Liso_Software_and_Firmware/Evoko_Home_Software_Release_Notes"/>
+<summary>feb 2026. Automatiskt hämtad.</summary>
+</entry>
+<entry>
 <title>Yealink: RoomCast E2 333.320.0.17</title>
 <id>tag:radar,2026:Yealink:RoomCast E2 333.320.0.17:2025-11-19</id>
 <updated>2025-11-19T00:00:00Z</updated>
 <link href="https://support.yealink.com/products/video-conferencing-product/roomcast-e2/01985ea47a5b7348a0b6da18fd6b4b1c"/>
 <summary>19 nov 2025. Automatiskt hämtad.</summary>
+</entry>
+<entry>
+<title>Jabra: PanaCast 50 9.3.6 Value Pack 6 SR1</title>
+<id>tag:radar,2026:Jabra:PanaCast 50 9.3.6 Value Pack 6 SR1:2025-10-01</id>
+<updated>2025-10-01T00:00:00Z</updated>
+<link href="https://www.jabra.com/support/release-notes/release-note-jabra-panacast-50"/>
+<summary>1 okt 2025. Automatiskt hämtad.</summary>
 </entry>
 <entry>
 <title>Sennheiser: TeamConnect Ceiling Medium 1.6.0</title>
