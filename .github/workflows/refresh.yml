@@ -21,9 +21,11 @@ jobs:
           python scripts/refresh_all.py
       - name: Bygg flöde
         run: python scripts/build_feed.py
+      - name: Bygg leverantörssidor
+        run: python scripts/build_pages.py
       - name: Spara ändringar
         run: |
           git config user.name "radar-bot"
           git config user.email "radar-bot@users.noreply.github.com"
-          git add data.json kev.json feed.xml watch.json changes.json
+          git add data.json kev.json feed.xml watch.json changes.json index.html sitemap.xml robots.txt leverantor
           if git diff --cached --quiet; then echo "Inget nytt"; else git commit -m "Automatisk uppdatering $(date -u +%F)"; git push; fi
