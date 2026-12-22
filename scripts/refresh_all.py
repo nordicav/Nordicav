@@ -62,13 +62,7 @@ def main():
     json.dump(old, open(wp, 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
     json.dump(dict(date=TODAY, changes=changes, unreadable=bad), open(os.path.join(root, 'changes.json'), 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
     dp = os.path.join(root, 'data.json'); d = json.load(open(dp, encoding='utf-8'))
-    have = {(r['m'], r['sort'], r['text']) for r in d['releases']}
-    y, mo, da = TODAY.split('-')
-    for c in changes:
-        if c.get('first_run'): continue
-        text = 'Ändring upptäckt på källan (%s). Läs sidan: %s' % (c['key'], '; '.join(c['added'][:2]) or 'innehåll borttaget')
-        if (c['vendor'], TODAY, text) in have: continue
-        d['releases'].append(dict(m=c['vendor'], text=text[:160], sort=TODAY, date='%d %s %s' % (int(da), SV[int(mo) - 1], y), st='warn', url=c['url']))
+    # Ändringar på en källa är interna signaler. De sparas i changes.json och läggs inte in i firmwarehistoriken.
     d['updated'] = TODAY
     json.dump(d, open(dp, 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
     run('build_feed.py')
