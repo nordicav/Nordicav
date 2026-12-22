@@ -1,4 +1,4 @@
-/* NordicAV: integritetsvänlig statistik. Inga cookies, ingen IP-adress, ingen enhets-id, ingenting sparas hos besökaren.
+/* AVradar: integritetsvänlig statistik. Inga cookies, ingen IP-adress, ingen enhets-id, ingenting sparas hos besökaren.
    Skickar bara anonyma räknare till en GoatCounter-adress om STATS_URL är satt. Annars gör filen ingenting.
    Det som räknas: sidvisning, klick på en tillverkares källänk, val av tillverkare i filtret, sökträff på ett känt tillverkar- eller produktnamn.
    Fritext från sökrutan skickas ALDRIG. Min vy sparas bara i besökarens webbläsare och skickas inte. */

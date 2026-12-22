@@ -24,4 +24,4 @@
 5. Partner-anmälan innehåller bara företagsuppgifter. Ärenden på GitHub är offentliga, så be inte om personnamn, e-post eller telefon.
 
 ## Rapport till tillverkare
-Månadsvis sammanställning: visningar av tillverkarens rad, klick på dess källänkar, antal gånger den valts i Min vy-filtret och antal sökträffar. Siffrorna är mätningar av NordicAV, inte försäljningsdata. Skriv det i rapporten.
+Månadsvis sammanställning: visningar av tillverkarens rad, klick på dess källänkar, antal gånger den valts i Min vy-filtret och antal sökträffar. Siffrorna är mätningar av AVradar, inte försäljningsdata. Skriv det i rapporten.

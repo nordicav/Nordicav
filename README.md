@@ -1,6 +1,6 @@
-# NordicAV
+# AVradar
 
-Sida för tekniker som underhåller mötesrum i Norden. Statisk sida (`index.html`) som läser `data.json` och `kev.json`.
+Sida för tekniker som underhåller mötesrum. Statisk sida (`index.html`) som läser `data.json` och `kev.json`.
 
 ## Vad som uppdateras automatiskt varje natt
 - `kev.json`: CISA:s lista över aktivt utnyttjade sårbarheter, filtrerad på leverantörerna i `data.json`.
@@ -14,7 +14,7 @@ Tabellraderna (senaste version per produkt), säkerhetsposter, jämförelsetabel
 1. Skapa ett publikt repo på GitHub och ladda upp allt i den här mappen.
 2. Settings, Pages: Source "Deploy from a branch", branch `main`, mapp `/ (root)`.
 3. Settings, Actions, General, Workflow permissions: "Read and write permissions".
-4. Actions, "Uppdatera NordicAV", Run workflow för att testa direkt.
+4. Actions, "Uppdatera AVradar", Run workflow för att testa direkt.
 
 Sidan ligger sedan på `https://<ditt-konto>.github.io/<repo>/`.
 

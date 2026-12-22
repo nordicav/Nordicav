@@ -3,12 +3,12 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="description" content="Firmware, säkerhetslarm, event och produktnyheter för proffs inom videokonferens och AV i Norden. Följ Cisco, Neat, Poly, Logitech, Crestron, Shure och fler på ett ställe.">
+<meta name="description" content="Firmware, säkerhetslarm, event och produktnyheter för proffs inom videokonferens och AV. Följ Cisco, Neat, Poly, Logitech, Crestron, Shure och fler på ett ställe.">
 <link rel="canonical" href="https://nordicav.github.io/Nordicav/">
-<meta property="og:type" content="website"><meta property="og:locale" content="sv_SE"><meta property="og:site_name" content="NordicAV"><meta property="og:title" content="NordicAV: firmware, säkerhet och nyheter för mötesrum i Norden"><meta property="og:description" content="Firmware, säkerhetslarm, event och produktnyheter för proffs inom videokonferens och AV i Norden. Följ Cisco, Neat, Poly, Logitech, Crestron, Shure och fler på ett ställe."><meta property="og:url" content="https://nordicav.github.io/Nordicav/">
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebSite", "name": "NordicAV", "url": "https://nordicav.github.io/Nordicav/", "inLanguage": "sv", "description": "Firmware, säkerhetslarm, event och produktnyheter för proffs inom videokonferens och AV i Norden. Följ Cisco, Neat, Poly, Logitech, Crestron, Shure och fler på ett ställe."}</script>
-<title>NordicAV: firmware, säkerhet och nyheter för mötesrum i Norden</title>
-<meta name="claude:search" content="Svensk nyhets- och verktygssida för tekniker som underhåller videokonferensutrustning och mötesrum i Norden. Visar firmware per tillverkare och i datumordning, sårbarheter som utnyttjas enligt CISA, jämförelse av videobars, ISE-förberedelser och en egen vy som sparas i webbläsaren. Liknar en branschtidning kombinerad med en patchradar.">
+<meta property="og:type" content="website"><meta property="og:locale" content="sv_SE"><meta property="og:site_name" content="AVradar"><meta property="og:title" content="AVradar: firmware, säkerhet och nyheter för mötesrum"><meta property="og:description" content="Firmware, säkerhetslarm, event och produktnyheter för proffs inom videokonferens och AV. Följ Cisco, Neat, Poly, Logitech, Crestron, Shure och fler på ett ställe."><meta property="og:url" content="https://nordicav.github.io/Nordicav/">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebSite", "name": "AVradar", "url": "https://nordicav.github.io/Nordicav/", "inLanguage": "sv", "description": "Firmware, säkerhetslarm, event och produktnyheter för proffs inom videokonferens och AV. Följ Cisco, Neat, Poly, Logitech, Crestron, Shure och fler på ett ställe."}</script>
+<title>AVradar: firmware, säkerhet och nyheter för mötesrum</title>
+<meta name="claude:search" content="Svensk nyhets- och verktygssida för tekniker som underhåller videokonferensutrustning och mötesrum. Visar firmware per tillverkare och i datumordning, sårbarheter som utnyttjas enligt CISA, jämförelse av videobars, ISE-förberedelser och en egen vy som sparas i webbläsaren. Liknar en branschtidning kombinerad med en patchradar.">
 <meta name="claude:viewport-fit-sides" content="cover">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Newsreader:opsz,wght@6..72,500;6..72,600&display=swap">
 <style>
@@ -43,8 +43,7 @@ header.bar{background:var(--bar);margin:0 calc(-1*max(16px,env(safe-area-inset-l
 header.bar .wrap{display:flex;align-items:center;gap:20px;min-height:64px;flex-wrap:wrap;padding-block:8px}
 .logo{font-weight:700;font-size:20px;letter-spacing:-.02em;color:#fff}
 .logo i{color:var(--bar-accent);font-style:normal}
-.logo .di{display:inline-block;width:.15em;height:.53em;margin:0 .035em;background:currentColor;position:relative}
-.logo .di::after{content:"";position:absolute;left:50%;bottom:calc(100% + .09em);width:.19em;height:.19em;margin-left:-.095em;border-radius:50%;background:var(--bar-accent)}
+.logo .rd{font-weight:400}
 nav{display:flex;gap:18px;flex-wrap:wrap;font-size:14px;font-weight:500}
 nav a{color:var(--bar-ink);text-decoration:none}
 nav a:hover{text-decoration:underline}
@@ -198,7 +197,7 @@ th small{display:block;font-weight:400;color:var(--muted);font-size:12px}
 </head>
 <body>
 <header class="bar"><div class="wrap">
-  <div class="logo" aria-label="NordicAV">Nord<span class="di" aria-hidden="true"></span><span aria-hidden="true">cAV</span><i aria-hidden="true">.</i></div>
+  <div class="logo" aria-label="AVradar"><span aria-hidden="true">AV</span><span class="rd" aria-hidden="true">radar</span><i aria-hidden="true">.</i></div>
   <nav aria-label="Huvudmeny"><a href="#vy">Min vy</a><a href="#firmware">Firmware</a><a href="#kommande">Nytt</a><a href="#partner">Företag</a><a href="#slapp">Historik</a><a href="#sakerhet">Säkerhet</a><a href="#ise">ISE</a><a href="#event">Event</a><a href="#hur">Hur data hämtas</a></nav>
   <div class="stamp" id="stamp">Version 0.2</div>
 </div></header>
@@ -207,7 +206,7 @@ th small{display:block;font-weight:400;color:var(--muted);font-size:12px}
   <section class="lead" aria-labelledby="lead-h">
     <span class="lbl">Veckans läge</span>
     <h1 id="lead-h">Aktivt utnyttjad .NET-sårbarhet drabbar Crestron-servrar, Cisco släpper RoomOS 27 och Neat rullar ut säkerhetsuppdatering stegvis</h1>
-    <p>NordicAV samlar firmware, säkerhetsläge och branschnyheter för dig som underhåller mötesrum. Varje uppgift visar källan och när vi senast kontrollerade den. Det här är en första version med ett urval av tillverkare.</p>
+    <p>AVradar samlar firmware, säkerhetsläge och branschnyheter för dig som underhåller mötesrum. Varje uppgift visar källan och när vi senast kontrollerade den. Det här är en första version med ett urval av tillverkare.</p>
   </section>
 
   <section class="card view" id="vy" aria-labelledby="vy-h">
@@ -279,8 +278,8 @@ th small{display:block;font-weight:400;color:var(--muted);font-size:12px}
   <section class="card" id="partner" aria-labelledby="pt-h">
     <div class="card-h">
       <span class="lbl">Företag</span>
-      <h2 id="pt-h">AV-företag i Norden</h2>
-      <p class="sub">Företag som själva har anmält sig. NordicAV hämtar inte in några uppgifter om företag som inte vill synas, och posterna är inte verifierade. Varje post har ett anmälningsdatum.</p>
+      <h2 id="pt-h">AV-företag</h2>
+      <p class="sub">Företag som själva har anmält sig. AVradar hämtar inte in några uppgifter om företag som inte vill synas, och posterna är inte verifierade. Varje post har ett anmälningsdatum.</p>
     </div>
     <div class="tools"><label for="pcity" class="muted">Ort </label><select id="pcity"><option value="">Alla orter</option></select></div>
     <ul class="list" id="plist"><li class="muted">Läser in…</li></ul>
@@ -301,7 +300,7 @@ th small{display:block;font-weight:400;color:var(--muted);font-size:12px}
       <span class="lbl">Mässa</span>
       <h2 id="ise-h">ISE 2027 i Barcelona</h2>
       <div class="cd" id="cd">2–5 februari</div>
-      <p>ISE är mässan där många tillverkare i NordicAV visar nästa generation. Listan visar alla leverantörer i NordicAV som finns i utställarlistan, också de du inte använder idag. Kryssa i dem du vill hinna med, för nya kontakter såväl som gamla.</p>
+      <p>ISE är mässan där många tillverkare i AVradar visar nästa generation. Listan visar alla leverantörer i AVradar som finns i utställarlistan, också de du inte använder idag. Kryssa i dem du vill hinna med, för nya kontakter såväl som gamla.</p>
       <p>Datum 2–5 februari 2027 bekräftade på <a href="https://www.iseurope.org/">iseurope.org</a> 21 dec. Mässans zoner Unified Comms, Collaboration, EdTech samt Multi-Technology, AV Infrastructure and Control är de som oftast rör mötesrum. Crestron har en keynote tillsammans med FC Barcelona.</p>
       <p class="fine">Standnummer hämtade 21 dec 2026 ur ISE 2027:s utställarlista (1 644 utställare) och kan ändras. Extron och Smartsign hittades inte i listan, men sökningen kan ha missat dem. Vilka produkter och firmwareversioner som visas är inte inläst än.</p>
     </div>
@@ -313,18 +312,18 @@ th small{display:block;font-weight:400;color:var(--muted);font-size:12px}
   </section>
 
   <section id="nytt" aria-labelledby="nytt-h" style="display:flex;flex-direction:column;gap:14px">
-    <div style="display:flex;flex-direction:column;gap:4px"><span class="lbl">Analys</span><h2 id="nytt-h">Det här bör du känna till</h2><p class="sub">Utvalda händelser där NordicAV förklarar vad det betyder och vad man kan göra. Faktan kommer från källan, bedömningen är vår.</p></div>
+    <div style="display:flex;flex-direction:column;gap:4px"><span class="lbl">Analys</span><h2 id="nytt-h">Det här bör du känna till</h2><p class="sub">Utvalda händelser där AVradar förklarar vad det betyder och vad man kan göra. Faktan kommer från källan, bedömningen är vår.</p></div>
     <div class="notes" id="notes"></div>
   </section>
 
   <section id="hur" aria-labelledby="hur-h" style="display:flex;flex-direction:column;gap:14px">
-    <div style="display:flex;flex-direction:column;gap:4px"><span class="lbl">Så fungerar NordicAV</span><h2 id="hur-h">Vad märkningen betyder</h2></div>
+    <div style="display:flex;flex-direction:column;gap:4px"><span class="lbl">Så fungerar AVradar</span><h2 id="hur-h">Vad märkningen betyder</h2></div>
     <div class="how">
       <div class="card pad"><span class="chip auto">Automatiskt hämtad</span><p style="margin:10px 0 0">Uppgiften är läst från tillverkarens eller plattformens publika sida. Källa och kontrolldatum visas. Ingen från tillverkaren har granskat den.</p></div>
       <div class="card pad"><span class="chip warn">Behöver kontrolleras</span><p style="margin:10px 0 0">Vi hittade uppgiften men är osäkra på om den är den senaste eller om datumet stämmer.</p></div>
       <div class="card pad"><span class="chip ok">Verifierad av leverantör</span><p style="margin:10px 0 0">Kommer när leverantörer kan bekräfta sina uppgifter. Ingen rad har den här märkningen ännu.</p></div>
     </div>
-    <p class="fine">Sammanfattningarna är AI-skrivna ur releasenoterna och visar bara det vi har läst. Läs alltid noten via källänken. Valet av Crestron, Extron, AMX, Q-SYS och Kramer som styrsystem och av Sennheiser, Shure och Biamp som ljudleverantörer är vårt eget och bygger inte på uppmätta marknadsandelar. NordicAV tar med professionell mötesrums- och skyltutrustning samt plattformar, inte konsumentprodukter. NordicAV ersätter inte tillverkarnas säkerhetsmeddelanden. Inget i den här versionen är testat av oss. Vyn och veckosammanfattningen sparas bara i din webbläsare. Namnet NordicAV är ett arbetsnamn.</p>
+    <p class="fine">Sammanfattningarna är AI-skrivna ur releasenoterna och visar bara det vi har läst. Läs alltid noten via källänken. Valet av Crestron, Extron, AMX, Q-SYS och Kramer som styrsystem och av Sennheiser, Shure och Biamp som ljudleverantörer är vårt eget och bygger inte på uppmätta marknadsandelar. AVradar tar med professionell mötesrums- och skyltutrustning samt plattformar, inte konsumentprodukter. AVradar ersätter inte tillverkarnas säkerhetsmeddelanden. Inget i den här versionen är testat av oss. Vyn och veckosammanfattningen sparas bara i din webbläsare. Namnet AVradar är ett arbetsnamn.</p>
   </section>
   <section class="vlinks" id="leverantorer" aria-labelledby="vl-h"><!--VLINKS--><h2 id="vl-h">Leverantörer och firmware</h2><p class="sub">En sida per tillverkare med produkter, senaste versioner och release notes.</p><ul class="vlist"><li><a href="https://nordicav.github.io/Nordicav/leverantor/cisco/">Cisco</a></li><li><a href="https://nordicav.github.io/Nordicav/leverantor/neat/">Neat</a></li><li><a href="https://nordicav.github.io/Nordicav/leverantor/logitech/">Logitech</a></li><li><a href="https://nordicav.github.io/Nordicav/leverantor/poly/">Poly (HP)</a></li><li><a href="https://nordicav.github.io/Nordicav/leverantor/yealink/">Yealink</a></li><li><a href="https://nordicav.github.io/Nordicav/leverantor/lg/">LG</a></li><li><a href="https://nordicav.github.io/Nordicav/leverantor/lenovo/">Lenovo</a></li><li><a href="https://nordicav.github.io/Nordicav/leverantor/jabra/">Jabra</a></li><li><a href="https://nordicav.github.io/Nordicav/leverantor/huddly/">Huddly</a></li><li><a href="https://nordicav.github.io/Nordicav/leverantor/epos/">EPOS</a></li><li><a href="https://nordicav.github.io/Nordicav/leverantor/barco/">Barco ClickShare</a></li><li><a href="https://nordicav.github.io/Nordicav/leverantor/aver/">AVer</a></li><li><a href="https://nordicav.github.io/Nordicav/leverantor/owl-labs/">Owl Labs</a></li><li><a href="https://nordicav.github.io/Nordicav/leverantor/axis/">Axis</a></li><li><a href="https://nordicav.github.io/Nordicav/leverantor/microsoft/">Teams Rooms</a></li><li><a href="https://nordicav.github.io/Nordicav/leverantor/pexip/">Pexip</a></li><li><a href="https://nordicav.github.io/Nordicav/leverantor/smartsign/">Smartsign</a></li><li><a href="https://nordicav.github.io/Nordicav/leverantor/samsung/">Samsung</a></li><li><a href="https://nordicav.github.io/Nordicav/leverantor/webex/">Webex</a></li><li><a href="https://nordicav.github.io/Nordicav/leverantor/zoom/">Zoom Rooms</a></li><li><a href="https://nordicav.github.io/Nordicav/leverantor/google-meet/">Google Meet</a></li><li><a href="https://nordicav.github.io/Nordicav/leverantor/sennheiser/">Sennheiser</a></li><li><a href="https://nordicav.github.io/Nordicav/leverantor/shure/">Shure</a></li><li><a href="https://nordicav.github.io/Nordicav/leverantor/biamp/">Biamp</a></li><li><a href="https://nordicav.github.io/Nordicav/leverantor/bose-professional/">Bose Professional</a></li><li><a href="https://nordicav.github.io/Nordicav/leverantor/yamaha/">Yamaha</a></li><li><a href="https://nordicav.github.io/Nordicav/leverantor/crestron/">Crestron</a></li><li><a href="https://nordicav.github.io/Nordicav/leverantor/extron/">Extron</a></li><li><a href="https://nordicav.github.io/Nordicav/leverantor/amx/">AMX</a></li><li><a href="https://nordicav.github.io/Nordicav/leverantor/q-sys/">Q-SYS</a></li><li><a href="https://nordicav.github.io/Nordicav/leverantor/kramer/">Kramer</a></li><li><a href="https://nordicav.github.io/Nordicav/leverantor/gobright/">GoBright</a></li><li><a href="https://nordicav.github.io/Nordicav/leverantor/eptura/">Eptura (Condeco)</a></li><li><a href="https://nordicav.github.io/Nordicav/leverantor/evoko/">Evoko (Biamp)</a></li><li><a href="https://nordicav.github.io/Nordicav/leverantor/humly/">Humly</a></li><li><a href="https://nordicav.github.io/Nordicav/leverantor/joan/">Joan</a></li><li><a href="https://nordicav.github.io/Nordicav/leverantor/neat-pulse/">Neat Pulse</a></li><li><a href="https://nordicav.github.io/Nordicav/leverantor/poly-lens/">Poly Lens</a></li><li><a href="https://nordicav.github.io/Nordicav/leverantor/logitech-sync/">Logitech Sync</a></li><li><a href="https://nordicav.github.io/Nordicav/leverantor/cisco-control-hub/">Cisco Control Hub</a></li><li><a href="https://nordicav.github.io/Nordicav/leverantor/crestron-xio-cloud/">Crestron XiO Cloud</a></li><li><a href="https://nordicav.github.io/Nordicav/leverantor/yealink-ymcs/">Yealink YMCS</a></li><li><a href="https://nordicav.github.io/Nordicav/leverantor/pexip-control-center/">Pexip Control Center</a></li><li><a href="https://nordicav.github.io/Nordicav/leverantor/jabra-xpress/">Jabra Xpress</a></li><li><a href="https://nordicav.github.io/Nordicav/leverantor/q-sys-reflect/">Q-SYS Reflect</a></li><li><a href="https://nordicav.github.io/Nordicav/leverantor/teams-pro-management/">Teams Rooms Pro Management</a></li><li><a href="https://nordicav.github.io/Nordicav/leverantor/sefos/">SEFOS</a></li><li><a href="https://nordicav.github.io/Nordicav/leverantor/inera/">Inera</a></li><li><a href="https://nordicav.github.io/Nordicav/leverantor/visualised/">Visualised</a></li><li><a href="https://nordicav.github.io/Nordicav/leverantor/mividas/">Mividas</a></li></ul><!--/VLINKS--></section>
 </main>
@@ -379,7 +378,7 @@ th small{display:block;font-weight:400;color:var(--muted);font-size:12px}
       if(!o.meaning||!o.action)return;
       var st=MS[o.meaning_status]||MS.needs_review;
       [['Vad betyder det?',o.meaning],['Åtgärd',o.action]].forEach(function(x){
-        var d=el('details','ma');var s=el('summary',null,x[0]+' ');s.appendChild(el('span','rv','(NordicAV bedömning, '+st+')'));d.appendChild(s);d.appendChild(el('p',null,x[1]));host.appendChild(d)});
+        var d=el('details','ma');var s=el('summary',null,x[0]+' ');s.appendChild(el('span','rv','(AVradar bedömning, '+st+')'));d.appendChild(s);d.appendChild(el('p',null,x[1]));host.appendChild(d)});
     }
     var nt=document.getElementById('notes');
     (D.notes||[]).forEach(function(o){
@@ -405,7 +404,7 @@ th small{display:block;font-weight:400;color:var(--muted);font-size:12px}
     });
     function renderKev(vis){
       kevLi.textContent='';
-      if(!KV){kevLi.appendChild(el('span')).appendChild(el('span','chip warn','Ej fullständig'));kevLi.appendChild(el('b',null,'CISA-listan kunde inte läsas'));kevLi.appendChild(el('span','d','Kontrollera tillverkarnas säkerhetsmeddelanden. NordicAV visar ingen "inga kända hot"-status utan data.'));return}
+      if(!KV){kevLi.appendChild(el('span')).appendChild(el('span','chip warn','Ej fullständig'));kevLi.appendChild(el('b',null,'CISA-listan kunde inte läsas'));kevLi.appendChild(el('span','d','Kontrollera tillverkarnas säkerhetsmeddelanden. AVradar visar ingen "inga kända hot"-status utan data.'));return}
       var t=el('span');t.appendChild(el('span','chip auto','CISA KEV, hämtad '+sd(KV.fetched_at)));kevLi.appendChild(t);
       kevLi.appendChild(el('b',null,'Kontroll mot CISA:s lista över utnyttjade sårbarheter'));
       var d=el('span','d');
@@ -579,7 +578,7 @@ th small{display:block;font-weight:400;color:var(--muted);font-size:12px}
     var dgw=document.getElementById('dgw'),dg=document.getElementById('dg');
     document.getElementById('dgb').addEventListener('click',function(){
       var from=ago(D.updated,14),L=[];
-      L.push('NordicAV, veckosammanfattning '+sd(D.updated));
+      L.push('AVradar, veckosammanfattning '+sd(D.updated));
       L.push('Vy: '+(view==='alla'?'alla leverantörer':view==='min'?(mine.length?mine.map(function(k){return N[k]||k}).join(', '):'alla leverantörer'):(N[view]||view)));
       L.push('');L.push('Släpp senaste två veckorna:');
       var n=0;R.forEach(function(r){if(r.sort>=from&&vis(r.m)){L.push('- '+r.date+' '+(N[r.m]||r.m)+': '+r.text+' ('+r.url+')');n++}});
