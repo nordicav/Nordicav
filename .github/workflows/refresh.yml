@@ -1,4 +1,4 @@
-name: Uppdatera NordicAV
+name: Uppdatera AVradar
 on:
   schedule:
     - cron: '23 2 * * *'     # varje natt 02.23 UTC
