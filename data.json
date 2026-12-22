@@ -59,6 +59,22 @@
     [
      "Axis",
      "Axis"
+    ],
+    [
+     "Philips",
+     "Philips (kommersiella skärmar)"
+    ],
+    [
+     "Clevertouch",
+     "Clevertouch"
+    ],
+    [
+     "Newline",
+     "Newline"
+    ],
+    [
+     "Allsee",
+     "Allsee"
     ]
    ]
   ],
@@ -4819,6 +4835,173 @@
    "kind": "Hanteringsverktyg",
    "stream": "teams-promgmt",
    "m": "Teams Pro Management"
+  },
+  {
+   "name": "Pro Series 3",
+   "kind": "Interaktiv skärm",
+   "stream": null,
+   "m": "Clevertouch",
+   "date": "28 aug 2026",
+   "src": "<a href=\"https://clevertouch.zendesk.com/hc/en-gb/categories/360002514758-Clevertouch-Interactive-Displays\">Clevertouch support</a>",
+   "note": "Clevertouch anger inget versionsnummer i release notes, bara datum. Uppgraderar till Android 16."
+  },
+  {
+   "name": "Impact Lux (1 och 2)",
+   "kind": "Interaktiv skärm (Google EDLA)",
+   "stream": null,
+   "m": "Clevertouch",
+   "date": "6 jan 2026",
+   "src": "<a href=\"https://clevertouch.zendesk.com/hc/en-gb/categories/360002514758-Clevertouch-Interactive-Displays\">Clevertouch support</a>",
+   "note": "Clevertouch anger inget versionsnummer i release notes, bara datum."
+  },
+  {
+   "name": "UX Pro Edge",
+   "kind": "Interaktiv skärm",
+   "stream": null,
+   "m": "Clevertouch",
+   "date": "28 nov 2024",
+   "src": "<a href=\"https://clevertouch.zendesk.com/hc/en-gb/categories/360002514758-Clevertouch-Interactive-Displays\">Clevertouch support</a>",
+   "note": "Clevertouch anger inget versionsnummer i release notes, bara datum. Senaste release notes är från 2024."
+  },
+  {
+   "name": "Q Ultra-serien",
+   "kind": "Interaktiv skärm",
+   "stream": null,
+   "m": "Newline",
+   "ver": "1.5.3",
+   "src": "<a href=\"https://newlineinteractive.freshdesk.com/support/solutions/articles/8000109794-current-firmware-versions\">Newline, aktuella firmwareversioner</a>",
+   "note": "Sidan anger inget datum per modell, bara att listan uppdaterades 30 sep 2026."
+  },
+  {
+   "name": "Q Pro (QA)-serien",
+   "kind": "Interaktiv skärm",
+   "stream": null,
+   "m": "Newline",
+   "ver": "1.4.23",
+   "src": "<a href=\"https://newlineinteractive.freshdesk.com/support/solutions/articles/8000109794-current-firmware-versions\">Newline, aktuella firmwareversioner</a>",
+   "note": "Sidan anger inget datum per modell, bara att listan uppdaterades 30 sep 2026."
+  },
+  {
+   "name": "Q-serien",
+   "kind": "Interaktiv skärm",
+   "stream": null,
+   "m": "Newline",
+   "ver": "1.2.75",
+   "src": "<a href=\"https://newlineinteractive.freshdesk.com/support/solutions/articles/8000109794-current-firmware-versions\">Newline, aktuella firmwareversioner</a>",
+   "note": "Sidan anger inget datum per modell, bara att listan uppdaterades 30 sep 2026."
+  },
+  {
+   "name": "Z Pro-serien",
+   "kind": "Interaktiv skärm",
+   "stream": null,
+   "m": "Newline",
+   "ver": "1.1.60",
+   "src": "<a href=\"https://newlineinteractive.freshdesk.com/support/solutions/articles/8000109794-current-firmware-versions\">Newline, aktuella firmwareversioner</a>",
+   "note": "Sidan anger inget datum per modell, bara att listan uppdaterades 30 sep 2026."
+  },
+  {
+   "name": "Z-serien",
+   "kind": "Interaktiv skärm",
+   "stream": null,
+   "m": "Newline",
+   "ver": "1.2.43",
+   "src": "<a href=\"https://newlineinteractive.freshdesk.com/support/solutions/articles/8000109794-current-firmware-versions\">Newline, aktuella firmwareversioner</a>",
+   "note": "Sidan anger inget datum per modell, bara att listan uppdaterades 30 sep 2026."
+  },
+  {
+   "name": "NT+-serien",
+   "kind": "Interaktiv skärm",
+   "stream": null,
+   "m": "Newline",
+   "ver": "3.0.72",
+   "src": "<a href=\"https://newlineinteractive.freshdesk.com/support/solutions/articles/8000109794-current-firmware-versions\">Newline, aktuella firmwareversioner</a>",
+   "note": "Sidan anger inget datum per modell, bara att listan uppdaterades 30 sep 2026."
+  },
+  {
+   "name": "NT-serien",
+   "kind": "Interaktiv skärm",
+   "stream": null,
+   "m": "Newline",
+   "ver": "2.0.46",
+   "src": "<a href=\"https://newlineinteractive.freshdesk.com/support/solutions/articles/8000109794-current-firmware-versions\">Newline, aktuella firmwareversioner</a>",
+   "note": "Sidan anger inget datum per modell, bara att listan uppdaterades 30 sep 2026."
+  },
+  {
+   "name": "RS+-serien",
+   "kind": "Interaktiv skärm",
+   "stream": null,
+   "m": "Newline",
+   "ver": "1.6.22",
+   "src": "<a href=\"https://newlineinteractive.freshdesk.com/support/solutions/articles/8000109794-current-firmware-versions\">Newline, aktuella firmwareversioner</a>",
+   "note": "Sidan anger inget datum per modell, bara att listan uppdaterades 30 sep 2026."
+  },
+  {
+   "name": "RS-serien",
+   "kind": "Interaktiv skärm",
+   "stream": null,
+   "m": "Newline",
+   "ver": "1.5.7",
+   "src": "<a href=\"https://newlineinteractive.freshdesk.com/support/solutions/articles/8000109794-current-firmware-versions\">Newline, aktuella firmwareversioner</a>",
+   "note": "Sidan anger inget datum per modell, bara att listan uppdaterades 30 sep 2026."
+  },
+  {
+   "name": "VN-serien",
+   "kind": "Interaktiv skärm",
+   "stream": null,
+   "m": "Newline",
+   "ver": "1.5.3",
+   "src": "<a href=\"https://newlineinteractive.freshdesk.com/support/solutions/articles/8000109794-current-firmware-versions\">Newline, aktuella firmwareversioner</a>",
+   "note": "Sidan anger inget datum per modell, bara att listan uppdaterades 30 sep 2026."
+  },
+  {
+   "name": "X6/X8/X9-serien",
+   "kind": "Interaktiv skärm",
+   "stream": null,
+   "m": "Newline",
+   "ver": "1.5.2",
+   "src": "<a href=\"https://newlineinteractive.freshdesk.com/support/solutions/articles/8000109794-current-firmware-versions\">Newline, aktuella firmwareversioner</a>",
+   "note": "Sidan anger inget datum per modell, bara att listan uppdaterades 30 sep 2026."
+  },
+  {
+   "name": "Flex-serien",
+   "kind": "Interaktiv skärm",
+   "stream": null,
+   "m": "Newline",
+   "ver": "M03",
+   "src": "<a href=\"https://newlineinteractive.freshdesk.com/support/solutions/articles/8000109794-current-firmware-versions\">Newline, aktuella firmwareversioner</a>",
+   "note": "Sidan anger inget datum per modell, bara att listan uppdaterades 30 sep 2026."
+  },
+  {
+   "name": "DV+-serien",
+   "kind": "Interaktiv skärm",
+   "stream": null,
+   "m": "Newline",
+   "ver": "1.0.97",
+   "src": "<a href=\"https://newlineinteractive.freshdesk.com/support/solutions/articles/8000109794-current-firmware-versions\">Newline, aktuella firmwareversioner</a>",
+   "note": "Sidan anger inget datum per modell, bara att listan uppdaterades 30 sep 2026."
+  },
+  {
+   "name": "DSX-serien",
+   "kind": "Interaktiv skärm",
+   "stream": null,
+   "m": "Newline",
+   "ver": "1.0.17",
+   "src": "<a href=\"https://newlineinteractive.freshdesk.com/support/solutions/articles/8000109794-current-firmware-versions\">Newline, aktuella firmwareversioner</a>",
+   "note": "Sidan anger inget datum per modell, bara att listan uppdaterades 30 sep 2026."
+  },
+  {
+   "name": "Collaboration Display och E-Line",
+   "kind": "Kommersiell skärm",
+   "stream": null,
+   "m": "Philips",
+   "note": "Philips har ingen samlad firmwarelista. Firmware ligger per modell hos Philips support och är inte läst än."
+  },
+  {
+   "name": "Interaktiva skärmar och digital skyltning",
+   "kind": "Kommersiell skärm",
+   "stream": null,
+   "m": "Allsee",
+   "note": "Ingen offentlig firmwarelista hittad hos Allsee."
   }
  ]
 }
