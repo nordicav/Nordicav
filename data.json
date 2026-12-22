@@ -288,7 +288,7 @@
    "m": "Cisco",
    "who": "Cisco<small>Room Bar, Room Bar Pro, Room Kit EQ, EQX, Room Kit Pro G2, Board Pro G3, Desk Pro G2. Äldre modeller under Utgående produkter</small>",
    "ver": "RoomOS 27.1.1.5",
-   "verNote": "",
+   "verNote": "Senast publicerad. Stöd per enhet för RoomOS 27 är inte verifierat.",
    "date": "8 dec 2026",
    "dateNote": "",
    "st": "auto",
@@ -435,7 +435,13 @@
     ]
    ],
    "reviewed": false,
-   "verNote": "säkerhetsrättningen 289.320.0.106 finns inte i firmwarelistan ännu"
+   "conflict": {
+    "text": "Security advisory anger 289.320.0.106 som rättad version. Den versionen kunde inte verifieras i Yealinks aktuella firmwarelista.",
+    "listed": "289.320.0.94",
+    "fixed": "289.320.0.106",
+    "url": "https://www.yealink.com/en/trust-center/security-bulletins/arbitrary-file-read-and-write-vulnerability-in-file-transfer-of-yealink-devices",
+    "extra": "Bulletinen har en egen nedladdningslänk till versionen."
+   }
   },
   {
    "id": "yealink-a30",
@@ -2508,77 +2514,77 @@
   {
    "m": "Yealink",
    "st": "auto",
-   "chip": "Automatiskt hämtad",
+   "chip": "Hämtad från källan",
    "title": "Yealink MeetingBar A40 och CTP25: kritisk sårbarhet i filöverföringen (CVSS 9,6)",
    "html": "Publicerad 14 dec 2026, uppdaterad 21 dec. Filöverföringstjänsten begränsar inte sökvägar, så känslig information kan läsas och filer skrivas över (CVE-2026-156447). Två relaterade brister gäller CTP25:s gränssnitt (CVE-2026-156450 och CVE-2026-156451, CVSS 6,8). Rättat i A40 289.320.0.106 och CTP25 311.320.0.137. <a href=\"https://www.yealink.com/en/trust-center/security-bulletins/arbitrary-file-read-and-write-vulnerability-in-file-transfer-of-yealink-devices\">Yealink, filöverföring</a>"
   },
   {
    "m": "Yealink",
    "st": "auto",
-   "chip": "Automatiskt hämtad",
+   "chip": "Hämtad från källan",
    "title": "Yealink PA20 och WPP30: brist i USB-gränssnittet (CVSS 7,6)",
    "html": "CVE-2026-156446, publicerad 14 dec 2026. Kräver åtkomst till USB-värdsidan. Tillbehören har ingen egen firmware, så värdenheten måste uppdateras. <a href=\"https://www.yealink.com/en/trust-center/security-bulletins/improper-input-validation-vulnerability-in-usb-hid-of-yealink-pa20\">Yealinks bulletin med värdversioner</a>"
   },
   {
    "m": "Logitech",
    "st": "auto",
-   "chip": "Automatiskt hämtad",
+   "chip": "Hämtad från källan",
    "title": "Logitech Rally Bar och Mini: fyra sårbarheter rättade i CollabOS 2.2.C",
    "html": "CVE-2026-124953 till 124956, medelhög allvarlighet. Kräver att angriparen är fysiskt nära under installationen och har åtkomst till företagsnätet. Rättade i 2.2.C (2.2.189), 1 dec 2026. <a href=\"https://hub.sync.logitech.com/rallybar/post/collabos-2-2-c-2-2-189-cJGIulZEPufuOA8\">Logitech Hub</a>"
   },
   {
    "m": "Neat",
    "st": "auto",
-   "chip": "Automatiskt hämtad",
+   "chip": "Hämtad från källan",
    "title": "Neat: sårbarheten i Brotli påverkar alla Neat OS-enheter före 26.6.3",
    "html": "CVE-2026-111497 finns i CISA:s lista över utnyttjade sårbarheter. Neat har inte sett att den utnyttjats mot Neat-enheter. Enligt beskedet från 2 nov kommer rättningen i Neat OS 26.6.3. Aktuell stabil version är 26.6.5. <a href=\"https://support.neat.no/article/security-advisory-november-2026-brotli-decoder-vulnerability-cve-2026-111497-affecting-neat-devices/\">Neat, säkerhetsbesked</a>"
   },
   {
    "m": "Neat",
    "st": "auto",
-   "chip": "Automatiskt hämtad",
+   "chip": "Hämtad från källan",
    "title": "Neat: NemesIIS (CVE-2026-142748) påverkar inte Neat",
    "html": "Neats besked 11 dec 2026: varken enheterna eller Neat Pulse använder den drabbade tekniken. Egna Windows-servrar med ASP.NET kan behöva Microsofts uppdatering. <a href=\"https://support.neat.no/article/security-advisory-december-2026-neat-statement-on-the-nemesiis-net-framework-vulnerability/\">Neat, besked</a>"
   },
   {
    "m": "Barco",
    "st": "auto",
-   "chip": "Automatiskt hämtad",
+   "chip": "Hämtad från källan",
    "title": "Barco ClickShare: fem PHP-CVE bedöms inte utnyttjbara",
    "html": "CVE-2026-151113, 150630, 151070, 150691 och 128988. Enligt Barcos första bedömning är C- och CX-serien inte praktiskt exponerade, och Hub Core och Pro påverkas inte. Uppdaterad 21 dec 2026. <a href=\"https://www.barco.com/en/support/knowledge-base/16367-clickshare-php-vulnerabilities-cve-2026-151113-cve-2026-150630-cve-2026-151070-cve-2026-150691-cve-2026-128988\">Barco KB 16367</a>"
   },
   {
    "m": "Yealink",
    "st": "auto",
-   "chip": "Automatiskt hämtad",
+   "chip": "Hämtad från källan",
    "title": "Yealink MeetingBar A40 och CTP25: tre bulletiner, en med CVSS 8,8",
    "html": "15 dec 2026 publicerade Yealink tre bulletiner. Kommandoinjektion på grund av bristande indatakontroll (CVE-2026-156448, CVSS 8,8) berör MeetingBar A40 och CTP25. VCM36-W-mikrofonen kontrollerar inte firmwarens signatur (CVE-2026-156449, CVSS 7,6) och berör A40:ns värdfirmware. Bristande åtkomstkontroll i WebSocket-gränssnittet (CVSS 6,8) berör A40 och CTP25. Fixade versioner: A40 289.320.0.106 och CTP25 311.320.0.137. <a href=\"https://www.yealink.com/de/trust-center/security-bulletins/command-injection-vulnerability-caused-by-insufficient-input-validation-on-yealink-meetingbar-a40\">Yealink, kommandoinjektion</a>, <a href=\"https://www.yealink.com/de/trust-center/security-bulletins/missing-firmware-authenticity-verification-vulnerability-on-yealink-vcm36w-wireless-microphone\">Yealink, VCM36-W</a>"
   },
   {
    "m": "Cisco",
    "st": "auto",
-   "chip": "Automatiskt hämtad",
+   "chip": "Hämtad från källan",
    "title": "Cisco RoomOS: två medelhöga sårbarheter i augusti 2026",
    "html": "19 aug 2026: CVE-2026-20302 (CVSS 6,1), en angripare med fysisk åtkomst kan köra kod som root via USB. Fixad i RoomOS 26.7.2.2 (on-prem) och 26.7.1.12 (cloud-aware), samt 11.32.7.0 och 11.40.1.1 för RoomOS 11. 5 aug 2026: CVE-2026-20289 (CVSS 5,7), loggläckage när utökad loggning är på (av som standard). RoomOS 11 on-prem har ännu ingen fix. <a href=\"https://www.cisco.com/c/ja_jp/support/docs/csa/2026/cisco-sa-roomos-bof-vTMANZgu.html\">Cisco, USB</a>, <a href=\"https://www.cisco.com/c/en/us/support/docs/csa/cisco-sa-roomos-infodisc-qBXjfmWm.html\">Cisco, loggning</a>"
   },
   {
    "m": "Cisco",
    "st": "auto",
-   "chip": "Automatiskt hämtad",
+   "chip": "Hämtad från källan",
    "title": "Cisco RoomOS: säkerhetsrelease i juli 2026 med sex CVE, högsta CVSS 8,8",
    "html": "15 jul 2026 samlade Cisco flera internt funna fel i en hardening-release: CVE-2026-20150 (8,8), -20156 (8,1) samt -20153, -20157, -20158 och -20187 (7,5 vardera). Berör RoomOS oavsett konfiguration. Fixat i 11.32.6.0 och 11.39.1.1 samt 26.5.2.2 och RoomOS June 2026 (26.7.1.7). Cisco känner inte till utnyttjande. <a href=\"https://www.cisco.com/c/en/us/support/docs/csa/cisco-sa-hardening-roomos-AqNMbEq.html\">Cisco</a>"
   },
   {
    "m": "Cisco",
    "st": "auto",
-   "chip": "Automatiskt hämtad",
+   "chip": "Hämtad från källan",
    "title": "Cisco RoomOS och CE: DoS-sårbarhet (CVE-2026-20119, CVSS 7,5)",
    "html": "4 feb 2026: ett fel i hanteringen av indata kan orsaka överbelastning. Berör TelePresence CE och RoomOS oavsett konfiguration. Fixat i 11.27.5.0, 11.32.3.0 samt i molnversionerna 11.33.1.10 och 26.0.1.5. Release 10 och äldre måste migreras. <a href=\"https://www.cisco.com/c/en/us/support/docs/csa/cisco-sa-tce-roomos-dos-9V9jrC2q.html\">Cisco</a>"
   },
   {
    "m": "Cisco",
    "st": "auto",
-   "chip": "Automatiskt hämtad",
+   "chip": "Hämtad från källan",
    "title": "Cisco RoomOS: Brotli-sårbarheten i fixlistan är aktivt utnyttjad",
    "html": "Releasenoterna för RoomOS 26.10.1.8 listar CVE-2026-111497 (Google Brotli) bland åtgärdade fel. CISA lade den i katalogen över aktivt utnyttjade sårbarheter 27 okt 2026. Äldre RoomOS-versioner berörs sannolikt, men vilka versioner det gäller har vi inte kontrollerat. <a href=\"https://help.webex.com/article/llygcp\">Källa</a>",
    "meaning": "Fixlistan för RoomOS 26.10.1.8 innehåller en sårbarhet som CISA anser vara aktivt utnyttjad.",
@@ -2588,14 +2594,14 @@
   {
    "m": "Samsung",
    "st": "auto",
-   "chip": "Automatiskt hämtad",
+   "chip": "Hämtad från källan",
    "title": "Samsung MagicINFO 9 Server före 21.1090.1",
    "html": "CVE-2026-25200 är en lagrad XSS-sårbarhet. Åtgärdad i 21.1090.1. Uppgifterna publicerades 10 mars 2026 och allvarlighetsgrad och eventuellt utnyttjande är inte kontrollerade. <a href=\"https://www.action1.com/vulnerabilities/cve-2026-25200/\">Källa</a> Observera att två andra MagicINFO 9 Server-sårbarheter, CVE-2024-7399 och CVE-2025-4632, finns i CISA:s lista över aktivt utnyttjade sårbarheter."
   },
   {
    "m": "Crestron",
    "st": "auto",
-   "chip": "Automatiskt hämtad",
+   "chip": "Hämtad från källan",
    "title": "Crestron: CVE-2026-142748, .NET Framework (\"NemesIIS\")",
    "html": "Kritisk fjärrkodkörning, CVSS 9.8, uppdaterad 18 dec 2026. Crestron skriver att den utnyttjas aktivt och att CISA lade till den i KEV 9 dec. Berör Windows-baserade Crestron-system med IIS: UC-Engine/Flex, Automate VX Series 2 och Fusion On-Premises. Crestron Fusion Cloud är offline under patchning. Kontrollera att Microsofts säkerhetsuppdatering från 8 dec är installerad. <a href=\"https://www.crestron.com/Security?advisory=CVE-2026-142748:%20.NET%20Framework%20Remote%20Code%20Execution%20Vulnerability\">Crestron-meddelande</a>",
    "meaning": "Windows-baserade Crestron-system med IIS kan vara exponerade tills Microsofts uppdatering från 8 dec är installerad.",
@@ -2605,7 +2611,7 @@
   {
    "m": "Crestron",
    "st": "auto",
-   "chip": "Automatiskt hämtad",
+   "chip": "Hämtad från källan",
    "title": "Crestron: CVE-2026-7865, dolt konsolkommando",
    "html": "Kommandoinjektion via SSH-konsolen, 3 dec 2026. Berör bland annat TSW-x70, AM-3000/3100/3200, Soundbar VB70, CP4/CPN/RMC4 och DM-NVX-35x/38x. Rättat i bland annat TSW-x70 3.003.0015.001, AM-3000-serien 3.0900.0143 och VB70 3.0.4513. För flera produkter finns ingen rättning än. Tillfällig åtgärd enligt Crestron: stäng SSH med kommandot sshport off. <a href=\"https://www.crestron.com/Security?advisory=CVE-2026-7865:%20Hidden%20Console%20Command\">Crestron-meddelande</a>",
    "meaning": "Sårbarheten nås via SSH-konsolen. För flera berörda produkter finns ingen rättning än.",
@@ -2615,14 +2621,14 @@
   {
    "m": "Crestron",
    "st": "auto",
-   "chip": "Automatiskt hämtad",
+   "chip": "Hämtad från källan",
    "title": "Crestron: övriga nya meddelanden",
    "html": "6 nov 2026: CVE-2026-109618 och CVE-2026-109619, kritiska PHP-sårbarheter (detaljer ej lästa). 4 jun 2026: CVE-2026-31431 \"Copy-Fail\" samt Linux-fel som Fragnesia och DirtyFrag. <a href=\"https://www.crestron.com/Security\">Crestron Security</a>"
   },
   {
    "m": "Extron",
    "st": "auto",
-   "chip": "Automatiskt hämtad",
+   "chip": "Hämtad från källan",
    "title": "Extron: PHP2Shell berör inte Extron",
    "html": "Extron uppger att deras produkter, programvara och extron.com inte är sårbara för CVE-2026-109618 och CVE-2026-109619 och att ingen kundåtgärd behövs. <a href=\"https://www.extron.com/featured/Security-at-Extron/extron-security\">Extron Security</a>",
    "kevTone": "neutral"
@@ -2630,14 +2636,14 @@
   {
    "m": "Kramer",
    "st": "auto",
-   "chip": "Automatiskt hämtad",
+   "chip": "Hämtad från källan",
    "title": "Kramer: säkerhetsfix för VIA VSM Server",
    "html": "Kramer listar VIA VSM Server Security-Hotfix 4.2.1.402 (2 nov 2026) för VIA Campus², Campus² PLUS, CONNECT³ och GO³. Inget CVE-nummer eller beskrivning visas på nedladdningssidan. <a href=\"https://k.kramerav.com/support/download.asp?f=63630\">Kramer download</a>"
   },
   {
    "m": "Biamp",
    "st": "auto",
-   "chip": "Automatiskt hämtad",
+   "chip": "Hämtad från källan",
    "title": "Biamp Tesira 5.8.0: säkerhetsfixar",
    "html": "Noten nämner fixar för REST-API:t på TesiraFORTÉ X, hantering av TTP-kommandon, SSH, SSL och CA-certifikat. Tidigare Tesira-versioner 5.7.0 till 5.7.2 uppdaterade OpenSSH. Inga CVE-nummer är lästa. <a href=\"https://support.biamp.com/Tesira/Miscellaneous/Tesira_release_notes\">Källa</a>"
   },
@@ -3005,28 +3011,28 @@
    "kind": "Videobar",
    "stream": "cisco-roomos",
    "m": "Cisco",
-   "note": "Stödmatrisen läst för RoomOS 26 (Ciscos sida om programuppgraderingar). RoomOS 27 är inte läst per enhet."
+   "note": "Stödmatrisen läst för RoomOS 26 (Ciscos sida om programuppgraderingar)."
   },
   {
    "name": "Room Bar Pro",
    "kind": "Videobar",
    "stream": "cisco-roomos",
    "m": "Cisco",
-   "note": "Stödmatrisen läst för RoomOS 26 (Ciscos sida om programuppgraderingar). RoomOS 27 är inte läst per enhet."
+   "note": "Stödmatrisen läst för RoomOS 26 (Ciscos sida om programuppgraderingar)."
   },
   {
    "name": "Room Kit EQ",
    "kind": "Rumssystem",
    "stream": "cisco-roomos",
    "m": "Cisco",
-   "note": "Stödmatrisen läst för RoomOS 26 (Ciscos sida om programuppgraderingar). RoomOS 27 är inte läst per enhet."
+   "note": "Stödmatrisen läst för RoomOS 26 (Ciscos sida om programuppgraderingar)."
   },
   {
    "name": "Room Kit EQX",
    "kind": "Rumssystem",
    "stream": "cisco-roomos",
    "m": "Cisco",
-   "note": "Stödmatrisen läst för RoomOS 26 (Ciscos sida om programuppgraderingar). RoomOS 27 är inte läst per enhet."
+   "note": "Stödmatrisen läst för RoomOS 26 (Ciscos sida om programuppgraderingar)."
   },
   {
    "name": "Room Kit Pro",
@@ -3047,49 +3053,49 @@
    "kind": "Skärm",
    "stream": "cisco-roomos",
    "m": "Cisco",
-   "note": "Stödmatrisen läst för RoomOS 26 (Ciscos sida om programuppgraderingar). RoomOS 27 är inte läst per enhet."
+   "note": "Stödmatrisen läst för RoomOS 26 (Ciscos sida om programuppgraderingar)."
   },
   {
    "name": "Board Pro G2 (55 och 75)",
    "kind": "Skärm",
    "stream": "cisco-roomos",
    "m": "Cisco",
-   "note": "Försäljningsstopp aviserat men inte genomfört enligt Ciscos sidor. Stödmatrisen läst för RoomOS 26 (Ciscos sida om programuppgraderingar). RoomOS 27 är inte läst per enhet."
+   "note": "Försäljningsstopp aviserat men inte genomfört enligt Ciscos sidor. Stödmatrisen läst för RoomOS 26 (Ciscos sida om programuppgraderingar)."
   },
   {
    "name": "Board Pro G3 (55 och 75)",
    "kind": "Skärm",
    "stream": "cisco-roomos",
    "m": "Cisco",
-   "note": "Stödmatrisen läst för RoomOS 26 (Ciscos sida om programuppgraderingar). RoomOS 27 är inte läst per enhet."
+   "note": "Stödmatrisen läst för RoomOS 26 (Ciscos sida om programuppgraderingar)."
   },
   {
    "name": "Desk",
    "kind": "Skrivbordsenhet",
    "stream": "cisco-roomos",
    "m": "Cisco",
-   "note": "Försäljningsstopp aviserat. Stödmatrisen läst för RoomOS 26 (Ciscos sida om programuppgraderingar). RoomOS 27 är inte läst per enhet."
+   "note": "Försäljningsstopp aviserat. Stödmatrisen läst för RoomOS 26 (Ciscos sida om programuppgraderingar)."
   },
   {
    "name": "Desk Mini",
    "kind": "Skrivbordsenhet",
    "stream": "cisco-roomos",
    "m": "Cisco",
-   "note": "Slutsåld. Stödmatrisen läst för RoomOS 26 (Ciscos sida om programuppgraderingar). RoomOS 27 är inte läst per enhet."
+   "note": "Slutsåld. Stödmatrisen läst för RoomOS 26 (Ciscos sida om programuppgraderingar)."
   },
   {
    "name": "Desk Pro",
    "kind": "Skrivbordsenhet",
    "stream": "cisco-roomos",
    "m": "Cisco",
-   "note": "Slutsåld 16 mar 2026. Stödmatrisen läst för RoomOS 26 (Ciscos sida om programuppgraderingar). RoomOS 27 är inte läst per enhet."
+   "note": "Slutsåld 16 mar 2026. Stödmatrisen läst för RoomOS 26 (Ciscos sida om programuppgraderingar)."
   },
   {
    "name": "Desk Pro G2",
    "kind": "Skrivbordsenhet",
    "stream": "cisco-roomos",
    "m": "Cisco",
-   "note": "Stödmatrisen läst för RoomOS 26 (Ciscos sida om programuppgraderingar). RoomOS 27 är inte läst per enhet."
+   "note": "Stödmatrisen läst för RoomOS 26 (Ciscos sida om programuppgraderingar)."
   },
   {
    "name": "Room 70 G2",
@@ -3458,8 +3464,15 @@
    "m": "Yealink",
    "ver": "289.320.0.94",
    "date": "11 sep 2026",
-   "note": "Yealinks säkerhetsrättning 289.320.0.106 (15 dec 2026) syns inte i firmwarelistan ännu. Firmware för Android-lösningen.",
-   "src": "<a href=\"https://support.yealink.com/categories/video-conferencing-product/01985e29c13c770bbc41c9e7fed61696\">Yealink Support</a>"
+   "note": "Firmware för Android-lösningen.",
+   "src": "<a href=\"https://support.yealink.com/categories/video-conferencing-product/01985e29c13c770bbc41c9e7fed61696\">Yealink Support</a>",
+   "conflict": {
+    "text": "Security advisory anger 289.320.0.106 som rättad version. Den versionen kunde inte verifieras i Yealinks aktuella firmwarelista.",
+    "listed": "289.320.0.94",
+    "fixed": "289.320.0.106",
+    "url": "https://www.yealink.com/en/trust-center/security-bulletins/arbitrary-file-read-and-write-vulnerability-in-file-transfer-of-yealink-devices",
+    "extra": "Bulletinen har en egen nedladdningslänk till versionen."
+   }
   },
   {
    "name": "MeetingBar A30",
@@ -5376,7 +5389,7 @@
    "stream": null,
    "m": "Newline",
    "ver": "2.4.37",
-   "note": "Newline anger inget fullständigt datum för versionen.",
+   "note": "Datum ej angivet av tillverkaren.",
    "src": "<a href=\"https://newline-interactive.com/eu/tech-notes/\">Newline Europe, Tech Notes</a>"
   },
   {
@@ -5405,7 +5418,7 @@
    "stream": null,
    "m": "Newline",
    "ver": "1.2.57",
-   "note": "Newline anger inget fullständigt datum för versionen.",
+   "note": "Datum ej angivet av tillverkaren.",
    "src": "<a href=\"https://newline-interactive.com/eu/tech-notes/\">Newline Europe, Tech Notes</a>"
   },
   {
@@ -5585,7 +5598,7 @@
    "m": "Newline",
    "ver": "1.5.3",
    "src": "<a href=\"https://newlineinteractive.freshdesk.com/support/solutions/articles/8000109794-current-firmware-versions\">Newline, aktuella firmwareversioner</a>",
-   "note": "Sidan anger inget datum per modell, bara att listan uppdaterades 30 sep 2026."
+   "note": "Datum ej angivet av tillverkaren."
   },
   {
    "name": "NT+-serien",
@@ -5594,7 +5607,7 @@
    "m": "Newline",
    "ver": "3.0.72",
    "src": "<a href=\"https://newlineinteractive.freshdesk.com/support/solutions/articles/8000109794-current-firmware-versions\">Newline, aktuella firmwareversioner</a>",
-   "note": "Sidan anger inget datum per modell, bara att listan uppdaterades 30 sep 2026."
+   "note": "Datum ej angivet av tillverkaren."
   },
   {
    "name": "NT-serien",
@@ -5603,7 +5616,7 @@
    "m": "Newline",
    "ver": "2.0.46",
    "src": "<a href=\"https://newlineinteractive.freshdesk.com/support/solutions/articles/8000109794-current-firmware-versions\">Newline, aktuella firmwareversioner</a>",
-   "note": "Sidan anger inget datum per modell, bara att listan uppdaterades 30 sep 2026."
+   "note": "Datum ej angivet av tillverkaren."
   },
   {
    "name": "RS-serien",
@@ -5612,7 +5625,7 @@
    "m": "Newline",
    "ver": "1.5.7",
    "src": "<a href=\"https://newlineinteractive.freshdesk.com/support/solutions/articles/8000109794-current-firmware-versions\">Newline, aktuella firmwareversioner</a>",
-   "note": "Sidan anger inget datum per modell, bara att listan uppdaterades 30 sep 2026."
+   "note": "Datum ej angivet av tillverkaren."
   },
   {
    "name": "VN-serien",
@@ -5621,7 +5634,7 @@
    "m": "Newline",
    "ver": "1.5.3",
    "src": "<a href=\"https://newlineinteractive.freshdesk.com/support/solutions/articles/8000109794-current-firmware-versions\">Newline, aktuella firmwareversioner</a>",
-   "note": "Sidan anger inget datum per modell, bara att listan uppdaterades 30 sep 2026."
+   "note": "Datum ej angivet av tillverkaren."
   },
   {
    "name": "X6/X8/X9-serien",
@@ -5630,7 +5643,7 @@
    "m": "Newline",
    "ver": "1.5.2",
    "src": "<a href=\"https://newlineinteractive.freshdesk.com/support/solutions/articles/8000109794-current-firmware-versions\">Newline, aktuella firmwareversioner</a>",
-   "note": "Sidan anger inget datum per modell, bara att listan uppdaterades 30 sep 2026."
+   "note": "Datum ej angivet av tillverkaren."
   },
   {
    "name": "Collaboration Display och E-Line",
@@ -5644,7 +5657,7 @@
    "kind": "Kommersiell skärm",
    "stream": null,
    "m": "Allsee",
-   "note": "Ingen offentlig firmwarelista hittad hos Allsee."
+   "note": "Automatisk firmwarekontroll: ej tillgänglig. Ingen offentlig firmwarelista hittad hos Allsee."
   },
   {
    "name": "MTouch Plus / E2 / MShare E2",
@@ -5684,7 +5697,14 @@
    "note": "Firmware enligt Yealinks produktsida.",
    "src": "<a href=\"https://support.yealink.com/categories/video-conferencing-product/01985e29c13c770bbc41c9e7fed61696\">Yealink Support</a>",
    "ver": "311.320.0.122",
-   "date": "14 sep 2026"
+   "date": "14 sep 2026",
+   "conflict": {
+    "text": "Security advisory anger 311.320.0.137 som rättad version. Den versionen kunde inte verifieras i Yealinks aktuella firmwarelista.",
+    "listed": "311.320.0.122",
+    "fixed": "311.320.0.137",
+    "url": "https://www.yealink.com/en/trust-center/security-bulletins/arbitrary-file-read-and-write-vulnerability-in-file-transfer-of-yealink-devices",
+    "extra": "Bulletinen har en egen nedladdningslänk till versionen."
+   }
   },
   {
    "name": "CTP18",
@@ -5755,6 +5775,25 @@
    "src": "<a href=\"https://support.yealink.com/categories/video-conferencing-product/01985e29c13c770bbc41c9e7fed61696\">Yealink Support</a>",
    "ver": "8.510.0.60",
    "date": "10 okt 2025"
+  }
+ ],
+ "advisories": [
+  {
+   "m": "Yealink",
+   "product": "MeetingBar A40",
+   "row": "yealink-a40",
+   "fixed": "289.320.0.106",
+   "date": "15 dec 2026",
+   "url": "https://www.yealink.com/en/trust-center/security-bulletins/arbitrary-file-read-and-write-vulnerability-in-file-transfer-of-yealink-devices",
+   "extra": "Bulletinen har en egen nedladdningslänk till versionen."
+  },
+  {
+   "m": "Yealink",
+   "product": "CTP25",
+   "fixed": "311.320.0.137",
+   "date": "15 dec 2026",
+   "url": "https://www.yealink.com/en/trust-center/security-bulletins/arbitrary-file-read-and-write-vulnerability-in-file-transfer-of-yealink-devices",
+   "extra": "Bulletinen har en egen nedladdningslänk till versionen."
   }
  ]
 }

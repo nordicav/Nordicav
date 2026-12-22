@@ -158,6 +158,9 @@ details.mine summary{cursor:pointer;font-weight:600;color:var(--accent-ink);font
 .na{color:var(--muted);font-style:italic}
 .rv{font-weight:400;color:var(--muted)}
 @media (max-width:600px){.feed li{grid-template-columns:minmax(0,1fr);gap:2px}.ev{grid-template-columns:70px 1fr}.stamp{margin-left:0;width:100%}
+}
+/* under 1000px visas tabellraderna som kort, annars trycks Datum och Källa utanför */
+@media (max-width:1000px){
   table,.cmp{min-width:0;display:block;width:100%}tbody{display:block}.num{white-space:normal}thead{display:none}
   tbody tr{display:block;padding:12px 0;border-bottom:1px solid var(--line)}
   tbody tr:last-child{border-bottom:0}
@@ -181,7 +184,13 @@ th small{display:block;font-weight:400;color:var(--muted);font-size:12px}
 .side{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(320px,100%),1fr));align-items:start}
 /* långa versionsanteckningar får radbrytas */
 .num small{white-space:normal;max-width:28ch}
-@media (min-width:601px){th,td,tbody th{padding-left:16px;padding-right:16px}tbody th{width:26%}}
+#tb td small.cfl{margin-top:6px;padding:6px 8px;border-radius:8px;background:var(--warn-soft);color:var(--ink);max-width:34ch}
+#tb td small.cfl b{display:block;color:var(--warn)}
+#tb th,#tb td{overflow-wrap:anywhere}
+details.sum li span:not(.chip){min-width:0;overflow-wrap:anywhere}
+@media (max-width:1000px){td .chip{white-space:normal}}
+@media (min-width:601px) and (max-width:1000px){#tb tr[data-m]{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));align-items:start}#tb tr[data-m]>th{grid-column:1/-1}}
+@media (min-width:1001px){th,td,tbody th{padding-left:16px;padding-right:16px}tbody th{width:26%}}
 /* leverantörsval: bara valda visas, resten ligger grupperat i en panel */
 .vfx{display:block;padding:0 20px 14px}
 .vfx .tb{border-color:var(--accent);color:var(--accent-ink);font-weight:600;min-height:40px}
@@ -368,7 +377,7 @@ h1{font-size:23px;line-height:1.2}
   <section id="hur" aria-labelledby="hur-h" style="display:flex;flex-direction:column;gap:14px">
     <div style="display:flex;flex-direction:column;gap:4px"><span class="lbl">Så fungerar AVradar</span><h2 id="hur-h">Vad märkningen betyder</h2></div>
     <div class="how">
-      <div class="card pad"><span class="chip auto">Automatiskt hämtad</span><p style="margin:10px 0 0">Uppgiften är läst från tillverkarens eller plattformens publika sida. Källa och kontrolldatum visas. Ingen från tillverkaren har granskat den.</p></div>
+      <div class="card pad"><span class="chip auto">Hämtad från källan</span><p style="margin:10px 0 0">Uppgiften är läst från tillverkarens eller plattformens publika sida. Rader som kontrolleras varje natt visar också datum för senaste kontroll. Övriga är inlästa en gång och kontrolleras inte automatiskt. Ingen från tillverkaren har granskat dem.</p></div>
       <div class="card pad"><span class="chip warn">Behöver kontrolleras</span><p style="margin:10px 0 0">Vi hittade uppgiften men är osäkra på om den är den senaste eller om datumet stämmer.</p></div>
       <div class="card pad"><span class="chip ok">Verifierad av leverantör</span><p style="margin:10px 0 0">Kommer när leverantörer kan bekräfta sina uppgifter. Ingen rad har den här märkningen ännu.</p></div>
     </div>
@@ -405,9 +414,9 @@ h1{font-size:23px;line-height:1.2}
     D.rows.slice().sort(function(a,b){return go.indexOf(a.g)-go.indexOf(b.g)}).forEach(function(r){
       if(r.g!==lastG){lastG=r.g;var g=document.createElement('tr');g.className='grp';g.innerHTML='<th colspan="4" scope="colgroup"><button type="button"><span></span><i></i></button></th>';g.setAttribute('data-g',r.g);g.querySelector('span').textContent=D.groups[r.g];g.querySelector('button').addEventListener('click',function(){openG[this.closest('tr').getAttribute('data-g')]^=1;groups()});tb.appendChild(g)}
       var tr=document.createElement('tr');tr.setAttribute('data-m',r.m);tr.setAttribute('data-g',r.g);
-      tr.innerHTML='<th scope="row">'+r.who+'</th><td class="num" data-l="Version">'+esc(r.ver)+(r.verNote?'<small>'+r.verNote+'</small>':'')+'</td><td class="num" data-l="Datum">'+esc(r.date)+(r.dateNote?'<small>'+r.dateNote+'</small>':'')+'</td><td data-l="Källa"></td>';
+      tr.innerHTML='<th scope="row">'+r.who+'</th><td class="num" data-l="Version">'+esc(r.ver)+(r.verNote?'<small>'+r.verNote+'</small>':'')+(r.conflict?'<small class="cfl"><b>Att se upp med</b> '+esc(r.conflict.text)+' '+esc(r.conflict.extra||'')+' <a href="'+esc(r.conflict.url)+'" rel="noopener">Bulletin</a></small>':'')+'</td><td class="num" data-l="Datum">'+esc(r.date)+(r.dateNote?'<small>'+r.dateNote+'</small>':'')+'</td><td data-l="Källa"></td>';
       var c=tr.cells[3];
-      c.appendChild(el('span','chip '+(r.st==='auto'?'auto':'warn'),r.st==='auto'?'Automatiskt hämtad':'Behöver kontrolleras'));
+      c.appendChild(el('span','chip '+(r.st==='auto'?'auto':'warn'),r.st==='auto'?'Hämtad från källan':'Behöver kontrolleras'));
       var sm=el('small');sm.innerHTML=r.src;c.appendChild(sm);
       if(r.checked)c.appendChild(el('small',null,'Kontrollerad '+sd(r.checked)));
       var vl=el('a','vl','Alla '+r.m+'-produkter');vl.href=((D.site&&D.site.url)||'')+'leverantor/'+slug(r.m)+'/';c.appendChild(vl);
@@ -549,7 +558,7 @@ h1{font-size:23px;line-height:1.2}
       var li=el('li');li.setAttribute('data-m',r.m);li.setAttribute('data-sort',r.sort.replace('-00','-01'));
       li.appendChild(el('div','fd',r.date));
       var d=el('div'),t=el('div');t.appendChild(el('span','vn',N[r.m]||r.m));var a=el('a',null,r.text);a.href=r.url;t.appendChild(a);d.appendChild(t);
-      var sm=el('small');sm.appendChild(el('span','chip '+(r.st==='auto'?'auto':'warn'),r.st==='auto'?'Automatiskt hämtad':'Behöver kontrolleras'));
+      var sm=el('small');sm.appendChild(el('span','chip '+(r.st==='auto'?'auto':'warn'),r.st==='auto'?'Hämtad från källan':'Behöver kontrolleras'));
       if(r.sort>=ago(D.updated,14)){var c2=el('span','chip ok k','Senaste två veckorna');sm.appendChild(c2)}
       d.appendChild(sm);li.appendChild(d);feed.appendChild(li);r.el=li;
     });
