@@ -3,7 +3,11 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>NordicAV</title>
+<meta name="description" content="Firmware, säkerhetslarm, event och produktnyheter för proffs inom videokonferens och AV i Norden. Följ Cisco, Neat, Poly, Logitech, Crestron, Shure och fler på ett ställe.">
+<link rel="canonical" href="https://nordicav.github.io/Nordicav/">
+<meta property="og:type" content="website"><meta property="og:locale" content="sv_SE"><meta property="og:site_name" content="NordicAV"><meta property="og:title" content="NordicAV: firmware, säkerhet och nyheter för mötesrum i Norden"><meta property="og:description" content="Firmware, säkerhetslarm, event och produktnyheter för proffs inom videokonferens och AV i Norden. Följ Cisco, Neat, Poly, Logitech, Crestron, Shure och fler på ett ställe."><meta property="og:url" content="https://nordicav.github.io/Nordicav/">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebSite", "name": "NordicAV", "url": "https://nordicav.github.io/Nordicav/", "inLanguage": "sv", "description": "Firmware, säkerhetslarm, event och produktnyheter för proffs inom videokonferens och AV i Norden. Följ Cisco, Neat, Poly, Logitech, Crestron, Shure och fler på ett ställe."}</script>
+<title>NordicAV: firmware, säkerhet och nyheter för mötesrum i Norden</title>
 <meta name="claude:search" content="Svensk nyhets- och verktygssida för tekniker som underhåller videokonferensutrustning och mötesrum i Norden. Visar firmware per tillverkare och i datumordning, sårbarheter som utnyttjas enligt CISA, jämförelse av videobars, ISE-förberedelser och en egen vy som sparas i webbläsaren. Liknar en branschtidning kombinerad med en patchradar.">
 <meta name="claude:viewport-fit-sides" content="cover">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Newsreader:opsz,wght@6..72,500;6..72,600&display=swap">
@@ -162,9 +166,19 @@ details.mine summary{cursor:pointer;font-weight:600;color:var(--accent-ink);font
 th small{display:block;font-weight:400;color:var(--muted);font-size:12px}
 .ev .d{display:block}
 .vfx{display:none}
+.vpanel{background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:14px}
+.vpanel input[type=search]{width:100%;min-height:44px;padding:8px 12px;border:1px solid var(--line);border-radius:10px;background:var(--bg);color:var(--ink);font:inherit;margin-bottom:10px}
+.vpanel .pick{max-height:52vh;overflow:auto;margin-top:0;grid-template-columns:1fr}
+.vpanel .vdone{margin-top:12px;width:100%}
+.vlinks .vlist{columns:2 180px;column-gap:24px;list-style:none;margin:10px 0 0;padding:0}
+.vlinks .vlist li{padding:3px 0;break-inside:avoid}
+.vl{font-size:12px;display:inline-block;margin-top:4px}
+@media (min-width:761px){.vpanel{display:none!important}}
 @media (max-width:760px){
 .vfx{display:block;padding:0 20px 14px}
-#vf:not(.exp) button[aria-pressed="false"]:not([data-f="alla"]):not([data-f="min"]){display:none}
+#vf button[aria-pressed="false"]:not([data-f="alla"]):not([data-f="min"]){display:none}
+.vpanel{margin:0 20px 14px}
+.vpanel:not([hidden]){display:block}
 .csum{display:block;margin:0;font-size:14px;color:var(--muted)}
 .cf>.card-h,.cf>.ch2{cursor:pointer;position:relative;padding-right:52px}
 .cf>.ch2:not(.card-h){padding-top:4px;padding-bottom:4px}
@@ -206,8 +220,8 @@ th small{display:block;font-weight:400;color:var(--muted);font-size:12px}
     <div class="filters" id="vf" role="group" aria-label="Filtrera på tillverkare"></div>
     <p id="nyhint" hidden></p>
     <p id="hint" hidden>Du har inte valt några leverantörer ännu, så allt visas. Tryck på en eller flera tillverkare för att välja.</p>
-    <div class="vfx"><button type="button" class="tb" id="vfx" aria-expanded="false" aria-controls="vf">Välj leverantörer</button></div>
-    <div id="mp" hidden></div>
+    <div class="vfx"><button type="button" class="tb" id="vfx" aria-expanded="false" aria-controls="vpanel">Välj leverantörer</button></div>
+    <div class="vpanel" id="vpanel" hidden><input type="search" id="vsearch" placeholder="Sök leverantör" aria-label="Sök leverantör"><div id="mp" class="pick"></div><button type="button" class="tb vdone" id="vdone">Klar</button></div>
     <div id="dgw" hidden><textarea id="dg" readonly aria-label="Veckosammanfattning"></textarea><div class="tools"><button type="button" class="tb" id="dgc">Kopiera</button></div></div>
   </section>
 
@@ -312,10 +326,12 @@ th small{display:block;font-weight:400;color:var(--muted);font-size:12px}
     </div>
     <p class="fine">Sammanfattningarna är AI-skrivna ur releasenoterna och visar bara det vi har läst. Läs alltid noten via källänken. Valet av Crestron, Extron, AMX, Q-SYS och Kramer som styrsystem och av Sennheiser, Shure och Biamp som ljudleverantörer är vårt eget och bygger inte på uppmätta marknadsandelar. NordicAV tar med professionell mötesrums- och skyltutrustning samt plattformar, inte konsumentprodukter. NordicAV ersätter inte tillverkarnas säkerhetsmeddelanden. Inget i den här versionen är testat av oss. Vyn och veckosammanfattningen sparas bara i din webbläsare. Namnet NordicAV är ett arbetsnamn.</p>
   </section>
+  <section class="vlinks" id="leverantorer" aria-labelledby="vl-h"><!--VLINKS--><h2 id="vl-h">Leverantörer och firmware</h2><p class="sub">En sida per tillverkare med produkter, senaste versioner och release notes.</p><ul class="vlist"><li><a href="https://nordicav.github.io/Nordicav/leverantor/cisco/">Cisco</a></li><li><a href="https://nordicav.github.io/Nordicav/leverantor/neat/">Neat</a></li><li><a href="https://nordicav.github.io/Nordicav/leverantor/logitech/">Logitech</a></li><li><a href="https://nordicav.github.io/Nordicav/leverantor/poly/">Poly (HP)</a></li><li><a href="https://nordicav.github.io/Nordicav/leverantor/yealink/">Yealink</a></li><li><a href="https://nordicav.github.io/Nordicav/leverantor/lg/">LG</a></li><li><a href="https://nordicav.github.io/Nordicav/leverantor/lenovo/">Lenovo</a></li><li><a href="https://nordicav.github.io/Nordicav/leverantor/jabra/">Jabra</a></li><li><a href="https://nordicav.github.io/Nordicav/leverantor/huddly/">Huddly</a></li><li><a href="https://nordicav.github.io/Nordicav/leverantor/epos/">EPOS</a></li><li><a href="https://nordicav.github.io/Nordicav/leverantor/barco/">Barco ClickShare</a></li><li><a href="https://nordicav.github.io/Nordicav/leverantor/aver/">AVer</a></li><li><a href="https://nordicav.github.io/Nordicav/leverantor/owl-labs/">Owl Labs</a></li><li><a href="https://nordicav.github.io/Nordicav/leverantor/axis/">Axis</a></li><li><a href="https://nordicav.github.io/Nordicav/leverantor/microsoft/">Teams Rooms</a></li><li><a href="https://nordicav.github.io/Nordicav/leverantor/pexip/">Pexip</a></li><li><a href="https://nordicav.github.io/Nordicav/leverantor/smartsign/">Smartsign</a></li><li><a href="https://nordicav.github.io/Nordicav/leverantor/samsung/">Samsung</a></li><li><a href="https://nordicav.github.io/Nordicav/leverantor/webex/">Webex</a></li><li><a href="https://nordicav.github.io/Nordicav/leverantor/zoom/">Zoom Rooms</a></li><li><a href="https://nordicav.github.io/Nordicav/leverantor/google-meet/">Google Meet</a></li><li><a href="https://nordicav.github.io/Nordicav/leverantor/sennheiser/">Sennheiser</a></li><li><a href="https://nordicav.github.io/Nordicav/leverantor/shure/">Shure</a></li><li><a href="https://nordicav.github.io/Nordicav/leverantor/biamp/">Biamp</a></li><li><a href="https://nordicav.github.io/Nordicav/leverantor/bose-professional/">Bose Professional</a></li><li><a href="https://nordicav.github.io/Nordicav/leverantor/yamaha/">Yamaha</a></li><li><a href="https://nordicav.github.io/Nordicav/leverantor/crestron/">Crestron</a></li><li><a href="https://nordicav.github.io/Nordicav/leverantor/extron/">Extron</a></li><li><a href="https://nordicav.github.io/Nordicav/leverantor/amx/">AMX</a></li><li><a href="https://nordicav.github.io/Nordicav/leverantor/q-sys/">Q-SYS</a></li><li><a href="https://nordicav.github.io/Nordicav/leverantor/kramer/">Kramer</a></li><li><a href="https://nordicav.github.io/Nordicav/leverantor/gobright/">GoBright</a></li><li><a href="https://nordicav.github.io/Nordicav/leverantor/eptura/">Eptura (Condeco)</a></li><li><a href="https://nordicav.github.io/Nordicav/leverantor/evoko/">Evoko (Biamp)</a></li><li><a href="https://nordicav.github.io/Nordicav/leverantor/humly/">Humly</a></li><li><a href="https://nordicav.github.io/Nordicav/leverantor/joan/">Joan</a></li><li><a href="https://nordicav.github.io/Nordicav/leverantor/neat-pulse/">Neat Pulse</a></li><li><a href="https://nordicav.github.io/Nordicav/leverantor/poly-lens/">Poly Lens</a></li><li><a href="https://nordicav.github.io/Nordicav/leverantor/logitech-sync/">Logitech Sync</a></li><li><a href="https://nordicav.github.io/Nordicav/leverantor/cisco-control-hub/">Cisco Control Hub</a></li><li><a href="https://nordicav.github.io/Nordicav/leverantor/crestron-xio-cloud/">Crestron XiO Cloud</a></li><li><a href="https://nordicav.github.io/Nordicav/leverantor/yealink-ymcs/">Yealink YMCS</a></li><li><a href="https://nordicav.github.io/Nordicav/leverantor/pexip-control-center/">Pexip Control Center</a></li><li><a href="https://nordicav.github.io/Nordicav/leverantor/jabra-xpress/">Jabra Xpress</a></li><li><a href="https://nordicav.github.io/Nordicav/leverantor/q-sys-reflect/">Q-SYS Reflect</a></li><li><a href="https://nordicav.github.io/Nordicav/leverantor/teams-pro-management/">Teams Rooms Pro Management</a></li><li><a href="https://nordicav.github.io/Nordicav/leverantor/sefos/">SEFOS</a></li><li><a href="https://nordicav.github.io/Nordicav/leverantor/inera/">Inera</a></li><li><a href="https://nordicav.github.io/Nordicav/leverantor/visualised/">Visualised</a></li><li><a href="https://nordicav.github.io/Nordicav/leverantor/mividas/">Mividas</a></li></ul><!--/VLINKS--></section>
 </main>
 
 <script>
 (function(){
+  function slug(s){return s.toLowerCase().replace(/[åä]/g,'a').replace(/ö/g,'o').replace(/é/g,'e').replace(/[^a-z0-9]+/g,'-').replace(/^-+|-+$/g,'')}
   function el(t,c,x){var e=document.createElement(t);if(c)e.className=c;if(x!==undefined)e.textContent=x;return e}
   function ld(k){try{var v=JSON.parse(localStorage.getItem(k)||'null');return v}catch(e){return null}}
   function sv(k,v){try{localStorage.setItem(k,JSON.stringify(v))}catch(e){}}
@@ -344,6 +360,7 @@ th small{display:block;font-weight:400;color:var(--muted);font-size:12px}
       var c=tr.cells[3];
       c.appendChild(el('span','chip '+(r.st==='auto'?'auto':'warn'),r.st==='auto'?'Automatiskt hämtad':'Behöver kontrolleras'));
       var sm=el('small');sm.innerHTML=r.src;c.appendChild(sm);
+      var vl=el('a','vl','Alla '+r.m+'-produkter');vl.href=((D.site&&D.site.url)||'')+'leverantor/'+slug(r.m)+'/';c.appendChild(vl);
       var d=el('details','sum');var s=el('summary',null,'Sammanfattning ');d.appendChild(s);
       s.appendChild(el('span','rv',r.reviewed?'(granskad)':'(AI-skriven, ej granskad)'));
       if(r.sum&&r.sum.length){
@@ -509,7 +526,7 @@ th small{display:block;font-weight:400;color:var(--muted);font-size:12px}
       csums(nSec,n,nProd);
     }
     function btn(f,label,cls){var b=el('button',cls||null,label);b.type='button';b.setAttribute('data-f',f);b.setAttribute('aria-pressed','false');b.addEventListener('click',function(){if(f==='alla'||f==='min'){view=f;apply();return}var i=mine.indexOf(f);if(i>-1)mine.splice(i,1);else{mine.push(f);if(window.radarStat)window.radarStat('vy',f)}sv('radar.mine',mine);view=mine.length?'min':'alla';mp.textContent='';buildMine();buildBar();buildIse()});return b}
-    function buildBar(){vf.textContent='';vf.appendChild(btn('alla','Alla'));vf.appendChild(btn('min','Min vy ('+mine.length+')','mine'));V.forEach(function(g){g[1].forEach(function(v){vf.appendChild(btn(v[0],v[1]))})});apply()}
+    function buildBar(){if(window.vfxCount)window.vfxCount();vf.textContent='';vf.appendChild(btn('alla','Alla'));vf.appendChild(btn('min','Min vy ('+mine.length+')','mine'));V.forEach(function(g){g[1].forEach(function(v){vf.appendChild(btn(v[0],v[1]))})});apply()}
     function box(group,key,label,list,onchg){var l=el('label');var i=el('input');i.type='checkbox';i.id=group+'-'+key;i.checked=list.indexOf(key)>-1;i.addEventListener('change',function(){var p=list.indexOf(key);if(i.checked&&p<0)list.push(key);if(!i.checked&&p>-1)list.splice(p,1);onchg()});l.appendChild(i);l.appendChild(el('span',null,label));return l}
     function buildMine(){V.forEach(function(g){var d=el('div');d.appendChild(el('h3',null,g[0]));g[1].forEach(function(v){d.appendChild(box('m',v[0],v[1],mine,function(){sv('radar.mine',mine);if(view==='alla'&&mine.length===1)view='min';buildBar();buildIse()}))});mp.appendChild(d)})}
     function buildIse(){ip.textContent='';V.forEach(function(g){var items=g[1].filter(function(v){return EX[v[0]]});if(!items.length)return;var d=el('div');d.appendChild(el('h3',null,g[0]));items.forEach(function(v){d.appendChild(box('i',v[0],v[1]+' · stand '+EX[v[0]],ise,function(){sv('radar.ise',ise)}))});ip.appendChild(d)})}
@@ -549,7 +566,12 @@ th small{display:block;font-weight:400;color:var(--muted);font-size:12px}
       put('hur','Så läser du märkningarna och datakällorna',0);
       autoOpen=false;
     }
-    (function(){var x=document.getElementById('vfx');x.addEventListener('click',function(){var e=vf.classList.toggle('exp');x.setAttribute('aria-expanded',e?'true':'false');x.textContent=e?'Dölj leverantörer':'Välj leverantörer'})})();
+    (function(){var x=document.getElementById('vfx'),pn=document.getElementById('vpanel'),se=document.getElementById('vsearch');
+      function open(o){pn.hidden=!o;x.setAttribute('aria-expanded',o?'true':'false');if(o)se.focus()}
+      x.addEventListener('click',function(){open(pn.hidden)});
+      document.getElementById('vdone').addEventListener('click',function(){open(false);x.focus()});
+      se.addEventListener('input',function(){var q=se.value.trim().toLowerCase();Array.prototype.forEach.call(mp.children,function(d){var any=false;Array.prototype.forEach.call(d.querySelectorAll('label'),function(l){var m=!q||l.textContent.toLowerCase().indexOf(q)>-1;l.hidden=!m;if(m)any=true});d.hidden=!any})});
+      window.vfxCount=function(){x.textContent='Välj leverantörer'+(mine.length?' ('+mine.length+')':'')};window.vfxCount()})();
     buildBar();buildMine();buildIse();
     sv('radar.seen',D.updated);
 
