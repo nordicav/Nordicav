@@ -361,6 +361,13 @@
 <summary>16 okt 2026. Automatiskt hämtad.</summary>
 </entry>
 <entry>
+<title>Yealink: MeetingEye 500 280.320.0.130</title>
+<id>tag:radar,2026:Yealink:MeetingEye 500 280.320.0.130:2026-10-10</id>
+<updated>2026-10-10T00:00:00Z</updated>
+<link href="https://support.yealink.com/products/video-conferencing-product/m500/01985e4f62d6777086e03c87624c7a09?resourceType=1"/>
+<summary>10 okt 2026. Automatiskt hämtad.</summary>
+</entry>
+<entry>
 <title>GoBright: Multi Gateway firmware 5.16.4, TLS 1.3</title>
 <id>tag:radar,2026:GoBright:Multi Gateway firmware 5.16.4, TLS 1.3:2026-10-02</id>
 <updated>2026-10-02T00:00:00Z</updated>
@@ -431,11 +438,25 @@
 <summary>23 sep 2026. Automatiskt hämtad.</summary>
 </entry>
 <entry>
-<title>Yealink: Android-serien 331.320.0.64</title>
-<id>tag:radar,2026:Yealink:Android-serien 331.320.0.64:2026-09-18</id>
+<title>Yealink: MeetingBoard Pro 331.320.0.64</title>
+<id>tag:radar,2026:Yealink:MeetingBoard Pro 331.320.0.64:2026-09-18</id>
 <updated>2026-09-18T00:00:00Z</updated>
 <link href="https://support.yealink.com/docs/meetingboard-pro/meetingboard-pro-331-320-0-64-firmware-release-note/ccad99a50eb24584b43b5cac9eb5ba03"/>
 <summary>18 sep 2026. Automatiskt hämtad.</summary>
+</entry>
+<entry>
+<title>Yealink: MeetingBar A50 323.320.0.71</title>
+<id>tag:radar,2026:Yealink:MeetingBar A50 323.320.0.71:2026-09-14</id>
+<updated>2026-09-14T00:00:00Z</updated>
+<link href="https://support.yealink.com/products/video-conferencing-product/a50/01985e4ea57d76d7899799496b921616?resourceType=1"/>
+<summary>14 sep 2026. Automatiskt hämtad.</summary>
+</entry>
+<entry>
+<title>Yealink: MeetingBar A40 289.320.0.94</title>
+<id>tag:radar,2026:Yealink:MeetingBar A40 289.320.0.94:2026-09-11</id>
+<updated>2026-09-11T00:00:00Z</updated>
+<link href="https://support.yealink.com/products/video-conferencing-product/a40/01985e4dc9e276199365248ec1238db9?resourceType=1"/>
+<summary>11 sep 2026. Automatiskt hämtad.</summary>
 </entry>
 <entry>
 <title>Neat: Neat OS 26.3.0</title>
@@ -543,6 +564,13 @@
 <summary>27 apr 2026. Behöver kontrolleras.</summary>
 </entry>
 <entry>
+<title>Yealink: MeetingBar A10 278.320.0.86</title>
+<id>tag:radar,2026:Yealink:MeetingBar A10 278.320.0.86:2026-04-15</id>
+<updated>2026-04-15T00:00:00Z</updated>
+<link href="https://support.yealink.com/products/video-conferencing-product/a10/01985e3e58687013a5ed54b491a27638?resourceType=1"/>
+<summary>15 apr 2026. Automatiskt hämtad.</summary>
+</entry>
+<entry>
 <title>Biamp: Parlé-bars 1.9.0</title>
 <id>tag:radar,2026:Biamp:Parlé-bars 1.9.0:2026-04-00</id>
 <updated>2026-04-01T00:00:00Z</updated>
@@ -557,6 +585,13 @@
 <summary>31 mar 2026. Behöver kontrolleras.</summary>
 </entry>
 <entry>
+<title>Yealink: MeetingBar A25 346.320.0.32</title>
+<id>tag:radar,2026:Yealink:MeetingBar A25 346.320.0.32:2026-03-06</id>
+<updated>2026-03-06T00:00:00Z</updated>
+<link href="https://support.yealink.com/products/video-conferencing-product/a25/019a32de9c8a7c0cb54706fcc49122c9?resourceType=1"/>
+<summary>6 mar 2026. Automatiskt hämtad.</summary>
+</entry>
+<entry>
 <title>Neat: Neat OS 26.1.0</title>
 <id>tag:radar,2026:Neat:Neat OS 26.1.0:2026-03-00</id>
 <updated>2026-03-01T00:00:00Z</updated>
@@ -569,6 +604,13 @@
 <updated>2026-03-01T00:00:00Z</updated>
 <link href="https://www.action1.com/vulnerabilities/cve-2026-25200/"/>
 <summary>mar 2026. Automatiskt hämtad.</summary>
+</entry>
+<entry>
+<title>Yealink: MeetingBar A30 133.320.0.140</title>
+<id>tag:radar,2026:Yealink:MeetingBar A30 133.320.0.140:2026-02-09</id>
+<updated>2026-02-09T00:00:00Z</updated>
+<link href="https://support.yealink.com/products/video-conferencing-product/a30/01985e4c9d3576ed8e923e95813377d7?resourceType=1"/>
+<summary>9 feb 2026. Automatiskt hämtad.</summary>
 </entry>
 <entry>
 <title>Biamp: Parlé-bars 1.8.0</title>
