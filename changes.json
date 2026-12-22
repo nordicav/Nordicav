@@ -1,8 +1,14 @@
 {
  "date": "2026-12-22",
- "changes": [],
+ "changes": [
+  {
+   "key": "kramer-latest",
+   "vendor": "Kramer",
+   "url": "https://k.kramerav.com/support/downloads.asp",
+   "first_run": true
+  }
+ ],
  "unreadable": {
-  "kramer-latest": "Page.goto: Timeout 60000ms exceeded.\nCall log:\n  - navigating to \"https://k.kramerav.com/support/downloads.asp\", waiting until \"networkidle\"\n",
   "cisco-room-status": "Page.goto: Timeout 60000ms exceeded.\nCall log:\n  - navigating to \"https://www.cisco.com/c/en/us/support/collaboration-endpoints/spark-room-kit-series/series.htm",
   "cisco-desk-board-status": "Page.goto: Timeout 60000ms exceeded.\nCall log:\n  - navigating to \"https://www.cisco.com/c/en/us/support/collaboration-endpoints/desktop-collaboration-experience",
   "poly-4x": "Page.goto: Timeout 60000ms exceeded.\nCall log:\n  - navigating to \"https://h30434.www3.hp.com/t5/Poly-Video-Conferencing-Knowledge-Base/tkb-p/VideoKB\", waiting u"

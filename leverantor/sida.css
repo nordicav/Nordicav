@@ -9,8 +9,7 @@ header.bar{background:var(--bar);margin:0 calc(-1*max(16px,env(safe-area-inset-l
 header.bar .wrap{display:flex;align-items:center;gap:20px;min-height:60px;flex-wrap:wrap;padding-block:8px}
 .logo{font-weight:700;font-size:20px;letter-spacing:-.02em;color:#fff;text-decoration:none}
 .logo i{color:var(--bar-accent);font-style:normal}
-.logo .di{display:inline-block;width:.15em;height:.53em;margin:0 .035em;background:currentColor;position:relative}
-.logo .di::after{content:"";position:absolute;left:50%;bottom:calc(100% + .09em);width:.19em;height:.19em;margin-left:-.095em;border-radius:50%;background:var(--bar-accent)}
+.logo .rd{font-weight:400}
 header.bar nav{display:flex;gap:18px;flex-wrap:wrap;font-size:14px;font-weight:500}
 header.bar nav a{color:var(--bar-ink);text-decoration:none}
 main{display:flex;flex-direction:column;gap:26px;padding-block:24px 56px}
