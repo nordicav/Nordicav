@@ -176,12 +176,55 @@ th small{display:block;font-weight:400;color:var(--muted);font-size:12px}
 .vlinks .vlist{columns:2 180px;column-gap:24px;list-style:none;margin:10px 0 0;padding:0}
 .vlinks .vlist li{padding:3px 0;break-inside:avoid}
 .vl{font-size:12px;display:inline-block;margin-top:4px}
-@media (min-width:761px){.vpanel{display:none!important}}
-@media (max-width:760px){
+/* tabellen behöver hela bredden för att datum och källa ska synas */
+.cols{grid-template-columns:minmax(0,1fr)}
+.side{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(320px,100%),1fr));align-items:start}
+/* långa versionsanteckningar får radbrytas */
+.num small{white-space:normal;max-width:28ch}
+@media (min-width:601px){th,td,tbody th{padding-left:16px;padding-right:16px}tbody th{width:26%}}
+/* leverantörsval: bara valda visas, resten ligger grupperat i en panel */
 .vfx{display:block;padding:0 20px 14px}
+.vfx .tb{border-color:var(--accent);color:var(--accent-ink);font-weight:600;min-height:40px}
 #vf button[aria-pressed="false"]:not([data-f="alla"]):not([data-f="min"]){display:none}
 .vpanel{margin:0 20px 14px}
 .vpanel:not([hidden]){display:block}
+@media (min-width:761px){
+.vpanel .pick{grid-template-columns:repeat(auto-fill,minmax(210px,1fr));max-height:60vh;align-items:start}
+.vpanel .vdone{width:auto;min-width:180px}
+}
+/* tydligare avsnitt */
+:root{--info-soft:#E6EEF9;--info:#1D4F91}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]){--info-soft:#152438;--info:#8FB8F5}}
+:root[data-theme="dark"]{--info-soft:#152438;--info:#8FB8F5}
+header.bar{position:sticky;top:env(safe-area-inset-top,0px);z-index:20}
+section[id]{scroll-margin-top:84px}
+.lead{background:linear-gradient(135deg,var(--bar) 45%,#10433B)}
+.card>.card-h{border-radius:13px 13px 0 0;margin-bottom:14px}
+#firmware>.card-h{background:var(--accent-soft)}
+#sakerhet>.card-h{background:var(--crit-soft)}
+#sakerhet>.card-h .lbl{color:var(--crit)}
+#event>.card-h{background:var(--warn-soft)}
+#event>.card-h .lbl{color:var(--warn)}
+#kommande>.card-h{background:var(--info-soft)}
+#kommande>.card-h .lbl{color:var(--info)}
+#partner>.card-h{background:var(--ok-soft)}
+#partner>.card-h .lbl{color:var(--ok)}
+tr.grp button{all:unset;display:flex;justify-content:space-between;gap:12px;width:100%;cursor:pointer;min-height:28px;align-items:center}
+tr.grp button:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+tr.grp button i{font-style:normal;letter-spacing:0;text-transform:none;white-space:nowrap;color:var(--muted)}
+tbody tr.shut{display:none!important}
+.list li.over{display:none}
+.vg{border-top:1px solid var(--line);padding:4px 0}
+.vg summary{cursor:pointer;font-weight:600;min-height:36px;display:flex;align-items:center;gap:8px}
+.vg summary::after{content:"+";margin-left:auto;color:var(--muted);font-size:18px}
+.vg[open] summary::after{content:"\2013"}
+@media (max-width:760px){
+header.bar .wrap{gap:4px 12px}
+header.bar nav{order:3;width:100%;min-width:0;flex-wrap:nowrap;overflow-x:auto;white-space:nowrap;padding-bottom:4px}
+header.bar .stamp{width:auto;margin-left:auto;font-size:11px}
+section[id]{scroll-margin-top:100px}
+h1{font-size:23px;line-height:1.2}
+.cf:not(.open)>.card-h{border-radius:13px;margin-bottom:0}
 .csum{display:block;margin:0;font-size:14px;color:var(--muted)}
 .cf>.card-h,.cf>.ch2{cursor:pointer;position:relative;padding-right:52px}
 .cf>.ch2:not(.card-h){padding-top:4px;padding-bottom:4px}
@@ -197,13 +240,14 @@ th small{display:block;font-weight:400;color:var(--muted);font-size:12px}
 .cf>.card-h:focus-visible,.cf>.ch2:focus-visible{outline:2px solid var(--accent,currentColor);outline-offset:2px}
 }
 @media (min-width:761px){.csum{display:none!important}}
+
 </style>
 </head>
 <body>
 <header class="bar"><div class="wrap">
   <div class="logo" aria-label="AVradar"><span aria-hidden="true">AV</span><span class="rd" aria-hidden="true">radar</span><i aria-hidden="true">.</i></div>
   <nav aria-label="Huvudmeny"><a href="#vy">Min vy</a><a href="#firmware">Firmware</a><a href="#kommande">Nytt</a><a href="#partner">Företag</a><a href="#sakerhet">Säkerhet</a><a href="#ise">ISE</a><a href="#event">Event</a><a href="#hur">Hur data hämtas</a></nav>
-  <div class="stamp" id="stamp">Version 0.2</div>
+  <div class="stamp" id="stamp">Beta</div>
 </div></header>
 
 <main class="wrap">
@@ -222,7 +266,7 @@ th small{display:block;font-weight:400;color:var(--muted);font-size:12px}
     <div class="q"><input type="search" id="q" placeholder="Sök produkt, version eller CVE" aria-label="Sök"><button type="button" class="tb" id="dgb">Veckosammanfattning</button></div>
     <div class="filters" id="vf" role="group" aria-label="Filtrera på tillverkare"></div>
     <p id="nyhint" hidden></p>
-    <p id="hint" hidden>Du har inte valt några leverantörer ännu, så allt visas. Tryck på en eller flera tillverkare för att välja.</p>
+    <p id="hint" hidden>Du har inte valt några leverantörer ännu, så allt visas. Tryck på Välj leverantörer för att välja.</p>
     <div class="vfx"><button type="button" class="tb" id="vfx" aria-expanded="false" aria-controls="vpanel">Välj leverantörer</button></div>
     <div class="vpanel" id="vpanel" hidden><input type="search" id="vsearch" placeholder="Sök leverantör" aria-label="Sök leverantör"><div id="mp" class="pick"></div><button type="button" class="tb vdone" id="vdone">Klar</button></div>
     <div id="dgw" hidden><textarea id="dg" readonly aria-label="Veckosammanfattning"></textarea><div class="tools"><button type="button" class="tb" id="dgc">Kopiera</button></div></div>
@@ -259,6 +303,7 @@ th small{display:block;font-weight:400;color:var(--muted);font-size:12px}
           <h2 id="sec-h">Säkerhetsläget just nu</h2>
         </div>
         <ul class="list" id="sec"><li class="muted">Läser in data…</li></ul>
+        <div class="tools"><button type="button" class="tb" id="secmore" hidden></button></div>
       </section>
 
       <section class="card" id="event" aria-labelledby="ev-h">
@@ -329,7 +374,7 @@ th small{display:block;font-weight:400;color:var(--muted);font-size:12px}
     </div>
     <p class="fine">Sammanfattningarna är AI-skrivna ur releasenoterna och visar bara det vi har läst. Läs alltid noten via källänken. Valet av Crestron, Extron, AMX, Q-SYS och Kramer som styrsystem och av Sennheiser, Shure och Biamp som ljudleverantörer är vårt eget och bygger inte på uppmätta marknadsandelar. AVradar tar med professionell mötesrums- och skyltutrustning samt plattformar, inte konsumentprodukter. AVradar ersätter inte tillverkarnas säkerhetsmeddelanden. Inget i den här versionen är testat av oss. Vyn och veckosammanfattningen sparas bara i din webbläsare. Namnet AVradar är ett arbetsnamn.</p>
   </section>
-  <section class="vlinks" id="leverantorer" aria-labelledby="vl-h"><!--VLINKS--><h2 id="vl-h">Leverantörer och firmware</h2><p class="sub">En sida per tillverkare med produkter, senaste versioner och release notes.</p><ul class="vlist"><li><a href="https://avradar.eu/leverantor/cisco/">Cisco</a></li><li><a href="https://avradar.eu/leverantor/neat/">Neat</a></li><li><a href="https://avradar.eu/leverantor/logitech/">Logitech</a></li><li><a href="https://avradar.eu/leverantor/poly/">Poly (HP)</a></li><li><a href="https://avradar.eu/leverantor/yealink/">Yealink</a></li><li><a href="https://avradar.eu/leverantor/lg/">LG</a></li><li><a href="https://avradar.eu/leverantor/lenovo/">Lenovo</a></li><li><a href="https://avradar.eu/leverantor/jabra/">Jabra</a></li><li><a href="https://avradar.eu/leverantor/huddly/">Huddly</a></li><li><a href="https://avradar.eu/leverantor/epos/">EPOS</a></li><li><a href="https://avradar.eu/leverantor/barco/">Barco ClickShare</a></li><li><a href="https://avradar.eu/leverantor/aver/">AVer</a></li><li><a href="https://avradar.eu/leverantor/owl-labs/">Owl Labs</a></li><li><a href="https://avradar.eu/leverantor/axis/">Axis</a></li><li><a href="https://avradar.eu/leverantor/philips/">Philips (kommersiella skärmar)</a></li><li><a href="https://avradar.eu/leverantor/clevertouch/">Clevertouch</a></li><li><a href="https://avradar.eu/leverantor/newline/">Newline</a></li><li><a href="https://avradar.eu/leverantor/allsee/">Allsee</a></li><li><a href="https://avradar.eu/leverantor/microsoft/">Teams Rooms</a></li><li><a href="https://avradar.eu/leverantor/pexip/">Pexip</a></li><li><a href="https://avradar.eu/leverantor/smartsign/">Smartsign</a></li><li><a href="https://avradar.eu/leverantor/samsung/">Samsung</a></li><li><a href="https://avradar.eu/leverantor/webex/">Webex</a></li><li><a href="https://avradar.eu/leverantor/zoom/">Zoom Rooms</a></li><li><a href="https://avradar.eu/leverantor/google-meet/">Google Meet</a></li><li><a href="https://avradar.eu/leverantor/sennheiser/">Sennheiser</a></li><li><a href="https://avradar.eu/leverantor/shure/">Shure</a></li><li><a href="https://avradar.eu/leverantor/biamp/">Biamp</a></li><li><a href="https://avradar.eu/leverantor/bose-professional/">Bose Professional</a></li><li><a href="https://avradar.eu/leverantor/yamaha/">Yamaha</a></li><li><a href="https://avradar.eu/leverantor/crestron/">Crestron</a></li><li><a href="https://avradar.eu/leverantor/extron/">Extron</a></li><li><a href="https://avradar.eu/leverantor/amx/">AMX</a></li><li><a href="https://avradar.eu/leverantor/q-sys/">Q-SYS</a></li><li><a href="https://avradar.eu/leverantor/kramer/">Kramer</a></li><li><a href="https://avradar.eu/leverantor/gobright/">GoBright</a></li><li><a href="https://avradar.eu/leverantor/eptura/">Eptura (Condeco)</a></li><li><a href="https://avradar.eu/leverantor/evoko/">Evoko (Biamp)</a></li><li><a href="https://avradar.eu/leverantor/humly/">Humly</a></li><li><a href="https://avradar.eu/leverantor/joan/">Joan</a></li><li><a href="https://avradar.eu/leverantor/neat-pulse/">Neat Pulse</a></li><li><a href="https://avradar.eu/leverantor/poly-lens/">Poly Lens</a></li><li><a href="https://avradar.eu/leverantor/logitech-sync/">Logitech Sync</a></li><li><a href="https://avradar.eu/leverantor/cisco-control-hub/">Cisco Control Hub</a></li><li><a href="https://avradar.eu/leverantor/crestron-xio-cloud/">Crestron XiO Cloud</a></li><li><a href="https://avradar.eu/leverantor/yealink-ymcs/">Yealink YMCS</a></li><li><a href="https://avradar.eu/leverantor/pexip-control-center/">Pexip Control Center</a></li><li><a href="https://avradar.eu/leverantor/jabra-xpress/">Jabra Xpress</a></li><li><a href="https://avradar.eu/leverantor/q-sys-reflect/">Q-SYS Reflect</a></li><li><a href="https://avradar.eu/leverantor/teams-pro-management/">Teams Rooms Pro Management</a></li><li><a href="https://avradar.eu/leverantor/sefos/">SEFOS</a></li><li><a href="https://avradar.eu/leverantor/inera/">Inera</a></li><li><a href="https://avradar.eu/leverantor/visualised/">Visualised</a></li><li><a href="https://avradar.eu/leverantor/mividas/">Mividas</a></li></ul><!--/VLINKS--></section>
+  <section class="vlinks" id="leverantorer" aria-labelledby="vl-h"><!--VLINKS--><h2 id="vl-h">Leverantörer och firmware</h2><p class="sub">En sida per tillverkare med produkter, senaste versioner och release notes. Välj kategori.</p><details class="vg"><summary>Hårdvara <span class="muted">(18)</span></summary><ul class="vlist"><li><a href="https://avradar.eu/leverantor/cisco/">Cisco</a></li><li><a href="https://avradar.eu/leverantor/neat/">Neat</a></li><li><a href="https://avradar.eu/leverantor/logitech/">Logitech</a></li><li><a href="https://avradar.eu/leverantor/poly/">Poly (HP)</a></li><li><a href="https://avradar.eu/leverantor/yealink/">Yealink</a></li><li><a href="https://avradar.eu/leverantor/lg/">LG</a></li><li><a href="https://avradar.eu/leverantor/lenovo/">Lenovo</a></li><li><a href="https://avradar.eu/leverantor/jabra/">Jabra</a></li><li><a href="https://avradar.eu/leverantor/huddly/">Huddly</a></li><li><a href="https://avradar.eu/leverantor/epos/">EPOS</a></li><li><a href="https://avradar.eu/leverantor/barco/">Barco ClickShare</a></li><li><a href="https://avradar.eu/leverantor/aver/">AVer</a></li><li><a href="https://avradar.eu/leverantor/owl-labs/">Owl Labs</a></li><li><a href="https://avradar.eu/leverantor/axis/">Axis</a></li><li><a href="https://avradar.eu/leverantor/philips/">Philips (kommersiella skärmar)</a></li><li><a href="https://avradar.eu/leverantor/clevertouch/">Clevertouch</a></li><li><a href="https://avradar.eu/leverantor/newline/">Newline</a></li><li><a href="https://avradar.eu/leverantor/allsee/">Allsee</a></li></ul></details><details class="vg"><summary>Plattformar <span class="muted">(7)</span></summary><ul class="vlist"><li><a href="https://avradar.eu/leverantor/microsoft/">Teams Rooms</a></li><li><a href="https://avradar.eu/leverantor/pexip/">Pexip</a></li><li><a href="https://avradar.eu/leverantor/smartsign/">Smartsign</a></li><li><a href="https://avradar.eu/leverantor/samsung/">Samsung</a></li><li><a href="https://avradar.eu/leverantor/webex/">Webex</a></li><li><a href="https://avradar.eu/leverantor/zoom/">Zoom Rooms</a></li><li><a href="https://avradar.eu/leverantor/google-meet/">Google Meet</a></li></ul></details><details class="vg"><summary>Ljud och mikrofoner <span class="muted">(5)</span></summary><ul class="vlist"><li><a href="https://avradar.eu/leverantor/sennheiser/">Sennheiser</a></li><li><a href="https://avradar.eu/leverantor/shure/">Shure</a></li><li><a href="https://avradar.eu/leverantor/biamp/">Biamp</a></li><li><a href="https://avradar.eu/leverantor/bose-professional/">Bose Professional</a></li><li><a href="https://avradar.eu/leverantor/yamaha/">Yamaha</a></li></ul></details><details class="vg"><summary>Styrsystem <span class="muted">(5)</span></summary><ul class="vlist"><li><a href="https://avradar.eu/leverantor/crestron/">Crestron</a></li><li><a href="https://avradar.eu/leverantor/extron/">Extron</a></li><li><a href="https://avradar.eu/leverantor/amx/">AMX</a></li><li><a href="https://avradar.eu/leverantor/q-sys/">Q-SYS</a></li><li><a href="https://avradar.eu/leverantor/kramer/">Kramer</a></li></ul></details><details class="vg"><summary>Rumsbokning <span class="muted">(5)</span></summary><ul class="vlist"><li><a href="https://avradar.eu/leverantor/gobright/">GoBright</a></li><li><a href="https://avradar.eu/leverantor/eptura/">Eptura (Condeco)</a></li><li><a href="https://avradar.eu/leverantor/evoko/">Evoko (Biamp)</a></li><li><a href="https://avradar.eu/leverantor/humly/">Humly</a></li><li><a href="https://avradar.eu/leverantor/joan/">Joan</a></li></ul></details><details class="vg"><summary>Hanteringsverktyg <span class="muted">(10)</span></summary><ul class="vlist"><li><a href="https://avradar.eu/leverantor/neat-pulse/">Neat Pulse</a></li><li><a href="https://avradar.eu/leverantor/poly-lens/">Poly Lens</a></li><li><a href="https://avradar.eu/leverantor/logitech-sync/">Logitech Sync</a></li><li><a href="https://avradar.eu/leverantor/cisco-control-hub/">Cisco Control Hub</a></li><li><a href="https://avradar.eu/leverantor/crestron-xio-cloud/">Crestron XiO Cloud</a></li><li><a href="https://avradar.eu/leverantor/yealink-ymcs/">Yealink YMCS</a></li><li><a href="https://avradar.eu/leverantor/pexip-control-center/">Pexip Control Center</a></li><li><a href="https://avradar.eu/leverantor/jabra-xpress/">Jabra Xpress</a></li><li><a href="https://avradar.eu/leverantor/q-sys-reflect/">Q-SYS Reflect</a></li><li><a href="https://avradar.eu/leverantor/teams-pro-management/">Teams Rooms Pro Management</a></li></ul></details><details class="vg"><summary>Offentlig sektor och vård <span class="muted">(4)</span></summary><ul class="vlist"><li><a href="https://avradar.eu/leverantor/sefos/">SEFOS</a></li><li><a href="https://avradar.eu/leverantor/inera/">Inera</a></li><li><a href="https://avradar.eu/leverantor/visualised/">Visualised</a></li><li><a href="https://avradar.eu/leverantor/mividas/">Mividas</a></li></ul></details><!--/VLINKS--></section>
 </main>
 
 <script>
@@ -351,14 +396,14 @@ th small{display:block;font-weight:400;color:var(--muted);font-size:12px}
   function start(D,KV){
     var V=D.vendors,EX=D.ise,N={};
     V.forEach(function(g){g[1].forEach(function(v){N[v[0]]=v[1]})});
-    document.getElementById('stamp').textContent='Version 0.2 · data uppdaterad '+sd(D.updated);
+    document.getElementById('stamp').textContent='Beta · uppdaterad '+sd(D.updated);
 
     /* tabell */
     var tb=document.getElementById('tb');tb.textContent='';
-    var lastG=null;
+    var lastG=null,openG={hw:1},forced=false;
     D.rows.forEach(function(r){
-      if(r.g!==lastG){lastG=r.g;var g=document.createElement('tr');g.className='grp';g.innerHTML='<th colspan="4" scope="colgroup"></th>';g.firstChild.textContent=D.groups[r.g];tb.appendChild(g)}
-      var tr=document.createElement('tr');tr.setAttribute('data-m',r.m);
+      if(r.g!==lastG){lastG=r.g;var g=document.createElement('tr');g.className='grp';g.innerHTML='<th colspan="4" scope="colgroup"><button type="button"><span></span><i></i></button></th>';g.setAttribute('data-g',r.g);g.querySelector('span').textContent=D.groups[r.g];g.querySelector('button').addEventListener('click',function(){openG[this.closest('tr').getAttribute('data-g')]^=1;groups()});tb.appendChild(g)}
+      var tr=document.createElement('tr');tr.setAttribute('data-m',r.m);tr.setAttribute('data-g',r.g);
       tr.innerHTML='<th scope="row">'+r.who+'</th><td class="num" data-l="Version">'+esc(r.ver)+(r.verNote?'<small>'+r.verNote+'</small>':'')+'</td><td class="num" data-l="Datum">'+esc(r.date)+(r.dateNote?'<small>'+r.dateNote+'</small>':'')+'</td><td data-l="Källa"></td>';
       var c=tr.cells[3];
       c.appendChild(el('span','chip '+(r.st==='auto'?'auto':'warn'),r.st==='auto'?'Automatiskt hämtad':'Behöver kontrolleras'));
@@ -374,6 +419,15 @@ th small{display:block;font-weight:400;color:var(--muted);font-size:12px}
       c.appendChild(d);tb.appendChild(tr);
     });
     function esc(s){return String(s).replace(/&/g,'&amp;').replace(/</g,'&lt;')}
+    function groups(){
+      tb.querySelectorAll('tr.grp').forEach(function(g){
+        var id=g.getAttribute('data-g'),show=forced||!!openG[id];
+        var rows=tb.querySelectorAll('tr[data-m][data-g="'+id+'"]'),n=0;
+        rows.forEach(function(x){x.classList.toggle('shut',!show);if(!x.hidden)n++});
+        var b=g.querySelector('button');b.setAttribute('aria-expanded',show?'true':'false');b.disabled=forced;
+        b.querySelector('i').textContent=n+(n===1?' rad':' rader')+(forced?'':show?'  \u2013':'  +');
+      });
+    }
     var tg=document.getElementById('toggleAll'),open=false;
     tg.addEventListener('click',function(){open=!open;document.querySelectorAll('details.sum').forEach(function(x){x.open=open});tg.textContent=open?'Dölj alla sammanfattningar':'Visa alla sammanfattningar'});
 
@@ -508,9 +562,11 @@ th small{display:block;font-weight:400;color:var(--muted);font-size:12px}
       var q=qv.trim().toLowerCase();
       document.querySelectorAll('[data-m]').forEach(function(e){var ok=vis(e.getAttribute('data-m'));if(ok&&q)ok=e.textContent.toLowerCase().indexOf(q)>-1;e.hidden=!ok});
       document.querySelectorAll('tr.grp').forEach(function(g){var n=g.nextElementSibling,any=false;while(n&&!n.classList.contains('grp')){if(!n.hidden)any=true;n=n.nextElementSibling}g.hidden=!any});
+      forced=!!q||(view==='min'&&mine.length>0)||(view!=='alla'&&view!=='min');groups();
       document.getElementById('hint').hidden=!(view==='min'&&!mine.length);
       vf.querySelectorAll('button').forEach(function(b){var f=b.getAttribute('data-f');b.setAttribute('aria-pressed',(f==='alla'||f==='min')?(f===view?'true':'false'):(view==='min'&&mine.indexOf(f)>-1?'true':'false'))});
       renderKev(vis);
+      secPage();
       if(window.radarCarUpd)window.radarCarUpd();
       var ne=document.getElementById('nyempty');if(ne){var vc=nl.querySelectorAll('li[data-date]:not([hidden])').length;ne.hidden=vc>0||!nl.querySelector('li[data-date]')}
       var nh=document.getElementById('nyhint'),n=0;
@@ -532,6 +588,9 @@ th small{display:block;font-weight:400;color:var(--muted);font-size:12px}
       csums(nSec,n,nProd);
     }
     /* firmware: två visningar */
+    var secAll=false,secBtn=document.getElementById('secmore');
+    function secPage(){var n=0;sec.querySelectorAll(':scope>li').forEach(function(li){if(li.hidden){li.classList.remove('over');return}n++;li.classList.toggle('over',!secAll&&n>4)});secBtn.hidden=n<=4;secBtn.textContent=secAll?'Visa färre':'Visa alla '+n}
+    secBtn.addEventListener('click',function(){secAll=!secAll;secPage()});
     var limit=20;
     function paginate(){var seen=0;R.forEach(function(r){if(r.el.hidden)return;seen++;r.el.classList.toggle('over',seen>limit)});var mo=document.getElementById('more');mo.hidden=seen<=limit;mo.textContent='Visa fler ('+(seen-limit)+' till)'}
     document.getElementById('more').addEventListener('click',function(){limit+=30;paginate()});

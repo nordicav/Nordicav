@@ -2438,6 +2438,70 @@
    "date": "21 dec 2026",
    "st": "auto",
    "url": "https://newline-interactive.com/eu/tech-notes/"
+  },
+  {
+   "m": "Yealink",
+   "text": "MTouch Plus / E2 / MShare E2 282.440.0.5",
+   "sort": "2026-09-14",
+   "date": "14 sep 2026",
+   "st": "auto",
+   "url": "https://support.yealink.com/products/video-conferencing-product/mtouch-plus/01985ea5b87e775f81a506768c58d208?resourceType=1"
+  },
+  {
+   "m": "Yealink",
+   "text": "MTouch Plus-MB 282.435.0.40",
+   "sort": "2026-04-08",
+   "date": "8 apr 2026",
+   "st": "auto",
+   "url": "https://support.yealink.com/products/video-conferencing-product/mtouch-plus-mb/019b4f0866d775e5aa6b843578eb5413?resourceType=1"
+  },
+  {
+   "m": "Yealink",
+   "text": "CTP25 311.320.0.122",
+   "sort": "2026-09-14",
+   "date": "14 sep 2026",
+   "st": "auto",
+   "url": "https://support.yealink.com/products/video-conferencing-product/ctp25/01985ea6e8ee75c7bc68a537d5efe6b3?resourceType=1"
+  },
+  {
+   "m": "Yealink",
+   "text": "CTP18 137.320.0.127",
+   "sort": "2026-10-08",
+   "date": "8 okt 2026",
+   "st": "auto",
+   "url": "https://support.yealink.com/products/video-conferencing-product/ctp18/0199273f8f9278219facbfe723ebcd51?resourceType=1"
+  },
+  {
+   "m": "Yealink",
+   "text": "RoomPanel Plus E2 324.520.0.35",
+   "sort": "2026-07-13",
+   "date": "13 jul 2026",
+   "st": "auto",
+   "url": "https://support.yealink.com/products/video-conferencing-product/roompanel-plus-e2/0198ab6d8d1d7a8d9daa1f5fb290bf86?resourceType=1"
+  },
+  {
+   "m": "Yealink",
+   "text": "RoomPanel E2 324.520.0.45",
+   "sort": "2026-12-21",
+   "date": "21 dec 2026",
+   "st": "auto",
+   "url": "https://support.yealink.com/products/video-conferencing-product/roompanel-e2/0198ab6d46677286b58a9ceb59d84193?resourceType=1"
+  },
+  {
+   "m": "Yealink",
+   "text": "MeetingDisplay 332.320.0.26",
+   "sort": "2026-06-08",
+   "date": "8 jun 2026",
+   "st": "auto",
+   "url": "https://support.yealink.com/products/video-conferencing-product/meetingdisplay/0199177092c1768aa89ee7892ed76e4b?resourceType=1"
+  },
+  {
+   "m": "Yealink",
+   "text": "RoomSensor Pro 284.510.0.35",
+   "sort": "2026-11-27",
+   "date": "27 nov 2026",
+   "st": "auto",
+   "url": "https://support.yealink.com/products/video-conferencing-product/roomsensor-pro/01985eae34e77329875e5b745c63b9da?resourceType=1"
   }
  ],
  "security": [
@@ -5581,6 +5645,116 @@
    "stream": null,
    "m": "Allsee",
    "note": "Ingen offentlig firmwarelista hittad hos Allsee."
+  },
+  {
+   "name": "MTouch Plus / E2 / MShare E2",
+   "kind": "Tillbehör",
+   "stream": null,
+   "m": "Yealink",
+   "note": "Firmware enligt Yealinks produktsida.",
+   "src": "<a href=\"https://support.yealink.com/categories/video-conferencing-product/01985e29c13c770bbc41c9e7fed61696\">Yealink Support</a>",
+   "ver": "282.440.0.5",
+   "date": "14 sep 2026"
+  },
+  {
+   "name": "MTouch Plus-MB",
+   "kind": "Tillbehör",
+   "stream": null,
+   "m": "Yealink",
+   "note": "Firmware enligt Yealinks produktsida.",
+   "src": "<a href=\"https://support.yealink.com/categories/video-conferencing-product/01985e29c13c770bbc41c9e7fed61696\">Yealink Support</a>",
+   "ver": "282.435.0.40",
+   "date": "8 apr 2026"
+  },
+  {
+   "name": "MTouch Plus-EXT",
+   "kind": "Tillbehör",
+   "stream": null,
+   "m": "Yealink",
+   "note": "Firmware enligt Yealinks produktsida.",
+   "src": "<a href=\"https://support.yealink.com/categories/video-conferencing-product/01985e29c13c770bbc41c9e7fed61696\">Yealink Support</a>",
+   "ver": "291.320.0.5",
+   "date": "3 dec 2025"
+  },
+  {
+   "name": "CTP25",
+   "kind": "Tillbehör",
+   "stream": null,
+   "m": "Yealink",
+   "note": "Firmware enligt Yealinks produktsida.",
+   "src": "<a href=\"https://support.yealink.com/categories/video-conferencing-product/01985e29c13c770bbc41c9e7fed61696\">Yealink Support</a>",
+   "ver": "311.320.0.122",
+   "date": "14 sep 2026"
+  },
+  {
+   "name": "CTP18",
+   "kind": "Tillbehör",
+   "stream": null,
+   "m": "Yealink",
+   "note": "Firmware enligt Yealinks produktsida.",
+   "src": "<a href=\"https://support.yealink.com/categories/video-conferencing-product/01985e29c13c770bbc41c9e7fed61696\">Yealink Support</a>",
+   "ver": "137.320.0.127",
+   "date": "8 okt 2026"
+  },
+  {
+   "name": "RoomPanel Plus E2",
+   "kind": "Tillbehör",
+   "stream": null,
+   "m": "Yealink",
+   "note": "Firmware enligt Yealinks produktsida.",
+   "src": "<a href=\"https://support.yealink.com/categories/video-conferencing-product/01985e29c13c770bbc41c9e7fed61696\">Yealink Support</a>",
+   "ver": "324.520.0.35",
+   "date": "13 jul 2026"
+  },
+  {
+   "name": "RoomPanel E2",
+   "kind": "Tillbehör",
+   "stream": null,
+   "m": "Yealink",
+   "note": "Firmware enligt Yealinks produktsida.",
+   "src": "<a href=\"https://support.yealink.com/categories/video-conferencing-product/01985e29c13c770bbc41c9e7fed61696\">Yealink Support</a>",
+   "ver": "324.520.0.45",
+   "date": "21 dec 2026"
+  },
+  {
+   "name": "MeetingDisplay",
+   "kind": "Tillbehör",
+   "stream": null,
+   "m": "Yealink",
+   "note": "Firmware enligt Yealinks produktsida.",
+   "src": "<a href=\"https://support.yealink.com/categories/video-conferencing-product/01985e29c13c770bbc41c9e7fed61696\">Yealink Support</a>",
+   "ver": "332.320.0.26",
+   "date": "8 jun 2026"
+  },
+  {
+   "name": "RoomCast E2",
+   "kind": "Tillbehör",
+   "stream": null,
+   "m": "Yealink",
+   "note": "Firmware enligt Yealinks produktsida.",
+   "src": "<a href=\"https://support.yealink.com/categories/video-conferencing-product/01985e29c13c770bbc41c9e7fed61696\">Yealink Support</a>",
+   "ver": "333.320.0.17",
+   "date": "19 nov 2025"
+  },
+  {
+   "name": "RoomSensor Pro",
+   "kind": "Tillbehör",
+   "stream": null,
+   "m": "Yealink",
+   "note": "Firmware enligt Yealinks produktsida.",
+   "src": "<a href=\"https://support.yealink.com/categories/video-conferencing-product/01985e29c13c770bbc41c9e7fed61696\">Yealink Support</a>",
+   "ver": "284.510.0.35",
+   "date": "27 nov 2026"
+  },
+  {
+   "name": "RoomSensor",
+   "kind": "Tillbehör",
+   "stream": null,
+   "m": "Yealink",
+   "note": "Firmware enligt Yealinks produktsida.",
+   "src": "<a href=\"https://support.yealink.com/categories/video-conferencing-product/01985e29c13c770bbc41c9e7fed61696\">Yealink Support</a>",
+   "ver": "8.510.0.60",
+   "date": "10 okt 2025"
   }
  ]
 }
