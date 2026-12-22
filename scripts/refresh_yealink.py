@@ -15,6 +15,36 @@ PRODUCTS = [
     ('yealink-mbpro', 'MeetingBoard Pro', 'MeetingBoard Pro', 'meetingboard-pro/01985e57ea677397922509f606759822'),
     ('yealink-m500', 'MeetingEye 500 (M500)', 'MeetingEye 500', 'm500/01985e4f62d6777086e03c87624c7a09'),
 ]
+# Slutsålda (EOS) produkter som har firmwarelista. De kan fortfarande få rättningar.
+EOS = [
+    ('MeetingBoard (Windows)', 'meetingboard-windows/019cdcbcd7dc7e4ebf7e0506a60165dc'),
+    ('MeetingBoard', 'meetingboard/0198e55ded6f771da0732a5dab787307'),
+    ('MeetingBar A20', 'a20/01985e4b44eb7bf38ba84b3826400796'),
+    ('RoomPanel Plus', 'roompanel-plus/01985eb40a1c7b648375ccb87b564ce5'),
+    ('RoomPanel', 'roompanel/01985eb34ebb7b7998a0637b260bcbec'),
+    ('RoomCast', 'roomcast/01985eb424027260b45a67e6862f8309'),
+    ('RoomCast for Zoom Rooms', 'roomcast-for-zoom-rooms/01985ea4930a7a53bd7ee607775c0628'),
+    ('MTouch II', 'mtouch-ii/01985eb5bccc7974901bc9aef0ee38dd'),
+    ('MSpeaker II', 'mspeaker-ii/01985ebd7a4d78c48b83a99135eb120e'),
+    ('MSpeech', 'mspeech/01985ebd2dc97a6b8bf86471fa18d8b9'),
+    ('WPP20', 'wpp20/01985ebdaa3f7e9ea702a3cf0d072595'),
+    ('ETV', 'etv/0198e55e2dfe7d678a18160cf825a082'),
+    ('MeetingEye 800', 'meetingeye-800/01991427903b70f7bc4cf7026f815eab'),
+    ('MeetingEye 600', 'meetingeye-600/0199142807967270900e19996c4a1a29'),
+    ('MeetingEye 400 Pro', 'meetingeye-400-pro/0199142874a27c57825eb3bf71296d44'),
+    ('MeetingEye 400', 'meetingeye-400/01991428cb4078b5b3b242bd77552d13'),
+    ('UVC84', 'uvc84/01985eb7e51a77f782b5cbda95d235fa'),
+    ('UVC80', 'uvc80/0199142c0091764bbaf700086df53a6f'),
+    ('UVC50', 'uvc50/0199142c7ff37eb2a5d9939cceaf4e49'),
+    ('UVC40', 'uvc40/01985eb83c607989800a440d666fbb61'),
+    ('VC880/VC800/VC500', 'vc880/019914292b087177b7a4eb53121478e8'),
+    ('VC200', 'vc200/0199142a144979dcb001e37c9c4a7644'),
+    ('VC200-E', 'vc200-e/0199142b9fbc7ea4bdd298c100eb2f40'),
+    ('CTP20', 'ctp20/01985eb60b2d7cdfb98e7120fee97992'),
+    ('CP960 UVC Zoom Rooms Kit', 'cp960-uvc-zoom-rooms-kit/01991425e2ea7df482171e1a62bb83a2'),
+    ('CP960 (USB-läge)', 'cp960-usb-mode/01985ebe35fe74debacf469b64cce4d2'),
+]
+EOS_JS = """(slug) => [...document.querySelectorAll('a[href*="/docs/' + slug + '/"]')].map(a => [a.href, a.innerText.replace(/\\s+/g, ' ')])"""
 SV = ['jan', 'feb', 'mar', 'apr', 'maj', 'jun', 'jul', 'aug', 'sep', 'okt', 'nov', 'dec']
 JS = """async (slug) => {
   await new Promise(r => setTimeout(r, 5000));
@@ -50,6 +80,48 @@ def apply(d, rid, pname, label, ver, iso, url, today):
         d['releases'].append(dict(m='Yealink', text=text, sort=iso, date=date, st='auto', url=url))
     return True
 
+def sv_date(iso):
+    y, mo, da = iso.split('-'); return '%d %s %s' % (int(da), SV[int(mo) - 1], y)
+
+def apply_eos(d, hits, today):
+    """hits: {namn: (version, datum, länk)}. Lägger till årets släpp i historiken och skriver om EOS-noten."""
+    year = today[:4]; new = 0
+    recent = sorted(((h[1], n, h[0], h[2]) for n, h in hits.items() if h[1][:4] >= str(int(year))), reverse=True)
+    for iso, name, ver, url in recent:
+        text = '%s %s (slutsåld)' % (name, ver)
+        if not any(r['m'] == 'Yealink' and r['text'] == text for r in d['releases']):
+            d['releases'].append(dict(m='Yealink', text=text, sort=iso, date=sv_date(iso), st='auto', url=url)); new += 1
+    for p in d['products']:
+        h = hits.get(p['name'])
+        if p['m'] == 'Yealink' and h and 'slutsåld' in p.get('kind', ''): p.update(ver=h[0], date=sv_date(h[1]))
+    e = next((e for e in d['eol'] if e['m'] == 'Yealink' and e['status'] == 'eos'), None)
+    if e:
+        base = 'Listan är Yealinks flik EOS Product (End of Sale). Slutsåld betyder inte att firmwaren slutat komma.'
+        got = '; '.join('%s %s (%s)' % (n, v, sv_date(i)) for i, n, v, u in recent)
+        e['note'] = base + (' Ny firmware under %s enligt produktsidorna: %s.' % (year, got) if got else '') + ' Kontrollerad %s.' % sv_date(today)
+    return new
+
+def read_eos(b, d, today):
+    hits, failed = {}, []
+    pg = b.new_page()
+    for name, page in EOS:
+        try:
+            resp = pg.goto(BASE + page + '?resourceType=1', wait_until='domcontentloaded', timeout=45000)
+            if resp and resp.status in (401, 403, 429): raise RuntimeError('HTTP %d' % resp.status)
+            pg.locator('main .tab-title', has_text='Firmware & Tool').first.click(timeout=15000)
+            slug = page.split('/')[0]
+            pg.wait_for_selector('a[href*="/docs/%s/"]' % slug, state='attached', timeout=15000)
+            pg.wait_for_timeout(1500)
+            hit = newest(pg.evaluate(EOS_JS, slug))
+            if not hit: raise RuntimeError('ingen version hittad')
+            hits[name] = hit
+        except Exception as e:
+            failed.append('%s: %s' % (name, str(e).split('\n')[0][:60]))
+    pg.close()
+    new = apply_eos(d, hits, today) if len(hits) >= 20 else 0
+    print('Yealink EOS: %d av %d sidor lästa, %d nya poster%s' % (len(hits), len(EOS), new, ', ej lästa: ' + ', '.join(f.split(':')[0] for f in failed) if failed else ''))
+    return len(hits) >= 20
+
 def main():
     from playwright.sync_api import sync_playwright
     path = os.path.join(root, 'data.json'); d = json.load(open(path, encoding='utf-8'))
@@ -67,8 +139,9 @@ def main():
             except Exception as e:
                 failed.append('%s: %s' % (label, str(e)[:100]))
             pg.close()
+        eos = read_eos(b, d, today)
         b.close()
-    if read: json.dump(d, open(path, 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
+    if read or eos: json.dump(d, open(path, 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
     print('Yealink: %d av %d sidor lästa, %d nya versioner' % (read, len(PRODUCTS), new))
     for f in failed: print('Yealink ej läst -', f)
 
