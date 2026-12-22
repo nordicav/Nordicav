@@ -2724,6 +2724,22 @@
    "date": "2026-11-11",
    "note": "Inera har påbörjat ett arbete för att e-legitimationen SITHS ska bli godkänd på den högsta tillitsnivån i Sverige, för att stärka säkerheten och möta kommande EU-krav på identifiering inom hälso- och sjukvård. SITHS används bland annat för inloggning i vissa säkra videotjänster.",
    "src": "<a href=\"https://www.inera.se/aktuellt/nyheter/\">Inera</a>"
+  },
+  {
+   "m": "Allsee",
+   "product": "Device Management System för 4K Elite Outdoor",
+   "status": "launched",
+   "date": "2026-12-08",
+   "note": "Enhetshantering i utomhusskärmarna: fläkt- och fuktstyrning, systemuppgradering och fjärrhantering via My Signage Portal eller tredjeparts-CMS. Inga versionsnummer anges.",
+   "src": "<a href=\"https://www.allsee-tech.com/digital-signage-blog/smarter-outdoor-digital-signage-new-device-management-system/\">Allsee</a>"
+  },
+  {
+   "m": "Allsee",
+   "product": "MSP Nexus",
+   "status": "launched",
+   "date": "2026-10-06",
+   "note": "Ny plattform som samlar innehålls- och enhetshantering för digital skyltning.",
+   "src": "<a href=\"https://www.allsee-tech.com/digital-signage-blog/introducing-msp-nexus-the-unified-management-platform-for-digital-signage/\">Allsee</a>"
   }
  ],
  "upcomingStatus": {
