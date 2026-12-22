@@ -3,13 +3,14 @@
 import json, html, os
 root = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 d = json.load(open(os.path.join(root, 'data.json'), encoding='utf-8'))
+V = json.load(open(os.path.join(root, 'vertical.json'), encoding='utf-8'))
 names = {k: l for _, vs in d['vendors'] for k, l in vs}
 rel = sorted(d['releases'], key=lambda r: r['sort'], reverse=True)
 def iso(s):
     y, m, dd = s.split('-')
     return f"{y}-{m}-{dd if dd != '00' else '01'}T00:00:00Z"
 out = ['<?xml version="1.0" encoding="utf-8"?>', '<feed xmlns="http://www.w3.org/2005/Atom">',
-       '<title>AVradar mötesrum: alla släpp</title>', '<id>tag:radar,2026:releases</id>',
+       f"<title>{html.escape(V['feed_title'])}</title>", '<id>tag:radar,2026:releases</id>',
        f"<updated>{d['updated']}T00:00:00Z</updated>"]
 for r in rel:
     t = f"{names.get(r['m'], r['m'])}: {r['text']}"

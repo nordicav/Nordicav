@@ -10,13 +10,8 @@ if '--file' in sys.argv:
 else:
     full = json.load(urllib.request.urlopen(urllib.request.Request(URL, headers={'User-Agent': 'radar-refresh'}), timeout=60))
 data = json.load(open(os.path.join(root, 'data.json'), encoding='utf-8'))
-VEND = {'Cisco': r'^cisco', 'Crestron': r'crestron', 'Yealink': r'yealink', 'Neat': r'^neat\b', 'Logitech': r'logitech',
-        'Poly': r'^poly\b|polycom', 'Lenovo': r'lenovo', 'LG': r'^lg\b', 'Samsung': r'samsung', 'Microsoft': r'microsoft',
-        'Pexip': r'pexip', 'Smartsign': r'smartsign', 'Sennheiser': r'sennheiser', 'Shure': r'shure', 'Biamp': r'biamp',
-        'Extron': r'^extron', 'AMX': r'^amx|harman', 'Q-SYS': r'qsc|q-sys', 'Kramer': r'kramer'}
-PROD = {'Cisco': r'expressway|unified comm|webex|roomos|telepresence|collaboration|meeting|video|broadworks',
-        'Samsung': r'magicinfo|signage', 'LG': r'webos|signage|pro:centric|display|hotel', 'Lenovo': r'thinksmart',
-        'Microsoft': r'teams|rooms', 'Poly': r'.'}
+V = json.load(open(os.path.join(root, 'vertical.json'), encoding='utf-8'))
+VEND, PROD = V['kev']['vendors'], V['kev']['products']
 page_ids = set(re.findall(r'CVE-\d{4}-\d+', json.dumps(data, ensure_ascii=False)))
 by_id = {v['cveID']: v for v in full['vulnerabilities']}
 # CVE:er som nämns på sidan, med leverantörskoppling från sidans säkerhetsposter

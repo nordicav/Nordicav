@@ -5,7 +5,8 @@ import json, os, re, sys, datetime
 import status
 root = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 URL = 'https://www.shure.com/en-US/support/downloads/software-firmware-archive?size=n_100_n&sort-field=versionreleasedate&sort-direction=desc'
-MEETING = re.compile(r'MXA|P300|IntelliMix|Designer|MXN|ANIUSB|ANI4|ANI22', re.I)
+V = json.load(open(os.path.join(root, 'vertical.json'), encoding='utf-8'))
+MEETING = re.compile(V['readers']['shure']['product_filter'], re.I)
 MONTHS = {m: i + 1 for i, m in enumerate(['January', 'February', 'March', 'April', 'May', 'June', 'July', 'August', 'September', 'October', 'November', 'December'])}
 SV = ['jan', 'feb', 'mar', 'apr', 'maj', 'jun', 'jul', 'aug', 'sep', 'okt', 'nov', 'dec']
 
