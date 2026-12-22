@@ -1,5 +1,5 @@
 name: Syns här (AV-företag)
-description: Anmäl ert företag till NordicAVs partnerlista. Gratis. Vi granskar innan det publiceras.
+description: Anmäl ert företag till AVradars partnerlista. Gratis. Vi granskar innan det publiceras.
 title: "Syns här: "
 labels: ["partner-anmälan"]
 body:
@@ -51,5 +51,5 @@ body:
     attributes:
       label: Bekräftelse
       options:
-        - label: Jag får företräda företaget och uppgifterna får publiceras på NordicAV. Jag har inte skrivit personuppgifter.
+        - label: Jag får företräda företaget och uppgifterna får publiceras på AVradar. Jag har inte skrivit personuppgifter.
           required: true
