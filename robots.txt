@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://nordicav.github.io/Nordicav/sitemap.xml
