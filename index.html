@@ -161,6 +161,22 @@ details.mine summary{cursor:pointer;font-weight:600;color:var(--accent-ink);font
 }
 th small{display:block;font-weight:400;color:var(--muted);font-size:12px}
 .ev .d{display:block}
+@media (max-width:760px){
+.csum{display:block;margin:0;font-size:14px;color:var(--muted)}
+.cf>.card-h,.cf>.ch2{cursor:pointer;position:relative;padding-right:52px}
+.cf>.ch2:not(.card-h){padding-top:4px;padding-bottom:4px}
+.cf>.card-h::after,.cf>.ch2::after{content:"+";position:absolute;right:14px;top:14px;width:28px;height:28px;border:1px solid var(--line);border-radius:50%;display:grid;place-items:center;font-size:18px;line-height:1;color:var(--muted)}
+.cf>.ch2:not(.card-h)::after{right:0;top:8px}
+.ise.cf>.ch2::after{border-color:currentColor;color:var(--bar-ink)}
+.cf.open>.card-h::after,.cf.open>.ch2::after{content:"\2013"}
+.cf:not(.ise):not(.open)>*:not(.card-h):not(.ch2){display:none}
+.cf:not(.open) .sub{display:none}
+.cf.open .csum{display:none}
+.ise.cf:not(.open)>div:nth-child(2){display:none}
+.ise.cf:not(.open)>.ch2>p,.ise.cf:not(.open)>.ch2>.fine{display:none}
+.cf>.card-h:focus-visible,.cf>.ch2:focus-visible{outline:2px solid var(--accent,currentColor);outline-offset:2px}
+}
+@media (min-width:761px){.csum{display:none!important}}
 </style>
 </head>
 <body>
@@ -486,6 +502,7 @@ th small{display:block;font-weight:400;color:var(--muted);font-size:12px}
         nh.appendChild(cs);
         if(tot){var lb=el('label','onl');var cb=el('input');cb.type='checkbox';cb.id='onlynew';cb.checked=onlyNew;cb.addEventListener('change',function(){onlyNew=cb.checked;apply()});lb.appendChild(cb);lb.appendChild(el('span',null,'Visa endast nytt'));nh.appendChild(lb)}
       }
+      csums(nSec,n,nProd);
     }
     function btn(f,label,cls){var b=el('button',cls||null,label);b.type='button';b.setAttribute('data-f',f);b.setAttribute('aria-pressed','false');b.addEventListener('click',function(){if(f==='alla'||f==='min'){view=f;apply();return}var i=mine.indexOf(f);if(i>-1)mine.splice(i,1);else{mine.push(f);if(window.radarStat)window.radarStat('vy',f)}sv('radar.mine',mine);view=mine.length?'min':'alla';mp.textContent='';buildMine();buildBar();buildIse()});return b}
     function buildBar(){vf.textContent='';vf.appendChild(btn('alla','Alla'));vf.appendChild(btn('min','Min vy ('+mine.length+')','mine'));V.forEach(function(g){g[1].forEach(function(v){vf.appendChild(btn(v[0],v[1]))})});apply()}
@@ -494,6 +511,40 @@ th small{display:block;font-weight:400;color:var(--muted);font-size:12px}
     function buildIse(){ip.textContent='';V.forEach(function(g){var items=g[1].filter(function(v){return EX[v[0]]});if(!items.length)return;var d=el('div');d.appendChild(el('h3',null,g[0]));items.forEach(function(v){d.appendChild(box('i',v[0],v[1]+' · stand '+EX[v[0]],ise,function(){sv('radar.ise',ise)}))});ip.appendChild(d)})}
     var na=document.getElementById('nyall');if(na)na.addEventListener('click',function(){view='alla';qv='';document.getElementById('q').value='';apply()});
     document.getElementById('q').addEventListener('input',function(e){qv=e.target.value;apply()});
+    /* hopfällbara avsnitt på mobil */
+    var MQ=window.matchMedia?window.matchMedia('(max-width:760px)'):{matches:false,addEventListener:function(){}};
+    var CFI=['firmware','sakerhet','event','kommande','partner','slapp','ise','nytt','hur'];
+    var OPN=ld('radar.open'),autoOpen=!Array.isArray(OPN);if(autoOpen)OPN=[];
+    function cfSet(sec,open){sec.classList.toggle('open',open);var h=sec.querySelector(':scope>.card-h,:scope>.ch2');if(h)h.setAttribute('aria-expanded',open?'true':'false')}
+    CFI.forEach(function(id){var sec=document.getElementById(id);if(!sec)return;sec.classList.add('cf');
+      var h=sec.querySelector(':scope>.card-h');
+      if(!h){h=sec.querySelector(':scope>div');if(h)h.classList.add('ch2')}
+      if(!h)return;
+      var h2=h.querySelector('h2');var cs=el('p','csum');cs.setAttribute('aria-live','polite');if(h2)h2.insertAdjacentElement('afterend',cs);else h.appendChild(cs);
+      h.setAttribute('role','button');h.setAttribute('tabindex','0');
+      function tg(e){if(!MQ.matches)return;if(e&&e.target&&e.target.closest&&e.target.closest('a,input,select,button,textarea,p:not(.csum)'))return;var o=!sec.classList.contains('open');cfSet(sec,o);var s=OPN.filter(function(x){return x!==id});if(o)s.push(id);OPN=s;sv('radar.open',OPN);autoOpen=false}
+      h.addEventListener('click',tg);h.addEventListener('keydown',function(e){if((e.key==='Enter'||e.key===' ')&&e.target===h){e.preventDefault();tg(e)}});
+      cfSet(sec,OPN.indexOf(id)>-1)});
+    function cfOpenFor(hash){if(!MQ.matches||!hash||hash.charAt(0)!=='#')return;var s=document.getElementById(hash.slice(1));if(s&&s.classList.contains('cf')&&!s.classList.contains('open'))cfSet(s,true)}
+    document.addEventListener('click',function(e){var a=e.target.closest&&e.target.closest('a[href^="#"]');if(a)cfOpenFor(a.getAttribute('href'))});
+    window.addEventListener('hashchange',function(){cfOpenFor(location.hash)});
+    function csums(nSec,n,nProd){
+      function put(id,txt,nw){var s=document.getElementById(id);if(!s)return;var c=s.querySelector('.csum');if(!c)return;c.textContent=txt;if(nw){var b=el('span','chip crit k',nw+' nytt');b.style.marginLeft='8px';c.appendChild(b)}
+        if(autoOpen&&nw&&OPN.indexOf(id)<0&&MQ.matches)cfSet(s,true)}
+      function cnt(sel){return document.querySelectorAll(sel).length}
+      function pl(k,a,b){return k+' '+(k===1?a:b)}
+      put('firmware',pl(cnt('#tb tr[data-m]:not([hidden])'),'rad','rader')+' i din vy',0);
+      var ks=KV?KV.items.filter(function(i){return vis(i.m)}).length:0;
+      put('sakerhet',pl(cnt('#sec li[data-m]:not([hidden])'),'säkerhetspost','säkerhetsposter')+(KV?' och '+pl(ks,'post','poster')+' i CISA:s lista':''),nSec);
+      put('event','ISE 2–5 feb, Enterprise Connect 23–25 mars, InfoComm 16–18 juni',0);
+      put('kommande',pl(cnt('#nylist li[data-date]:not([hidden])'),'nyhet','nyheter')+' från tillverkarna',nProd);
+      var pn=cnt('#plist>li:not(.muted)');put('partner',pn?pl(pn,'företag','företag')+' har anmält sig':'Inga företag anmälda ännu',0);
+      put('slapp',pl(cnt('#feed li:not([hidden])'),'version','versioner')+' i datumordning',n);
+      put('ise','2–5 feb · '+pl(ise.length,'vald leverantör','valda leverantörer'),0);
+      put('nytt',pl(cnt('#notes>*'),'utvald händelse','utvalda händelser')+' med bedömning',0);
+      put('hur','Så läser du märkningarna och datakällorna',0);
+      autoOpen=false;
+    }
     buildBar();buildMine();buildIse();
     sv('radar.seen',D.updated);
 
