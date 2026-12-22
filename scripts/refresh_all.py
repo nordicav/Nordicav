@@ -46,7 +46,7 @@ def read_all():
     return out, bad
 
 def main():
-    run('refresh_kev.py'); run('refresh_releases.py')
+    run('refresh_kev.py'); run('refresh_releases.py'); run('refresh_yealink.py')
     new, bad = read_all()
     wp = os.path.join(root, 'watch.json')
     old = json.load(open(wp, encoding='utf-8')) if os.path.exists(wp) else {}
