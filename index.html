@@ -363,6 +363,7 @@ th small{display:block;font-weight:400;color:var(--muted);font-size:12px}
       var c=tr.cells[3];
       c.appendChild(el('span','chip '+(r.st==='auto'?'auto':'warn'),r.st==='auto'?'Automatiskt hämtad':'Behöver kontrolleras'));
       var sm=el('small');sm.innerHTML=r.src;c.appendChild(sm);
+      if(r.checked)c.appendChild(el('small',null,'Kontrollerad '+sd(r.checked)));
       var vl=el('a','vl','Alla '+r.m+'-produkter');vl.href=((D.site&&D.site.url)||'')+'leverantor/'+slug(r.m)+'/';c.appendChild(vl);
       var d=el('details','sum');var s=el('summary',null,'Sammanfattning ');d.appendChild(s);
       s.appendChild(el('span','rv',r.reviewed?'(granskad)':'(AI-skriven, ej granskad)'));

@@ -397,16 +397,100 @@
    "reviewed": false
   },
   {
-   "id": "yealink-android",
+   "id": "yealink-a50",
    "g": "hw",
    "m": "Yealink",
-   "who": "Yealink<small>Android: MeetingBoard Pro, MeetingBar A10, A25, A30, A40, A50, M500</small>",
-   "ver": "331.320.0.64",
-   "verNote": "kan ej nedgraderas till 331.320.0.55 eller tidigare",
-   "date": "11 sep 2026",
-   "dateNote": "listad 18 sep på supportsidan",
+   "who": "Yealink<small>MeetingBar A50 (Android)</small>",
+   "ver": "323.320.0.71",
+   "date": "14 sep 2026",
    "st": "auto",
-   "src": "Samma version listas på supportsidorna för A10, A40 och A50, men noten nämner bara MeetingBoard Pro. Inga CVE nämns i noterna. <a href=\"https://support.yealink.com/docs/meetingboard-pro/meetingboard-pro-331-320-0-64-firmware-release-note/ccad99a50eb24584b43b5cac9eb5ba03\">Yealink release note</a>",
+   "checked": "2026-12-22",
+   "src": "<a href=\"https://support.yealink.com/products/video-conferencing-product/a50/01985e4ea57d76d7899799496b921616?resourceType=1\">Yealinks firmwaresida för MeetingBar A50</a>",
+   "sum": [
+    [
+     "drift",
+     "Tjänsteavisering 27 nov: loggar kan fylla lagringen så att firmwareuppdatering misslyckas (MDEP före 2025.13.3). Fixat i 323.320.0.71."
+    ]
+   ],
+   "reviewed": false
+  },
+  {
+   "id": "yealink-a40",
+   "g": "hw",
+   "m": "Yealink",
+   "who": "Yealink<small>MeetingBar A40 (Android)</small>",
+   "ver": "289.320.0.94",
+   "date": "11 sep 2026",
+   "st": "auto",
+   "checked": "2026-12-22",
+   "src": "<a href=\"https://support.yealink.com/products/video-conferencing-product/a40/01985e4dc9e276199365248ec1238db9?resourceType=1\">Yealinks firmwaresida för MeetingBar A40</a>",
+   "sum": [
+    [
+     "drift",
+     "Tjänsteavisering 27 nov: loggar kan fylla lagringen så att firmwareuppdatering misslyckas (MDEP före 2025.13.3). Fixat i 289.320.0.94."
+    ],
+    [
+     "sak",
+     "Säkerhetsbulletiner 14 och 15 dec anger 289.320.0.106 som rättad version. Se Säkerhet."
+    ]
+   ],
+   "reviewed": false,
+   "verNote": "säkerhetsrättningen 289.320.0.106 finns inte i firmwarelistan ännu"
+  },
+  {
+   "id": "yealink-a30",
+   "g": "hw",
+   "m": "Yealink",
+   "who": "Yealink<small>MeetingBar A30 (Android)</small>",
+   "ver": "133.320.0.140",
+   "date": "9 feb 2026",
+   "st": "auto",
+   "checked": "2026-12-22",
+   "src": "<a href=\"https://support.yealink.com/products/video-conferencing-product/a30/01985e4c9d3576ed8e923e95813377d7?resourceType=1\">Yealinks firmwaresida för MeetingBar A30</a>",
+   "sum": [],
+   "reviewed": false
+  },
+  {
+   "id": "yealink-a25",
+   "g": "hw",
+   "m": "Yealink",
+   "who": "Yealink<small>MeetingBar A25 (Android)</small>",
+   "ver": "346.320.0.32",
+   "date": "6 mar 2026",
+   "st": "auto",
+   "checked": "2026-12-22",
+   "src": "<a href=\"https://support.yealink.com/products/video-conferencing-product/a25/019a32de9c8a7c0cb54706fcc49122c9?resourceType=1\">Yealinks firmwaresida för MeetingBar A25</a>",
+   "sum": [
+    [
+     "drift",
+     "Tjänsteavisering 27 nov: loggar kan fylla lagringen så att firmwareuppdatering misslyckas (MDEP före 2025.13.3). Fix utlovad i dec 2026."
+    ]
+   ],
+   "reviewed": false
+  },
+  {
+   "id": "yealink-a10",
+   "g": "hw",
+   "m": "Yealink",
+   "who": "Yealink<small>MeetingBar A10 (Android)</small>",
+   "ver": "278.320.0.86",
+   "date": "15 apr 2026",
+   "st": "auto",
+   "checked": "2026-12-22",
+   "src": "<a href=\"https://support.yealink.com/products/video-conferencing-product/a10/01985e3e58687013a5ed54b491a27638?resourceType=1\">Yealinks firmwaresida för MeetingBar A10</a>",
+   "sum": [],
+   "reviewed": false
+  },
+  {
+   "id": "yealink-mbpro",
+   "g": "hw",
+   "m": "Yealink",
+   "who": "Yealink<small>MeetingBoard Pro (Android)</small>",
+   "ver": "331.320.0.64",
+   "date": "18 sep 2026",
+   "st": "auto",
+   "checked": "2026-12-22",
+   "src": "<a href=\"https://support.yealink.com/docs/meetingboard-pro/meetingboard-pro-331-320-0-64-firmware-release-note/ccad99a50eb24584b43b5cac9eb5ba03\">Yealink release note</a>",
    "sum": [
     [
      "drift",
@@ -426,9 +510,23 @@
     ],
     [
      "drift",
-     "Tjänsteavisering 27 nov: på A40 kan loggar fylla lagringen så att firmwareuppdatering misslyckas (gäller MDEP före 2025.13.3). Fixat i A40 289.320.0.94, A50 323.320.0.71 och MeetingBoard Pro 331.320.0.64. Fix för A25 utlovas i dec 2026. Fastnade enheter återställs med fabriksåterställning."
+     "Tjänsteavisering 27 nov: loggar kan fylla lagringen så att firmwareuppdatering misslyckas (MDEP före 2025.13.3). Fixat i 331.320.0.64."
     ]
    ],
+   "reviewed": false,
+   "verNote": "kan ej nedgraderas till 331.320.0.55 eller tidigare"
+  },
+  {
+   "id": "yealink-m500",
+   "g": "hw",
+   "m": "Yealink",
+   "who": "Yealink<small>MeetingEye 500 (Android)</small>",
+   "ver": "280.320.0.130",
+   "date": "10 okt 2026",
+   "st": "auto",
+   "checked": "2026-12-22",
+   "src": "<a href=\"https://support.yealink.com/products/video-conferencing-product/m500/01985e4f62d6777086e03c87624c7a09?resourceType=1\">Yealinks firmwaresida för MeetingEye 500</a>",
+   "sum": [],
    "reviewed": false
   },
   {
@@ -1927,7 +2025,7 @@
   },
   {
    "m": "Yealink",
-   "text": "Android-serien 331.320.0.64",
+   "text": "MeetingBoard Pro 331.320.0.64",
    "sort": "2026-09-18",
    "date": "18 sep 2026",
    "st": "auto",
@@ -2148,6 +2246,54 @@
    "date": "23 sep 2026",
    "st": "auto",
    "url": "https://www.shure.com/en-US/support/downloads/software-firmware-archive"
+  },
+  {
+   "m": "Yealink",
+   "text": "MeetingBar A50 323.320.0.71",
+   "sort": "2026-09-14",
+   "date": "14 sep 2026",
+   "st": "auto",
+   "url": "https://support.yealink.com/products/video-conferencing-product/a50/01985e4ea57d76d7899799496b921616?resourceType=1"
+  },
+  {
+   "m": "Yealink",
+   "text": "MeetingBar A40 289.320.0.94",
+   "sort": "2026-09-11",
+   "date": "11 sep 2026",
+   "st": "auto",
+   "url": "https://support.yealink.com/products/video-conferencing-product/a40/01985e4dc9e276199365248ec1238db9?resourceType=1"
+  },
+  {
+   "m": "Yealink",
+   "text": "MeetingBar A30 133.320.0.140",
+   "sort": "2026-02-09",
+   "date": "9 feb 2026",
+   "st": "auto",
+   "url": "https://support.yealink.com/products/video-conferencing-product/a30/01985e4c9d3576ed8e923e95813377d7?resourceType=1"
+  },
+  {
+   "m": "Yealink",
+   "text": "MeetingBar A25 346.320.0.32",
+   "sort": "2026-03-06",
+   "date": "6 mar 2026",
+   "st": "auto",
+   "url": "https://support.yealink.com/products/video-conferencing-product/a25/019a32de9c8a7c0cb54706fcc49122c9?resourceType=1"
+  },
+  {
+   "m": "Yealink",
+   "text": "MeetingBar A10 278.320.0.86",
+   "sort": "2026-04-15",
+   "date": "15 apr 2026",
+   "st": "auto",
+   "url": "https://support.yealink.com/products/video-conferencing-product/a10/01985e3e58687013a5ed54b491a27638?resourceType=1"
+  },
+  {
+   "m": "Yealink",
+   "text": "MeetingEye 500 280.320.0.130",
+   "sort": "2026-10-10",
+   "date": "10 okt 2026",
+   "st": "auto",
+   "url": "https://support.yealink.com/products/video-conferencing-product/m500/01985e4f62d6777086e03c87624c7a09?resourceType=1"
   }
  ],
  "security": [
@@ -2338,7 +2484,7 @@
     null
    ],
    [
-    "Yealink MeetingBoard Pro, A10, A40, A50",
+    "Yealink MeetingBoard Pro",
     "Android",
     "Yealink Management Cloud Service",
     "331.320.0.64 (sep 2026)",
