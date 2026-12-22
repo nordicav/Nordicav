@@ -23,9 +23,13 @@ jobs:
         run: python scripts/build_feed.py
       - name: Bygg leverantörssidor
         run: python scripts/build_pages.py
+      - name: Bygg händelselista
+        continue-on-error: true   # får inte stoppa den vanliga uppdateringen
+        run: python scripts/build_events.py
       - name: Spara ändringar
         run: |
           git config user.name "radar-bot"
           git config user.email "radar-bot@users.noreply.github.com"
           git add data.json kev.json feed.xml watch.json changes.json index.html sitemap.xml robots.txt leverantor provenance.json source_health.json
+          for f in ids.json events.json; do if [ -f $f ]; then git add $f; fi; done
           if git diff --cached --quiet; then echo "Inget nytt"; else git commit -m "Automatisk uppdatering $(date -u +%F)"; git push; fi
