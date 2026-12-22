@@ -401,7 +401,8 @@ h1{font-size:23px;line-height:1.2}
     /* tabell */
     var tb=document.getElementById('tb');tb.textContent='';
     var lastG=null,openG={hw:1},forced=false;
-    D.rows.forEach(function(r){
+    var go=[];D.rows.forEach(function(r){if(go.indexOf(r.g)<0)go.push(r.g)});
+    D.rows.slice().sort(function(a,b){return go.indexOf(a.g)-go.indexOf(b.g)}).forEach(function(r){
       if(r.g!==lastG){lastG=r.g;var g=document.createElement('tr');g.className='grp';g.innerHTML='<th colspan="4" scope="colgroup"><button type="button"><span></span><i></i></button></th>';g.setAttribute('data-g',r.g);g.querySelector('span').textContent=D.groups[r.g];g.querySelector('button').addEventListener('click',function(){openG[this.closest('tr').getAttribute('data-g')]^=1;groups()});tb.appendChild(g)}
       var tr=document.createElement('tr');tr.setAttribute('data-m',r.m);tr.setAttribute('data-g',r.g);
       tr.innerHTML='<th scope="row">'+r.who+'</th><td class="num" data-l="Version">'+esc(r.ver)+(r.verNote?'<small>'+r.verNote+'</small>':'')+'</td><td class="num" data-l="Datum">'+esc(r.date)+(r.dateNote?'<small>'+r.dateNote+'</small>':'')+'</td><td data-l="Källa"></td>';
