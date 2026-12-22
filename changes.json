@@ -1,18 +1,6 @@
 {
  "date": "2026-12-22",
- "changes": [
-  {
-   "key": "kramer-latest",
-   "vendor": "Kramer",
-   "url": "https://k.kramerav.com/support/downloads.asp",
-   "added": [
-    "12/22/2026 KDS-17-LITE Version: 2.4.15"
-   ],
-   "removed": [
-    "12/16/2026 KDS-100DEC-U Version: 1.07.66399"
-   ]
-  }
- ],
+ "changes": [],
  "unreadable": {
   "cisco-room-status": "Page.goto: Timeout 60000ms exceeded.\nCall log:\n  - navigating to \"https://www.cisco.com/c/en/us/support/collaboration-endpoints/spark-room-kit-series/series.htm",
   "cisco-desk-board-status": "Page.goto: Timeout 60000ms exceeded.\nCall log:\n  - navigating to \"https://www.cisco.com/c/en/us/support/collaboration-endpoints/desktop-collaboration-experience",
