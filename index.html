@@ -161,7 +161,10 @@ details.mine summary{cursor:pointer;font-weight:600;color:var(--accent-ink);font
 }
 th small{display:block;font-weight:400;color:var(--muted);font-size:12px}
 .ev .d{display:block}
+.vfx{display:none}
 @media (max-width:760px){
+.vfx{display:block;padding:0 20px 14px}
+#vf:not(.exp) button[aria-pressed="false"]:not([data-f="alla"]):not([data-f="min"]){display:none}
 .csum{display:block;margin:0;font-size:14px;color:var(--muted)}
 .cf>.card-h,.cf>.ch2{cursor:pointer;position:relative;padding-right:52px}
 .cf>.ch2:not(.card-h){padding-top:4px;padding-bottom:4px}
@@ -202,8 +205,9 @@ th small{display:block;font-weight:400;color:var(--muted);font-size:12px}
     <div class="q"><input type="search" id="q" placeholder="Sök produkt, version eller CVE" aria-label="Sök"><button type="button" class="tb" id="dgb">Veckosammanfattning</button></div>
     <div class="filters" id="vf" role="group" aria-label="Filtrera på tillverkare"></div>
     <p id="nyhint" hidden></p>
-    <p id="hint" hidden>Du har inte valt några leverantörer ännu, så allt visas. Öppna "Välj mina leverantörer" nedan.</p>
-    <details class="mine"><summary>Välj mina leverantörer</summary><div class="pick" id="mp"></div></details>
+    <p id="hint" hidden>Du har inte valt några leverantörer ännu, så allt visas. Tryck på en eller flera tillverkare för att välja.</p>
+    <div class="vfx"><button type="button" class="tb" id="vfx" aria-expanded="false" aria-controls="vf">Välj leverantörer</button></div>
+    <div id="mp" hidden></div>
     <div id="dgw" hidden><textarea id="dg" readonly aria-label="Veckosammanfattning"></textarea><div class="tools"><button type="button" class="tb" id="dgc">Kopiera</button></div></div>
   </section>
 
@@ -545,6 +549,7 @@ th small{display:block;font-weight:400;color:var(--muted);font-size:12px}
       put('hur','Så läser du märkningarna och datakällorna',0);
       autoOpen=false;
     }
+    (function(){var x=document.getElementById('vfx');x.addEventListener('click',function(){var e=vf.classList.toggle('exp');x.setAttribute('aria-expanded',e?'true':'false');x.textContent=e?'Dölj leverantörer':'Välj leverantörer'})})();
     buildBar();buildMine();buildIse();
     sv('radar.seen',D.updated);
 
