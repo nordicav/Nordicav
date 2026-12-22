@@ -1,1 +1,272 @@
-{}
+{
+ "AMX": {
+  "checked": "2026-12-22",
+  "reason": "bara manuellt inläst, ingen automatisk firmwarekontroll",
+  "status": "yellow"
+ },
+ "AVer": {
+  "checked": "2026-12-22",
+  "reason": "bara manuellt inläst, ingen automatisk firmwarekontroll",
+  "status": "yellow"
+ },
+ "Allsee": {
+  "checked": "2026-12-22",
+  "reason": "bara manuellt inläst, ingen automatisk firmwarekontroll",
+  "status": "yellow"
+ },
+ "Axis": {
+  "checked": "2026-12-22",
+  "reason": "bara manuellt inläst, ingen automatisk firmwarekontroll",
+  "status": "yellow"
+ },
+ "Barco": {
+  "checked": "2026-12-22",
+  "reason": "bara manuellt inläst, ingen automatisk firmwarekontroll",
+  "status": "yellow"
+ },
+ "Biamp": {
+  "checked": "2026-12-22",
+  "reason": "bara manuellt inläst, ingen automatisk firmwarekontroll",
+  "status": "yellow"
+ },
+ "Bose Professional": {
+  "checked": "2026-12-22",
+  "reason": "bara manuellt inläst, ingen automatisk firmwarekontroll",
+  "status": "yellow"
+ },
+ "Cisco": {
+  "checked": "2026-12-22",
+  "reason": "0 lästa, 0 misslyckade, bevakade sidor som inte gick att läsa: cisco-room-status, cisco-desk-board-status",
+  "status": "yellow"
+ },
+ "Cisco Control Hub": {
+  "checked": "2026-12-22",
+  "reason": "ingen version läst",
+  "status": "red"
+ },
+ "Clevertouch": {
+  "checked": "2026-12-22",
+  "reason": "ingen version läst",
+  "status": "red"
+ },
+ "Crestron": {
+  "checked": "2026-12-22",
+  "reason": "bara manuellt inläst, ingen automatisk firmwarekontroll",
+  "status": "yellow"
+ },
+ "Crestron XiO Cloud": {
+  "checked": "2026-12-22",
+  "reason": "ingen version läst",
+  "status": "red"
+ },
+ "EPOS": {
+  "checked": "2026-12-22",
+  "reason": "bara manuellt inläst, ingen automatisk firmwarekontroll",
+  "status": "yellow"
+ },
+ "Eptura": {
+  "checked": "2026-12-22",
+  "reason": "bara manuellt inläst, ingen automatisk firmwarekontroll",
+  "status": "yellow"
+ },
+ "Evoko": {
+  "checked": "2026-12-22",
+  "reason": "bara manuellt inläst, ingen automatisk firmwarekontroll",
+  "status": "yellow"
+ },
+ "Extron": {
+  "checked": "2026-12-22",
+  "reason": "bara manuellt inläst, ingen automatisk firmwarekontroll",
+  "status": "yellow"
+ },
+ "GoBright": {
+  "checked": "2026-12-22",
+  "reason": "bara manuellt inläst, ingen automatisk firmwarekontroll",
+  "status": "yellow"
+ },
+ "Google Meet": {
+  "checked": "2026-12-22",
+  "reason": "bara manuellt inläst, ingen automatisk firmwarekontroll",
+  "status": "yellow"
+ },
+ "Huddly": {
+  "checked": "2026-12-22",
+  "reason": "bara manuellt inläst, ingen automatisk firmwarekontroll",
+  "status": "yellow"
+ },
+ "Humly": {
+  "checked": "2026-12-22",
+  "reason": "ingen version läst",
+  "status": "red"
+ },
+ "Inera": {
+  "checked": "2026-12-22",
+  "reason": "ingen version läst",
+  "status": "red"
+ },
+ "Jabra": {
+  "checked": "2026-12-22",
+  "reason": "bara manuellt inläst, ingen automatisk firmwarekontroll",
+  "status": "yellow"
+ },
+ "Jabra Xpress": {
+  "checked": "2026-12-22",
+  "reason": "bara manuellt inläst, ingen automatisk firmwarekontroll",
+  "status": "yellow"
+ },
+ "Joan": {
+  "checked": "2026-12-22",
+  "reason": "bara manuellt inläst, ingen automatisk firmwarekontroll",
+  "status": "yellow"
+ },
+ "Kramer": {
+  "checked": "2026-12-22",
+  "reason": "bara manuellt inläst, ingen automatisk firmwarekontroll",
+  "status": "yellow"
+ },
+ "LG": {
+  "checked": "2026-12-22",
+  "reason": "ingen version läst",
+  "status": "red"
+ },
+ "Lenovo": {
+  "checked": "2026-12-22",
+  "reason": "bara manuellt inläst, ingen automatisk firmwarekontroll",
+  "status": "yellow"
+ },
+ "Logitech": {
+  "checked": "2026-12-22",
+  "reason": "bara manuellt inläst, ingen automatisk firmwarekontroll",
+  "status": "yellow"
+ },
+ "Logitech Sync": {
+  "checked": "2026-12-22",
+  "reason": "bara manuellt inläst, ingen automatisk firmwarekontroll",
+  "status": "yellow"
+ },
+ "Microsoft": {
+  "checked": "2026-12-22",
+  "reason": "bara manuellt inläst, ingen automatisk firmwarekontroll",
+  "status": "yellow"
+ },
+ "Mividas": {
+  "checked": "2026-12-22",
+  "reason": "ingen version läst",
+  "status": "red"
+ },
+ "Neat": {
+  "checked": "2026-12-22",
+  "reason": "bara manuellt inläst, ingen automatisk firmwarekontroll",
+  "status": "yellow"
+ },
+ "Neat Pulse": {
+  "checked": "2026-12-22",
+  "reason": "bara manuellt inläst, ingen automatisk firmwarekontroll",
+  "status": "yellow"
+ },
+ "Newline": {
+  "checked": "2026-12-22",
+  "reason": "26 uppgifter lästa automatiskt",
+  "status": "green"
+ },
+ "Owl Labs": {
+  "checked": "2026-12-22",
+  "reason": "ingen version läst",
+  "status": "red"
+ },
+ "Pexip": {
+  "checked": "2026-12-22",
+  "reason": "bara manuellt inläst, ingen automatisk firmwarekontroll",
+  "status": "yellow"
+ },
+ "Pexip Control Center": {
+  "checked": "2026-12-22",
+  "reason": "ingen version läst",
+  "status": "red"
+ },
+ "Philips": {
+  "checked": "2026-12-22",
+  "reason": "ingen version läst",
+  "status": "red"
+ },
+ "Poly": {
+  "checked": "2026-12-22",
+  "reason": "0 lästa, 0 misslyckade, bevakade sidor som inte gick att läsa: poly-4x",
+  "status": "yellow"
+ },
+ "Poly Lens": {
+  "checked": "2026-12-22",
+  "reason": "bara manuellt inläst, ingen automatisk firmwarekontroll",
+  "status": "yellow"
+ },
+ "Q-SYS": {
+  "checked": "2026-12-22",
+  "reason": "bara manuellt inläst, ingen automatisk firmwarekontroll",
+  "status": "yellow"
+ },
+ "Q-SYS Reflect": {
+  "checked": "2026-12-22",
+  "reason": "bara manuellt inläst, ingen automatisk firmwarekontroll",
+  "status": "yellow"
+ },
+ "Samsung": {
+  "checked": "2026-12-22",
+  "reason": "bara manuellt inläst, ingen automatisk firmwarekontroll",
+  "status": "yellow"
+ },
+ "Sefos": {
+  "checked": "2026-12-22",
+  "reason": "ingen version läst",
+  "status": "red"
+ },
+ "Sennheiser": {
+  "checked": "2026-12-22",
+  "reason": "bara manuellt inläst, ingen automatisk firmwarekontroll",
+  "status": "yellow"
+ },
+ "Shure": {
+  "checked": "2026-12-22",
+  "reason": "17 lästa, 0 misslyckade, bevakade sidor som inte gick att läsa: inga",
+  "status": "yellow"
+ },
+ "Smartsign": {
+  "checked": "2026-12-22",
+  "reason": "bara manuellt inläst, ingen automatisk firmwarekontroll",
+  "status": "yellow"
+ },
+ "Teams Pro Management": {
+  "checked": "2026-12-22",
+  "reason": "ingen version läst",
+  "status": "red"
+ },
+ "Visualised": {
+  "checked": "2026-12-22",
+  "reason": "ingen version läst",
+  "status": "red"
+ },
+ "Webex": {
+  "checked": "2026-12-22",
+  "reason": "bara manuellt inläst, ingen automatisk firmwarekontroll",
+  "status": "yellow"
+ },
+ "Yamaha": {
+  "checked": "2026-12-22",
+  "reason": "bara manuellt inläst, ingen automatisk firmwarekontroll",
+  "status": "yellow"
+ },
+ "Yealink": {
+  "checked": "2026-12-22",
+  "reason": "44 uppgifter lästa automatiskt",
+  "status": "green"
+ },
+ "Yealink YMCS": {
+  "checked": "2026-12-22",
+  "reason": "ingen version läst",
+  "status": "red"
+ },
+ "Zoom": {
+  "checked": "2026-12-22",
+  "reason": "bara manuellt inläst, ingen automatisk firmwarekontroll",
+  "status": "yellow"
+ }
+}

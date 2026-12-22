@@ -5418,8 +5418,9 @@
    "stream": null,
    "m": "Newline",
    "ver": "1.2.57",
-   "note": "Datum ej angivet av tillverkaren.",
-   "src": "<a href=\"https://newline-interactive.com/eu/tech-notes/\">Newline Europe, Tech Notes</a>"
+   "note": "Datum enligt Newline Europe.",
+   "src": "<a href=\"https://newline-interactive.com/eu/tech-notes/\">Newline Europe, Tech Notes</a>",
+   "date": "10 jul 2025"
   },
   {
    "name": "Vega Pro (Z24)",
