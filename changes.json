@@ -5,7 +5,12 @@
    "key": "kramer-latest",
    "vendor": "Kramer",
    "url": "https://k.kramerav.com/support/downloads.asp",
-   "first_run": true
+   "added": [
+    "12/22/2026 KDS-17-LITE Version: 2.4.15"
+   ],
+   "removed": [
+    "12/16/2026 KDS-100DEC-U Version: 1.07.66399"
+   ]
   }
  ],
  "unreadable": {
