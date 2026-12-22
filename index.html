@@ -123,6 +123,10 @@ details.mine summary{cursor:pointer;font-weight:600;color:var(--accent-ink);font
 .pick label{display:flex;gap:8px;align-items:center;min-height:32px;font-size:14px;cursor:pointer}
 .pick input{width:18px;height:18px;accent-color:var(--accent)}
 #hint{margin:0;padding:0 20px 14px;font-size:13px;color:var(--warn)}
+.seg{display:flex;gap:4px;margin:0 20px 14px;padding:4px;border:1px solid var(--line);border-radius:10px;max-width:420px}
+.seg button{flex:1;min-height:36px;border:0;border-radius:7px;background:transparent;color:var(--ink);font:600 13px var(--font-body);cursor:pointer}
+.seg button[aria-pressed="true"]{background:var(--ink);color:var(--surface)}
+.feed li.over{display:none}
 .feed{list-style:none;margin:0;padding:0 20px 20px;display:flex;flex-direction:column}
 .feed li{display:grid;grid-template-columns:92px minmax(0,1fr);gap:14px;padding:12px 0;border-top:1px solid var(--line)}
 .feed li:first-child{border-top:0}
@@ -198,7 +202,7 @@ th small{display:block;font-weight:400;color:var(--muted);font-size:12px}
 <body>
 <header class="bar"><div class="wrap">
   <div class="logo" aria-label="AVradar"><span aria-hidden="true">AV</span><span class="rd" aria-hidden="true">radar</span><i aria-hidden="true">.</i></div>
-  <nav aria-label="Huvudmeny"><a href="#vy">Min vy</a><a href="#firmware">Firmware</a><a href="#kommande">Nytt</a><a href="#partner">Företag</a><a href="#slapp">Historik</a><a href="#sakerhet">Säkerhet</a><a href="#ise">ISE</a><a href="#event">Event</a><a href="#hur">Hur data hämtas</a></nav>
+  <nav aria-label="Huvudmeny"><a href="#vy">Min vy</a><a href="#firmware">Firmware</a><a href="#kommande">Nytt</a><a href="#partner">Företag</a><a href="#sakerhet">Säkerhet</a><a href="#ise">ISE</a><a href="#event">Event</a><a href="#hur">Hur data hämtas</a></nav>
   <div class="stamp" id="stamp">Version 0.2</div>
 </div></header>
 
@@ -228,15 +232,23 @@ th small{display:block;font-weight:400;color:var(--muted);font-size:12px}
     <section class="card" id="firmware" aria-labelledby="fw-h">
       <div class="card-h">
         <span class="lbl">Firmware</span>
-        <h2 id="fw-h">Senaste versionerna vi hittat</h2>
-        <p class="sub">Alla rader är hämtade från tillverkarnas publika release notes. Kontrollera alltid tillverkarens egen sida innan du uppdaterar.</p>
+        <h2 id="fw-h">Firmware</h2>
+        <p class="sub">Senaste versionen för din utrustning, eller allt som har släppts på sistone. Kontrollera alltid tillverkarens egen sida innan du uppdaterar.</p>
       </div>
+      <div class="seg" role="group" aria-label="Välj visning av firmware"><button type="button" id="t-mk" aria-pressed="true">Per tillverkare</button><button type="button" id="t-sl" aria-pressed="false">Senaste släppen</button></div>
+      <div id="p-mk">
       <div class="tools"><button type="button" id="toggleAll" class="tb">Visa alla sammanfattningar</button></div>
       <div class="tw">
       <table>
         <thead><tr><th scope="col">Tillverkare och produkter</th><th scope="col">Version</th><th scope="col">Datum</th><th scope="col">Källa</th></tr></thead>
         <tbody id="tb"><tr><td colspan="4" class="muted">Läser in data…</td></tr></tbody>
       </table>
+      </div>
+      </div>
+      <div id="slapp" hidden>
+        <p class="fine pad">Nyast först. Listan är inte komplett: äldre versioner och produkter vi inte har läst saknas. Följer din vy. <a href="feed.xml">Atom-flöde</a> för alla släpp.</p>
+        <ul class="feed" id="feed"></ul>
+        <div class="tools"><button type="button" class="tb" id="more" hidden>Visa fler</button></div>
       </div>
     </section>
 
@@ -286,14 +298,6 @@ th small{display:block;font-weight:400;color:var(--muted);font-size:12px}
     <p class="fine pad" id="pjoin"></p>
   </section>
 
-  <section class="card" id="slapp" aria-labelledby="sl-h">
-    <div class="card-h">
-      <span class="lbl">Firmwarehistorik</span>
-      <h2 id="sl-h">Firmware i datumordning</h2>
-      <p class="sub">Varje version vi har läst med datum, nyast först. Listan är inte komplett: äldre versioner och produkter vi inte har läst saknas. Följer din vy. <a href="feed.xml">Atom-flöde</a> för alla släpp.</p>
-    </div>
-    <ul class="feed" id="feed"></ul>
-  </section>
 
   <section class="ise" id="ise" aria-labelledby="ise-h">
     <div>
@@ -520,10 +524,22 @@ th small{display:block;font-weight:400;color:var(--muted);font-size:12px}
         var cs=el('span','nsum');
         [[nSec,'Säkerhet','crit','#sakerhet'],[n,'Firmware','warn','#slapp'],[nProd,'Produktnyheter','auto','#kommande']].forEach(function(c){if(!c[0])return;var a=el('a','chip '+c[2],c[1]+' '+c[0]);a.href=c[3];cs.appendChild(a)});
         nh.appendChild(cs);
-        if(tot){var lb=el('label','onl');var cb=el('input');cb.type='checkbox';cb.id='onlynew';cb.checked=onlyNew;cb.addEventListener('change',function(){onlyNew=cb.checked;apply()});lb.appendChild(cb);lb.appendChild(el('span',null,'Visa endast nytt'));nh.appendChild(lb)}
+        if(tot){var lb=el('label','onl');var cb=el('input');cb.type='checkbox';cb.id='onlynew';cb.checked=onlyNew;cb.addEventListener('change',function(){onlyNew=cb.checked;if(onlyNew)showFw('sl');apply()});lb.appendChild(cb);lb.appendChild(el('span',null,'Visa endast nytt'));nh.appendChild(lb)}
       }
+      document.getElementById('t-sl').textContent='Senaste släppen'+(n?' ('+n+' nya)':'');
+      paginate();
       csums(nSec,n,nProd);
     }
+    /* firmware: två visningar */
+    var limit=20;
+    function paginate(){var seen=0;R.forEach(function(r){if(r.el.hidden)return;seen++;r.el.classList.toggle('over',seen>limit)});var mo=document.getElementById('more');mo.hidden=seen<=limit;mo.textContent='Visa fler ('+(seen-limit)+' till)'}
+    document.getElementById('more').addEventListener('click',function(){limit+=30;paginate()});
+    function showFw(v){var sl=v==='sl';document.getElementById('p-mk').hidden=sl;document.getElementById('slapp').hidden=!sl;document.getElementById('t-mk').setAttribute('aria-pressed',sl?'false':'true');document.getElementById('t-sl').setAttribute('aria-pressed',sl?'true':'false')}
+    document.getElementById('t-mk').addEventListener('click',function(){showFw('mk')});
+    document.getElementById('t-sl').addEventListener('click',function(){showFw('sl')});
+    function toReleases(){showFw('sl');cfOpenFor('#firmware');document.getElementById('firmware').scrollIntoView()}
+    document.addEventListener('click',function(e){var a=e.target.closest&&e.target.closest('a[href="#slapp"]');if(a){e.preventDefault();toReleases()}});
+    if(location.hash==='#slapp')setTimeout(toReleases,0);
     function btn(f,label,cls){var b=el('button',cls||null,label);b.type='button';b.setAttribute('data-f',f);b.setAttribute('aria-pressed','false');b.addEventListener('click',function(){if(f==='alla'||f==='min'){view=f;apply();return}var i=mine.indexOf(f);if(i>-1)mine.splice(i,1);else{mine.push(f);if(window.radarStat)window.radarStat('vy',f)}sv('radar.mine',mine);view=mine.length?'min':'alla';mp.textContent='';buildMine();buildBar();buildIse()});return b}
     function buildBar(){if(window.vfxCount)window.vfxCount();vf.textContent='';vf.appendChild(btn('alla','Alla'));vf.appendChild(btn('min','Min vy ('+mine.length+')','mine'));V.forEach(function(g){g[1].forEach(function(v){vf.appendChild(btn(v[0],v[1]))})});apply()}
     function box(group,key,label,list,onchg){var l=el('label');var i=el('input');i.type='checkbox';i.id=group+'-'+key;i.checked=list.indexOf(key)>-1;i.addEventListener('change',function(){var p=list.indexOf(key);if(i.checked&&p<0)list.push(key);if(!i.checked&&p>-1)list.splice(p,1);onchg()});l.appendChild(i);l.appendChild(el('span',null,label));return l}
@@ -533,7 +549,7 @@ th small{display:block;font-weight:400;color:var(--muted);font-size:12px}
     document.getElementById('q').addEventListener('input',function(e){qv=e.target.value;apply()});
     /* hopfällbara avsnitt på mobil */
     var MQ=window.matchMedia?window.matchMedia('(max-width:760px)'):{matches:false,addEventListener:function(){}};
-    var CFI=['firmware','sakerhet','event','kommande','partner','slapp','ise','nytt','hur'];
+    var CFI=['firmware','sakerhet','event','kommande','partner','ise','nytt','hur'];
     var OPN=ld('radar.open'),autoOpen=!Array.isArray(OPN);if(autoOpen)OPN=[];
     function cfSet(sec,open){sec.classList.toggle('open',open);var h=sec.querySelector(':scope>.card-h,:scope>.ch2');if(h)h.setAttribute('aria-expanded',open?'true':'false')}
     CFI.forEach(function(id){var sec=document.getElementById(id);if(!sec)return;sec.classList.add('cf');
@@ -553,13 +569,12 @@ th small{display:block;font-weight:400;color:var(--muted);font-size:12px}
         if(autoOpen&&nw&&OPN.indexOf(id)<0&&MQ.matches)cfSet(s,true)}
       function cnt(sel){return document.querySelectorAll(sel).length}
       function pl(k,a,b){return k+' '+(k===1?a:b)}
-      put('firmware',pl(cnt('#tb tr[data-m]:not([hidden])'),'rad','rader')+' i din vy',0);
+      put('firmware',pl(cnt('#tb tr[data-m]:not([hidden])'),'rad','rader')+' i din vy',n);
       var ks=KV?KV.items.filter(function(i){return vis(i.m)}).length:0;
       put('sakerhet',pl(cnt('#sec li[data-m]:not([hidden])'),'säkerhetspost','säkerhetsposter')+(KV?' och '+pl(ks,'post','poster')+' i CISA:s lista':''),nSec);
       put('event','ISE 2–5 feb, Enterprise Connect 23–25 mars, InfoComm 16–18 juni',0);
       put('kommande',pl(cnt('#nylist li[data-date]:not([hidden])'),'nyhet','nyheter')+' från tillverkarna',nProd);
       var pn=cnt('#plist>li:not(.muted)');put('partner',pn?pl(pn,'företag','företag')+' har anmält sig':'Inga företag anmälda ännu',0);
-      put('slapp',pl(cnt('#feed li:not([hidden])'),'version','versioner')+' i datumordning',n);
       put('ise','2–5 feb · '+pl(ise.length,'vald leverantör','valda leverantörer'),0);
       put('nytt',pl(cnt('#notes>*'),'utvald händelse','utvalda händelser')+' med bedömning',0);
       put('hur','Så läser du märkningarna och datakällorna',0);

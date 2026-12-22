@@ -1447,10 +1447,10 @@
  "releases": [
   {
    "m": "Kramer",
-   "text": "Ändring upptäckt på källan (kramer-latest). Läs sidan: 12/22/2026 KDS-17-LITE Version: 2.4.15",
+   "text": "KDS-17-LITE 2.4.15",
    "sort": "2026-12-22",
    "date": "22 dec 2026",
-   "st": "warn",
+   "st": "auto",
    "url": "https://k.kramerav.com/support/downloads.asp"
   },
   {
