@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>NordicAV</title>
-<meta name="claude:search" content="Svensk nyhets- och verktygssida för tekniker som underhåller videokonferensutrustning och mötesrum i Norden. Visar firmware per tillverkare och i datumordning, aktivt utnyttjade sårbarheter från CISA, jämförelse av videobars, ISE-förberedelser och en egen vy som sparas i webbläsaren. Liknar en branschtidning kombinerad med en patchradar.">
+<meta name="claude:search" content="Svensk nyhets- och verktygssida för tekniker som underhåller videokonferensutrustning och mötesrum i Norden. Visar firmware per tillverkare och i datumordning, sårbarheter som utnyttjas enligt CISA, jämförelse av videobars, ISE-förberedelser och en egen vy som sparas i webbläsaren. Liknar en branschtidning kombinerad med en patchradar.">
 <meta name="claude:viewport-fit-sides" content="cover">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Newsreader:opsz,wght@6..72,500;6..72,600&display=swap">
 <style>
@@ -370,11 +370,11 @@ th small{display:block;font-weight:400;color:var(--muted);font-size:12px}
       kevLi.textContent='';
       if(!KV){kevLi.appendChild(el('span')).appendChild(el('span','chip warn','Ej fullständig'));kevLi.appendChild(el('b',null,'CISA-listan kunde inte läsas'));kevLi.appendChild(el('span','d','Kontrollera tillverkarnas säkerhetsmeddelanden. NordicAV visar ingen "inga kända hot"-status utan data.'));return}
       var t=el('span');t.appendChild(el('span','chip auto','CISA KEV, hämtad '+sd(KV.fetched_at)));kevLi.appendChild(t);
-      kevLi.appendChild(el('b',null,'Aktivt utnyttjade sårbarheter i din vy'));
+      kevLi.appendChild(el('b',null,'Kontroll mot CISA:s lista över utnyttjade sårbarheter'));
       var d=el('span','d');
       var items=KV.items.filter(function(i){return vis(i.m)});
       var recent=items.filter(function(i){return i.added>=ago(D.updated,120)});
-      var txt=items.length?items.length+(items.length===1?' post':' poster')+' i CISA:s katalog för de leverantörer du ser. Senaste: ':'Inga poster hittades för de leverantörer du ser. ';
+      var txt=(recent.length?recent.length+(recent.length===1?' ny post':' nya poster')+' de senaste 120 dagarna. ':'Ingen ny post de senaste 120 dagarna för dina leverantörer. ')+(items.length?'Totalt '+items.length+(items.length===1?' post':' poster')+' i katalogen, senaste: ':'Inga poster alls hittades för de leverantörer du ser. ');
       d.appendChild(document.createTextNode(txt));
       items.slice(0,4).forEach(function(i,n){d.appendChild(document.createTextNode((n?'; ':'')+(N[i.m]||i.m)+' '+i.product+' '+i.cve+' ('+sd(i.added)+')'))});
       if(items.length)d.appendChild(document.createTextNode('. '));
