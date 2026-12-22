@@ -2294,6 +2294,150 @@
    "date": "10 okt 2026",
    "st": "auto",
    "url": "https://support.yealink.com/products/video-conferencing-product/m500/01985e4f62d6777086e03c87624c7a09?resourceType=1"
+  },
+  {
+   "m": "Yealink",
+   "text": "RoomPanel Plus 269.520.0.65 (slutsåld)",
+   "sort": "2026-12-21",
+   "date": "21 dec 2026",
+   "st": "auto",
+   "url": "https://support.yealink.com/docs/roompanel-plus/roompanel-plus-269-520-0-65-firmware-release-note/05b249e82f144a59a0c6a6a2b3754b06"
+  },
+  {
+   "m": "Yealink",
+   "text": "RoomPanel 147.520.0.70 (slutsåld)",
+   "sort": "2026-12-21",
+   "date": "21 dec 2026",
+   "st": "auto",
+   "url": "https://support.yealink.com/docs/roompanel/roompanel-147-520-0-70-firmware-release-note/16b2d30cb45e413ca0648a60f20ad24d"
+  },
+  {
+   "m": "Yealink",
+   "text": "MeetingBoard (Windows) 155.15.1.122 (slutsåld)",
+   "sort": "2026-03-13",
+   "date": "13 mar 2026",
+   "st": "auto",
+   "url": "https://support.yealink.com/docs/meetingboard-windows/meetingboard-155-15-1-122-firmware-release-note/ff2b1cf6baba40c78d8cffd0fb4d2aa6"
+  },
+  {
+   "m": "Yealink",
+   "text": "MeetingBoard 155.15.0.120 (slutsåld)",
+   "sort": "2026-02-12",
+   "date": "12 feb 2026",
+   "st": "auto",
+   "url": "https://support.yealink.com/docs/meetingboard/meetingboard-155-15-0-120-firmware-release-note/84e935ff81fc4fec81960aa24a2798fa"
+  },
+  {
+   "m": "Yealink",
+   "text": "MeetingBar A20 133.320.0.140 (slutsåld)",
+   "sort": "2026-02-09",
+   "date": "9 feb 2026",
+   "st": "auto",
+   "url": "https://support.yealink.com/docs/a20/meetingbar-a20-133-320-0-140-firmware-release-note/8667307544a74f45816090ee48227a6a"
+  },
+  {
+   "m": "Newline",
+   "text": "Elara Elite (26QELT) 1.4.29",
+   "sort": "2026-08-17",
+   "date": "17 aug 2026",
+   "st": "auto",
+   "url": "https://newline-interactive.com/eu/tech-notes/"
+  },
+  {
+   "m": "Newline",
+   "text": "Elara Elite (26Q) 1.5.19",
+   "sort": "2026-10-09",
+   "date": "9 okt 2026",
+   "st": "auto",
+   "url": "https://newline-interactive.com/eu/tech-notes/"
+  },
+  {
+   "m": "Newline",
+   "text": "Elara Pro (23QCA+) 3.5.13",
+   "sort": "2026-11-03",
+   "date": "3 nov 2026",
+   "st": "auto",
+   "url": "https://newline-interactive.com/eu/tech-notes/"
+  },
+  {
+   "m": "Newline",
+   "text": "CA (23QCA) 3.4.19",
+   "sort": "2026-06-30",
+   "date": "30 jun 2026",
+   "st": "auto",
+   "url": "https://newline-interactive.com/eu/tech-notes/"
+  },
+  {
+   "m": "Newline",
+   "text": "AS (23QAS) 1.0.87",
+   "sort": "2026-05-19",
+   "date": "19 maj 2026",
+   "st": "auto",
+   "url": "https://newline-interactive.com/eu/tech-notes/"
+  },
+  {
+   "m": "Newline",
+   "text": "Lyra (21Q 4 GB) 1.2.77",
+   "sort": "2026-10-15",
+   "date": "15 okt 2026",
+   "st": "auto",
+   "url": "https://newline-interactive.com/eu/tech-notes/"
+  },
+  {
+   "m": "Newline",
+   "text": "Vega Pro (Z24) 1.1.64",
+   "sort": "2026-07-23",
+   "date": "23 jul 2026",
+   "st": "auto",
+   "url": "https://newline-interactive.com/eu/tech-notes/"
+  },
+  {
+   "m": "Newline",
+   "text": "DV One+ (DV24Plus) 1.0.94",
+   "sort": "2026-11-05",
+   "date": "5 nov 2026",
+   "st": "auto",
+   "url": "https://newline-interactive.com/eu/tech-notes/"
+  },
+  {
+   "m": "Newline",
+   "text": "STV+ (STV24Plus) 2.0.16",
+   "sort": "2026-10-09",
+   "date": "9 okt 2026",
+   "st": "auto",
+   "url": "https://newline-interactive.com/eu/tech-notes/"
+  },
+  {
+   "m": "Newline",
+   "text": "DSX (DSX26) 2.0.7",
+   "sort": "2026-11-05",
+   "date": "5 nov 2026",
+   "st": "auto",
+   "url": "https://newline-interactive.com/eu/tech-notes/"
+  },
+  {
+   "m": "Newline",
+   "text": "XRT (XRT26) 1.0.15",
+   "sort": "2026-11-05",
+   "date": "5 nov 2026",
+   "st": "auto",
+   "url": "https://newline-interactive.com/eu/tech-notes/"
+  },
+  {
+   "m": "Newline",
+   "text": "S-serien (S26) 1.2.7",
+   "sort": "2026-11-23",
+   "date": "23 nov 2026",
+   "st": "auto",
+   "url": "https://newline-interactive.com/eu/tech-notes/"
+  },
+  {
+   "m": "Newline",
+   "text": "OPS EDLA (3588) 1.1.18",
+   "sort": "2026-12-21",
+   "date": "21 dec 2026",
+   "st": "auto",
+   "url": "https://newline-interactive.com/eu/tech-notes/"
   }
  ],
  "security": [
@@ -2570,7 +2714,7 @@
     "CP960 UVC Zoom Rooms Kit, CP960 USB Mode",
     "RoomPanel, RoomPanel Plus, RoomCast, RoomCast for Zoom Rooms, RCH40, VCH51, CTP20"
    ],
-   "note": "Listan är Yealinks flik EOS Product (End of Sale), läst 21 dec 2026. Datum per produkt är inte lästa. Yealink anger inte där om säkerhetsrättningar fortfarande ges.",
+   "note": "Listan är Yealinks flik EOS Product (End of Sale). Slutsåld betyder inte att firmwaren slutat komma. Ny firmware under 2026 enligt produktsidorna: RoomPanel Plus 269.520.0.65 (21 dec 2026); RoomPanel 147.520.0.70 (21 dec 2026); MeetingBoard (Windows) 155.15.1.122 (13 mar 2026); MeetingBoard 155.15.0.120 (12 feb 2026); MeetingBar A20 133.320.0.140 (9 feb 2026). Kontrollerad 22 dec 2026.",
    "src": "<a href=\"https://support.yealink.com/categories/video-conferencing-product/01985e29c13c770bbc41c9e7fed61696\">Yealink support</a>"
   },
   {
@@ -3279,7 +3423,9 @@
    "stream": null,
    "m": "Yealink",
    "note": "Slutsåld 31 jan 2025. Första året efter försäljningsstopp ingår teknisk support och säkerhetsfixar. Ersättare enligt Yealink: MeetingBar A40.",
-   "src": "<a href=\"https://support.yealink.com/categories/video-conferencing-product/01985e29c13c770bbc41c9e7fed61696\">Yealink Support</a>"
+   "src": "<a href=\"https://support.yealink.com/categories/video-conferencing-product/01985e29c13c770bbc41c9e7fed61696\">Yealink Support</a>",
+   "ver": "133.320.0.140",
+   "date": "9 feb 2026"
   },
   {
    "name": "MeetingBar A10",
@@ -5111,47 +5257,269 @@
    "note": "Release notes daterade 28 nov 2024. Clevertouch anger inget versionsnummer i release notes, bara datum. Senaste release notes är från 2024."
   },
   {
+   "name": "Elara Elite (26QELT)",
+   "kind": "Interaktiv skärm",
+   "stream": null,
+   "m": "Newline",
+   "ver": "1.4.29",
+   "note": "Datum enligt Newline Europe.",
+   "src": "<a href=\"https://newline-interactive.com/eu/tech-notes/\">Newline Europe, Tech Notes</a>",
+   "date": "17 aug 2026"
+  },
+  {
+   "name": "Elara Elite (26Q)",
+   "kind": "Interaktiv skärm",
+   "stream": null,
+   "m": "Newline",
+   "ver": "1.5.19",
+   "note": "Datum enligt Newline Europe.",
+   "src": "<a href=\"https://newline-interactive.com/eu/tech-notes/\">Newline Europe, Tech Notes</a>",
+   "date": "9 okt 2026"
+  },
+  {
+   "name": "Elara Pro (23QCA+)",
+   "kind": "Interaktiv skärm",
+   "stream": null,
+   "m": "Newline",
+   "ver": "3.5.13",
+   "note": "Datum enligt Newline Europe.",
+   "src": "<a href=\"https://newline-interactive.com/eu/tech-notes/\">Newline Europe, Tech Notes</a>",
+   "date": "3 nov 2026"
+  },
+  {
+   "name": "CA (23QCA)",
+   "kind": "Interaktiv skärm",
+   "stream": null,
+   "m": "Newline",
+   "ver": "3.4.19",
+   "note": "Datum enligt Newline Europe.",
+   "src": "<a href=\"https://newline-interactive.com/eu/tech-notes/\">Newline Europe, Tech Notes</a>",
+   "date": "30 jun 2026"
+  },
+  {
+   "name": "AS (23QAS)",
+   "kind": "Interaktiv skärm",
+   "stream": null,
+   "m": "Newline",
+   "ver": "1.0.87",
+   "note": "Datum enligt Newline Europe.",
+   "src": "<a href=\"https://newline-interactive.com/eu/tech-notes/\">Newline Europe, Tech Notes</a>",
+   "date": "19 maj 2026"
+  },
+  {
+   "name": "Lyra Pro (23QA)",
+   "kind": "Interaktiv skärm",
+   "stream": null,
+   "m": "Newline",
+   "ver": "2.4.37",
+   "note": "Newline anger inget fullständigt datum för versionen.",
+   "src": "<a href=\"https://newline-interactive.com/eu/tech-notes/\">Newline Europe, Tech Notes</a>"
+  },
+  {
+   "name": "Lyra (21Q 4 GB)",
+   "kind": "Interaktiv skärm",
+   "stream": null,
+   "m": "Newline",
+   "ver": "1.2.77",
+   "note": "Datum enligt Newline Europe.",
+   "src": "<a href=\"https://newline-interactive.com/eu/tech-notes/\">Newline Europe, Tech Notes</a>",
+   "date": "15 okt 2026"
+  },
+  {
+   "name": "Lyra (21Q 8 GB)",
+   "kind": "Interaktiv skärm",
+   "stream": null,
+   "m": "Newline",
+   "ver": "1.2.49",
+   "note": "Datum enligt Newline Europe.",
+   "src": "<a href=\"https://newline-interactive.com/eu/tech-notes/\">Newline Europe, Tech Notes</a>",
+   "date": "10 feb 2025"
+  },
+  {
+   "name": "Elara (22Q)",
+   "kind": "Interaktiv skärm",
+   "stream": null,
+   "m": "Newline",
+   "ver": "1.2.57",
+   "note": "Newline anger inget fullständigt datum för versionen.",
+   "src": "<a href=\"https://newline-interactive.com/eu/tech-notes/\">Newline Europe, Tech Notes</a>"
+  },
+  {
+   "name": "Vega Pro (Z24)",
+   "kind": "Interaktiv skärm",
+   "stream": null,
+   "m": "Newline",
+   "ver": "1.1.64",
+   "note": "Datum enligt Newline Europe.",
+   "src": "<a href=\"https://newline-interactive.com/eu/tech-notes/\">Newline Europe, Tech Notes</a>",
+   "date": "23 jul 2026"
+  },
+  {
+   "name": "Vega (22Z)",
+   "kind": "Interaktiv skärm",
+   "stream": null,
+   "m": "Newline",
+   "ver": "1.2.43",
+   "note": "Datum enligt Newline Europe.",
+   "src": "<a href=\"https://newline-interactive.com/eu/tech-notes/\">Newline Europe, Tech Notes</a>",
+   "date": "19 feb 2024"
+  },
+  {
+   "name": "DV One+ (DV24Plus)",
+   "kind": "Interaktiv skärm",
+   "stream": null,
+   "m": "Newline",
+   "ver": "1.0.94",
+   "note": "Datum enligt Newline Europe.",
+   "src": "<a href=\"https://newline-interactive.com/eu/tech-notes/\">Newline Europe, Tech Notes</a>",
+   "date": "5 nov 2026"
+  },
+  {
+   "name": "STV+ (STV24Plus)",
+   "kind": "Interaktiv skärm",
+   "stream": null,
+   "m": "Newline",
+   "ver": "2.0.16",
+   "note": "Datum enligt Newline Europe.",
+   "src": "<a href=\"https://newline-interactive.com/eu/tech-notes/\">Newline Europe, Tech Notes</a>",
+   "date": "9 okt 2026"
+  },
+  {
+   "name": "DSX (DSX26)",
+   "kind": "Interaktiv skärm",
+   "stream": null,
+   "m": "Newline",
+   "ver": "2.0.7",
+   "note": "Datum enligt Newline Europe.",
+   "src": "<a href=\"https://newline-interactive.com/eu/tech-notes/\">Newline Europe, Tech Notes</a>",
+   "date": "5 nov 2026"
+  },
+  {
+   "name": "XRT (XRT26)",
+   "kind": "Interaktiv skärm",
+   "stream": null,
+   "m": "Newline",
+   "ver": "1.0.15",
+   "note": "Datum enligt Newline Europe.",
+   "src": "<a href=\"https://newline-interactive.com/eu/tech-notes/\">Newline Europe, Tech Notes</a>",
+   "date": "5 nov 2026"
+  },
+  {
+   "name": "C-serien (C23)",
+   "kind": "Interaktiv skärm",
+   "stream": null,
+   "m": "Newline",
+   "ver": "1.3.9",
+   "note": "Datum enligt Newline Europe.",
+   "src": "<a href=\"https://newline-interactive.com/eu/tech-notes/\">Newline Europe, Tech Notes</a>",
+   "date": "20 nov 2025"
+  },
+  {
+   "name": "S-serien (S23)",
+   "kind": "Interaktiv skärm",
+   "stream": null,
+   "m": "Newline",
+   "ver": "0.0.33",
+   "note": "Datum enligt Newline Europe.",
+   "src": "<a href=\"https://newline-interactive.com/eu/tech-notes/\">Newline Europe, Tech Notes</a>",
+   "date": "5 aug 2025"
+  },
+  {
+   "name": "S-serien (S26)",
+   "kind": "Interaktiv skärm",
+   "stream": null,
+   "m": "Newline",
+   "ver": "1.2.7",
+   "note": "Datum enligt Newline Europe.",
+   "src": "<a href=\"https://newline-interactive.com/eu/tech-notes/\">Newline Europe, Tech Notes</a>",
+   "date": "23 nov 2026"
+  },
+  {
+   "name": "RS+ (19RS)",
+   "kind": "Interaktiv skärm",
+   "stream": null,
+   "m": "Newline",
+   "ver": "1.6.22",
+   "note": "Datum enligt Newline Europe.",
+   "src": "<a href=\"https://newline-interactive.com/eu/tech-notes/\">Newline Europe, Tech Notes</a>",
+   "date": "29 jun 2023"
+  },
+  {
+   "name": "Naos+ (21IP)",
+   "kind": "Interaktiv skärm",
+   "stream": null,
+   "m": "Newline",
+   "ver": "4.8",
+   "note": "Datum enligt Newline Europe.",
+   "src": "<a href=\"https://newline-interactive.com/eu/tech-notes/\">Newline Europe, Tech Notes</a>",
+   "date": "14 aug 2024"
+  },
+  {
+   "name": "Naos (20UP)",
+   "kind": "Interaktiv skärm",
+   "stream": null,
+   "m": "Newline",
+   "ver": "4.6.4",
+   "note": "Datum enligt Newline Europe.",
+   "src": "<a href=\"https://newline-interactive.com/eu/tech-notes/\">Newline Europe, Tech Notes</a>",
+   "date": "16 maj 2023"
+  },
+  {
+   "name": "Atlas (20ER)",
+   "kind": "Interaktiv skärm",
+   "stream": null,
+   "m": "Newline",
+   "ver": "4.6.4",
+   "note": "Datum enligt Newline Europe.",
+   "src": "<a href=\"https://newline-interactive.com/eu/tech-notes/\">Newline Europe, Tech Notes</a>",
+   "date": "16 maj 2023"
+  },
+  {
+   "name": "Mira (20HO)",
+   "kind": "Interaktiv skärm",
+   "stream": null,
+   "m": "Newline",
+   "ver": "4.6.4",
+   "note": "Datum enligt Newline Europe.",
+   "src": "<a href=\"https://newline-interactive.com/eu/tech-notes/\">Newline Europe, Tech Notes</a>",
+   "date": "16 maj 2023"
+  },
+  {
+   "name": "Flex (AIO2721)",
+   "kind": "Interaktiv skärm",
+   "stream": null,
+   "m": "Newline",
+   "ver": "M03",
+   "note": "Datum enligt Newline Europe.",
+   "src": "<a href=\"https://newline-interactive.com/eu/tech-notes/\">Newline Europe, Tech Notes</a>",
+   "date": "5 okt 2021"
+  },
+  {
+   "name": "OPS EDLA (3588)",
+   "kind": "OPS-dator",
+   "stream": null,
+   "m": "Newline",
+   "ver": "1.1.18",
+   "note": "Datum enligt Newline Europe.",
+   "src": "<a href=\"https://newline-interactive.com/eu/tech-notes/\">Newline Europe, Tech Notes</a>",
+   "date": "21 dec 2026"
+  },
+  {
+   "name": "OPS EDLA (WB7611A)",
+   "kind": "OPS-dator",
+   "stream": null,
+   "m": "Newline",
+   "ver": "1.1.8",
+   "note": "Datum enligt Newline Europe.",
+   "src": "<a href=\"https://newline-interactive.com/eu/tech-notes/\">Newline Europe, Tech Notes</a>",
+   "date": "4 dec 2025"
+  },
+  {
    "name": "Q Ultra-serien",
    "kind": "Interaktiv skärm",
    "stream": null,
    "m": "Newline",
    "ver": "1.5.3",
-   "src": "<a href=\"https://newlineinteractive.freshdesk.com/support/solutions/articles/8000109794-current-firmware-versions\">Newline, aktuella firmwareversioner</a>",
-   "note": "Sidan anger inget datum per modell, bara att listan uppdaterades 30 sep 2026."
-  },
-  {
-   "name": "Q Pro (QA)-serien",
-   "kind": "Interaktiv skärm",
-   "stream": null,
-   "m": "Newline",
-   "ver": "1.4.23",
-   "src": "<a href=\"https://newlineinteractive.freshdesk.com/support/solutions/articles/8000109794-current-firmware-versions\">Newline, aktuella firmwareversioner</a>",
-   "note": "Sidan anger inget datum per modell, bara att listan uppdaterades 30 sep 2026."
-  },
-  {
-   "name": "Q-serien",
-   "kind": "Interaktiv skärm",
-   "stream": null,
-   "m": "Newline",
-   "ver": "1.2.75",
-   "src": "<a href=\"https://newlineinteractive.freshdesk.com/support/solutions/articles/8000109794-current-firmware-versions\">Newline, aktuella firmwareversioner</a>",
-   "note": "Sidan anger inget datum per modell, bara att listan uppdaterades 30 sep 2026."
-  },
-  {
-   "name": "Z Pro-serien",
-   "kind": "Interaktiv skärm",
-   "stream": null,
-   "m": "Newline",
-   "ver": "1.1.60",
-   "src": "<a href=\"https://newlineinteractive.freshdesk.com/support/solutions/articles/8000109794-current-firmware-versions\">Newline, aktuella firmwareversioner</a>",
-   "note": "Sidan anger inget datum per modell, bara att listan uppdaterades 30 sep 2026."
-  },
-  {
-   "name": "Z-serien",
-   "kind": "Interaktiv skärm",
-   "stream": null,
-   "m": "Newline",
-   "ver": "1.2.43",
    "src": "<a href=\"https://newlineinteractive.freshdesk.com/support/solutions/articles/8000109794-current-firmware-versions\">Newline, aktuella firmwareversioner</a>",
    "note": "Sidan anger inget datum per modell, bara att listan uppdaterades 30 sep 2026."
   },
@@ -5170,15 +5538,6 @@
    "stream": null,
    "m": "Newline",
    "ver": "2.0.46",
-   "src": "<a href=\"https://newlineinteractive.freshdesk.com/support/solutions/articles/8000109794-current-firmware-versions\">Newline, aktuella firmwareversioner</a>",
-   "note": "Sidan anger inget datum per modell, bara att listan uppdaterades 30 sep 2026."
-  },
-  {
-   "name": "RS+-serien",
-   "kind": "Interaktiv skärm",
-   "stream": null,
-   "m": "Newline",
-   "ver": "1.6.22",
    "src": "<a href=\"https://newlineinteractive.freshdesk.com/support/solutions/articles/8000109794-current-firmware-versions\">Newline, aktuella firmwareversioner</a>",
    "note": "Sidan anger inget datum per modell, bara att listan uppdaterades 30 sep 2026."
   },
@@ -5206,33 +5565,6 @@
    "stream": null,
    "m": "Newline",
    "ver": "1.5.2",
-   "src": "<a href=\"https://newlineinteractive.freshdesk.com/support/solutions/articles/8000109794-current-firmware-versions\">Newline, aktuella firmwareversioner</a>",
-   "note": "Sidan anger inget datum per modell, bara att listan uppdaterades 30 sep 2026."
-  },
-  {
-   "name": "Flex-serien",
-   "kind": "Interaktiv skärm",
-   "stream": null,
-   "m": "Newline",
-   "ver": "M03",
-   "src": "<a href=\"https://newlineinteractive.freshdesk.com/support/solutions/articles/8000109794-current-firmware-versions\">Newline, aktuella firmwareversioner</a>",
-   "note": "Sidan anger inget datum per modell, bara att listan uppdaterades 30 sep 2026."
-  },
-  {
-   "name": "DV+-serien",
-   "kind": "Interaktiv skärm",
-   "stream": null,
-   "m": "Newline",
-   "ver": "1.0.97",
-   "src": "<a href=\"https://newlineinteractive.freshdesk.com/support/solutions/articles/8000109794-current-firmware-versions\">Newline, aktuella firmwareversioner</a>",
-   "note": "Sidan anger inget datum per modell, bara att listan uppdaterades 30 sep 2026."
-  },
-  {
-   "name": "DSX-serien",
-   "kind": "Interaktiv skärm",
-   "stream": null,
-   "m": "Newline",
-   "ver": "1.0.17",
    "src": "<a href=\"https://newlineinteractive.freshdesk.com/support/solutions/articles/8000109794-current-firmware-versions\">Newline, aktuella firmwareversioner</a>",
    "note": "Sidan anger inget datum per modell, bara att listan uppdaterades 30 sep 2026."
   },
