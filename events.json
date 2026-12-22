@@ -1,0 +1,2130 @@
+{
+ "vertical": "av",
+ "updated": "2026-12-22",
+ "events": [
+  {
+   "id": "5995e2c4ba30",
+   "type": "firmware",
+   "vendor_id": "kramer",
+   "product_ids": [],
+   "date": "2026-12-22",
+   "title": "KDS-17-LITE 2.4.15",
+   "url": "https://k.kramerav.com/support/downloads.asp",
+   "check": "source"
+  },
+  {
+   "id": "e257559445b5",
+   "type": "firmware",
+   "vendor_id": "yealink",
+   "product_ids": [],
+   "date": "2026-12-21",
+   "title": "RoomPanel Plus 269.520.0.65 (slutsåld)",
+   "url": "https://support.yealink.com/docs/roompanel-plus/roompanel-plus-269-520-0-65-firmware-release-note/05b249e82f144a59a0c6a6a2b3754b06",
+   "check": "source"
+  },
+  {
+   "id": "c6d826fd99a5",
+   "type": "firmware",
+   "vendor_id": "yealink",
+   "product_ids": [],
+   "date": "2026-12-21",
+   "title": "RoomPanel E2 324.520.0.45",
+   "url": "https://support.yealink.com/products/video-conferencing-product/roompanel-e2/0198ab6d46677286b58a9ceb59d84193?resourceType=1",
+   "check": "source"
+  },
+  {
+   "id": "801c21e38276",
+   "type": "firmware",
+   "vendor_id": "newline",
+   "product_ids": [],
+   "date": "2026-12-21",
+   "title": "OPS EDLA (3588) 1.1.18",
+   "url": "https://newline-interactive.com/eu/tech-notes/",
+   "check": "source"
+  },
+  {
+   "id": "7c29371f1ff3",
+   "type": "firmware",
+   "vendor_id": "yealink",
+   "product_ids": [],
+   "date": "2026-12-21",
+   "title": "RoomPanel 147.520.0.70 (slutsåld)",
+   "url": "https://support.yealink.com/docs/roompanel/roompanel-147-520-0-70-firmware-release-note/16b2d30cb45e413ca0648a60f20ad24d",
+   "check": "source"
+  },
+  {
+   "id": "0b329f0a2c57",
+   "type": "product",
+   "vendor_id": "logitech",
+   "product_ids": [],
+   "date": "2026-12-21",
+   "title": "Rally AI Camera",
+   "url": "https://hub.sync.logitech.com/rallybar/post/collabos-2-2-0-2-2-166-pDLzDkPODOppW3d",
+   "status": "supported"
+  },
+  {
+   "id": "7c45d96e6aaa",
+   "type": "firmware",
+   "vendor_id": "kramer",
+   "product_ids": [],
+   "date": "2026-12-20",
+   "title": "KDS-17EN, KDS-17DEC, KDS-17EN-SW2 2.4.15",
+   "url": "https://k.kramerav.com/support/downloads.asp",
+   "check": "source"
+  },
+  {
+   "id": "6aa87634234a",
+   "type": "firmware",
+   "vendor_id": "eptura",
+   "product_ids": [],
+   "date": "2026-12-19",
+   "title": "Device Hub 3.54.0",
+   "url": "https://knowledge.eptura.com/Engage/Whats_New/Screens_and_devices",
+   "check": "source"
+  },
+  {
+   "id": "c4deaa31259a",
+   "type": "firmware",
+   "vendor_id": "logitech",
+   "product_ids": [],
+   "date": "2026-12-18",
+   "title": "Rally Bar Huddle CollabOS 2.3 (2.3.59)",
+   "url": "https://hub.sync.logitech.com/rallybarhuddle/post/collabos-2-3-2-3-59-qLjAHHbp9CttoU8",
+   "check": "source"
+  },
+  {
+   "id": "542180760990",
+   "type": "firmware",
+   "vendor_id": "logitech",
+   "product_ids": [],
+   "date": "2026-12-18",
+   "title": "Rally Board 65 CollabOS 2.3 (2.3.64)",
+   "url": "https://hub.sync.logitech.com/rallyboard65/post/collabos-2-3-2-3-64-srfwwdPJiRDOaWV",
+   "check": "source"
+  },
+  {
+   "id": "37b1e09c24fb",
+   "type": "firmware",
+   "vendor_id": "logitech",
+   "product_ids": [],
+   "date": "2026-12-18",
+   "title": "Rally Bar och Rally Bar Mini CollabOS 2.3 (2.3.82)",
+   "url": "https://hub.sync.logitech.com/rallybar/post/collabos-2-3-2-3-82-NF1ePsOCl8sorDB",
+   "check": "source"
+  },
+  {
+   "id": "8ad76c2de887",
+   "type": "firmware",
+   "vendor_id": "kramer",
+   "product_ids": [],
+   "date": "2026-12-16",
+   "title": "FC-6 2.19.63036",
+   "url": "https://k.kramerav.com/support/downloads.asp",
+   "check": "source"
+  },
+  {
+   "id": "52cb44e313d4",
+   "type": "firmware",
+   "vendor_id": "shure",
+   "product_ids": [],
+   "date": "2026-12-16",
+   "title": "Designer 6.11.2",
+   "url": "https://www.shure.com/en-US/support/downloads/software-firmware-archive",
+   "check": "source"
+  },
+  {
+   "id": "246265f5c6b5",
+   "type": "firmware",
+   "vendor_id": "kramer",
+   "product_ids": [],
+   "date": "2026-12-16",
+   "title": "KDS-100DEC-U 1.07.66399",
+   "url": "https://k.kramerav.com/support/downloads.asp",
+   "check": "source"
+  },
+  {
+   "id": "96f999682dc9",
+   "type": "security",
+   "vendor_id": "yealink",
+   "product_ids": [
+    "yealink-meetingbar-a40"
+   ],
+   "date": "2026-12-15",
+   "title": "MeetingBar A40: rättad version 289.320.0.106",
+   "url": "https://www.yealink.com/en/trust-center/security-bulletins/arbitrary-file-read-and-write-vulnerability-in-file-transfer-of-yealink-devices",
+   "fixed_version": "289.320.0.106"
+  },
+  {
+   "id": "95512e535aab",
+   "type": "security",
+   "vendor_id": "yealink",
+   "product_ids": [
+    "yealink-ctp25"
+   ],
+   "date": "2026-12-15",
+   "title": "CTP25: rättad version 311.320.0.137",
+   "url": "https://www.yealink.com/en/trust-center/security-bulletins/arbitrary-file-read-and-write-vulnerability-in-file-transfer-of-yealink-devices",
+   "fixed_version": "311.320.0.137"
+  },
+  {
+   "id": "80eb3707f3a4",
+   "type": "product",
+   "vendor_id": "barco",
+   "product_ids": [],
+   "date": "2026-12-15",
+   "title": "Årssammanfattning för 2026",
+   "url": "https://www.barco.com/en/news",
+   "status": "news"
+  },
+  {
+   "id": "61fe870f6dfc",
+   "type": "firmware",
+   "vendor_id": "huddly",
+   "product_ids": [],
+   "date": "2026-12-14",
+   "title": "L1 och S1 2.0.7",
+   "url": "https://www.huddly.com/software-releases/",
+   "check": "source"
+  },
+  {
+   "id": "455f409fae58",
+   "type": "firmware",
+   "vendor_id": "gobright",
+   "product_ids": [],
+   "date": "2026-12-11",
+   "title": "Custom Resource Booking",
+   "url": "https://gobright.com/help-center/release-notes-updates/",
+   "check": "source"
+  },
+  {
+   "id": "942223bba6e1",
+   "type": "firmware",
+   "vendor_id": "microsoft",
+   "product_ids": [],
+   "date": "2026-12-10",
+   "title": "Teams Rooms Windows 5.7.208.0",
+   "url": "https://learn.microsoft.com/en-us/microsoftteams/rooms/rooms-release-note?tabs=Windows",
+   "check": "source"
+  },
+  {
+   "id": "e329ff8f5132",
+   "type": "firmware",
+   "vendor_id": "eptura",
+   "product_ids": [],
+   "date": "2026-12-09",
+   "title": "Sensorintegration 1.0.14",
+   "url": "https://knowledge.eptura.com/Engage/Whats_New/Screens_and_devices",
+   "check": "source"
+  },
+  {
+   "id": "7416ebb72e81",
+   "type": "security",
+   "vendor_id": "neat",
+   "product_ids": [],
+   "date": "2026-12-09",
+   "title": "CVE-2026-142748 .NET Framework: aktivt utnyttjad",
+   "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
+   "cve": "CVE-2026-142748"
+  },
+  {
+   "id": "e3e2e8bbd266",
+   "type": "firmware",
+   "vendor_id": "barco",
+   "product_ids": [],
+   "date": "2026-12-08",
+   "title": "ClickShare CX-50 2.27.3.5",
+   "url": "https://www.barco.com/en/support/software/R3306680",
+   "check": "source"
+  },
+  {
+   "id": "a7f16abbf398",
+   "type": "firmware",
+   "vendor_id": "cisco",
+   "product_ids": [],
+   "date": "2026-12-08",
+   "title": "RoomOS 27.1.1.5",
+   "url": "https://help.webex.com/article/6ger7db/What-s-New-in-RoomOS",
+   "check": "source"
+  },
+  {
+   "id": "826e3e12f0dc",
+   "type": "firmware",
+   "vendor_id": "yealink",
+   "product_ids": [],
+   "date": "2026-12-08",
+   "title": "Windows-lösningen V40.0.0 (MCore 4, SmartVision 80, AVHub m.fl.)",
+   "url": "https://support.yealink.com/docs/firmware-version-matching-list/v40-0-0-matching-list/32122ec83c9545e2a8935fa001716a18",
+   "check": "source"
+  },
+  {
+   "id": "30f34e5fddc1",
+   "type": "product",
+   "vendor_id": "allsee",
+   "product_ids": [],
+   "date": "2026-12-08",
+   "title": "Device Management System för 4K Elite Outdoor",
+   "url": "https://www.allsee-tech.com/digital-signage-blog/smarter-outdoor-digital-signage-new-device-management-system/",
+   "status": "launched"
+  },
+  {
+   "id": "41a40eccebd4",
+   "type": "firmware",
+   "vendor_id": "neat",
+   "product_ids": [],
+   "date": "2026-12-05",
+   "title": "Neat OS 26.6.5",
+   "url": "https://support.neat.no/article/neat-devices-version-26-6-5-release-notes/",
+   "check": "source"
+  },
+  {
+   "id": "aedb15763df4",
+   "type": "product",
+   "vendor_id": "neat",
+   "product_ids": [],
+   "date": "2026-12-03",
+   "title": "Neat Studio",
+   "url": "https://neat.no/stories/introducing-neat-studio-from-idea-to-app-remarkably-simple/",
+   "status": "launched"
+  },
+  {
+   "id": "6263678ba490",
+   "type": "product",
+   "vendor_id": "neat",
+   "product_ids": [],
+   "date": "2026-12-03",
+   "title": "Neat Port",
+   "url": "https://neat.no/stories/introducing-neat-port-making-large-complex-meeting-spaces-simpler/",
+   "status": "launched"
+  },
+  {
+   "id": "da4bcee3ca62",
+   "type": "product",
+   "vendor_id": "yealink",
+   "product_ids": [],
+   "date": "2026-12-02",
+   "title": "Yealink blir CVE-numreringsmyndighet",
+   "url": "https://www.yealink.com/en/news",
+   "status": "news"
+  },
+  {
+   "id": "6aafdbb3cc06",
+   "type": "firmware",
+   "vendor_id": "logitech",
+   "product_ids": [],
+   "date": "2026-12-02",
+   "title": "Rally Bar 2 CollabOS 2.3 (2.3.69)",
+   "url": "https://hub.sync.logitech.com/rally-bar-2/post/collabos-2-3-2-3-69-Yt9LXlVbduZ2aBb",
+   "check": "source"
+  },
+  {
+   "id": "6efcfc8e145e",
+   "type": "firmware",
+   "vendor_id": "extron",
+   "product_ids": [],
+   "date": "2026-12-01",
+   "title": "IPCP Pro xi 1.14.0001-b006",
+   "url": "https://www.extron.com/download/download-center/?material=44",
+   "check": "source"
+  },
+  {
+   "id": "63420f7a214f",
+   "type": "firmware",
+   "vendor_id": "shure",
+   "product_ids": [],
+   "date": "2026-12-01",
+   "title": "MXN-5 takhögtalare 6.11.0",
+   "url": "https://www.shure.com/en-US/support/downloads/software-firmware-archive",
+   "check": "source"
+  },
+  {
+   "id": "d67438814305",
+   "type": "firmware",
+   "vendor_id": "yealink",
+   "product_ids": [],
+   "date": "2026-11-27",
+   "title": "Avisering: A40 kan misslyckas med firmwareuppdatering (fix 289.320.0.94)",
+   "url": "https://support.yealink.com/docs/known-issue/a40-insufficient-memory-causing-firmware-upgrade-failure-announcement/073b281e4ebd435d8191dda40d5d4b4e",
+   "check": "source"
+  },
+  {
+   "id": "3944e065635f",
+   "type": "firmware",
+   "vendor_id": "yealink",
+   "product_ids": [],
+   "date": "2026-11-27",
+   "title": "RoomSensor Pro 284.510.0.35",
+   "url": "https://support.yealink.com/products/video-conferencing-product/roomsensor-pro/01985eae34e77329875e5b745c63b9da?resourceType=1",
+   "check": "source"
+  },
+  {
+   "id": "3c8e8fd8b859",
+   "type": "product",
+   "vendor_id": "visualised",
+   "product_ids": [],
+   "date": "2026-11-26",
+   "title": "Nordic for Zoom: Känslighetsetiketter",
+   "url": "https://visualised.se/nyheter",
+   "status": "news"
+  },
+  {
+   "id": "942a97fac686",
+   "type": "firmware",
+   "vendor_id": "pexip",
+   "product_ids": [],
+   "date": "2026-11-24",
+   "title": "Infinity v42.1",
+   "url": "https://www.pexip.com/help-center/platform-download",
+   "check": "source"
+  },
+  {
+   "id": "05332ec1eae2",
+   "type": "firmware",
+   "vendor_id": "pexip",
+   "product_ids": [],
+   "date": "2026-11-24",
+   "title": "Teams Connector v42.1",
+   "url": "https://www.pexip.com/help-center/platform-download",
+   "check": "source"
+  },
+  {
+   "id": "c24c79cc802d",
+   "type": "firmware",
+   "vendor_id": "shure",
+   "product_ids": [],
+   "date": "2026-11-23",
+   "title": "ANIUSB-C 6.11.0",
+   "url": "https://www.shure.com/en-US/support/downloads/software-firmware-archive",
+   "check": "source"
+  },
+  {
+   "id": "b527c7f2469b",
+   "type": "firmware",
+   "vendor_id": "newline",
+   "product_ids": [],
+   "date": "2026-11-23",
+   "title": "S-serien (S26) 1.2.7",
+   "url": "https://newline-interactive.com/eu/tech-notes/",
+   "check": "source"
+  },
+  {
+   "id": "b1ff63dbdea5",
+   "type": "firmware",
+   "vendor_id": "shure",
+   "product_ids": [],
+   "date": "2026-11-23",
+   "title": "MXN-6 6.11.0.89",
+   "url": "https://www.shure.com/en-US/support/downloads/software-firmware-archive",
+   "check": "source"
+  },
+  {
+   "id": "a522569c159f",
+   "type": "firmware",
+   "vendor_id": "shure",
+   "product_ids": [],
+   "date": "2026-11-23",
+   "title": "ANIUSB-MATRIX 6.11.0.79",
+   "url": "https://www.shure.com/en-US/support/downloads/software-firmware-archive",
+   "check": "source"
+  },
+  {
+   "id": "8f549b35f02e",
+   "type": "firmware",
+   "vendor_id": "shure",
+   "product_ids": [],
+   "date": "2026-11-23",
+   "title": "MXN-AMP 6.11.0.53",
+   "url": "https://www.shure.com/en-US/support/downloads/software-firmware-archive",
+   "check": "source"
+  },
+  {
+   "id": "6171e37aed84",
+   "type": "firmware",
+   "vendor_id": "shure",
+   "product_ids": [],
+   "date": "2026-11-23",
+   "title": "MXA901, MXA902, MXA920, MXA925 6.11.0.97, MXA710 6.11.0.77, MXA320 6.11.0.51, P300-V2-IMX 6.11.0.82",
+   "url": "https://www.shure.com/en-US/support/downloads/software-firmware-archive",
+   "check": "source"
+  },
+  {
+   "id": "507ebbf17cb7",
+   "type": "firmware",
+   "vendor_id": "shure",
+   "product_ids": [],
+   "date": "2026-11-23",
+   "title": "MXN5W-C Networked Loudspeaker 6.11.0.89",
+   "url": "https://www.shure.com/en-US/support/downloads/software-firmware-archive",
+   "check": "source"
+  },
+  {
+   "id": "fd537e1fcb26",
+   "type": "firmware",
+   "vendor_id": "poly",
+   "product_ids": [],
+   "date": "2026-11-20",
+   "title": "PolyOS 5.1.0 (448936), G62 och X32/X52/X72",
+   "url": "https://h30434.www3.hp.com/t5/Poly-Video-Conferencing-Knowledge-Base/Software-Studio-G62-amp-Studio-X32-Studio-X52-and-Studio-X72/ta-p/9742419",
+   "check": "source"
+  },
+  {
+   "id": "6010100f20b1",
+   "type": "firmware",
+   "vendor_id": "poly",
+   "product_ids": [],
+   "date": "2026-11-20",
+   "title": "PolyOS 4.7.2 (480045)",
+   "url": "https://h30434.www3.hp.com/t5/Poly-Video-Conferencing-Knowledge-Base/Software-Studio-G62-amp-Studio-X32-Studio-X52-and-Studio-X72/ta-p/9742401",
+   "check": "source"
+  },
+  {
+   "id": "2647b770d4fe",
+   "type": "security",
+   "vendor_id": "cisco",
+   "product_ids": [],
+   "date": "2026-11-20",
+   "title": "CVE-2026-76466 Expressway Series: aktivt utnyttjad",
+   "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
+   "cve": "CVE-2026-76466"
+  },
+  {
+   "id": "f3e264f69eb0",
+   "type": "firmware",
+   "vendor_id": "shure",
+   "product_ids": [],
+   "date": "2026-11-19",
+   "title": "IntelliMix Room 6.11.1",
+   "url": "https://www.shure.com/en-US/support/downloads/software-firmware-archive",
+   "check": "source"
+  },
+  {
+   "id": "c686af9f3f33",
+   "type": "firmware",
+   "vendor_id": "barco",
+   "product_ids": [],
+   "date": "2026-11-19",
+   "title": "ClickShare CX-50 2.27.2.2",
+   "url": "https://www.barco.com/en/support/software/R3306680",
+   "check": "source"
+  },
+  {
+   "id": "72da1bd59357",
+   "type": "firmware",
+   "vendor_id": "q-sys",
+   "product_ids": [],
+   "date": "2026-11-19",
+   "title": "Q-SYS v10.5.2",
+   "url": "https://help.qsys.com/Content/Q-Sys_Designer/QDS_Release_Notes.htm",
+   "check": "source"
+  },
+  {
+   "id": "2404ebdebaf0",
+   "type": "firmware",
+   "vendor_id": "shure",
+   "product_ids": [],
+   "date": "2026-11-19",
+   "title": "IntelliMix® Room 6.11.1",
+   "url": "https://www.shure.com/en-US/support/downloads/software-firmware-archive",
+   "check": "source"
+  },
+  {
+   "id": "db0a2eab6e92",
+   "type": "firmware",
+   "vendor_id": "shure",
+   "product_ids": [],
+   "date": "2026-11-18",
+   "title": "Designer och SystemAPI 6.11.1",
+   "url": "https://www.shure.com/en-US/support/downloads/software-firmware-archive",
+   "check": "source"
+  },
+  {
+   "id": "1cd291037401",
+   "type": "firmware",
+   "vendor_id": "yealink",
+   "product_ids": [],
+   "date": "2026-11-13",
+   "title": "UVC86 E2 353.410.0.85 (Windows-lösning)",
+   "url": "https://support.yealink.com/products/video-conferencing-product/uvc86-e2/019cb77a9b9f7a0db29bedded7fa1df2",
+   "check": "source"
+  },
+  {
+   "id": "2544263aebc4",
+   "type": "product",
+   "vendor_id": "inera",
+   "product_ids": [],
+   "date": "2026-11-11",
+   "title": "Arbetar för att SITHS ska godkännas på tillitsnivå 4",
+   "url": "https://www.inera.se/aktuellt/nyheter/",
+   "status": "news"
+  },
+  {
+   "id": "25c25411d69b",
+   "type": "security",
+   "vendor_id": "cisco",
+   "product_ids": [],
+   "date": "2026-11-10",
+   "title": "CVE-2026-20320 BroadWorks: aktivt utnyttjad",
+   "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
+   "cve": "CVE-2026-20320"
+  },
+  {
+   "id": "50a8dc31b835",
+   "type": "firmware",
+   "vendor_id": "shure",
+   "product_ids": [],
+   "date": "2026-11-09",
+   "title": "IntelliMix Bar Pro Kit 1.5.0",
+   "url": "https://www.shure.com/en-US/support/downloads/software-firmware-archive",
+   "check": "source"
+  },
+  {
+   "id": "e88018809cac",
+   "type": "firmware",
+   "vendor_id": "newline",
+   "product_ids": [],
+   "date": "2026-11-05",
+   "title": "XRT (XRT26) 1.0.15",
+   "url": "https://newline-interactive.com/eu/tech-notes/",
+   "check": "source"
+  },
+  {
+   "id": "c79c9ccf57d3",
+   "type": "firmware",
+   "vendor_id": "newline",
+   "product_ids": [],
+   "date": "2026-11-05",
+   "title": "DSX (DSX26) 2.0.7",
+   "url": "https://newline-interactive.com/eu/tech-notes/",
+   "check": "source"
+  },
+  {
+   "id": "65c9dcd31e7e",
+   "type": "firmware",
+   "vendor_id": "newline",
+   "product_ids": [],
+   "date": "2026-11-05",
+   "title": "DV One+ (DV24Plus) 1.0.94",
+   "url": "https://newline-interactive.com/eu/tech-notes/",
+   "check": "source"
+  },
+  {
+   "id": "b0ea8638ef53",
+   "type": "product",
+   "vendor_id": "crestron",
+   "product_ids": [],
+   "date": "2026-11-03",
+   "title": "Collab Engine",
+   "url": "https://www.crestron.com/News/Press-Releases/2026/Crestron-Debuts-Collab-Engine,-a-Scalable-Collabor",
+   "status": "launched"
+  },
+  {
+   "id": "7be356c2f804",
+   "type": "firmware",
+   "vendor_id": "newline",
+   "product_ids": [],
+   "date": "2026-11-03",
+   "title": "Elara Pro (23QCA+) 3.5.13",
+   "url": "https://newline-interactive.com/eu/tech-notes/",
+   "check": "source"
+  },
+  {
+   "id": "d7fdfd71f7b7",
+   "type": "firmware",
+   "vendor_id": "kramer",
+   "product_ids": [],
+   "date": "2026-11-02",
+   "title": "VIA VSM Server Security-Hotfix 4.2.1.402",
+   "url": "https://k.kramerav.com/support/download.asp?f=63630",
+   "check": "source"
+  },
+  {
+   "id": "8c5f3a5bcc88",
+   "type": "firmware",
+   "vendor_id": "huddly",
+   "product_ids": [],
+   "date": "2026-11-02",
+   "title": "Crew 2.0.7",
+   "url": "https://www.huddly.com/software-releases/",
+   "check": "source"
+  },
+  {
+   "id": "447affaca50f",
+   "type": "firmware",
+   "vendor_id": "cisco",
+   "product_ids": [],
+   "date": "2026-11-02",
+   "title": "RoomOS 27.0.1.3",
+   "url": "https://help.webex.com/article/6ger7db/What-s-New-in-RoomOS",
+   "check": "source"
+  },
+  {
+   "id": "8aab51409ef8",
+   "type": "firmware",
+   "vendor_id": "yealink",
+   "product_ids": [],
+   "date": "2026-10-30",
+   "title": "Windows-lösningen V35.2.0",
+   "url": "https://support.yealink.com/docs/firmware-version-matching-list/v35-2-0-matching-list/938718d825b64da4965690ceb7abea34",
+   "check": "source"
+  },
+  {
+   "id": "a8bcb6c27617",
+   "type": "firmware",
+   "vendor_id": "q-sys",
+   "product_ids": [],
+   "date": "2026-10-27",
+   "title": "Q-SYS v10.5.1",
+   "url": "https://help.qsys.com/Content/Q-Sys_Designer/QDS_Release_Notes.htm",
+   "check": "source"
+  },
+  {
+   "id": "81198e8d47d6",
+   "type": "firmware",
+   "vendor_id": "huddly",
+   "product_ids": [],
+   "date": "2026-10-27",
+   "title": "C1 2.0.6",
+   "url": "https://www.huddly.com/software-releases/",
+   "check": "source"
+  },
+  {
+   "id": "2e10a4dfd494",
+   "type": "security",
+   "vendor_id": "neat",
+   "product_ids": [],
+   "date": "2026-10-27",
+   "title": "CVE-2026-111497 Brotli: aktivt utnyttjad",
+   "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
+   "cve": "CVE-2026-111497"
+  },
+  {
+   "id": "2b6b8191acac",
+   "type": "firmware",
+   "vendor_id": "cisco",
+   "product_ids": [],
+   "date": "2026-10-27",
+   "title": "RoomOS 26.10.1.8",
+   "url": "https://help.webex.com/en-us/article/6ger7db/What's-New-in-RoomOS",
+   "check": "source"
+  },
+  {
+   "id": "e80443d30f00",
+   "type": "security",
+   "vendor_id": "crestron",
+   "product_ids": [],
+   "date": "2026-10-26",
+   "title": "CVE-2026-109619 PHP: aktivt utnyttjad",
+   "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
+   "cve": "CVE-2026-109619"
+  },
+  {
+   "id": "2e0531ebfd0d",
+   "type": "security",
+   "vendor_id": "crestron",
+   "product_ids": [],
+   "date": "2026-10-26",
+   "title": "CVE-2026-109618 PHP: aktivt utnyttjad",
+   "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
+   "cve": "CVE-2026-109618"
+  },
+  {
+   "id": "0b4a27c385df",
+   "type": "product",
+   "vendor_id": "q-sys",
+   "product_ids": [],
+   "date": "2026-10-22",
+   "title": "Q-SYS Munich Experience Center öppnar",
+   "url": "https://www.qsys.com/news/",
+   "status": "news"
+  },
+  {
+   "id": "856cdd95bff5",
+   "type": "product",
+   "vendor_id": "q-sys",
+   "product_ids": [],
+   "date": "2026-10-21",
+   "title": "RoomSuite Collaboration Bar och RoomSuite Modular",
+   "url": "https://www.qsys.com/news/",
+   "status": "launched"
+  },
+  {
+   "id": "0d0356beec58",
+   "type": "firmware",
+   "vendor_id": "gobright",
+   "product_ids": [],
+   "date": "2026-10-20",
+   "title": "Advanced Gateway firmware 1.1.2",
+   "url": "https://gobright.com/help-center/release-notes-updates/",
+   "check": "source"
+  },
+  {
+   "id": "ac9a758c910e",
+   "type": "firmware",
+   "vendor_id": "shure",
+   "product_ids": [],
+   "date": "2026-10-16",
+   "title": "MXA925 och P300-IMX 6.11.0, Designer 6.11.0",
+   "url": "https://www.shure.com/en-US/support/downloads/software-firmware-archive",
+   "check": "source"
+  },
+  {
+   "id": "812bca6aab95",
+   "type": "firmware",
+   "vendor_id": "shure",
+   "product_ids": [],
+   "date": "2026-10-16",
+   "title": "P300-V2-IMX IntelliMix Audio Conferencing Processor 6.11.0",
+   "url": "https://www.shure.com/en-US/support/downloads/software-firmware-archive",
+   "check": "source"
+  },
+  {
+   "id": "78b880553dec",
+   "type": "firmware",
+   "vendor_id": "shure",
+   "product_ids": [],
+   "date": "2026-10-16",
+   "title": "IntelliMix® Room 6.11.0",
+   "url": "https://www.shure.com/en-US/support/downloads/software-firmware-archive",
+   "check": "source"
+  },
+  {
+   "id": "fcf449c14a59",
+   "type": "firmware",
+   "vendor_id": "newline",
+   "product_ids": [],
+   "date": "2026-10-15",
+   "title": "Lyra (21Q 4 GB) 1.2.77",
+   "url": "https://newline-interactive.com/eu/tech-notes/",
+   "check": "source"
+  },
+  {
+   "id": "a5ff63aa8f08",
+   "type": "firmware",
+   "vendor_id": "yealink",
+   "product_ids": [],
+   "date": "2026-10-10",
+   "title": "MeetingEye 500 280.320.0.130",
+   "url": "https://support.yealink.com/products/video-conferencing-product/m500/01985e4f62d6777086e03c87624c7a09?resourceType=1",
+   "check": "source"
+  },
+  {
+   "id": "d2963f8772d1",
+   "type": "firmware",
+   "vendor_id": "newline",
+   "product_ids": [],
+   "date": "2026-10-09",
+   "title": "STV+ (STV24Plus) 2.0.16",
+   "url": "https://newline-interactive.com/eu/tech-notes/",
+   "check": "source"
+  },
+  {
+   "id": "a44e5f4305ae",
+   "type": "firmware",
+   "vendor_id": "newline",
+   "product_ids": [],
+   "date": "2026-10-09",
+   "title": "Elara Elite (26Q) 1.5.19",
+   "url": "https://newline-interactive.com/eu/tech-notes/",
+   "check": "source"
+  },
+  {
+   "id": "6c9669654bad",
+   "type": "product",
+   "vendor_id": "logitech",
+   "product_ids": [],
+   "date": "2026-10-08",
+   "title": "Rally Bar 2 och Rally System 2 Pro",
+   "url": "https://news.logitech.com/press-releases/news-details/2026/Logitech-Unveils-Its-Biggest-Enterprise-Launch-Ever-More-Power-More-Future-Proofed-Rooms-for-the-AI-Revolution/default.aspx",
+   "status": "launched"
+  },
+  {
+   "id": "1e04593f39b3",
+   "type": "firmware",
+   "vendor_id": "yealink",
+   "product_ids": [],
+   "date": "2026-10-08",
+   "title": "CTP18 137.320.0.127",
+   "url": "https://support.yealink.com/products/video-conferencing-product/ctp18/0199273f8f9278219facbfe723ebcd51?resourceType=1",
+   "check": "source"
+  },
+  {
+   "id": "814d94e0ff5c",
+   "type": "product",
+   "vendor_id": "cisco",
+   "product_ids": [],
+   "date": "2026-10-07",
+   "title": "WebexOne: agentiska samarbetsfunktioner",
+   "url": "https://newsroom.cisco.com/c/r/newsroom/en/us/a/y2026/m10/cisco-unveils-new-agentic-collaboration-experiences.html",
+   "status": "news"
+  },
+  {
+   "id": "01361a03db9c",
+   "type": "product",
+   "vendor_id": "biamp",
+   "product_ids": [],
+   "date": "2026-10-07",
+   "title": "Devio UCX 1000-paket",
+   "url": "https://www.biamp.com/company/press-releases",
+   "status": "launched"
+  },
+  {
+   "id": "f35b6b8be325",
+   "type": "product",
+   "vendor_id": "allsee",
+   "product_ids": [],
+   "date": "2026-10-06",
+   "title": "MSP Nexus",
+   "url": "https://www.allsee-tech.com/digital-signage-blog/introducing-msp-nexus-the-unified-management-platform-for-digital-signage/",
+   "status": "launched"
+  },
+  {
+   "id": "0c46f31cf8e5",
+   "type": "product",
+   "vendor_id": "crestron",
+   "product_ids": [],
+   "date": "2026-10-06",
+   "title": "DM NVX 370 Series och DM NVX SoC",
+   "url": "https://www.crestron.com/News/Press-Releases",
+   "status": "launched"
+  },
+  {
+   "id": "6c6cbc911f0d",
+   "type": "firmware",
+   "vendor_id": "gobright",
+   "product_ids": [],
+   "date": "2026-10-02",
+   "title": "Multi Gateway firmware 5.16.4, TLS 1.3",
+   "url": "https://gobright.com/help-center/release-notes-updates/",
+   "check": "source"
+  },
+  {
+   "id": "3c2c2cea18d5",
+   "type": "firmware",
+   "vendor_id": "q-sys",
+   "product_ids": [],
+   "date": "2026-09-29",
+   "title": "Q-SYS v10.5.0",
+   "url": "https://help.qsys.com/Content/Q-Sys_Designer/QDS_Release_Notes.htm",
+   "check": "source"
+  },
+  {
+   "id": "fcf5322e7620",
+   "type": "firmware",
+   "vendor_id": "shure",
+   "product_ids": [],
+   "date": "2026-09-23",
+   "title": "ANIUSB-MATRIX 6.11.0",
+   "url": "https://www.shure.com/en-US/support/downloads/software-firmware-archive",
+   "check": "source"
+  },
+  {
+   "id": "b2b33844e428",
+   "type": "firmware",
+   "vendor_id": "shure",
+   "product_ids": [],
+   "date": "2026-09-23",
+   "title": "MXN5W-C Networked Loudspeaker 6.11.0",
+   "url": "https://www.shure.com/en-US/support/downloads/software-firmware-archive",
+   "check": "source"
+  },
+  {
+   "id": "a55208b21857",
+   "type": "firmware",
+   "vendor_id": "shure",
+   "product_ids": [],
+   "date": "2026-09-23",
+   "title": "MXA901 6.11.0",
+   "url": "https://www.shure.com/en-US/support/downloads/software-firmware-archive",
+   "check": "source"
+  },
+  {
+   "id": "5f6636da17bb",
+   "type": "firmware",
+   "vendor_id": "shure",
+   "product_ids": [],
+   "date": "2026-09-23",
+   "title": "MXA920 6.11.0",
+   "url": "https://www.shure.com/en-US/support/downloads/software-firmware-archive",
+   "check": "source"
+  },
+  {
+   "id": "46fa5da6d620",
+   "type": "firmware",
+   "vendor_id": "shure",
+   "product_ids": [],
+   "date": "2026-09-23",
+   "title": "MXA902 6.11.0",
+   "url": "https://www.shure.com/en-US/support/downloads/software-firmware-archive",
+   "check": "source"
+  },
+  {
+   "id": "45e9e753a94d",
+   "type": "firmware",
+   "vendor_id": "shure",
+   "product_ids": [],
+   "date": "2026-09-23",
+   "title": "MXA710 6.11.0",
+   "url": "https://www.shure.com/en-US/support/downloads/software-firmware-archive",
+   "check": "source"
+  },
+  {
+   "id": "350ef017cb48",
+   "type": "firmware",
+   "vendor_id": "shure",
+   "product_ids": [],
+   "date": "2026-09-23",
+   "title": "MXA320 6.11.0",
+   "url": "https://www.shure.com/en-US/support/downloads/software-firmware-archive",
+   "check": "source"
+  },
+  {
+   "id": "2b77bdaf4951",
+   "type": "firmware",
+   "vendor_id": "yealink",
+   "product_ids": [],
+   "date": "2026-09-18",
+   "title": "MeetingBoard Pro 331.320.0.64",
+   "url": "https://support.yealink.com/docs/meetingboard-pro/meetingboard-pro-331-320-0-64-firmware-release-note/ccad99a50eb24584b43b5cac9eb5ba03",
+   "check": "source"
+  },
+  {
+   "id": "f6d85bd2b8b1",
+   "type": "firmware",
+   "vendor_id": "yealink",
+   "product_ids": [],
+   "date": "2026-09-14",
+   "title": "MeetingBar A50 323.320.0.71",
+   "url": "https://support.yealink.com/products/video-conferencing-product/a50/01985e4ea57d76d7899799496b921616?resourceType=1",
+   "check": "source"
+  },
+  {
+   "id": "a4887b021b68",
+   "type": "firmware",
+   "vendor_id": "yealink",
+   "product_ids": [],
+   "date": "2026-09-14",
+   "title": "MTouch Plus / E2 / MShare E2 282.440.0.5",
+   "url": "https://support.yealink.com/products/video-conferencing-product/mtouch-plus/01985ea5b87e775f81a506768c58d208?resourceType=1",
+   "check": "source"
+  },
+  {
+   "id": "2cfcf43019d5",
+   "type": "firmware",
+   "vendor_id": "yealink",
+   "product_ids": [],
+   "date": "2026-09-14",
+   "title": "CTP25 311.320.0.122",
+   "url": "https://support.yealink.com/products/video-conferencing-product/ctp25/01985ea6e8ee75c7bc68a537d5efe6b3?resourceType=1",
+   "check": "source"
+  },
+  {
+   "id": "09434e72153e",
+   "type": "firmware",
+   "vendor_id": "yealink",
+   "product_ids": [],
+   "date": "2026-09-11",
+   "title": "MeetingBar A40 289.320.0.94",
+   "url": "https://support.yealink.com/products/video-conferencing-product/a40/01985e4dc9e276199365248ec1238db9?resourceType=1",
+   "check": "source"
+  },
+  {
+   "id": "121f18f08187",
+   "type": "firmware",
+   "vendor_id": "neat",
+   "product_ids": [],
+   "date": "2026-09-05",
+   "title": "Neat OS 26.3.0",
+   "url": "https://support.neat.no/article/neat-devices-version-26-3-0/",
+   "check": "source"
+  },
+  {
+   "id": "ec547e4ec333",
+   "type": "firmware",
+   "vendor_id": "kramer",
+   "product_ids": [],
+   "date": "2026-08-27",
+   "title": "VIA Setup, Mac och Windows 1.0.0.184",
+   "url": "https://k.kramerav.com/support/downloads.asp",
+   "check": "source"
+  },
+  {
+   "id": "c2274ca8926c",
+   "type": "firmware",
+   "vendor_id": "kramer",
+   "product_ids": [],
+   "date": "2026-08-27",
+   "title": "VIA Setup-klient 1.0.0.184 (Windows och Mac)",
+   "url": "https://k.kramerav.com/support/downloads.asp",
+   "check": "source"
+  },
+  {
+   "id": "39d293d5e3b0",
+   "type": "firmware",
+   "vendor_id": "kramer",
+   "product_ids": [],
+   "date": "2026-08-25",
+   "title": "VIA VSM Server 4.2.1.401",
+   "url": "https://k.kramerav.com/support/downloads.asp",
+   "check": "source"
+  },
+  {
+   "id": "7fa9c1ba884b",
+   "type": "firmware",
+   "vendor_id": "newline",
+   "product_ids": [],
+   "date": "2026-08-17",
+   "title": "Elara Elite (26QELT) 1.4.29",
+   "url": "https://newline-interactive.com/eu/tech-notes/",
+   "check": "source"
+  },
+  {
+   "id": "9fd174d4f6a5",
+   "type": "firmware",
+   "vendor_id": "eptura",
+   "product_ids": [],
+   "date": "2026-08-12",
+   "title": "Room Screen-appen 1.1.5",
+   "url": "https://knowledge.eptura.com/Engage/Whats_New/Screens_and_devices",
+   "check": "source"
+  },
+  {
+   "id": "d089ec777ab1",
+   "type": "firmware",
+   "vendor_id": "zoom",
+   "product_ids": [],
+   "date": "2026-08-03",
+   "title": "Rooms Controller 7.1.5 (Windows, macOS, Linux)",
+   "url": "https://devforum.zoom.us/c/changelog/zoom-rooms-controller/208",
+   "check": "source"
+  },
+  {
+   "id": "995dadc016eb",
+   "type": "firmware",
+   "vendor_id": "newline",
+   "product_ids": [],
+   "date": "2026-07-23",
+   "title": "Vega Pro (Z24) 1.1.64",
+   "url": "https://newline-interactive.com/eu/tech-notes/",
+   "check": "source"
+  },
+  {
+   "id": "05b767aa88c3",
+   "type": "firmware",
+   "vendor_id": "yealink",
+   "product_ids": [],
+   "date": "2026-07-13",
+   "title": "RoomPanel Plus E2 324.520.0.35",
+   "url": "https://support.yealink.com/products/video-conferencing-product/roompanel-plus-e2/0198ab6d8d1d7a8d9daa1f5fb290bf86?resourceType=1",
+   "check": "source"
+  },
+  {
+   "id": "d91f14c03184",
+   "type": "firmware",
+   "vendor_id": "newline",
+   "product_ids": [],
+   "date": "2026-06-30",
+   "title": "CA (23QCA) 3.4.19",
+   "url": "https://newline-interactive.com/eu/tech-notes/",
+   "check": "source"
+  },
+  {
+   "id": "934b17983010",
+   "type": "security",
+   "vendor_id": "cisco",
+   "product_ids": [],
+   "date": "2026-06-25",
+   "title": "CVE-2026-20230 Unified Communications Manager: aktivt utnyttjad",
+   "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
+   "cve": "CVE-2026-20230"
+  },
+  {
+   "id": "fbfb5ddf4e5c",
+   "type": "firmware",
+   "vendor_id": "yealink",
+   "product_ids": [],
+   "date": "2026-06-08",
+   "title": "MeetingDisplay 332.320.0.26",
+   "url": "https://support.yealink.com/products/video-conferencing-product/meetingdisplay/0199177092c1768aa89ee7892ed76e4b?resourceType=1",
+   "check": "source"
+  },
+  {
+   "id": "640517a78461",
+   "type": "firmware",
+   "vendor_id": "kramer",
+   "product_ids": [],
+   "date": "2026-06-04",
+   "title": "VIA Setup, Mac 1.0.0.173",
+   "url": "https://k.kramerav.com/support/downloads.asp",
+   "check": "source"
+  },
+  {
+   "id": "749ab67c1836",
+   "type": "firmware",
+   "vendor_id": "pexip",
+   "product_ids": [],
+   "date": "2026-06-02",
+   "title": "Enhanced Room Management v1.0.13",
+   "url": "https://www.pexip.com/help-center/platform-download",
+   "check": "source"
+  },
+  {
+   "id": "1e502ca06b9a",
+   "type": "firmware",
+   "vendor_id": "newline",
+   "product_ids": [],
+   "date": "2026-05-19",
+   "title": "AS (23QAS) 1.0.87",
+   "url": "https://newline-interactive.com/eu/tech-notes/",
+   "check": "source"
+  },
+  {
+   "id": "5aa939c0d912",
+   "type": "firmware",
+   "vendor_id": "neat",
+   "product_ids": [],
+   "date": "2026-05-16",
+   "title": "Neat OS 26.2.0 (Pad Pro och Board 32)",
+   "url": "https://support.neat.no/article/neat-devices-version-26-2-0-release-notes-for-neat-pad-pro-and-neat-board-32/",
+   "check": "source"
+  },
+  {
+   "id": "230292ba904b",
+   "type": "security",
+   "vendor_id": "crestron",
+   "product_ids": [],
+   "date": "2026-05-01",
+   "title": "CVE-2026-31431 Kernel: aktivt utnyttjad",
+   "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
+   "cve": "CVE-2026-31431"
+  },
+  {
+   "id": "f5e175bedcdd",
+   "type": "firmware",
+   "vendor_id": "smartsign",
+   "product_ids": [],
+   "date": "2026-04-27",
+   "title": "On-premises 11.26.2",
+   "url": "https://docs.smartsign.se/blog/tags/releases",
+   "check": "needs_check"
+  },
+  {
+   "id": "69db7ce1279f",
+   "type": "security",
+   "vendor_id": "samsung",
+   "product_ids": [],
+   "date": "2026-04-24",
+   "title": "CVE-2024-7399 MagicINFO 9 Server: aktivt utnyttjad",
+   "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
+   "cve": "CVE-2024-7399"
+  },
+  {
+   "id": "1e1f02e39479",
+   "type": "firmware",
+   "vendor_id": "yealink",
+   "product_ids": [],
+   "date": "2026-04-15",
+   "title": "MeetingBar A10 278.320.0.86",
+   "url": "https://support.yealink.com/products/video-conferencing-product/a10/01985e3e58687013a5ed54b491a27638?resourceType=1",
+   "check": "source"
+  },
+  {
+   "id": "238021886db6",
+   "type": "firmware",
+   "vendor_id": "yealink",
+   "product_ids": [],
+   "date": "2026-04-08",
+   "title": "MTouch Plus-MB 282.435.0.40",
+   "url": "https://support.yealink.com/products/video-conferencing-product/mtouch-plus-mb/019b4f0866d775e5aa6b843578eb5413?resourceType=1",
+   "check": "source"
+  },
+  {
+   "id": "6edea2934814",
+   "type": "firmware",
+   "vendor_id": "crestron",
+   "product_ids": [],
+   "date": "2026-03-31",
+   "title": "Crestron Home 4.10",
+   "url": "https://docs.crestron.com/en-us/8525/Content/CP4R/Whats-New/Whats-New.htm",
+   "check": "needs_check"
+  },
+  {
+   "id": "94223b5e1f75",
+   "type": "firmware",
+   "vendor_id": "yealink",
+   "product_ids": [],
+   "date": "2026-03-13",
+   "title": "MeetingBoard (Windows) 155.15.1.122 (slutsåld)",
+   "url": "https://support.yealink.com/docs/meetingboard-windows/meetingboard-155-15-1-122-firmware-release-note/ff2b1cf6baba40c78d8cffd0fb4d2aa6",
+   "check": "source"
+  },
+  {
+   "id": "07979e57baa8",
+   "type": "firmware",
+   "vendor_id": "yealink",
+   "product_ids": [],
+   "date": "2026-03-06",
+   "title": "MeetingBar A25 346.320.0.32",
+   "url": "https://support.yealink.com/products/video-conferencing-product/a25/019a32de9c8a7c0cb54706fcc49122c9?resourceType=1",
+   "check": "source"
+  },
+  {
+   "id": "bea4f4369dfe",
+   "type": "firmware",
+   "vendor_id": "yealink",
+   "product_ids": [],
+   "date": "2026-02-12",
+   "title": "MeetingBoard 155.15.0.120 (slutsåld)",
+   "url": "https://support.yealink.com/docs/meetingboard/meetingboard-155-15-0-120-firmware-release-note/84e935ff81fc4fec81960aa24a2798fa",
+   "check": "source"
+  },
+  {
+   "id": "ac048985aa22",
+   "type": "firmware",
+   "vendor_id": "yealink",
+   "product_ids": [],
+   "date": "2026-02-09",
+   "title": "MeetingBar A20 133.320.0.140 (slutsåld)",
+   "url": "https://support.yealink.com/docs/a20/meetingbar-a20-133-320-0-140-firmware-release-note/8667307544a74f45816090ee48227a6a",
+   "check": "source"
+  },
+  {
+   "id": "79a9e371a3be",
+   "type": "firmware",
+   "vendor_id": "yealink",
+   "product_ids": [],
+   "date": "2026-02-09",
+   "title": "MeetingBar A30 133.320.0.140",
+   "url": "https://support.yealink.com/products/video-conferencing-product/a30/01985e4c9d3576ed8e923e95813377d7?resourceType=1",
+   "check": "source"
+  },
+  {
+   "id": "2179223f925b",
+   "type": "security",
+   "vendor_id": "cisco",
+   "product_ids": [],
+   "date": "2026-01-21",
+   "title": "CVE-2026-20045 Unified Communications Manager: aktivt utnyttjad",
+   "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
+   "cve": "CVE-2026-20045"
+  },
+  {
+   "id": "85ac1f35f70e",
+   "type": "firmware",
+   "vendor_id": "yealink",
+   "product_ids": [],
+   "date": "2025-11-19",
+   "title": "RoomCast E2 333.320.0.17",
+   "url": "https://support.yealink.com/products/video-conferencing-product/roomcast-e2/01985ea47a5b7348a0b6da18fd6b4b1c",
+   "check": "source"
+  },
+  {
+   "id": "3eaee29432dc",
+   "type": "firmware",
+   "vendor_id": "jabra",
+   "product_ids": [],
+   "date": "2025-10-01",
+   "title": "PanaCast 50 9.3.6 Value Pack 6 SR1",
+   "url": "https://www.jabra.com/support/release-notes/release-note-jabra-panacast-50",
+   "check": "source"
+  },
+  {
+   "id": "cfc16a88dd46",
+   "type": "firmware",
+   "vendor_id": "sennheiser",
+   "product_ids": [],
+   "date": "2025-08-12",
+   "title": "TeamConnect Ceiling Medium 1.6.0",
+   "url": "https://www.sennheiser.com/globalassets/digizuite/51563-en-tcc-m-firmware-release-notes-1.6.0-en.pdf",
+   "check": "needs_check"
+  },
+  {
+   "id": "36f1b561a6a5",
+   "type": "security",
+   "vendor_id": "samsung",
+   "product_ids": [],
+   "date": "2025-05-22",
+   "title": "CVE-2025-4632 MagicINFO 9 Server: aktivt utnyttjad",
+   "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
+   "cve": "CVE-2025-4632"
+  },
+  {
+   "id": "514c09668adf",
+   "type": "firmware",
+   "vendor_id": "sennheiser",
+   "product_ids": [],
+   "date": "2024-08-12",
+   "title": "TeamConnect Ceiling 2 1.8.8, OpenSSH-rättning",
+   "url": "https://sennheiser.com/globalassets/digizuite/48016-en-tcc2-firmware-v1.8.8-release-notes-en.pdf",
+   "check": "needs_check"
+  },
+  {
+   "id": "c8075077465d",
+   "type": "security",
+   "vendor_id": "crestron",
+   "product_ids": [],
+   "date": "2022-04-15",
+   "title": "CVE-2019-3929 Multiple Products: aktivt utnyttjad",
+   "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
+   "cve": "CVE-2019-3929"
+  },
+  {
+   "id": "a78f6582c5dd",
+   "type": "security",
+   "vendor_id": "yealink",
+   "product_ids": [],
+   "date": "2021-11-03",
+   "title": "CVE-2021-27561 Device Management: aktivt utnyttjad",
+   "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
+   "cve": "CVE-2021-27561"
+  },
+  {
+   "id": "fea521b5c54e",
+   "type": "lifecycle",
+   "vendor_id": "cisco",
+   "product_ids": [],
+   "date": null,
+   "title": "Desk Camera 4K: eos_announced",
+   "url": "https://www.cisco.com/c/en/us/support/collaboration-endpoints/category.html",
+   "status": "eos_announced"
+  },
+  {
+   "id": "fda4334a3b26",
+   "type": "lifecycle",
+   "vendor_id": "cisco",
+   "product_ids": [],
+   "date": null,
+   "title": "Room Panorama 70: eos",
+   "url": "https://www.cisco.com/c/en/us/support/collaboration-endpoints/category.html",
+   "status": "eos"
+  },
+  {
+   "id": "fc65fac4bf0c",
+   "type": "lifecycle",
+   "vendor_id": "cisco",
+   "product_ids": [],
+   "date": null,
+   "title": "Room 55 Dual: eos",
+   "url": "https://www.cisco.com/c/en/us/support/collaboration-endpoints/category.html",
+   "status": "eos"
+  },
+  {
+   "id": "fc44a2f0a040",
+   "type": "lifecycle",
+   "vendor_id": "neat",
+   "product_ids": [],
+   "date": null,
+   "title": "Neat Board (Teams: slutsåld 24 feb 2025, support till 3 sep 2027. Zoom och Neat Open: support till 24 feb 2028): eos",
+   "url": "https://support.neat.no/article/neat-end-of-sale-and-end-of-support",
+   "status": "eos"
+  },
+  {
+   "id": "f79acf291328",
+   "type": "lifecycle",
+   "vendor_id": "logitech",
+   "product_ids": [],
+   "date": null,
+   "title": "Teams on Windows-paketen small/medium/large, utfasade 31 mar 2026 (enskilda enheter säljs kvar): eos",
+   "url": "https://hub.sync.logitech.com/collabosguides/post/logitech-s-end-of-support-policy-for-collabos-devices-Zq1wFaeI79KBd7y",
+   "status": "eos"
+  },
+  {
+   "id": "f5f6132fcbc6",
+   "type": "lifecycle",
+   "vendor_id": "cisco",
+   "product_ids": [],
+   "date": null,
+   "title": "Webex Board 55S, 70S och 85S: eol",
+   "url": "https://www.cisco.com/c/en/us/support/collaboration-endpoints/spark-board/series.html",
+   "status": "eol"
+  },
+  {
+   "id": "f48538d23e03",
+   "type": "security",
+   "vendor_id": "yealink",
+   "product_ids": [],
+   "date": null,
+   "title": "Yealink PA20 och WPP30: brist i USB-gränssnittet (CVSS 7,6)",
+   "url": "https://www.yealink.com/en/trust-center/security-bulletins/improper-input-validation-vulnerability-in-usb-hid-of-yealink-pa20",
+   "check": "source"
+  },
+  {
+   "id": "ecc328c81086",
+   "type": "lifecycle",
+   "vendor_id": "cisco",
+   "product_ids": [],
+   "date": null,
+   "title": "Room 55: eos",
+   "url": "https://www.cisco.com/c/en/us/support/collaboration-endpoints/category.html",
+   "status": "eos"
+  },
+  {
+   "id": "e85c972f7e75",
+   "type": "lifecycle",
+   "vendor_id": "yealink",
+   "product_ids": [],
+   "date": null,
+   "title": "MeetingBoard (Windows): eos",
+   "url": "https://support.yealink.com/categories/video-conferencing-product/01985e29c13c770bbc41c9e7fed61696",
+   "status": "eos"
+  },
+  {
+   "id": "e2d4c6cbde18",
+   "type": "lifecycle",
+   "vendor_id": "cisco",
+   "product_ids": [
+    "cisco-room-usb"
+   ],
+   "date": null,
+   "title": "Room USB: eos",
+   "url": "https://www.cisco.com/c/en/us/support/collaboration-endpoints/category.html",
+   "status": "eos"
+  },
+  {
+   "id": "e0e70986aa98",
+   "type": "lifecycle",
+   "vendor_id": "cisco",
+   "product_ids": [
+    "cisco-desk-pro"
+   ],
+   "date": null,
+   "title": "Desk Pro: eos",
+   "url": "https://www.cisco.com/c/en/us/support/collaboration-endpoints/category.html",
+   "status": "eos"
+  },
+  {
+   "id": "ddfefa26cfbf",
+   "type": "security",
+   "vendor_id": "crestron",
+   "product_ids": [],
+   "date": null,
+   "title": "Crestron: CVE-2026-7865, dolt konsolkommando",
+   "url": "https://www.crestron.com/Security?advisory=CVE-2026-7865:%20Hidden%20Console%20Command",
+   "check": "source"
+  },
+  {
+   "id": "dd485083d5d6",
+   "type": "security",
+   "vendor_id": "cisco",
+   "product_ids": [],
+   "date": null,
+   "title": "Cisco RoomOS: Brotli-sårbarheten i fixlistan är aktivt utnyttjad",
+   "url": "https://help.webex.com/article/llygcp",
+   "check": "source"
+  },
+  {
+   "id": "db12e067ffc7",
+   "type": "lifecycle",
+   "vendor_id": "yealink",
+   "product_ids": [],
+   "date": null,
+   "title": "MVC900, MVC800, MVC500, MVC300: eos",
+   "url": "https://support.yealink.com/categories/video-conferencing-product/01985e29c13c770bbc41c9e7fed61696",
+   "status": "eos"
+  },
+  {
+   "id": "da8f7cacbd09",
+   "type": "security",
+   "vendor_id": "yealink",
+   "product_ids": [],
+   "date": null,
+   "title": "Yealink MeetingBar A40 och CTP25: kritisk sårbarhet i filöverföringen (CVSS 9,6)",
+   "url": "https://www.yealink.com/en/trust-center/security-bulletins/arbitrary-file-read-and-write-vulnerability-in-file-transfer-of-yealink-devices",
+   "check": "source"
+  },
+  {
+   "id": "da1dec519416",
+   "type": "security",
+   "vendor_id": "crestron",
+   "product_ids": [],
+   "date": null,
+   "title": "Crestron: övriga nya meddelanden",
+   "url": "https://www.crestron.com/Security",
+   "check": "source"
+  },
+  {
+   "id": "d9e4e41a53a6",
+   "type": "security",
+   "vendor_id": "biamp",
+   "product_ids": [],
+   "date": null,
+   "title": "Biamp Tesira 5.8.0: säkerhetsfixar",
+   "url": "https://support.biamp.com/Tesira/Miscellaneous/Tesira_release_notes",
+   "check": "source"
+  },
+  {
+   "id": "d79cf1431584",
+   "type": "lifecycle",
+   "vendor_id": "cisco",
+   "product_ids": [],
+   "date": null,
+   "title": "Room 70: eol",
+   "url": "https://www.cisco.com/c/en/us/support/collaboration-endpoints/spark-board/series.html",
+   "status": "eol"
+  },
+  {
+   "id": "d230e5a28cbc",
+   "type": "firmware",
+   "vendor_id": "biamp",
+   "product_ids": [],
+   "date": null,
+   "title": "Tesira 5.7.0, Workplace Control på TesiraFORTÉ X",
+   "url": "https://support.biamp.com/Tesira/Miscellaneous/Tesira_release_notes",
+   "check": "source"
+  },
+  {
+   "id": "ccbef458debe",
+   "type": "security",
+   "vendor_id": "neat",
+   "product_ids": [],
+   "date": null,
+   "title": "Neat: NemesIIS (CVE-2026-142748) påverkar inte Neat",
+   "url": "https://support.neat.no/article/security-advisory-december-2026-neat-statement-on-the-nemesiis-net-framework-vulnerability/",
+   "check": "source"
+  },
+  {
+   "id": "cc0b94e9a9bc",
+   "type": "lifecycle",
+   "vendor_id": "neat",
+   "product_ids": [],
+   "date": null,
+   "title": "Neat Frame (Microsoft Teams): eol",
+   "url": "https://support.neat.no/article/neat-end-of-sale-and-end-of-support",
+   "status": "eol"
+  },
+  {
+   "id": "cc001d834ac0",
+   "type": "security",
+   "vendor_id": "cisco",
+   "product_ids": [],
+   "date": null,
+   "title": "Cisco RoomOS: två medelhöga sårbarheter i augusti 2026",
+   "url": "https://www.cisco.com/c/ja_jp/support/docs/csa/2026/cisco-sa-roomos-bof-vTMANZgu.html",
+   "check": "source"
+  },
+  {
+   "id": "c598e3eecf58",
+   "type": "firmware",
+   "vendor_id": "biamp",
+   "product_ids": [],
+   "date": null,
+   "title": "Parlé-bars 1.10.1",
+   "url": "https://support.biamp.com/Parl%C3%A9/Miscellaneous/Parl%C3%A9_Conferencing_Bars_Firmware_release_notes",
+   "check": "source"
+  },
+  {
+   "id": "c56584533ebe",
+   "type": "security",
+   "vendor_id": "logitech",
+   "product_ids": [],
+   "date": null,
+   "title": "Logitech Rally Bar och Mini: fyra sårbarheter rättade i CollabOS 2.2.C",
+   "url": "https://hub.sync.logitech.com/rallybar/post/collabos-2-2-c-2-2-189-cJGIulZEPufuOA8",
+   "check": "source"
+  },
+  {
+   "id": "bfc7f1f22084",
+   "type": "security",
+   "vendor_id": "kramer",
+   "product_ids": [],
+   "date": null,
+   "title": "Kramer: säkerhetsfix för VIA VSM Server",
+   "url": "https://k.kramerav.com/support/download.asp?f=63630",
+   "check": "source"
+  },
+  {
+   "id": "b8c059dac6a1",
+   "type": "firmware",
+   "vendor_id": "biamp",
+   "product_ids": [],
+   "date": null,
+   "title": "Parlé-bars 1.8.0",
+   "url": "https://support.biamp.com/Parl%C3%A9/Miscellaneous/Parl%C3%A9_Conferencing_Bars_Firmware_release_notes",
+   "check": "source"
+  },
+  {
+   "id": "b3424ec5865c",
+   "type": "firmware",
+   "vendor_id": "neat",
+   "product_ids": [],
+   "date": null,
+   "title": "Neat OS 26.1.0",
+   "url": "https://support.neat.no/article/neat-devices-version-26-1-0-release-notes/",
+   "check": "source"
+  },
+  {
+   "id": "b2b1bd7d196e",
+   "type": "lifecycle",
+   "vendor_id": "yealink",
+   "product_ids": [],
+   "date": null,
+   "title": "RoomPanel, RoomPanel Plus, RoomCast, RoomCast for Zoom Rooms, RCH40, VCH51, CTP20: eos",
+   "url": "https://support.yealink.com/categories/video-conferencing-product/01985e29c13c770bbc41c9e7fed61696",
+   "status": "eos"
+  },
+  {
+   "id": "abc0946dac24",
+   "type": "firmware",
+   "vendor_id": "microsoft",
+   "product_ids": [],
+   "date": null,
+   "title": "Teams Rooms Android, Teams-app 1449/1.0.96.2026347503",
+   "url": "https://learn.microsoft.com/en-us/microsoftteams/rooms/rooms-release-note?tabs=Android",
+   "check": "source"
+  },
+  {
+   "id": "a79553f7c803",
+   "type": "security",
+   "vendor_id": "cisco",
+   "product_ids": [],
+   "date": null,
+   "title": "Cisco RoomOS: säkerhetsrelease i juli 2026 med sex CVE, högsta CVSS 8,8",
+   "url": "https://www.cisco.com/c/en/us/support/docs/csa/cisco-sa-hardening-roomos-AqNMbEq.html",
+   "check": "source"
+  },
+  {
+   "id": "a3e97f7cf3e2",
+   "type": "firmware",
+   "vendor_id": "poly",
+   "product_ids": [],
+   "date": null,
+   "title": "PolyOS 4.5.1 (440029)",
+   "url": "https://h30434.www3.hp.com/t5/Meeting-Room-Solutions/Software-G7500-G62-amp-Studio-X-4-5-1/td-p/9413056",
+   "check": "needs_check"
+  },
+  {
+   "id": "9d0519825afe",
+   "type": "security",
+   "vendor_id": "neat",
+   "product_ids": [],
+   "date": null,
+   "title": "Neat: sårbarheten i Brotli påverkar alla Neat OS-enheter före 26.6.3",
+   "url": "https://support.neat.no/article/security-advisory-november-2026-brotli-decoder-vulnerability-cve-2026-111497-affecting-neat-devices/",
+   "check": "source"
+  },
+  {
+   "id": "9c7c5e7a0752",
+   "type": "security",
+   "vendor_id": "extron",
+   "product_ids": [],
+   "date": null,
+   "title": "Extron: PHP2Shell berör inte Extron",
+   "url": "https://www.extron.com/featured/Security-at-Extron/extron-security",
+   "check": "source"
+  },
+  {
+   "id": "9074279fc95f",
+   "type": "firmware",
+   "vendor_id": "biamp",
+   "product_ids": [],
+   "date": null,
+   "title": "Parlé-bars 1.10.0",
+   "url": "https://support.biamp.com/Parl%C3%A9/Miscellaneous/Parl%C3%A9_Conferencing_Bars_Firmware_release_notes",
+   "check": "source"
+  },
+  {
+   "id": "87bddf713f32",
+   "type": "lifecycle",
+   "vendor_id": "yealink",
+   "product_ids": [],
+   "date": null,
+   "title": "MVC960, MVC940, MVC860, MVC840, MVC660, MVC640, MVC400, MVC320: eos",
+   "url": "https://support.yealink.com/categories/video-conferencing-product/01985e29c13c770bbc41c9e7fed61696",
+   "status": "eos"
+  },
+  {
+   "id": "87321861d913",
+   "type": "lifecycle",
+   "vendor_id": "cisco",
+   "product_ids": [
+    "cisco-desk"
+   ],
+   "date": null,
+   "title": "Desk: eos_announced",
+   "url": "https://www.cisco.com/c/en/us/support/collaboration-endpoints/category.html",
+   "status": "eos_announced"
+  },
+  {
+   "id": "8660ee290950",
+   "type": "lifecycle",
+   "vendor_id": "cisco",
+   "product_ids": [],
+   "date": null,
+   "title": "Board Pro (55 och 75), första generationen: eol",
+   "url": "https://www.cisco.com/c/en/us/support/collaboration-endpoints/spark-board/series.html",
+   "status": "eol"
+  },
+  {
+   "id": "80418be96115",
+   "type": "lifecycle",
+   "vendor_id": "cisco",
+   "product_ids": [
+    "cisco-room-70-g2"
+   ],
+   "date": null,
+   "title": "Room 70 G2: eos",
+   "url": "https://www.cisco.com/c/en/us/support/collaboration-endpoints/category.html",
+   "status": "eos"
+  },
+  {
+   "id": "76c62f12254d",
+   "type": "firmware",
+   "vendor_id": "evoko",
+   "product_ids": [],
+   "date": null,
+   "title": "Evoko Home 2.9.1",
+   "url": "https://support.biamp.com/Evoko/Liso/Evoko_Liso_Software_and_Firmware/Evoko_Home_Software_Release_Notes",
+   "check": "source"
+  },
+  {
+   "id": "768da71c5cfa",
+   "type": "lifecycle",
+   "vendor_id": "cisco",
+   "product_ids": [],
+   "date": null,
+   "title": "Room Kit Pro (Codec Pro): eos",
+   "url": "https://www.cisco.com/c/en/us/support/collaboration-endpoints/category.html",
+   "status": "eos"
+  },
+  {
+   "id": "73159c21af74",
+   "type": "lifecycle",
+   "vendor_id": "cisco",
+   "product_ids": [],
+   "date": null,
+   "title": "Webex DX80: eol",
+   "url": "https://www.cisco.com/c/en/us/support/collaboration-endpoints/spark-board/series.html",
+   "status": "eol"
+  },
+  {
+   "id": "64fa73619a7b",
+   "type": "lifecycle",
+   "vendor_id": "cisco",
+   "product_ids": [
+    "cisco-room-kit-mini"
+   ],
+   "date": null,
+   "title": "Room Kit Mini: eos",
+   "url": "https://www.cisco.com/c/en/us/support/collaboration-endpoints/category.html",
+   "status": "eos"
+  },
+  {
+   "id": "5dbad48879d7",
+   "type": "lifecycle",
+   "vendor_id": "yealink",
+   "product_ids": [],
+   "date": null,
+   "title": "MCore, MTouch II, MSpeaker II, MSpeech: eos",
+   "url": "https://support.yealink.com/categories/video-conferencing-product/01985e29c13c770bbc41c9e7fed61696",
+   "status": "eos"
+  },
+  {
+   "id": "5d2507f69a98",
+   "type": "firmware",
+   "vendor_id": "biamp",
+   "product_ids": [],
+   "date": null,
+   "title": "Tesira 5.7.2, OpenSSH-uppdatering",
+   "url": "https://support.biamp.com/Tesira/Miscellaneous/Tesira_release_notes",
+   "check": "source"
+  },
+  {
+   "id": "5cf3269239b7",
+   "type": "lifecycle",
+   "vendor_id": "yealink",
+   "product_ids": [],
+   "date": null,
+   "title": "MeetingEye 800, 600, 400 Pro och 400: eos",
+   "url": "https://support.yealink.com/categories/video-conferencing-product/01985e29c13c770bbc41c9e7fed61696",
+   "status": "eos"
+  },
+  {
+   "id": "5badb6065e3b",
+   "type": "lifecycle",
+   "vendor_id": "yealink",
+   "product_ids": [],
+   "date": null,
+   "title": "ZVC860, ZVC840, ZVC800, ZVC640, ZVC500, ZVC400, ZVC300: eos",
+   "url": "https://support.yealink.com/categories/video-conferencing-product/01985e29c13c770bbc41c9e7fed61696",
+   "status": "eos"
+  },
+  {
+   "id": "53ec9e44aefa",
+   "type": "firmware",
+   "vendor_id": "biamp",
+   "product_ids": [],
+   "date": null,
+   "title": "Tesira 5.7.1, OpenSSH-uppdatering",
+   "url": "https://support.biamp.com/Tesira/Miscellaneous/Tesira_release_notes",
+   "check": "source"
+  },
+  {
+   "id": "4c261e44ffa8",
+   "type": "firmware",
+   "vendor_id": "biamp",
+   "product_ids": [],
+   "date": null,
+   "title": "Tesira 5.8.0, med säkerhetsfixar",
+   "url": "https://support.biamp.com/Tesira/Miscellaneous/Tesira_release_notes",
+   "check": "source"
+  },
+  {
+   "id": "47ffd9ecdd3a",
+   "type": "security",
+   "vendor_id": "sennheiser",
+   "product_ids": [],
+   "date": null,
+   "title": "Sennheiser TeamConnect Ceiling 2: OpenSSH-sårbarhet rättad i 1.8.8",
+   "url": "https://sennheiser.com/globalassets/digizuite/48016-en-tcc2-firmware-v1.8.8-release-notes-en.pdf",
+   "check": "needs_check"
+  },
+  {
+   "id": "441e12cd4591",
+   "type": "lifecycle",
+   "vendor_id": "neat",
+   "product_ids": [],
+   "date": null,
+   "title": "Neat Bar (Teams: slutsåld 31 mar 2025, support till 3 sep 2027. Zoom: support till sep 2028): eos",
+   "url": "https://support.neat.no/article/neat-end-of-sale-and-end-of-support",
+   "status": "eos"
+  },
+  {
+   "id": "435c1b135aec",
+   "type": "lifecycle",
+   "vendor_id": "yealink",
+   "product_ids": [],
+   "date": null,
+   "title": "VCM38, VCM34, CPW90, WPP20, PA10: eos",
+   "url": "https://support.yealink.com/categories/video-conferencing-product/01985e29c13c770bbc41c9e7fed61696",
+   "status": "eos"
+  },
+  {
+   "id": "422b17bf2c7e",
+   "type": "lifecycle",
+   "vendor_id": "yealink",
+   "product_ids": [],
+   "date": null,
+   "title": "CP960 UVC Zoom Rooms Kit, CP960 USB Mode: eos",
+   "url": "https://support.yealink.com/categories/video-conferencing-product/01985e29c13c770bbc41c9e7fed61696",
+   "status": "eos"
+  },
+  {
+   "id": "4177c8971f87",
+   "type": "lifecycle",
+   "vendor_id": "cisco",
+   "product_ids": [
+    "cisco-room-kit-plus"
+   ],
+   "date": null,
+   "title": "Room Kit Plus: eos",
+   "url": "https://www.cisco.com/c/en/us/support/collaboration-endpoints/category.html",
+   "status": "eos"
+  },
+  {
+   "id": "3ea2e33da448",
+   "type": "lifecycle",
+   "vendor_id": "cisco",
+   "product_ids": [],
+   "date": null,
+   "title": "Desk Camera 1080p: eos_announced",
+   "url": "https://www.cisco.com/c/en/us/support/collaboration-endpoints/category.html",
+   "status": "eos_announced"
+  },
+  {
+   "id": "3b48dcece7d9",
+   "type": "security",
+   "vendor_id": "yealink",
+   "product_ids": [],
+   "date": null,
+   "title": "Yealink MeetingBar A40 och CTP25: tre bulletiner, en med CVSS 8,8",
+   "url": "https://www.yealink.com/de/trust-center/security-bulletins/command-injection-vulnerability-caused-by-insufficient-input-validation-on-yealink-meetingbar-a40",
+   "check": "source"
+  },
+  {
+   "id": "386ed80738be",
+   "type": "lifecycle",
+   "vendor_id": "cisco",
+   "product_ids": [
+    "cisco-board-pro-g2-55-och-75"
+   ],
+   "date": null,
+   "title": "Board Pro G2 (55 och 75): eos_announced",
+   "url": "https://www.cisco.com/c/en/us/support/collaboration-endpoints/category.html",
+   "status": "eos_announced"
+  },
+  {
+   "id": "33475924dbd9",
+   "type": "lifecycle",
+   "vendor_id": "cisco",
+   "product_ids": [
+    "cisco-desk-mini"
+   ],
+   "date": null,
+   "title": "Desk Mini: eos",
+   "url": "https://www.cisco.com/c/en/us/support/collaboration-endpoints/category.html",
+   "status": "eos"
+  },
+  {
+   "id": "2ed36421f05e",
+   "type": "firmware",
+   "vendor_id": "evoko",
+   "product_ids": [],
+   "date": null,
+   "title": "Naso 4.0.116",
+   "url": "https://support.biamp.com/Evoko/Naso/Naso_Firmware_Release_Notes",
+   "check": "source"
+  },
+  {
+   "id": "2ecd0f6512d0",
+   "type": "lifecycle",
+   "vendor_id": "cisco",
+   "product_ids": [],
+   "date": null,
+   "title": "Room Panorama: eos",
+   "url": "https://www.cisco.com/c/en/us/support/collaboration-endpoints/category.html",
+   "status": "eos"
+  },
+  {
+   "id": "2ca52e699e2c",
+   "type": "security",
+   "vendor_id": "barco",
+   "product_ids": [],
+   "date": null,
+   "title": "Barco ClickShare: fem PHP-CVE bedöms inte utnyttjbara",
+   "url": "https://www.barco.com/en/support/knowledge-base/16367-clickshare-php-vulnerabilities-cve-2026-151113-cve-2026-150630-cve-2026-151070-cve-2026-150691-cve-2026-128988",
+   "check": "source"
+  },
+  {
+   "id": "255683ea763c",
+   "type": "lifecycle",
+   "vendor_id": "logitech",
+   "product_ids": [],
+   "date": null,
+   "title": "Logi Dock (UC- och Teams-modeller), slutsåld 31 dec 2025: eos",
+   "url": "https://hub.sync.logitech.com/collabosguides/post/logitech-s-end-of-support-policy-for-collabos-devices-Zq1wFaeI79KBd7y",
+   "status": "eos"
+  },
+  {
+   "id": "1c4acc6fe9e1",
+   "type": "security",
+   "vendor_id": "samsung",
+   "product_ids": [],
+   "date": null,
+   "title": "Samsung MagicINFO 9 Server före 21.1090.1",
+   "url": "https://www.action1.com/vulnerabilities/cve-2026-25200/",
+   "check": "source"
+  },
+  {
+   "id": "1af763c1dfdd",
+   "type": "lifecycle",
+   "vendor_id": "poly",
+   "product_ids": [],
+   "date": null,
+   "title": "Poly Studio X30, X50, X52, X70 (Android 10, Teams Rooms): certification_ends",
+   "url": "https://h30434.www3.hp.com/t5/Meeting-Room-Solutions/Poly-Studio-Devices-End-of-Life-Road-Map/m-p/9432637",
+   "status": "certification_ends"
+  },
+  {
+   "id": "1322133333ec",
+   "type": "security",
+   "vendor_id": "crestron",
+   "product_ids": [],
+   "date": null,
+   "title": "Crestron: CVE-2026-142748, .NET Framework (\"NemesIIS\")",
+   "url": "https://www.crestron.com/Security?advisory=CVE-2026-142748:%20.NET%20Framework%20Remote%20Code%20Execution%20Vulnerability",
+   "check": "source"
+  },
+  {
+   "id": "10e982bb96b2",
+   "type": "firmware",
+   "vendor_id": "biamp",
+   "product_ids": [],
+   "date": null,
+   "title": "Parlé-bars 1.9.0",
+   "url": "https://support.biamp.com/Parl%C3%A9/Miscellaneous/Parl%C3%A9_Conferencing_Bars_Firmware_release_notes",
+   "check": "source"
+  },
+  {
+   "id": "10356d028a41",
+   "type": "lifecycle",
+   "vendor_id": "yealink",
+   "product_ids": [],
+   "date": null,
+   "title": "UVC84, UVC80, UVC50, UVC40: eos",
+   "url": "https://support.yealink.com/categories/video-conferencing-product/01985e29c13c770bbc41c9e7fed61696",
+   "status": "eos"
+  },
+  {
+   "id": "0f7f93787ab3",
+   "type": "lifecycle",
+   "vendor_id": "yealink",
+   "product_ids": [],
+   "date": null,
+   "title": "VC880, VC800, VC500, VC200, VC200-E: eos",
+   "url": "https://support.yealink.com/categories/video-conferencing-product/01985e29c13c770bbc41c9e7fed61696",
+   "status": "eos"
+  },
+  {
+   "id": "06ea1f86aca8",
+   "type": "lifecycle",
+   "vendor_id": "yealink",
+   "product_ids": [
+    "yealink-meetingbar-a20"
+   ],
+   "date": null,
+   "title": "MeetingBar A20: eos",
+   "url": "https://support.yealink.com/categories/video-conferencing-product/01985e29c13c770bbc41c9e7fed61696",
+   "status": "eos"
+  },
+  {
+   "id": "060218cce8f3",
+   "type": "lifecycle",
+   "vendor_id": "cisco",
+   "product_ids": [
+    "cisco-room-kit"
+   ],
+   "date": null,
+   "title": "Room Kit: eos",
+   "url": "https://www.cisco.com/c/en/us/support/collaboration-endpoints/category.html",
+   "status": "eos"
+  },
+  {
+   "id": "0535c784086c",
+   "type": "lifecycle",
+   "vendor_id": "cisco",
+   "product_ids": [],
+   "date": null,
+   "title": "Webex Desk Limited Edition: eos",
+   "url": "https://www.cisco.com/c/en/us/support/collaboration-endpoints/category.html",
+   "status": "eos"
+  },
+  {
+   "id": "04c7c1eae070",
+   "type": "firmware",
+   "vendor_id": "samsung",
+   "product_ids": [],
+   "date": null,
+   "title": "MagicINFO 9 Server 21.1090.1, åtgärdar CVE-2026-25200",
+   "url": "https://www.action1.com/vulnerabilities/cve-2026-25200/",
+   "check": "source"
+  },
+  {
+   "id": "02e00b105c54",
+   "type": "security",
+   "vendor_id": "cisco",
+   "product_ids": [],
+   "date": null,
+   "title": "Cisco RoomOS och CE: DoS-sårbarhet (CVE-2026-20119, CVSS 7,5)",
+   "url": "https://www.cisco.com/c/en/us/support/docs/csa/cisco-sa-tce-roomos-dos-9V9jrC2q.html",
+   "check": "source"
+  },
+  {
+   "id": "001e523e6f28",
+   "type": "firmware",
+   "vendor_id": "biamp",
+   "product_ids": [],
+   "date": null,
+   "title": "Tesira 5.6.1",
+   "url": "https://support.biamp.com/Tesira/Miscellaneous/Tesira_release_notes",
+   "check": "source"
+  }
+ ]
+}

@@ -1,0 +1,1459 @@
+{
+ "vertical": "av",
+ "vendors": {
+  "cisco": {
+   "key": "Cisco",
+   "name": "Cisco"
+  },
+  "neat": {
+   "key": "Neat",
+   "name": "Neat"
+  },
+  "logitech": {
+   "key": "Logitech",
+   "name": "Logitech"
+  },
+  "poly": {
+   "key": "Poly",
+   "name": "Poly (HP)"
+  },
+  "yealink": {
+   "key": "Yealink",
+   "name": "Yealink"
+  },
+  "lg": {
+   "key": "LG",
+   "name": "LG"
+  },
+  "lenovo": {
+   "key": "Lenovo",
+   "name": "Lenovo"
+  },
+  "jabra": {
+   "key": "Jabra",
+   "name": "Jabra"
+  },
+  "huddly": {
+   "key": "Huddly",
+   "name": "Huddly"
+  },
+  "epos": {
+   "key": "EPOS",
+   "name": "EPOS"
+  },
+  "barco": {
+   "key": "Barco",
+   "name": "Barco ClickShare"
+  },
+  "aver": {
+   "key": "AVer",
+   "name": "AVer"
+  },
+  "owl-labs": {
+   "key": "Owl Labs",
+   "name": "Owl Labs"
+  },
+  "axis": {
+   "key": "Axis",
+   "name": "Axis"
+  },
+  "philips": {
+   "key": "Philips",
+   "name": "Philips (kommersiella skärmar)"
+  },
+  "clevertouch": {
+   "key": "Clevertouch",
+   "name": "Clevertouch"
+  },
+  "newline": {
+   "key": "Newline",
+   "name": "Newline"
+  },
+  "allsee": {
+   "key": "Allsee",
+   "name": "Allsee"
+  },
+  "microsoft": {
+   "key": "Microsoft",
+   "name": "Teams Rooms"
+  },
+  "pexip": {
+   "key": "Pexip",
+   "name": "Pexip"
+  },
+  "smartsign": {
+   "key": "Smartsign",
+   "name": "Smartsign"
+  },
+  "samsung": {
+   "key": "Samsung",
+   "name": "Samsung"
+  },
+  "webex": {
+   "key": "Webex",
+   "name": "Webex"
+  },
+  "zoom": {
+   "key": "Zoom",
+   "name": "Zoom Rooms"
+  },
+  "google-meet": {
+   "key": "Google Meet",
+   "name": "Google Meet"
+  },
+  "sennheiser": {
+   "key": "Sennheiser",
+   "name": "Sennheiser"
+  },
+  "shure": {
+   "key": "Shure",
+   "name": "Shure"
+  },
+  "biamp": {
+   "key": "Biamp",
+   "name": "Biamp"
+  },
+  "bose-professional": {
+   "key": "Bose Professional",
+   "name": "Bose Professional"
+  },
+  "yamaha": {
+   "key": "Yamaha",
+   "name": "Yamaha"
+  },
+  "crestron": {
+   "key": "Crestron",
+   "name": "Crestron"
+  },
+  "extron": {
+   "key": "Extron",
+   "name": "Extron"
+  },
+  "amx": {
+   "key": "AMX",
+   "name": "AMX"
+  },
+  "q-sys": {
+   "key": "Q-SYS",
+   "name": "Q-SYS"
+  },
+  "kramer": {
+   "key": "Kramer",
+   "name": "Kramer"
+  },
+  "gobright": {
+   "key": "GoBright",
+   "name": "GoBright"
+  },
+  "eptura": {
+   "key": "Eptura",
+   "name": "Eptura (Condeco)"
+  },
+  "evoko": {
+   "key": "Evoko",
+   "name": "Evoko (Biamp)"
+  },
+  "humly": {
+   "key": "Humly",
+   "name": "Humly"
+  },
+  "joan": {
+   "key": "Joan",
+   "name": "Joan"
+  },
+  "neat-pulse": {
+   "key": "Neat Pulse",
+   "name": "Neat Pulse"
+  },
+  "poly-lens": {
+   "key": "Poly Lens",
+   "name": "Poly Lens"
+  },
+  "logitech-sync": {
+   "key": "Logitech Sync",
+   "name": "Logitech Sync"
+  },
+  "cisco-control-hub": {
+   "key": "Cisco Control Hub",
+   "name": "Cisco Control Hub"
+  },
+  "crestron-xio-cloud": {
+   "key": "Crestron XiO Cloud",
+   "name": "Crestron XiO Cloud"
+  },
+  "yealink-ymcs": {
+   "key": "Yealink YMCS",
+   "name": "Yealink YMCS"
+  },
+  "pexip-control-center": {
+   "key": "Pexip Control Center",
+   "name": "Pexip Control Center"
+  },
+  "jabra-xpress": {
+   "key": "Jabra Xpress",
+   "name": "Jabra Xpress"
+  },
+  "q-sys-reflect": {
+   "key": "Q-SYS Reflect",
+   "name": "Q-SYS Reflect"
+  },
+  "teams-pro-management": {
+   "key": "Teams Pro Management",
+   "name": "Teams Rooms Pro Management"
+  },
+  "sefos": {
+   "key": "Sefos",
+   "name": "SEFOS"
+  },
+  "inera": {
+   "key": "Inera",
+   "name": "Inera"
+  },
+  "visualised": {
+   "key": "Visualised",
+   "name": "Visualised"
+  },
+  "mividas": {
+   "key": "Mividas",
+   "name": "Mividas"
+  }
+ },
+ "products": {
+  "cisco-room-bar": {
+   "vendor": "cisco",
+   "name": "Room Bar"
+  },
+  "cisco-room-bar-pro": {
+   "vendor": "cisco",
+   "name": "Room Bar Pro"
+  },
+  "cisco-room-kit-eq": {
+   "vendor": "cisco",
+   "name": "Room Kit EQ"
+  },
+  "cisco-room-kit-eqx": {
+   "vendor": "cisco",
+   "name": "Room Kit EQX"
+  },
+  "cisco-room-kit-pro": {
+   "vendor": "cisco",
+   "name": "Room Kit Pro"
+  },
+  "cisco-room-kit-pro-g2": {
+   "vendor": "cisco",
+   "name": "Room Kit Pro G2"
+  },
+  "cisco-board-pro-55-och-75-g1": {
+   "vendor": "cisco",
+   "name": "Board Pro 55 och 75 (G1)"
+  },
+  "cisco-board-pro-g2-55-och-75": {
+   "vendor": "cisco",
+   "name": "Board Pro G2 (55 och 75)"
+  },
+  "cisco-board-pro-g3-55-och-75": {
+   "vendor": "cisco",
+   "name": "Board Pro G3 (55 och 75)"
+  },
+  "cisco-desk": {
+   "vendor": "cisco",
+   "name": "Desk"
+  },
+  "cisco-desk-mini": {
+   "vendor": "cisco",
+   "name": "Desk Mini"
+  },
+  "cisco-desk-pro": {
+   "vendor": "cisco",
+   "name": "Desk Pro"
+  },
+  "cisco-desk-pro-g2": {
+   "vendor": "cisco",
+   "name": "Desk Pro G2"
+  },
+  "cisco-room-70-g2": {
+   "vendor": "cisco",
+   "name": "Room 70 G2"
+  },
+  "cisco-room-panorama-och-room-70-panorama": {
+   "vendor": "cisco",
+   "name": "Room Panorama och Room 70 Panorama"
+  },
+  "cisco-room-navigator": {
+   "vendor": "cisco",
+   "name": "Room Navigator"
+  },
+  "cisco-board-55-och-70": {
+   "vendor": "cisco",
+   "name": "Board 55 och 70"
+  },
+  "cisco-board-s-55s-70s-och-85s": {
+   "vendor": "cisco",
+   "name": "Board S 55S, 70S och 85S"
+  },
+  "cisco-room-kit": {
+   "vendor": "cisco",
+   "name": "Room Kit"
+  },
+  "cisco-room-kit-plus": {
+   "vendor": "cisco",
+   "name": "Room Kit Plus"
+  },
+  "cisco-room-kit-mini": {
+   "vendor": "cisco",
+   "name": "Room Kit Mini"
+  },
+  "cisco-room-55-och-room-55-dual": {
+   "vendor": "cisco",
+   "name": "Room 55 och Room 55 Dual"
+  },
+  "cisco-room-70-enkel-och-dubbel": {
+   "vendor": "cisco",
+   "name": "Room 70 (enkel och dubbel)"
+  },
+  "cisco-room-usb": {
+   "vendor": "cisco",
+   "name": "Room USB"
+  },
+  "neat-neat-bar": {
+   "vendor": "neat",
+   "name": "Neat Bar"
+  },
+  "neat-neat-bar-gen-2": {
+   "vendor": "neat",
+   "name": "Neat Bar Gen 2"
+  },
+  "neat-neat-bar-pro": {
+   "vendor": "neat",
+   "name": "Neat Bar Pro"
+  },
+  "neat-neat-board": {
+   "vendor": "neat",
+   "name": "Neat Board"
+  },
+  "neat-neat-board-32": {
+   "vendor": "neat",
+   "name": "Neat Board 32"
+  },
+  "neat-neat-board-50": {
+   "vendor": "neat",
+   "name": "Neat Board 50"
+  },
+  "neat-neat-board-pro": {
+   "vendor": "neat",
+   "name": "Neat Board Pro"
+  },
+  "neat-neat-center": {
+   "vendor": "neat",
+   "name": "Neat Center"
+  },
+  "neat-neat-pad": {
+   "vendor": "neat",
+   "name": "Neat Pad"
+  },
+  "neat-neat-pad-pro": {
+   "vendor": "neat",
+   "name": "Neat Pad Pro"
+  },
+  "neat-neat-frame": {
+   "vendor": "neat",
+   "name": "Neat Frame"
+  },
+  "logitech-rally-bar": {
+   "vendor": "logitech",
+   "name": "Rally Bar"
+  },
+  "logitech-rally-bar-mini": {
+   "vendor": "logitech",
+   "name": "Rally Bar Mini"
+  },
+  "logitech-rally-bar-2": {
+   "vendor": "logitech",
+   "name": "Rally Bar 2"
+  },
+  "logitech-rally-bar-huddle": {
+   "vendor": "logitech",
+   "name": "Rally Bar Huddle"
+  },
+  "logitech-rally-board-65": {
+   "vendor": "logitech",
+   "name": "Rally Board 65"
+  },
+  "poly-poly-studio-x30": {
+   "vendor": "poly",
+   "name": "Poly Studio X30"
+  },
+  "poly-poly-studio-x32": {
+   "vendor": "poly",
+   "name": "Poly Studio X32"
+  },
+  "poly-poly-studio-x50": {
+   "vendor": "poly",
+   "name": "Poly Studio X50"
+  },
+  "poly-poly-studio-x52": {
+   "vendor": "poly",
+   "name": "Poly Studio X52"
+  },
+  "poly-poly-studio-x70": {
+   "vendor": "poly",
+   "name": "Poly Studio X70"
+  },
+  "poly-poly-studio-x72": {
+   "vendor": "poly",
+   "name": "Poly Studio X72"
+  },
+  "poly-poly-g7500": {
+   "vendor": "poly",
+   "name": "Poly G7500"
+  },
+  "poly-poly-studio-g62": {
+   "vendor": "poly",
+   "name": "Poly Studio G62"
+  },
+  "yealink-meetingboard-pro": {
+   "vendor": "yealink",
+   "name": "MeetingBoard Pro"
+  },
+  "yealink-meetingbar-a50": {
+   "vendor": "yealink",
+   "name": "MeetingBar A50"
+  },
+  "yealink-meetingbar-a40": {
+   "vendor": "yealink",
+   "name": "MeetingBar A40"
+  },
+  "yealink-meetingbar-a30": {
+   "vendor": "yealink",
+   "name": "MeetingBar A30"
+  },
+  "yealink-meetingbar-a25": {
+   "vendor": "yealink",
+   "name": "MeetingBar A25"
+  },
+  "yealink-meetingbar-a20": {
+   "vendor": "yealink",
+   "name": "MeetingBar A20"
+  },
+  "yealink-meetingbar-a10": {
+   "vendor": "yealink",
+   "name": "MeetingBar A10"
+  },
+  "yealink-meetingeye-500-m500": {
+   "vendor": "yealink",
+   "name": "MeetingEye 500 (M500)"
+  },
+  "yealink-meetingboard-c-edla": {
+   "vendor": "yealink",
+   "name": "MeetingBoard C EDLA"
+  },
+  "yealink-deskvision-a24": {
+   "vendor": "yealink",
+   "name": "DeskVision A24"
+  },
+  "yealink-mcore-4": {
+   "vendor": "yealink",
+   "name": "MCore 4"
+  },
+  "yealink-mcore-mcore-pro-och-mcore-lite": {
+   "vendor": "yealink",
+   "name": "MCore, MCore Pro och MCore Lite"
+  },
+  "yealink-mcore-ops-g2-och-g2t": {
+   "vendor": "yealink",
+   "name": "MCore-OPS G2 och G2T"
+  },
+  "yealink-mcore-ops-och-ops-t": {
+   "vendor": "yealink",
+   "name": "MCore-OPS och OPS-T"
+  },
+  "yealink-mtower": {
+   "vendor": "yealink",
+   "name": "MTower"
+  },
+  "yealink-avhub": {
+   "vendor": "yealink",
+   "name": "AVHub"
+  },
+  "yealink-smartvision-80": {
+   "vendor": "yealink",
+   "name": "SmartVision 80"
+  },
+  "yealink-smartvision-60": {
+   "vendor": "yealink",
+   "name": "SmartVision 60"
+  },
+  "yealink-smartvision-40": {
+   "vendor": "yealink",
+   "name": "SmartVision 40"
+  },
+  "yealink-uvc86": {
+   "vendor": "yealink",
+   "name": "UVC86"
+  },
+  "yealink-uvc86-e2": {
+   "vendor": "yealink",
+   "name": "UVC86 E2"
+  },
+  "yealink-uvc85-byod": {
+   "vendor": "yealink",
+   "name": "UVC85-BYOD"
+  },
+  "yealink-uvc40-e2": {
+   "vendor": "yealink",
+   "name": "UVC40 E2"
+  },
+  "yealink-uvc34": {
+   "vendor": "yealink",
+   "name": "UVC34"
+  },
+  "yealink-uvc30-room": {
+   "vendor": "yealink",
+   "name": "UVC30 Room"
+  },
+  "yealink-cp965-byod-lage": {
+   "vendor": "yealink",
+   "name": "CP965 (BYOD-läge)"
+  },
+  "yealink-mspeaker-pro": {
+   "vendor": "yealink",
+   "name": "MSpeaker Pro"
+  },
+  "yealink-cp50": {
+   "vendor": "yealink",
+   "name": "CP50"
+  },
+  "lg-pro-centric-hotell-tv-och-kommersiella-skarmar": {
+   "vendor": "lg",
+   "name": "Pro:Centric hotell-tv och kommersiella skärmar"
+  },
+  "lenovo-thinksmart-manager": {
+   "vendor": "lenovo",
+   "name": "ThinkSmart Manager"
+  },
+  "lenovo-thinksmart-bar": {
+   "vendor": "lenovo",
+   "name": "ThinkSmart Bar"
+  },
+  "lenovo-thinksmart-bar-180": {
+   "vendor": "lenovo",
+   "name": "ThinkSmart Bar 180"
+  },
+  "lenovo-thinksmart-core-och-core-gen-2": {
+   "vendor": "lenovo",
+   "name": "ThinkSmart Core och Core Gen 2"
+  },
+  "lenovo-thinksmart-hub-och-hub-gen-3": {
+   "vendor": "lenovo",
+   "name": "ThinkSmart Hub och Hub Gen 3"
+  },
+  "jabra-panacast-50": {
+   "vendor": "jabra",
+   "name": "PanaCast 50"
+  },
+  "jabra-panacast-50-video-bar-system": {
+   "vendor": "jabra",
+   "name": "PanaCast 50 Video Bar System"
+  },
+  "jabra-panacast-40-vbs": {
+   "vendor": "jabra",
+   "name": "PanaCast 40 VBS"
+  },
+  "jabra-panacast-20": {
+   "vendor": "jabra",
+   "name": "PanaCast 20"
+  },
+  "huddly-huddly-l1": {
+   "vendor": "huddly",
+   "name": "Huddly L1"
+  },
+  "huddly-huddly-s1": {
+   "vendor": "huddly",
+   "name": "Huddly S1"
+  },
+  "huddly-huddly-crew": {
+   "vendor": "huddly",
+   "name": "Huddly Crew"
+  },
+  "huddly-huddly-c1": {
+   "vendor": "huddly",
+   "name": "Huddly C1"
+  },
+  "huddly-huddly-canvas": {
+   "vendor": "huddly",
+   "name": "Huddly Canvas"
+  },
+  "huddly-huddly-iq": {
+   "vendor": "huddly",
+   "name": "Huddly IQ"
+  },
+  "huddly-huddly-go": {
+   "vendor": "huddly",
+   "name": "Huddly Go"
+  },
+  "epos-expand-vision-5": {
+   "vendor": "epos",
+   "name": "EXPAND Vision 5"
+  },
+  "epos-expand-vision-3t": {
+   "vendor": "epos",
+   "name": "EXPAND Vision 3T"
+  },
+  "barco-clickshare-cx-20-och-cx-30": {
+   "vendor": "barco",
+   "name": "ClickShare CX-20 och CX-30"
+  },
+  "barco-clickshare-cx-50": {
+   "vendor": "barco",
+   "name": "ClickShare CX-50"
+  },
+  "barco-clickshare-cx-50-gen2": {
+   "vendor": "barco",
+   "name": "ClickShare CX-50 Gen2"
+  },
+  "barco-clickshare-bar-core-och-bar-pro": {
+   "vendor": "barco",
+   "name": "ClickShare Bar Core och Bar Pro"
+  },
+  "microsoft-teams-rooms-pa-windows-pro-och-standard": {
+   "vendor": "microsoft",
+   "name": "Teams Rooms på Windows (Pro och Standard)"
+  },
+  "microsoft-teams-rooms-pa-android": {
+   "vendor": "microsoft",
+   "name": "Teams Rooms på Android"
+  },
+  "pexip-pexip-infinity": {
+   "vendor": "pexip",
+   "name": "Pexip Infinity"
+  },
+  "pexip-pexip-appen-for-android": {
+   "vendor": "pexip",
+   "name": "Pexip-appen för Android"
+  },
+  "pexip-pexip-appen-for-ios": {
+   "vendor": "pexip",
+   "name": "Pexip-appen för iOS"
+  },
+  "pexip-pexip-appen-for-windows": {
+   "vendor": "pexip",
+   "name": "Pexip-appen för Windows"
+  },
+  "pexip-connect-skrivbordsappen-aldre": {
+   "vendor": "pexip",
+   "name": "Connect-skrivbordsappen (äldre)"
+  },
+  "pexip-aims": {
+   "vendor": "pexip",
+   "name": "AIMS"
+  },
+  "pexip-enhanced-room-management-erm": {
+   "vendor": "pexip",
+   "name": "Enhanced Room Management (ERM)"
+  },
+  "pexip-ad-hoc-join-for-teams": {
+   "vendor": "pexip",
+   "name": "Ad Hoc Join för Teams"
+  },
+  "pexip-poly-meeting-control-app": {
+   "vendor": "pexip",
+   "name": "Poly Meeting Control App"
+  },
+  "pexip-microsoft-teams-connector": {
+   "vendor": "pexip",
+   "name": "Microsoft Teams Connector"
+  },
+  "pexip-vmr-portal": {
+   "vendor": "pexip",
+   "name": "VMR Portal"
+  },
+  "pexip-reverse-proxy-och-turn-server": {
+   "vendor": "pexip",
+   "name": "Reverse Proxy och TURN-server"
+  },
+  "smartsign-smartsign-on-premises": {
+   "vendor": "smartsign",
+   "name": "Smartsign on-premises"
+  },
+  "samsung-magicinfo-9-server": {
+   "vendor": "samsung",
+   "name": "MagicINFO 9 Server"
+  },
+  "webex-webex-appen-och-molntjansten": {
+   "vendor": "webex",
+   "name": "Webex-appen och molntjänsten"
+  },
+  "zoom-zoom-rooms-controller": {
+   "vendor": "zoom",
+   "name": "Zoom Rooms Controller"
+  },
+  "google-meet-google-meet-rum-programvara-pa-chromeos-enheter": {
+   "vendor": "google-meet",
+   "name": "Google Meet-rum (programvara på ChromeOS-enheter)"
+  },
+  "sennheiser-teamconnect-ceiling-medium-tcc-m": {
+   "vendor": "sennheiser",
+   "name": "TeamConnect Ceiling Medium (TCC M)"
+  },
+  "sennheiser-teamconnect-ceiling-2-tcc2": {
+   "vendor": "sennheiser",
+   "name": "TeamConnect Ceiling 2 (TCC2)"
+  },
+  "sennheiser-teamconnect-bar-s": {
+   "vendor": "sennheiser",
+   "name": "TeamConnect Bar S"
+  },
+  "sennheiser-teamconnect-bar-m": {
+   "vendor": "sennheiser",
+   "name": "TeamConnect Bar M"
+  },
+  "shure-mxa901": {
+   "vendor": "shure",
+   "name": "MXA901"
+  },
+  "shure-mxa902": {
+   "vendor": "shure",
+   "name": "MXA902"
+  },
+  "shure-mxa920": {
+   "vendor": "shure",
+   "name": "MXA920"
+  },
+  "shure-mxa925": {
+   "vendor": "shure",
+   "name": "MXA925"
+  },
+  "shure-mxa710": {
+   "vendor": "shure",
+   "name": "MXA710"
+  },
+  "shure-mxa320": {
+   "vendor": "shure",
+   "name": "MXA320"
+  },
+  "shure-p300-imx": {
+   "vendor": "shure",
+   "name": "P300-IMX"
+  },
+  "shure-p300-v2-imx": {
+   "vendor": "shure",
+   "name": "P300-V2-IMX"
+  },
+  "shure-mxn5w-c": {
+   "vendor": "shure",
+   "name": "MXN5W-C"
+  },
+  "shure-mxn-5": {
+   "vendor": "shure",
+   "name": "MXN-5"
+  },
+  "shure-mxn-6": {
+   "vendor": "shure",
+   "name": "MXN-6"
+  },
+  "shure-mxn-amp": {
+   "vendor": "shure",
+   "name": "MXN-AMP"
+  },
+  "shure-aniusb-matrix": {
+   "vendor": "shure",
+   "name": "ANIUSB-MATRIX"
+  },
+  "shure-aniusb-c": {
+   "vendor": "shure",
+   "name": "ANIUSB-C"
+  },
+  "shure-intellimix-bar-pro-kit": {
+   "vendor": "shure",
+   "name": "IntelliMix Bar Pro Kit"
+  },
+  "shure-mxw-mxwapx-mxwapxd2-mxwndx-mxw1x-2x-6x-8x": {
+   "vendor": "shure",
+   "name": "MXW (MXWAPX, MXWAPXD2, MXWNDX, MXW1X/2X/6X/8X)"
+  },
+  "shure-designer": {
+   "vendor": "shure",
+   "name": "Designer"
+  },
+  "shure-intellimix-room": {
+   "vendor": "shure",
+   "name": "IntelliMix Room"
+  },
+  "shure-systemapi": {
+   "vendor": "shure",
+   "name": "SystemAPI"
+  },
+  "biamp-tesira-dsp-tesiraforte-x": {
+   "vendor": "biamp",
+   "name": "Tesira (DSP, TesiraFORTÉ X)"
+  },
+  "biamp-bma-360d": {
+   "vendor": "biamp",
+   "name": "BMA 360D"
+  },
+  "biamp-devio-ucx": {
+   "vendor": "biamp",
+   "name": "Devio UCX"
+  },
+  "biamp-parle-abc-2500": {
+   "vendor": "biamp",
+   "name": "Parlé ABC 2500"
+  },
+  "biamp-parle-vbc-2500": {
+   "vendor": "biamp",
+   "name": "Parlé VBC 2500"
+  },
+  "biamp-parle-vbc-2800": {
+   "vendor": "biamp",
+   "name": "Parlé VBC 2800"
+  },
+  "biamp-impera-connect-x-mp6": {
+   "vendor": "biamp",
+   "name": "Impera Connect-X MP6"
+  },
+  "biamp-apprimo-touch-4-7-10": {
+   "vendor": "biamp",
+   "name": "Apprimo Touch 4, 7, 10"
+  },
+  "biamp-biamp-project-designer": {
+   "vendor": "biamp",
+   "name": "Biamp Project Designer"
+  },
+  "biamp-biamp-workplace-tools": {
+   "vendor": "biamp",
+   "name": "Biamp Workplace Tools"
+  },
+  "biamp-biamp-workplace-command": {
+   "vendor": "biamp",
+   "name": "Biamp Workplace Command"
+  },
+  "biamp-evoko-naso": {
+   "vendor": "biamp",
+   "name": "Evoko Naso"
+  },
+  "biamp-sagevue": {
+   "vendor": "biamp",
+   "name": "SageVue"
+  },
+  "crestron-tsw-570-tsw-770-och-tsw-1070-samt-ts-770-ts-1070-tss-770-tss-1070": {
+   "vendor": "crestron",
+   "name": "TSW-570, TSW-770 och TSW-1070 (samt TS-770, TS-1070, TSS-770, TSS-1070)"
+  },
+  "crestron-crestron-home-cp4-r": {
+   "vendor": "crestron",
+   "name": "Crestron Home (CP4-R)"
+  },
+  "extron-ipcp-pro-xi-serien": {
+   "vendor": "extron",
+   "name": "IPCP Pro xi-serien"
+  },
+  "extron-ipcp-pro-q-xi-serien": {
+   "vendor": "extron",
+   "name": "IPCP Pro Q xi-serien"
+  },
+  "extron-ipl-exp-i-o-serien": {
+   "vendor": "extron",
+   "name": "IPL EXP I/O-serien"
+  },
+  "extron-ipl-exp-power-serien": {
+   "vendor": "extron",
+   "name": "IPL EXP Power-serien"
+  },
+  "extron-tlp-pro-1225-1525-1725": {
+   "vendor": "extron",
+   "name": "TLP Pro 1225/1525/1725"
+  },
+  "extron-tlp-pro-1535t-1535m": {
+   "vendor": "extron",
+   "name": "TLP Pro 1535T/1535M"
+  },
+  "extron-tlp-pro-1230wtg": {
+   "vendor": "extron",
+   "name": "TLP Pro 1230WTG"
+  },
+  "extron-tlp-pro-535-835-1035": {
+   "vendor": "extron",
+   "name": "TLP Pro 535/835/1035"
+  },
+  "extron-tlp-pro-x25-och-tlc-pro-x26": {
+   "vendor": "extron",
+   "name": "TLP Pro x25 och TLC Pro x26"
+  },
+  "extron-tli-pro-201": {
+   "vendor": "extron",
+   "name": "TLI Pro 201"
+  },
+  "extron-tls-525m-725m-1025m": {
+   "vendor": "extron",
+   "name": "TLS 525M/725M/1025M"
+  },
+  "extron-tls-835m-1035m": {
+   "vendor": "extron",
+   "name": "TLS 835M/1035M"
+  },
+  "extron-sharelink-pro-2000-serien": {
+   "vendor": "extron",
+   "name": "ShareLink Pro 2000-serien"
+  },
+  "extron-dtp3-crosspoint-42": {
+   "vendor": "extron",
+   "name": "DTP3 CrossPoint 42"
+  },
+  "extron-dtp3-crosspoint-600": {
+   "vendor": "extron",
+   "name": "DTP3 CrossPoint 600"
+  },
+  "extron-dtp3-crosspoint-884": {
+   "vendor": "extron",
+   "name": "DTP3 CrossPoint 884"
+  },
+  "extron-dtp3-t-r-301-och-311": {
+   "vendor": "extron",
+   "name": "DTP3 T/R 301 och 311"
+  },
+  "extron-dtp3-t-203": {
+   "vendor": "extron",
+   "name": "DTP3 T 203"
+  },
+  "extron-dxp-hd-4k-plus-matriser": {
+   "vendor": "extron",
+   "name": "DXP HD 4K Plus-matriser"
+  },
+  "extron-dxp-42-hd-4k-plus": {
+   "vendor": "extron",
+   "name": "DXP 42 HD 4K Plus"
+  },
+  "extron-sw-hd-4k-plus-serien": {
+   "vendor": "extron",
+   "name": "SW HD 4K Plus-serien"
+  },
+  "extron-fox3-sr-201": {
+   "vendor": "extron",
+   "name": "FOX3 SR 201"
+  },
+  "extron-fox3-sr-301-311": {
+   "vendor": "extron",
+   "name": "FOX3 SR 301/311"
+  },
+  "extron-fox3-t-201": {
+   "vendor": "extron",
+   "name": "FOX3 T 201"
+  },
+  "extron-nav-serien-nav-system-1g-10g": {
+   "vendor": "extron",
+   "name": "NAV-serien (NAV System, 1G, 10G)"
+  },
+  "extron-smp-300-serien": {
+   "vendor": "extron",
+   "name": "SMP 300-serien"
+  },
+  "extron-smp-400-serien": {
+   "vendor": "extron",
+   "name": "SMP 400-serien"
+  },
+  "extron-sme-211": {
+   "vendor": "extron",
+   "name": "SME 211"
+  },
+  "extron-quantum-ultra": {
+   "vendor": "extron",
+   "name": "Quantum Ultra"
+  },
+  "extron-dmp-plus-serien": {
+   "vendor": "extron",
+   "name": "DMP Plus-serien"
+  },
+  "extron-dmp-44-xi": {
+   "vendor": "extron",
+   "name": "DMP 44 xi"
+  },
+  "extron-netpa-u-2008-fx-och-2004-fx": {
+   "vendor": "extron",
+   "name": "NetPA U 2008 FX och 2004 FX"
+  },
+  "extron-netpa-u-4004-fx": {
+   "vendor": "extron",
+   "name": "NetPA U 4004 FX"
+  },
+  "extron-mediaport-300": {
+   "vendor": "extron",
+   "name": "MediaPort 300"
+  },
+  "extron-ssp-200": {
+   "vendor": "extron",
+   "name": "SSP 200"
+  },
+  "extron-xmp-240": {
+   "vendor": "extron",
+   "name": "XMP 240"
+  },
+  "extron-in1606-in1608-in1608-xi": {
+   "vendor": "extron",
+   "name": "IN1606/IN1608/IN1608 xi"
+  },
+  "extron-in1806-in1808-dtp2-crosspoint-82": {
+   "vendor": "extron",
+   "name": "IN1806/IN1808/DTP2 CrossPoint 82"
+  },
+  "extron-in1804": {
+   "vendor": "extron",
+   "name": "IN1804"
+  },
+  "extron-xtp-systemets-firmwarepaket-b": {
+   "vendor": "extron",
+   "name": "XTP-systemets firmwarepaket B"
+  },
+  "extron-sw-usb-pro-serien": {
+   "vendor": "extron",
+   "name": "SW USB Pro-serien"
+  },
+  "extron-wc-pro-160-wc-pro-150-ocs": {
+   "vendor": "extron",
+   "name": "WC Pro 160 / WC Pro 150 OCS"
+  },
+  "extron-vlr-302": {
+   "vendor": "extron",
+   "name": "VLR 302"
+  },
+  "amx-nx-serien-och-nx-master": {
+   "vendor": "amx",
+   "name": "NX-serien och NX Master"
+  },
+  "q-sys-q-sys-designer-och-core-processorer": {
+   "vendor": "q-sys",
+   "name": "Q-SYS Designer och Core-processorer"
+  },
+  "q-sys-core-24f": {
+   "vendor": "q-sys",
+   "name": "Core 24f"
+  },
+  "q-sys-core-x50r": {
+   "vendor": "q-sys",
+   "name": "Core X50r"
+  },
+  "q-sys-nv-1-w-h": {
+   "vendor": "q-sys",
+   "name": "NV-1-W-H"
+  },
+  "q-sys-nvm-302e-och-nvm-302d": {
+   "vendor": "q-sys",
+   "name": "NVM-302E och NVM-302D"
+  },
+  "q-sys-nc-pro15x": {
+   "vendor": "q-sys",
+   "name": "NC-Pro15x"
+  },
+  "q-sys-nv-32": {
+   "vendor": "q-sys",
+   "name": "NV-32"
+  },
+  "q-sys-core-110f-core-510i-core-610-core-5200-och-vcore-control": {
+   "vendor": "q-sys",
+   "name": "Core 110f, Core 510i, Core 610, Core 5200 och vCore Control"
+  },
+  "kramer-kds-17en-kds-17en-sw2-kds-17dec-och-kds-17-lite": {
+   "vendor": "kramer",
+   "name": "KDS-17EN, KDS-17EN-SW2, KDS-17DEC och KDS-17-LITE"
+  },
+  "kramer-fc-6": {
+   "vendor": "kramer",
+   "name": "FC-6"
+  },
+  "kramer-via-campus2-och-campus2-plus": {
+   "vendor": "kramer",
+   "name": "VIA Campus2 och Campus2 Plus"
+  },
+  "kramer-via-go2": {
+   "vendor": "kramer",
+   "name": "VIA GO2"
+  },
+  "kramer-via-connect2": {
+   "vendor": "kramer",
+   "name": "VIA Connect2"
+  },
+  "kramer-via-vsm-server": {
+   "vendor": "kramer",
+   "name": "VIA VSM Server"
+  },
+  "kramer-via-go-connect-pro-och-connect-plus": {
+   "vendor": "kramer",
+   "name": "VIA GO, Connect Pro och Connect Plus"
+  },
+  "kramer-via-campus-och-campus-plus": {
+   "vendor": "kramer",
+   "name": "VIA Campus och Campus Plus"
+  },
+  "kramer-via-collage": {
+   "vendor": "kramer",
+   "name": "VIA Collage"
+  },
+  "kramer-kds-8": {
+   "vendor": "kramer",
+   "name": "KDS-8"
+  },
+  "kramer-kds-dec6-och-kds-en6": {
+   "vendor": "kramer",
+   "name": "KDS-DEC6 och KDS-EN6"
+  },
+  "kramer-kds-dec5-och-kds-en5": {
+   "vendor": "kramer",
+   "name": "KDS-DEC5 och KDS-EN5"
+  },
+  "kramer-kds-dec4-och-kds-en4": {
+   "vendor": "kramer",
+   "name": "KDS-DEC4 och KDS-EN4"
+  },
+  "kramer-kds-mp4": {
+   "vendor": "kramer",
+   "name": "KDS-MP4"
+  },
+  "kramer-fc-132eth": {
+   "vendor": "kramer",
+   "name": "FC-132ETH"
+  },
+  "kramer-fc-46h2": {
+   "vendor": "kramer",
+   "name": "FC-46H2"
+  },
+  "gobright-gobright-plattformen": {
+   "vendor": "gobright",
+   "name": "GoBright-plattformen"
+  },
+  "eptura-room-screen-v2": {
+   "vendor": "eptura",
+   "name": "Room Screen v2"
+  },
+  "eptura-room-screen-v3": {
+   "vendor": "eptura",
+   "name": "Room Screen v3"
+  },
+  "eptura-device-hub": {
+   "vendor": "eptura",
+   "name": "Device Hub"
+  },
+  "evoko-naso-panel": {
+   "vendor": "evoko",
+   "name": "Naso-panel"
+  },
+  "evoko-evoko-home-server": {
+   "vendor": "evoko",
+   "name": "Evoko Home-server"
+  },
+  "evoko-liso": {
+   "vendor": "evoko",
+   "name": "Liso"
+  },
+  "humly-humly-rumsbokning": {
+   "vendor": "humly",
+   "name": "Humly rumsbokning"
+  },
+  "joan-joan-enheter": {
+   "vendor": "joan",
+   "name": "Joan-enheter"
+  },
+  "sefos-sefos": {
+   "vendor": "sefos",
+   "name": "SEFOS"
+  },
+  "inera-video-och-distansmote": {
+   "vendor": "inera",
+   "name": "Video- och distansmöte"
+  },
+  "visualised-meetid": {
+   "vendor": "visualised",
+   "name": "MeetID"
+  },
+  "mividas-mividas-schemalaggning": {
+   "vendor": "mividas",
+   "name": "Mividas-schemaläggning"
+  },
+  "aver-hub30-och-hub35-ext35-kit": {
+   "vendor": "aver",
+   "name": "HUB30 och HUB35 EXT35 KIT"
+  },
+  "aver-mt500": {
+   "vendor": "aver",
+   "name": "MT500"
+  },
+  "aver-ue1": {
+   "vendor": "aver",
+   "name": "UE1"
+  },
+  "aver-cam520-pro3": {
+   "vendor": "aver",
+   "name": "CAM520 Pro3"
+  },
+  "aver-cam570": {
+   "vendor": "aver",
+   "name": "CAM570"
+  },
+  "aver-vb350": {
+   "vendor": "aver",
+   "name": "VB350"
+  },
+  "aver-vb130": {
+   "vendor": "aver",
+   "name": "VB130"
+  },
+  "owl-labs-meeting-owl": {
+   "vendor": "owl-labs",
+   "name": "Meeting Owl"
+  },
+  "axis-axis-os-13-aktivt-spar": {
+   "vendor": "axis",
+   "name": "AXIS OS 13 (aktivt spår)"
+  },
+  "axis-axis-os-12-11-lts-2026": {
+   "vendor": "axis",
+   "name": "AXIS OS 12.11 (LTS 2026)"
+  },
+  "axis-axis-os-11-11-lts-2024": {
+   "vendor": "axis",
+   "name": "AXIS OS 11.11 (LTS 2024)"
+  },
+  "bose-professional-videobar-vb1": {
+   "vendor": "bose-professional",
+   "name": "Videobar VB1"
+  },
+  "bose-professional-videobar-vb-s": {
+   "vendor": "bose-professional",
+   "name": "Videobar VB-S"
+  },
+  "yamaha-adecia": {
+   "vendor": "yamaha",
+   "name": "ADECIA"
+  },
+  "neat-pulse-neat-pulse": {
+   "vendor": "neat-pulse",
+   "name": "Neat Pulse"
+  },
+  "poly-lens-poly-lens": {
+   "vendor": "poly-lens",
+   "name": "Poly Lens"
+  },
+  "logitech-sync-logitech-sync": {
+   "vendor": "logitech-sync",
+   "name": "Logitech Sync"
+  },
+  "cisco-control-hub-cisco-control-hub": {
+   "vendor": "cisco-control-hub",
+   "name": "Cisco Control Hub"
+  },
+  "crestron-xio-cloud-crestron-xio-cloud": {
+   "vendor": "crestron-xio-cloud",
+   "name": "Crestron XiO Cloud"
+  },
+  "yealink-ymcs-yealink-ymcs": {
+   "vendor": "yealink-ymcs",
+   "name": "Yealink YMCS"
+  },
+  "pexip-control-center-pexip-control-center": {
+   "vendor": "pexip-control-center",
+   "name": "Pexip Control Center"
+  },
+  "jabra-xpress-jabra-xpress": {
+   "vendor": "jabra-xpress",
+   "name": "Jabra Xpress"
+  },
+  "q-sys-reflect-q-sys-reflect": {
+   "vendor": "q-sys-reflect",
+   "name": "Q-SYS Reflect"
+  },
+  "teams-pro-management-teams-rooms-pro-management": {
+   "vendor": "teams-pro-management",
+   "name": "Teams Rooms Pro Management"
+  },
+  "clevertouch-pro-series-3": {
+   "vendor": "clevertouch",
+   "name": "Pro Series 3"
+  },
+  "clevertouch-impact-lux-1-och-2": {
+   "vendor": "clevertouch",
+   "name": "Impact Lux (1 och 2)"
+  },
+  "clevertouch-ux-pro-edge": {
+   "vendor": "clevertouch",
+   "name": "UX Pro Edge"
+  },
+  "newline-elara-elite-26qelt": {
+   "vendor": "newline",
+   "name": "Elara Elite (26QELT)"
+  },
+  "newline-elara-elite-26q": {
+   "vendor": "newline",
+   "name": "Elara Elite (26Q)"
+  },
+  "newline-elara-pro-23qca-plus": {
+   "vendor": "newline",
+   "name": "Elara Pro (23QCA+)"
+  },
+  "newline-ca-23qca": {
+   "vendor": "newline",
+   "name": "CA (23QCA)"
+  },
+  "newline-as-23qas": {
+   "vendor": "newline",
+   "name": "AS (23QAS)"
+  },
+  "newline-lyra-pro-23qa": {
+   "vendor": "newline",
+   "name": "Lyra Pro (23QA)"
+  },
+  "newline-lyra-21q-4-gb": {
+   "vendor": "newline",
+   "name": "Lyra (21Q 4 GB)"
+  },
+  "newline-lyra-21q-8-gb": {
+   "vendor": "newline",
+   "name": "Lyra (21Q 8 GB)"
+  },
+  "newline-elara-22q": {
+   "vendor": "newline",
+   "name": "Elara (22Q)"
+  },
+  "newline-vega-pro-z24": {
+   "vendor": "newline",
+   "name": "Vega Pro (Z24)"
+  },
+  "newline-vega-22z": {
+   "vendor": "newline",
+   "name": "Vega (22Z)"
+  },
+  "newline-dv-one-plus-dv24plus": {
+   "vendor": "newline",
+   "name": "DV One+ (DV24Plus)"
+  },
+  "newline-stv-plus-stv24plus": {
+   "vendor": "newline",
+   "name": "STV+ (STV24Plus)"
+  },
+  "newline-dsx-dsx26": {
+   "vendor": "newline",
+   "name": "DSX (DSX26)"
+  },
+  "newline-xrt-xrt26": {
+   "vendor": "newline",
+   "name": "XRT (XRT26)"
+  },
+  "newline-c-serien-c23": {
+   "vendor": "newline",
+   "name": "C-serien (C23)"
+  },
+  "newline-s-serien-s23": {
+   "vendor": "newline",
+   "name": "S-serien (S23)"
+  },
+  "newline-s-serien-s26": {
+   "vendor": "newline",
+   "name": "S-serien (S26)"
+  },
+  "newline-rs-plus-19rs": {
+   "vendor": "newline",
+   "name": "RS+ (19RS)"
+  },
+  "newline-naos-plus-21ip": {
+   "vendor": "newline",
+   "name": "Naos+ (21IP)"
+  },
+  "newline-naos-20up": {
+   "vendor": "newline",
+   "name": "Naos (20UP)"
+  },
+  "newline-atlas-20er": {
+   "vendor": "newline",
+   "name": "Atlas (20ER)"
+  },
+  "newline-mira-20ho": {
+   "vendor": "newline",
+   "name": "Mira (20HO)"
+  },
+  "newline-flex-aio2721": {
+   "vendor": "newline",
+   "name": "Flex (AIO2721)"
+  },
+  "newline-ops-edla-3588": {
+   "vendor": "newline",
+   "name": "OPS EDLA (3588)"
+  },
+  "newline-ops-edla-wb7611a": {
+   "vendor": "newline",
+   "name": "OPS EDLA (WB7611A)"
+  },
+  "newline-q-ultra-serien": {
+   "vendor": "newline",
+   "name": "Q Ultra-serien"
+  },
+  "newline-nt-plus-serien": {
+   "vendor": "newline",
+   "name": "NT+-serien"
+  },
+  "newline-nt-serien": {
+   "vendor": "newline",
+   "name": "NT-serien"
+  },
+  "newline-rs-serien": {
+   "vendor": "newline",
+   "name": "RS-serien"
+  },
+  "newline-vn-serien": {
+   "vendor": "newline",
+   "name": "VN-serien"
+  },
+  "newline-x6-x8-x9-serien": {
+   "vendor": "newline",
+   "name": "X6/X8/X9-serien"
+  },
+  "philips-collaboration-display-och-e-line": {
+   "vendor": "philips",
+   "name": "Collaboration Display och E-Line"
+  },
+  "allsee-interaktiva-skarmar-och-digital-skyltning": {
+   "vendor": "allsee",
+   "name": "Interaktiva skärmar och digital skyltning"
+  },
+  "yealink-mtouch-plus-e2-mshare-e2": {
+   "vendor": "yealink",
+   "name": "MTouch Plus / E2 / MShare E2"
+  },
+  "yealink-mtouch-plus-mb": {
+   "vendor": "yealink",
+   "name": "MTouch Plus-MB"
+  },
+  "yealink-mtouch-plus-ext": {
+   "vendor": "yealink",
+   "name": "MTouch Plus-EXT"
+  },
+  "yealink-ctp25": {
+   "vendor": "yealink",
+   "name": "CTP25"
+  },
+  "yealink-ctp18": {
+   "vendor": "yealink",
+   "name": "CTP18"
+  },
+  "yealink-roompanel-plus-e2": {
+   "vendor": "yealink",
+   "name": "RoomPanel Plus E2"
+  },
+  "yealink-roompanel-e2": {
+   "vendor": "yealink",
+   "name": "RoomPanel E2"
+  },
+  "yealink-meetingdisplay": {
+   "vendor": "yealink",
+   "name": "MeetingDisplay"
+  },
+  "yealink-roomcast-e2": {
+   "vendor": "yealink",
+   "name": "RoomCast E2"
+  },
+  "yealink-roomsensor-pro": {
+   "vendor": "yealink",
+   "name": "RoomSensor Pro"
+  },
+  "yealink-roomsensor": {
+   "vendor": "yealink",
+   "name": "RoomSensor"
+  }
+ }
+}
