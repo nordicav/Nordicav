@@ -1,0 +1,52 @@
+{
+ "id": "av",
+ "name": "AVradar",
+ "locale": "sv_SE",
+ "feed_title": "AVradar mötesrum: alla släpp",
+ "event_types": [
+  "firmware",
+  "security",
+  "lifecycle",
+  "product",
+  "document",
+  "certification",
+  "recall",
+  "service"
+ ],
+ "kev": {
+  "vendors": {
+   "Cisco": "^cisco",
+   "Crestron": "crestron",
+   "Yealink": "yealink",
+   "Neat": "^neat\\b",
+   "Logitech": "logitech",
+   "Poly": "^poly\\b|polycom",
+   "Lenovo": "lenovo",
+   "LG": "^lg\\b",
+   "Samsung": "samsung",
+   "Microsoft": "microsoft",
+   "Pexip": "pexip",
+   "Smartsign": "smartsign",
+   "Sennheiser": "sennheiser",
+   "Shure": "shure",
+   "Biamp": "biamp",
+   "Extron": "^extron",
+   "AMX": "^amx|harman",
+   "Q-SYS": "qsc|q-sys",
+   "Kramer": "kramer"
+  },
+  "products": {
+   "Cisco": "expressway|unified comm|webex|roomos|telepresence|collaboration|meeting|video|broadworks",
+   "Samsung": "magicinfo|signage",
+   "LG": "webos|signage|pro:centric|display|hotel",
+   "Lenovo": "thinksmart",
+   "Microsoft": "teams|rooms",
+   "Poly": "."
+  }
+ },
+ "readers": {
+  "shure": {
+   "product_filter": "MXA|P300|IntelliMix|Designer|MXN|ANIUSB|ANI4|ANI22"
+  }
+ }
+}
