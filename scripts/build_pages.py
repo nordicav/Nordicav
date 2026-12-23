@@ -64,6 +64,7 @@ EN = {
     'Nyheter från tillverkaren': 'News from the manufacturer', 'Utgående produkter': 'End-of-life products',
     'Leverantörer av mötesrumsutrustning: firmware och release notes | AVradar': 'Meeting room equipment vendors: firmware and release notes | AVradar',
     'Alla leverantörer i AVradar: videobars, kameror, ljud, styrsystem, plattformar, rumsbokning och hanteringsverktyg, med senaste kända firmware.': 'All vendors in AVradar: video bars, cameras, audio, control systems, platforms, room booking and management tools, with the latest known firmware.',
+    'Vad betyder det?': 'What does it mean?', 'Vad har hänt?': 'What happened?', 'Berör': 'Affects', 'Åtgärd': 'Action', 'AVradars bedömning': "AVradar's assessment", 'AVradars förslag': "AVradar's suggestion", 'enligt källan': 'according to the source',
     'Översikt': 'Overview', 'Leverantörer och deras firmware': 'Vendors and their firmware',
     'Välj en tillverkare för att se produkter, senaste versioner, release notes och säkerhetsläge. Sidor där vi ännu inte har läst någon version är markerade.': 'Choose a manufacturer to see products, latest versions, release notes and security status. Pages where we have not yet read any version are marked.',
     'Senast uppdaterade': 'Recently updated', 'inte läst': 'not read',
@@ -192,6 +193,14 @@ ul.plain b{font-weight:600}
 .vlist{columns:2 220px;column-gap:24px;list-style:none;margin:0;padding:0}
 .vlist li{break-inside:avoid;padding:3px 0}
 .empty{color:var(--muted)}
+dl.ev{margin:8px 0 0;display:grid;grid-template-columns:minmax(0,150px) minmax(0,1fr);gap:6px 14px;font-size:14px}
+dl.ev dt{font-weight:700;font-size:13px}
+dl.ev dd{margin:0;min-width:0;overflow-wrap:anywhere}
+dl.ev .ai{background:var(--accent-soft);padding:6px 10px}
+dl.ev dt.ai{border-radius:8px 0 0 8px;color:var(--accent-ink)}
+dl.ev dd.ai{border-radius:0 8px 8px 0;margin-left:-14px}
+dl.ev dt small{display:block;font-weight:500;font-size:11px}
+@media (max-width:640px){dl.ev{grid-template-columns:minmax(0,1fr);gap:2px}dl.ev dd{margin-bottom:8px}dl.ev dt.ai{border-radius:8px 8px 0 0}dl.ev dd.ai{border-radius:0 0 8px 8px;margin-left:0}}
 """
 
 
@@ -260,6 +269,38 @@ def data_status(k, rows, eol, news, sec, kev):
         '<li class="d-%s"><span><i aria-hidden="true"></i><b>%s</b> %s</span><span class="small">%s</span></li>' % (c, a, esc(t), esc(x)) for a, (c, t, x) in out))
 
 
+# leverantörer som testar den nya mallen (händelser med fakta och bedömning åtskilda, sammanslagen historik)
+NYMALL = {'Cisco'}
+
+
+def event(title, d):
+    """En händelse. Rader utan underlag visas inte."""
+    def row(label, who, text, ai=False):
+        c = ' class="ai"' if ai else ''
+        return '<dt%s>%s<small>%s</small></dt><dd%s>%s</dd>' % (c, label, who, c, esc(tr(text))) if text else ''
+    src = ', '.join('<a href="%s" rel="noopener">%s</a>' % (esc(s['url']), esc(tr(s['label']))) for s in d['sources'])
+    judged = bool(d.get('meaning'))
+    return '<li><b>%s</b>%s<dl class="ev">%s%s%s%s<dt>%s</dt><dd>%s</dd></dl></li>' % (
+        esc(tr(title)), ('<span class="small">%s</span>' % esc(tr(d['date']))) if d.get('date') else '',
+        row(_('Vad har hänt?'), _('enligt källan'), d.get('happened')),
+        row(_('Berör'), _('enligt källan'), d.get('affects')),
+        row(_('Vad betyder det?'), _('AVradars bedömning'), d.get('meaning'), True),
+        row(_('Åtgärd'), _('AVradars förslag') if judged else _('enligt källan'), d.get('action'), judged),
+        _('Källa'), src)
+
+
+def history(rels, prev):
+    """Slår ihop releaselistan och tidigare tabellrader. En version visas en gång, nyast först."""
+    seen = {}
+    for x in rels:
+        seen.setdefault(re.sub(r'\s+', ' ', x['text']).strip().lower(), (x['sort'], x['date'], x['text'], x['url']))
+    for r in prev:
+        d = pdate(r['date'])
+        m = re.search(r'href="([^"]+)"', r['src'])
+        seen.setdefault(re.sub(r'\s+', ' ', r['ver']).strip().lower(), (d.isoformat() if d else '', r['date'], r['ver'], m.group(1) if m else ''))
+    return sorted(seen.values(), key=lambda v: v[0], reverse=True)
+
+
 def vendor_page(k):
     name = tr(N[k])
     rows_all = [r for r in D['rows'] if r['m'] == k]
@@ -303,6 +344,10 @@ def vendor_page(k):
         o.append('<p class="small">%s</p>' % (_('ISE 2027, Barcelona: stand %s.') % esc(tr(EX[k]))))
     o.append('</section>')
     o.append(data_status(k, rows_all, eol, news, sec, kev))
+    ny = k in NYMALL
+    notes = [n for n in D.get('notes', []) if n['m'] == k and n.get('detail')] if ny else []
+    if notes:
+        o.append('<section><h2>%s</h2><div class="card"><ul class="plain">%s</ul></div></section>' % (_('Vad betyder det?'), ''.join(event(n['title'], n['detail']) for n in notes)))
     # spår
     o.append('<section><h2>%s</h2><div class="grid">' % (_('Senaste versioner%s') % (_(', nyast först') if len(srt) > 1 else '')))
     for r in srt:
@@ -350,7 +395,12 @@ def vendor_page(k):
             o.append('<li><div class="row2"><div><b>%s</b><div class="small">%s</div></div><div>%s</div></div></li>' % (esc(tr(p['name'])), esc(tr(p['kind'])), ver))
         o.append('</ul></div></section>')
     # historik
-    if rels or prev:
+    if ny and (rels or prev):
+        o.append('<section><h2>%s</h2><div class="card"><ul class="plain">' % _('Versionshistorik'))
+        for _sort, date, text, url in history(rels, prev):
+            o.append('<li><span class="small">%s</span><a href="%s" rel="noopener">%s</a></li>' % (esc(tr(date)), esc(url), esc(tr(text))))
+        o.append('</ul><p class="small">%s</p></div></section>' % _('Listan är inte komplett: äldre versioner och produkter vi inte har läst saknas.'))
+    elif rels or prev:
         o.append('<section><h2>%s</h2><div class="card"><ul class="plain">' % _('Versionshistorik'))
         for x in rels:
             o.append('<li><span class="small">%s</span><a href="%s" rel="noopener">%s</a></li>' % (esc(tr(x['date'])), esc(x['url']), esc(tr(x['text']))))
@@ -361,6 +411,9 @@ def vendor_page(k):
     if kev or sec:
         o.append('<section id="sakerhet"><h2>%s</h2><div class="card"><ul class="plain">' % _('Säkerhet'))
         for s in sec:
+            if ny and s.get('detail'):
+                o.append(event(s['title'], s['detail']))
+                continue
             o.append('<li><b>%s</b><span class="small">%s</span></li>' % (esc(tr(s['title'])), esc(strip(tr(s['html'])))))
         for i in sorted(kev, key=lambda i: i['added'], reverse=True)[:10]:
             o.append('<li><b>%s %s</b><span class="small">%s</span></li>' % (esc(i['cve']), esc(tr(i['product'])), _('%s, tillagd i CISA:s lista över utnyttjade sårbarheter %s') % (esc(i.get('vendor', name)), esc(sd(i['added'])))))

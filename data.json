@@ -2580,21 +2580,58 @@
    "st": "auto",
    "chip": "Hämtad från källan",
    "title": "Cisco RoomOS: två medelhöga sårbarheter i augusti 2026",
-   "html": "19 aug 2026: CVE-2026-20302 (CVSS 6,1), en angripare med fysisk åtkomst kan köra kod som root via USB. Fixad i RoomOS 26.7.2.2 (on-prem) och 26.7.1.12 (cloud-aware), samt 11.32.7.0 och 11.40.1.1 för RoomOS 11. 5 aug 2026: CVE-2026-20289 (CVSS 5,7), loggläckage när utökad loggning är på (av som standard). RoomOS 11 on-prem har ännu ingen fix. <a href=\"https://www.cisco.com/c/ja_jp/support/docs/csa/2026/cisco-sa-roomos-bof-vTMANZgu.html\">Cisco, USB</a>, <a href=\"https://www.cisco.com/c/en/us/support/docs/csa/cisco-sa-roomos-infodisc-qBXjfmWm.html\">Cisco, loggning</a>"
+   "html": "19 aug 2026: CVE-2026-20302 (CVSS 6,1), en angripare med fysisk åtkomst kan köra kod som root via USB. Fixad i RoomOS 26.7.2.2 (on-prem) och 26.7.1.12 (cloud-aware), samt 11.32.7.0 och 11.40.1.1 för RoomOS 11. 5 aug 2026: CVE-2026-20289 (CVSS 5,7), loggläckage när utökad loggning är på (av som standard). RoomOS 11 on-prem har ännu ingen fix. <a href=\"https://www.cisco.com/c/ja_jp/support/docs/csa/2026/cisco-sa-roomos-bof-vTMANZgu.html\">Cisco, USB</a>, <a href=\"https://www.cisco.com/c/en/us/support/docs/csa/cisco-sa-roomos-infodisc-qBXjfmWm.html\">Cisco, loggning</a>",
+   "detail": {
+    "happened": "Två sårbarheter. CVE-2026-20302 (CVSS 6,1, 19 aug): en skadlig USB-enhet kan ge angriparen möjlighet att köra kod som root. CVE-2026-20289 (CVSS 5,7, 5 aug): inloggningsuppgifter kan läcka via systemloggar.",
+    "affects": "RoomOS. USB-bristen kräver fysisk åtkomst till USB-porten. Loggbristen kräver en inloggad angripare och att utökad loggning är på (av som standard).",
+    "action": "Uppdatera till 26.7.2.2 (on-prem) eller 26.7.1.12 (molnansluten), eller senare. För RoomOS 11: 11.32.7.0 (on-prem) eller 11.40.1.1 (molnansluten). Loggbristen saknar rättning för RoomOS 11 on-prem enligt bulletinen.",
+    "sources": [
+     {
+      "label": "Cisco: USB-sårbarheten",
+      "url": "https://www.cisco.com/c/en/us/support/docs/csa/cisco-sa-roomos-bof-vTMANZgu.html"
+     },
+     {
+      "label": "Cisco: loggsårbarheten",
+      "url": "https://www.cisco.com/c/en/us/support/docs/csa/cisco-sa-roomos-infodisc-qBXjfmWm.html"
+     }
+    ]
+   }
   },
   {
    "m": "Cisco",
    "st": "auto",
    "chip": "Hämtad från källan",
    "title": "Cisco RoomOS: säkerhetsrelease i juli 2026 med sex CVE, högsta CVSS 8,8",
-   "html": "15 jul 2026 samlade Cisco flera internt funna fel i en hardening-release: CVE-2026-20150 (8,8), -20156 (8,1) samt -20153, -20157, -20158 och -20187 (7,5 vardera). Berör RoomOS oavsett konfiguration. Fixat i 11.32.6.0 och 11.39.1.1 samt 26.5.2.2 och RoomOS June 2026 (26.7.1.7). Cisco känner inte till utnyttjande. <a href=\"https://www.cisco.com/c/en/us/support/docs/csa/cisco-sa-hardening-roomos-AqNMbEq.html\">Cisco</a>"
+   "html": "15 jul 2026 samlade Cisco flera internt funna fel i en hardening-release: CVE-2026-20150 (8,8), -20156 (8,1) samt -20153, -20157, -20158 och -20187 (7,5 vardera). Berör RoomOS oavsett konfiguration. Fixat i 11.32.6.0 och 11.39.1.1 samt 26.5.2.2 och RoomOS June 2026 (26.7.1.7). Cisco känner inte till utnyttjande. <a href=\"https://www.cisco.com/c/en/us/support/docs/csa/cisco-sa-hardening-roomos-AqNMbEq.html\">Cisco</a>",
+   "detail": {
+    "happened": "Sex CVE (CVSS 7,5 till 8,8) som Cisco hittade i egna tester. Cisco uppgav inget känt utnyttjande när bulletinen publicerades 15 jul 2026.",
+    "affects": "RoomOS, oavsett konfiguration.",
+    "action": "Uppdatera till 26.5.2.2 (on-prem) eller 26.7.1.7 (molnansluten), eller senare. För RoomOS 11: 11.32.6.0 (on-prem) eller 11.39.1.1 (molnansluten). Cisco anger ingen annan lösning.",
+    "sources": [
+     {
+      "label": "Cisco: säkerhetsbulletin",
+      "url": "https://www.cisco.com/c/en/us/support/docs/csa/cisco-sa-hardening-roomos-AqNMbEq.html"
+     }
+    ]
+   }
   },
   {
    "m": "Cisco",
    "st": "auto",
    "chip": "Hämtad från källan",
    "title": "Cisco RoomOS och CE: DoS-sårbarhet (CVE-2026-20119, CVSS 7,5)",
-   "html": "4 feb 2026: ett fel i hanteringen av indata kan orsaka överbelastning. Berör TelePresence CE och RoomOS oavsett konfiguration. Fixat i 11.27.5.0, 11.32.3.0 samt i molnversionerna 11.33.1.10 och 26.0.1.5. Release 10 och äldre måste migreras. <a href=\"https://www.cisco.com/c/en/us/support/docs/csa/cisco-sa-tce-roomos-dos-9V9jrC2q.html\">Cisco</a>"
+   "html": "4 feb 2026: ett fel i hanteringen av indata kan orsaka överbelastning. Berör TelePresence CE och RoomOS oavsett konfiguration. Fixat i 11.27.5.0, 11.32.3.0 samt i molnversionerna 11.33.1.10 och 26.0.1.5. Release 10 och äldre måste migreras. <a href=\"https://www.cisco.com/c/en/us/support/docs/csa/cisco-sa-tce-roomos-dos-9V9jrC2q.html\">Cisco</a>",
+   "detail": {
+    "happened": "CVE-2026-20119 (4 feb 2026): ett fel i hanteringen av indata kan få enheten att starta om och sluta svara.",
+    "affects": "RoomOS och TelePresence CE, oavsett konfiguration.",
+    "action": "Release 11: uppdatera till 11.27.5.0 eller 11.32.3.0 (on-prem), eller 11.33.1.10 eller 26.0.1.5 (molnansluten). Release 10 och äldre måste migreras till en rättad version. Cisco anger ingen annan lösning.",
+    "sources": [
+     {
+      "label": "Cisco: säkerhetsbulletin",
+      "url": "https://www.cisco.com/c/en/us/support/docs/csa/cisco-sa-tce-roomos-dos-9V9jrC2q.html"
+     }
+    ]
+   }
   },
   {
    "m": "Cisco",
@@ -2604,7 +2641,22 @@
    "html": "Releasenoterna för RoomOS 26.10.1.8 listar CVE-2026-111497 (Google Brotli) bland åtgärdade fel. CISA lade den i katalogen över aktivt utnyttjade sårbarheter 27 okt 2026. Äldre RoomOS-versioner berörs sannolikt, men vilka versioner det gäller har vi inte kontrollerat. <a href=\"https://help.webex.com/article/llygcp\">Källa</a>",
    "meaning": "Fixlistan för RoomOS 26.10.1.8 innehåller en sårbarhet som CISA anser vara aktivt utnyttjad.",
    "action": "Jämför RoomOS-versionen på dina enheter med 26.10.1.8 och läs Ciscos noter för vilka versioner som berörs. Det har vi inte kontrollerat.",
-   "meaning_status": "ai_generated"
+   "meaning_status": "ai_generated",
+   "detail": {
+    "happened": "Cisco listar CVE-2026-111497 (Brotli-avkodaren) som rättad i RoomOS 27.0.1.3, 26.10.1.8, 26.9.1.10 och 11.41.1.5. CISA lade sårbarheten i katalogen över aktivt utnyttjade sårbarheter 27 okt 2026.",
+    "meaning": "CISA bedömer att sårbarheten utnyttjas, så uppdateringen bör prioriteras. Vi har inte sett någon uppgift om angrepp mot just Cisco-enheter.",
+    "action": "Kontrollera vilken RoomOS-version enheterna kör och uppdatera till den rättade versionen i din serie, eller senare.",
+    "sources": [
+     {
+      "label": "Cisco: Known and resolved issues",
+      "url": "https://help.webex.com/en-us/llygcp/Known-and-Resolved-Issues-in-RoomOS"
+     },
+     {
+      "label": "CISA: utnyttjade sårbarheter",
+      "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog"
+     }
+    ]
+   }
   },
   {
    "m": "Samsung",
@@ -3017,7 +3069,20 @@
    },
    "meaning": "Nätverksregler som bygger på enhetens tidigare MAC-adress kan sluta fungera för den ena av de två klienterna.",
    "action": "Gå igenom switch- och ISE-regler som bygger på den gamla MAC-adressen innan du uppgraderar.",
-   "meaning_status": "ai_generated"
+   "meaning_status": "ai_generated",
+   "detail": {
+    "date": "12 okt 2026",
+    "happened": "I RoomOS 26.10.1.4 får det perifera nätverksgränssnittet en egen MAC-adress. Tidigare delade det adress med det externa gränssnittet, vilket enligt Cisco kunde förhindra 802.1X-autentisering. Ändringen sker vid uppgraderingen och kan inte stängas av.",
+    "affects": "Codec Pro, Codec Pro G2, Room Kit EQ, Room Bar Pro, Board Pro, Board Pro G2 och Board Pro G3.",
+    "meaning": "Regler, reservationer och policyer i Cisco ISE eller på switchen som bygger på den gamla adressen i det perifera nätverket kan sluta träffa.",
+    "action": "Gå igenom sådana regler före uppgraderingen och uppdatera dem till den nya adressen.",
+    "sources": [
+     {
+      "label": "Cisco: Release notes for RoomOS",
+      "url": "https://help.webex.com/en-us/article/6ger7db/Release-notes-for-RoomOS-software"
+     }
+    ]
+   }
   }
  ],
  "products": [
