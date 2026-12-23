@@ -64,7 +64,7 @@ EN = {
     'Nyheter från tillverkaren': 'News from the manufacturer', 'Utgående produkter': 'End-of-life products',
     'Leverantörer av mötesrumsutrustning: firmware och release notes | AVradar': 'Meeting room equipment vendors: firmware and release notes | AVradar',
     'Alla leverantörer i AVradar: videobars, kameror, ljud, styrsystem, plattformar, rumsbokning och hanteringsverktyg, med senaste kända firmware.': 'All vendors in AVradar: video bars, cameras, audio, control systems, platforms, room booking and management tools, with the latest known firmware.',
-    'Vad betyder det?': 'What does it mean?', 'Vad har hänt?': 'What happened?', 'Berör': 'Affects', 'Åtgärd': 'Action', 'AVradars bedömning': "AVradar's assessment", 'AVradars förslag': "AVradar's suggestion", 'enligt källan': 'according to the source',
+    'Vad betyder det?': 'What does it mean?', 'Vad har hänt?': 'What happened?', 'Berör': 'Affects', 'Åtgärd': 'Action', 'AVradars bedömning': "AVradar's assessment", 'AVradars förslag': "AVradar's suggestion", 'enligt källan': 'according to the source', 'Okänt': 'Unknown', 'Ingen bedömning': 'No assessment', 'Ingen verifierad åtgärd': 'No verified action',
     'Översikt': 'Overview', 'Leverantörer och deras firmware': 'Vendors and their firmware',
     'Välj en tillverkare för att se produkter, senaste versioner, release notes och säkerhetsläge. Sidor där vi ännu inte har läst någon version är markerade.': 'Choose a manufacturer to see products, latest versions, release notes and security status. Pages where we have not yet read any version are marked.',
     'Senast uppdaterade': 'Recently updated', 'inte läst': 'not read',
@@ -274,18 +274,23 @@ NYMALL = {'Cisco'}
 
 
 def event(title, d):
-    """En händelse. Rader utan underlag visas inte."""
-    def row(label, who, text, ai=False):
-        c = ' class="ai"' if ai else ''
-        return '<dt%s>%s<small>%s</small></dt><dd%s>%s</dd>' % (c, label, who, c, esc(tr(text))) if text else ''
+    """En händelse. Regel (CLAUDE.md): hellre tomt än fel. Saknas underlag skrivs det ut, inget gissas."""
+    if not d.get('sources'):
+        raise ValueError('Händelse utan källa: %s' % title)
+
+    def row(label, who, text, missing, ai=False):
+        c = ' class="ai"' if ai and text else ''
+        small = '<small>%s</small>' % who if text else ''
+        value = esc(tr(text)) if text else '<span class="empty">%s</span>' % missing
+        return '<dt%s>%s%s</dt><dd%s>%s</dd>' % (c, label, small, c, value)
     src = ', '.join('<a href="%s" rel="noopener">%s</a>' % (esc(s['url']), esc(tr(s['label']))) for s in d['sources'])
     judged = bool(d.get('meaning'))
     return '<li><b>%s</b>%s<dl class="ev">%s%s%s%s<dt>%s</dt><dd>%s</dd></dl></li>' % (
         esc(tr(title)), ('<span class="small">%s</span>' % esc(tr(d['date']))) if d.get('date') else '',
-        row(_('Vad har hänt?'), _('enligt källan'), d.get('happened')),
-        row(_('Berör'), _('enligt källan'), d.get('affects')),
-        row(_('Vad betyder det?'), _('AVradars bedömning'), d.get('meaning'), True),
-        row(_('Åtgärd'), _('AVradars förslag') if judged else _('enligt källan'), d.get('action'), judged),
+        row(_('Vad har hänt?'), _('enligt källan'), d.get('happened'), _('Okänt')),
+        row(_('Berör'), _('enligt källan'), d.get('affects'), _('Okänt')),
+        row(_('Vad betyder det?'), _('AVradars bedömning'), d.get('meaning'), _('Ingen bedömning'), True),
+        row(_('Åtgärd'), _('AVradars förslag') if judged else _('enligt källan'), d.get('action'), _('Ingen verifierad åtgärd'), judged),
         _('Källa'), src)
 
 

@@ -2580,7 +2580,7 @@
    "st": "auto",
    "chip": "Hämtad från källan",
    "title": "Cisco RoomOS: två medelhöga sårbarheter i augusti 2026",
-   "html": "19 aug 2026: CVE-2026-20302 (CVSS 6,1), en angripare med fysisk åtkomst kan köra kod som root via USB. Fixad i RoomOS 26.7.2.2 (on-prem) och 26.7.1.12 (cloud-aware), samt 11.32.7.0 och 11.40.1.1 för RoomOS 11. 5 aug 2026: CVE-2026-20289 (CVSS 5,7), loggläckage när utökad loggning är på (av som standard). RoomOS 11 on-prem har ännu ingen fix. <a href=\"https://www.cisco.com/c/ja_jp/support/docs/csa/2026/cisco-sa-roomos-bof-vTMANZgu.html\">Cisco, USB</a>, <a href=\"https://www.cisco.com/c/en/us/support/docs/csa/cisco-sa-roomos-infodisc-qBXjfmWm.html\">Cisco, loggning</a>",
+   "html": "19 aug 2026: CVE-2026-20302 (CVSS 6,1), en angripare med fysisk åtkomst kan köra kod som root via USB. Fixad i RoomOS 26.7.2.2 (on-prem) och 26.7.1.12 (cloud-aware), samt 11.32.7.0 och 11.40.1.1 för RoomOS 11. 5 aug 2026: CVE-2026-20289 (CVSS 5,7), loggläckage när utökad loggning är på (av som standard). RoomOS 11 on-prem har ännu ingen fix. <a href=\"https://www.cisco.com/c/en/us/support/docs/csa/cisco-sa-roomos-bof-vTMANZgu.html\">Cisco, USB</a>, <a href=\"https://www.cisco.com/c/en/us/support/docs/csa/cisco-sa-roomos-infodisc-qBXjfmWm.html\">Cisco, loggning</a>",
    "detail": {
     "happened": "Två sårbarheter. CVE-2026-20302 (CVSS 6,1, 19 aug): en skadlig USB-enhet kan ge angriparen möjlighet att köra kod som root. CVE-2026-20289 (CVSS 5,7, 5 aug): inloggningsuppgifter kan läcka via systemloggar.",
     "affects": "RoomOS. USB-bristen kräver fysisk åtkomst till USB-porten. Loggbristen kräver en inloggad angripare och att utökad loggning är på (av som standard).",
@@ -2638,9 +2638,9 @@
    "st": "auto",
    "chip": "Hämtad från källan",
    "title": "Cisco RoomOS: Brotli-sårbarheten i fixlistan är aktivt utnyttjad",
-   "html": "Releasenoterna för RoomOS 26.10.1.8 listar CVE-2026-111497 (Google Brotli) bland åtgärdade fel. CISA lade den i katalogen över aktivt utnyttjade sårbarheter 27 okt 2026. Äldre RoomOS-versioner berörs sannolikt, men vilka versioner det gäller har vi inte kontrollerat. <a href=\"https://help.webex.com/article/llygcp\">Källa</a>",
+   "html": "Release notes listar CVE-2026-111497 (Google Brotli) bland åtgärdade fel i RoomOS 27.0.1.3, 26.10.1.8, 26.9.1.10 och 11.41.1.5. CISA lade den i katalogen över aktivt utnyttjade sårbarheter 27 okt 2026. <a href=\"https://help.webex.com/en-us/article/6ger7db/Release-notes-for-RoomOS-software\">Källa</a>",
    "meaning": "Fixlistan för RoomOS 26.10.1.8 innehåller en sårbarhet som CISA anser vara aktivt utnyttjad.",
-   "action": "Jämför RoomOS-versionen på dina enheter med 26.10.1.8 och läs Ciscos noter för vilka versioner som berörs. Det har vi inte kontrollerat.",
+   "action": "Kontrollera vilken RoomOS-version enheterna kör och uppdatera till den rättade versionen i din serie: 27.0.1.3, 26.10.1.8, 26.9.1.10 eller 11.41.1.5, eller senare.",
    "meaning_status": "ai_generated",
    "detail": {
     "happened": "Cisco listar CVE-2026-111497 (Brotli-avkodaren) som rättad i RoomOS 27.0.1.3, 26.10.1.8, 26.9.1.10 och 11.41.1.5. CISA lade sårbarheten i katalogen över aktivt utnyttjade sårbarheter 27 okt 2026.",
@@ -2648,8 +2648,8 @@
     "action": "Kontrollera vilken RoomOS-version enheterna kör och uppdatera till den rättade versionen i din serie, eller senare.",
     "sources": [
      {
-      "label": "Cisco: Known and resolved issues",
-      "url": "https://help.webex.com/en-us/llygcp/Known-and-Resolved-Issues-in-RoomOS"
+      "label": "Cisco: Release notes for RoomOS",
+      "url": "https://help.webex.com/en-us/article/6ger7db/Release-notes-for-RoomOS-software"
      },
      {
       "label": "CISA: utnyttjade sårbarheter",
