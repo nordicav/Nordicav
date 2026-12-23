@@ -259,7 +259,7 @@ h1{font-size:23px;line-height:1.2}
 .stats b{font:600 26px/1.1 var(--font-display)}
 .stats span{font-size:12px;color:#C9D1D9;overflow-wrap:anywhere}
 .stats a.s-crit b{color:#FF8A80}.stats a.s-warn b{color:#F5B35C}.stats a.s-auto b{color:#5EEAD4}.stats a.s-ok b{color:#5AD08A}
-.lead .dev{font-size:13px}
+.lead .week{font-size:18px;font-weight:600;color:#fff}.lead .dev{font-size:13px}
 @media (max-width:640px){.stats{grid-template-columns:repeat(2,minmax(0,1fr))}}
 .since #nyhint{padding-bottom:16px}
 </style>
@@ -275,9 +275,10 @@ h1{font-size:23px;line-height:1.2}
 <main class="wrap">
   <section class="lead" aria-labelledby="lead-h">
     <span class="lbl">Veckans läge</span>
-    <h1 id="lead-h">Aktivt utnyttjad .NET-sårbarhet drabbar Crestron-servrar, Cisco släpper RoomOS 27 och Neat rullar ut säkerhetsuppdatering stegvis</h1>
+    <h1 id="lead-h">Veckans viktigaste förändringar inom AV</h1>
+    <p class="week">AVradar samlar och lyfter fram de viktigaste förändringarna inom professionell AV.</p>
     <p>AVradar samlar och bevakar förändringar inom professionell AV: firmware, säkerhet, produkter, plattformar och branschnyheter.</p>
-    <p>För dig som installerar, driver, underhåller eller arbetar med AV.</p>
+    <p>För dig som installerar, driver, underhåller eller arbetar med professionell AV och IT.</p>
     <ul class="stats" id="stats" aria-label="Läget i siffror"></ul>
     <p class="dev">Varje uppgift visar källan. AVradar är under utveckling och byggs ut löpande.</p>
   </section>
@@ -302,7 +303,7 @@ h1{font-size:23px;line-height:1.2}
   </section>
 
   <section id="nytt" aria-labelledby="nytt-h" style="display:flex;flex-direction:column;gap:14px">
-    <div style="display:flex;flex-direction:column;gap:4px"><span class="lbl">Analys</span><h2 id="nytt-h">Vad betyder det?</h2><p class="sub">Utvalda händelser där AVradar förklarar vad som har hänt, vad det betyder och vad du kan göra. Faktan kommer från källan, bedömningen är vår.</p></div>
+    <div style="display:flex;flex-direction:column;gap:4px"><span class="lbl">Analys</span><h2 id="nytt-h">Vad betyder det?</h2><p class="sub">Utvalda händelser där AVradar förklarar vad som har hänt, vad det betyder och vad du kan göra. Faktan kommer från källan. Bedömningen är AVradars.</p></div>
     <div class="notes" id="notes"></div>
   </section>
 
@@ -346,9 +347,9 @@ h1{font-size:23px;line-height:1.2}
           <h2 id="ev-h">Kommande 2027</h2>
         </div>
         <ul class="list">
-          <li class="ev"><div class="date">2–5 feb</div><div><b><a href="#ise">ISE 2027</a></b><span class="d">Barcelona</span></div></li>
-          <li class="ev"><div class="date">23–25 mars</div><div><b>Enterprise Connect</b><span class="d">Las Vegas</span></div></li>
-          <li class="ev"><div class="date">16–18 juni</div><div><b>InfoComm, utställning</b><span class="d">Orlando</span></div></li>
+          <li class="ev" data-end="2027-02-05"><div class="date">2–5 feb</div><div><b><a href="#ise">ISE 2027</a></b><span class="d">Barcelona</span></div></li>
+          <li class="ev" data-end="2027-03-25"><div class="date">23–25 mars</div><div><b>Enterprise Connect</b><span class="d">Las Vegas</span></div></li>
+          <li class="ev" data-end="2027-06-18"><div class="date">16–18 juni</div><div><b>InfoComm, utställning</b><span class="d">Orlando</span></div></li>
         </ul>
         <p class="fine pad" style="padding-top:0">ISE-datumen bekräftade 21 dec 2026, övriga datum från tidigare kontroll. Nordiska event läggs till när vi har bekräftade datum.</p>
       </section>
@@ -399,7 +400,7 @@ h1{font-size:23px;line-height:1.2}
     <div class="how">
       <div class="card pad"><span class="chip auto">Officiell källa</span><p style="margin:10px 0 0">Uppgiften är läst på tillverkarens eller plattformens egen sida. Ingen från tillverkaren har granskat den.</p></div>
       <div class="card pad"><span class="chip auto">Kontrollerad + datum</span><p style="margin:10px 0 0">Källan kontrolleras automatiskt varje natt, och datumet visar senaste kontrollen. Rader utan datum är inlästa manuellt.</p></div>
-      <div class="card pad"><span class="chip warn">Annan källa</span><p style="margin:10px 0 0">Uppgiften kommer från ett forum eller en tredje part och inte från tillverkarens egna sidor.</p></div>
+      <div class="card pad"><span class="chip warn">Ej verifierad av tillverkaren</span><p style="margin:10px 0 0">Uppgiften kommer från ett forum eller en tredje part. Vi har inte sett den bekräftad på tillverkarens egna sidor.</p></div>
       <div class="card pad"><span class="chip warn">Behöver kontrolleras</span><p style="margin:10px 0 0">Vi hittade uppgiften men är osäkra på om den är den senaste eller om datumet stämmer.</p></div>
       <div class="card pad"><span class="chip ok">Verifierad av leverantör</span><p style="margin:10px 0 0">Kommer när leverantörer kan bekräfta sina uppgifter. Ingen rad har den här märkningen ännu.</p></div>
     </div>
@@ -476,7 +477,7 @@ window.AVI={lang:'sv',m:null,ready:null};
   function arr(k){var v=ld(k);return Array.isArray(v)?v:[]}
   var MON=AVI.mon;
   function other(h){return /action1\.com|h30434\.www3\.hp\.com/.test(h||'')}
-  function stchip(st,h){return st!=='auto'?['warn','Behöver kontrolleras']:other(h)?['warn','Annan källa']:['auto','Officiell källa']}
+  function stchip(st,h){return st!=='auto'?['warn','Behöver kontrolleras']:other(h)?['warn','Ej verifierad av tillverkaren']:['auto','Officiell källa']}
   function sd(iso){var p=iso.split('-');return +p[2]+' '+MON[+p[1]-1]+' '+p[0]}
   Promise.all([
     fetch('data.json').then(function(r){if(!r.ok)throw new Error('data.json '+r.status);return r.json()}),
@@ -684,12 +685,13 @@ window.AVI={lang:'sv',m:null,ready:null};
       csums(nSec,n,nProd);
     }
     function stats(){
+      var now=new Date().toISOString().slice(0,10),ne=0;[].forEach.call(document.querySelectorAll('#event li[data-end]'),function(li){if(li.getAttribute('data-end')<now)li.hidden=true;else ne++});
       var box=document.getElementById('stats');if(!box)return;box.textContent='';
       var from=ago(D.updated,14);
       var nf=R.filter(function(r){return r.sort>=from&&vis(r.m)}).length;
       var np=(D.upcoming||[]).filter(function(u){return (u.status==='launched'||u.status==='news')&&u.date>=from&&vis(u.m)}).length;
       var ns=D.security.filter(function(x){return !x.m||vis(x.m)}).length;
-      [['crit','#sakerhet',ns,'säkerhetsposter att kontrollera'],['warn','#slapp',nf,'firmwaresläpp senaste 14 dagarna'],['auto','#kommande',np,np===1?'produktnyhet senaste 14 dagarna':'produktnyheter senaste 14 dagarna'],['ok','#event',3,'kommande AV-event']].forEach(function(c){
+      [['crit','#sakerhet',ns,'säkerhetsnotiser i listan'],['warn','#slapp',nf,'firmwaresläpp senaste 14 dagarna'],['auto','#kommande',np,np===1?'produktnyhet senaste 14 dagarna':'produktnyheter senaste 14 dagarna'],['ok','#event',ne,'kommande AV-event']].forEach(function(c){if(c[0]==='ok'&&!c[2])return;
         var li=el('li'),a=el('a','s-'+c[0]);a.href=c[1];a.appendChild(el('b',null,String(c[2])));a.appendChild(el('span',null,c[3]));li.appendChild(a);box.appendChild(li)});
     }
     /* firmware: två visningar */
@@ -741,7 +743,7 @@ window.AVI={lang:'sv',m:null,ready:null};
       put('kommande',pl(cnt('#nylist li[data-date]:not([hidden])'),'nyhet','nyheter')+' från tillverkarna',nProd);
       var pn=cnt('#plist>li:not(.muted)');put('partner',pn?pl(pn,'företag','företag')+' har anmält sig':'Inga företag anmälda ännu',0);
       put('ise','2–5 feb · '+pl(ise.length,'vald leverantör','valda leverantörer'),0);
-      put('nytt',pl(cnt('#notes>*'),'utvald händelse','utvalda händelser')+' med bedömning',0);
+      put('nytt',pl(cnt('#notes>*'),'utvald händelse','utvalda händelser')+' med AVradars bedömning',0);
       put('hur','Så läser du märkningarna och datakällorna',0);
       autoOpen=false;
     }

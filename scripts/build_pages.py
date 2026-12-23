@@ -55,7 +55,7 @@ EN = {
     'Det finns nya uppgifter de senaste två veckorna.': 'There is new information from the last two weeks.', 'Inget nytt de senaste två veckorna.': 'Nothing new in the last two weeks.',
     'AVradar har inte läst någon version från %s ännu. Produkterna nedan är listade, men utan versionsuppgifter. Använd tillverkarens egen sida för nuvarande firmware.': 'AVradar has not read any version from %s yet. The products below are listed without version information. Use the manufacturer\'s own page for current firmware.',
     'ISE 2027, Barcelona: stand %s.': 'ISE 2027, Barcelona: booth %s.', 'Senaste versioner%s': 'Latest versions%s', ', nyast först': ', newest first',
-    'Version': 'Version', 'Datum': 'Date', 'Källa': 'Source', 'Nytt senaste två veckorna': 'New in the last two weeks', 'Officiell källa': 'Official source', 'Annan källa': 'Other source', 'Behöver kontrolleras': 'Needs checking',
+    'Version': 'Version', 'Datum': 'Date', 'Källa': 'Source', 'Nytt senaste två veckorna': 'New in the last two weeks', 'Officiell källa': 'Official source', 'Ej verifierad av tillverkaren': 'Not verified by the vendor', 'Behöver kontrolleras': 'Needs checking',
     'Kontrollerad %s': 'Checked %s', 'Sammanfattning (AI-skriven, ej granskad)': 'Summary (AI-written, not reviewed)', 'Produkter och deras firmware': 'Products and their firmware',
     'Senast publicerad:': 'Latest published:', 'Enhetsspecifikt stöd för %s är ännu inte verifierat.': 'Device-specific support for %s has not been verified yet.', 'den versionen': 'that version',
     'Version inte läst för just den här produkten': 'Version not read for this particular product', 'Versionshistorik': 'Version history',
@@ -317,7 +317,7 @@ def vendor_page(k):
         if r['_new']:
             chips.append('<span class="chip ok">%s</span>' % _('Nytt senaste två veckorna'))
         official = r['st'] == 'auto' and not re.search(r'action1\.com|h30434\.www3\.hp\.com', r['src'])
-        chips.append('<span class="chip %s">%s</span>' % ('auto' if official else 'warn', _('Officiell källa') if official else _('Annan källa') if r['st'] == 'auto' else _('Behöver kontrolleras')))
+        chips.append('<span class="chip %s">%s</span>' % ('auto' if official else 'warn', _('Officiell källa') if official else _('Ej verifierad av tillverkaren') if r['st'] == 'auto' else _('Behöver kontrolleras')))
         if r.get('checked'):
             chips.append('<span class="small">%s</span>' % (_('Kontrollerad %s') % esc(sd(r['checked']))))
         o.append('<div class="chips">%s</div>' % ''.join(chips))
