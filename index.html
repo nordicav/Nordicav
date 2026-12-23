@@ -35,7 +35,10 @@
   --crit:#FF8A80; --crit-soft:#3A1916; --warn:#F5B35C; --warn-soft:#352610; --ok:#5AD08A; --ok-soft:#10301E;
   color-scheme:dark}
 *{box-sizing:border-box}
-body{background:var(--bg);color:var(--ink);font-family:var(--font-body);font-size:15px;line-height:1.55;
+.lang{display:flex;gap:2px}
+.lang button{font:600 12px/1 var(--font-body);color:var(--bar-ink);background:transparent;border:1px solid transparent;border-radius:6px;padding:7px 8px;cursor:pointer}
+.lang button[aria-pressed="true"]{border-color:var(--bar-accent);color:var(--bar-accent)}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--font-body);font-size:15px;line-height:1.55;
   padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px));padding-block:0}
 a{color:var(--accent-ink)}
 a:focus-visible,button:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
@@ -258,7 +261,7 @@ h1{font-size:23px;line-height:1.2}
   <div class="logo" aria-label="AVradar"><span aria-hidden="true">AV</span><span class="rd" aria-hidden="true">radar</span><i aria-hidden="true">.</i></div>
   <nav aria-label="Huvudmeny"><a href="#vy">Min vy</a><a href="#firmware">Firmware</a><a href="#kommande">Nytt</a><a href="#partner">Företag</a><a href="#sakerhet">Säkerhet</a><a href="#ise">ISE</a><a href="#event">Event</a><a href="#hur">Hur data hämtas</a></nav>
   <div class="stamp" id="stamp">Beta</div>
-  <div class="lang" role="group" aria-label="Language"><button type="button" data-lang="sv">SV</button><button type="button" data-lang="en">EN</button></div>
+  <div class="lang" role="group" aria-label="Language"><button type="button" data-lang="sv">SV</button><button type="button" data-lang="en">EN</button><button type="button" data-lang="de">DE</button><button type="button" data-lang="fr">FR</button></div>
 </div></header>
 
 <main class="wrap">
@@ -392,15 +395,21 @@ h1{font-size:23px;line-height:1.2}
 /* i18n: svenska är källspråket. Andra språk ligger som ordlistor i i18n/<språk>.json (svensk text -> översättning). */
 window.AVI={lang:'sv',m:null,ready:null};
 (function(){
-  var L='sv';
+  var L='en';
   try{var q=/[?&]lang=([a-z]{2})/.exec(location.search);if(q){L=q[1];try{localStorage.setItem('lang',L)}catch(e){}}
     else{var s=null;try{s=localStorage.getItem('lang')}catch(e){}
-      L=s||(/^sv\b/i.test(navigator.language||'')?'sv':'en')}}catch(e){}
-  if(!/^(sv|en)$/.test(L))L='en';
+      L=s||(/\/leverantor\//.test(document.referrer)?'sv':'en')}}catch(e){}
+  if(!/^(sv|en|de|fr)$/.test(L))L='en';
   AVI.lang=L;document.documentElement.lang=L;
-  var MON={jan:'Jan',feb:'Feb',mar:'Mar',mars:'Mar',apr:'Apr',maj:'May',jun:'Jun',juni:'Jun',jul:'Jul',juli:'Jul',aug:'Aug',sep:'Sep',okt:'Oct',nov:'Nov',dec:'Dec'};
+  var KEY=['jan','feb','mar','apr','maj','jun','jul','aug','sep','okt','nov','dec'];
+  var NAMES={sv:KEY,
+    en:['Jan','Feb','Mar','Apr','May','Jun','Jul','Aug','Sep','Oct','Nov','Dec'],
+    de:['Jan.','Feb.','März','Apr.','Mai','Juni','Juli','Aug.','Sep.','Okt.','Nov.','Dez.'],
+    fr:['janv.','févr.','mars','avr.','mai','juin','juil.','août','sept.','oct.','nov.','déc.']};
+  AVI.mon=NAMES[L];
   var DRE=/^(\d{1,2}(?:–\d{1,2})? )?(jan|feb|mars?|apr|maj|juni?|juli?|aug|sep|okt|nov|dec)[a-z]* (\d{4})$/i;
-  function mon(s){return s.replace(DRE,function(m,d,mo,y){return (d||'')+(MON[mo.toLowerCase()]||mo)+' '+y})}
+  function mon(s){return s.replace(DRE,function(m,d,mo,y){var i=KEY.indexOf(mo.slice(0,3).toLowerCase());if(i<0)return m;
+    if(d&&L==='de')d=d.replace(/(\d+)/g,'$1.');return (d||'')+AVI.mon[i]+' '+y})}
   AVI.set=function(l){try{localStorage.setItem('lang',l)}catch(e){}location.reload()};
   if(L==='sv'){AVI.t=function(s){return s};AVI.deep=function(o){return o};AVI.ready=Promise.resolve();return}
   var D={},U={},R=[];
@@ -427,7 +436,7 @@ window.AVI={lang:'sv',m:null,ready:null};
   function metas(){
     document.title=AVI.t(document.title);
     [['meta[name=description]','content'],['meta[property="og:title"]','content'],['meta[property="og:description"]','content'],['meta[name="claude:search"]','content']].forEach(function(x){var e=document.querySelector(x[0]);if(e)e.setAttribute(x[1],AVI.t(e.getAttribute(x[1])))});
-    var og=document.querySelector('meta[property="og:locale"]');if(og)og.setAttribute('content','en_GB')}
+    var og=document.querySelector('meta[property="og:locale"]');if(og)og.setAttribute('content',{en:'en_GB',de:'de_DE',fr:'fr_FR'}[L])}
   AVI.ready=fetch('i18n/'+L+'.json').then(function(r){return r.ok?r.json():null}).catch(function(){return null}).then(function(j){
     if(!j)return;
     D=j.data||{};U=j.ui||{};R=(j.rules||[]).map(function(x){return[new RegExp(x[0],'g'),x[1]]});
@@ -446,7 +455,7 @@ window.AVI={lang:'sv',m:null,ready:null};
   function ld(k){try{var v=JSON.parse(localStorage.getItem(k)||'null');return v}catch(e){return null}}
   function sv(k,v){try{localStorage.setItem(k,JSON.stringify(v))}catch(e){}}
   function arr(k){var v=ld(k);return Array.isArray(v)?v:[]}
-  var MON=AVI.lang==='sv'?['jan','feb','mar','apr','maj','jun','jul','aug','sep','okt','nov','dec']:['Jan','Feb','Mar','Apr','May','Jun','Jul','Aug','Sep','Oct','Nov','Dec'];
+  var MON=AVI.mon;
   function sd(iso){var p=iso.split('-');return +p[2]+' '+MON[+p[1]-1]+' '+p[0]}
   Promise.all([
     fetch('data.json').then(function(r){if(!r.ok)throw new Error('data.json '+r.status);return r.json()}),

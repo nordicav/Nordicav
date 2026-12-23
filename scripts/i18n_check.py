@@ -4,7 +4,7 @@
     python3 scripts/i18n_check.py           skriver nya texter som JSON-lista
     python3 scripts/i18n_check.py --seen    markerar resten som genomgångna (behöver ingen översättning)
 
-En text är ny om den varken finns i i18n/en.json (data eller ui) eller i i18n/seen.json.
+En text är ny om den saknas i någon av i18n/en.json, de.json, fr.json (data eller ui) och inte finns i i18n/seen.json.
 """
 import json, re, sys
 
@@ -31,12 +31,14 @@ def load(path, default=None):
         return default
 
 
-en = load('i18n/en.json')
+LANGS = ('en', 'de', 'fr')
+dicts = [load('i18n/%s.json' % l) for l in LANGS]
+en = dicts[0]
 seen = set(load('i18n/seen.json', []))
 new = []
 rules = [re.compile(r[0]) for r in en.get('rules', [])]
 for s in [*strings(load('data.json')), *strings(load('kev.json', {}))]:
-    if (s in en['data'] or s.strip() in en['ui'] or s in seen or s in new
+    if (all(s in d['data'] or s.strip() in d['ui'] for d in dicts) or s in seen or s in new
             or s.startswith('http') or any(r.search(s) for r in rules)
             or re.match(r'^<a [^>]*>[^<]*</a>$', s) or DATE.match(s) or not re.search(r'[A-Za-zÅÄÖåäö]{3}', s)):
         continue
