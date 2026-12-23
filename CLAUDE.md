@@ -15,5 +15,5 @@ Gäller all data och all text, även det som skrivs av AI och nattliga jobb.
 
 ## Leverantörsmallen (Cisco är referens)
 Vad har hänt, Berör, Vad betyder det, Åtgärd, Källa (fältet `detail` i data.json).
-Inför den på en leverantör i taget, efter att källorna är lästa. Lägg leverantören i `NYMALL` i scripts/build_pages.py.
+Mallen gäller alla leverantörssidor. Skriv `detail` först när källorna är lästa.
 Ägaren godkänner innan något nytt publiceras.

@@ -2545,28 +2545,80 @@
    "st": "auto",
    "chip": "Hämtad från källan",
    "title": "Logitech Rally Bar och Mini: fyra sårbarheter rättade i CollabOS 2.2.C",
-   "html": "CVE-2026-124953 till 124956, medelhög allvarlighet. Kräver att angriparen är fysiskt nära under installationen och har åtkomst till företagsnätet. Rättade i 2.2.C (2.2.189), 1 dec 2026. <a href=\"https://hub.sync.logitech.com/rallybar/post/collabos-2-2-c-2-2-189-cJGIulZEPufuOA8\">Logitech Hub</a>"
+   "html": "CVE-2026-124953 till 124956, medelhög allvarlighet. Kräver att angriparen är fysiskt nära under installationen och har åtkomst till företagsnätet. Rättade i 2.2.C (2.2.189), 1 dec 2026. <a href=\"https://hub.sync.logitech.com/rallybar/post/collabos-2-2-c-2-2-189-cJGIulZEPufuOA8\">Logitech Hub</a>",
+   "detail": {
+    "date": "1 dec 2026",
+    "happened": "Fyra sårbarheter av medelhög allvarlighet (CVE-2026-124953 till 124956). Uppdateringen stärker Bluetooth-parkopplingen vid CollabOS Relay-onboarding.",
+    "affects": "Rally Bar och Rally Bar Mini. Kräver fysisk närhet under installationen och åtkomst till företagsnätet.",
+    "meaning": "Versionen AVradar har registrerad (CollabOS 2.3) är senare än 2.2.C, där rättningen finns. Det säger inget om vilken version era enheter kör.",
+    "sources": [
+     {
+      "label": "Logitech Hub: CollabOS 2.2.C",
+      "url": "https://hub.sync.logitech.com/rallybar/post/collabos-2-2-c-2-2-189-cJGIulZEPufuOA8"
+     }
+    ],
+    "actionBy": "källa"
+   }
   },
   {
    "m": "Neat",
    "st": "auto",
    "chip": "Hämtad från källan",
    "title": "Neat: sårbarheten i Brotli påverkar alla Neat OS-enheter före 26.6.3",
-   "html": "CVE-2026-111497 finns i CISA:s lista över utnyttjade sårbarheter. Neat har inte sett att den utnyttjats mot Neat-enheter. Enligt beskedet från 2 nov kommer rättningen i Neat OS 26.6.3. Aktuell stabil version är 26.6.5. <a href=\"https://support.neat.no/article/security-advisory-november-2026-brotli-decoder-vulnerability-cve-2026-111497-affecting-neat-devices/\">Neat, säkerhetsbesked</a>"
+   "html": "CVE-2026-111497 finns i CISA:s lista över utnyttjade sårbarheter. Neat har inte sett att den utnyttjats mot Neat-enheter. Enligt beskedet från 2 nov kommer rättningen i Neat OS 26.6.3. Aktuell stabil version är 26.6.5. <a href=\"https://support.neat.no/article/security-advisory-november-2026-brotli-decoder-vulnerability-cve-2026-111497-affecting-neat-devices/\">Neat, säkerhetsbesked</a>",
+   "detail": {
+    "date": "2 nov 2026",
+    "happened": "CVE-2026-111497: en särskilt utformad komprimerad fil kan krascha programvaran, läcka minne eller i vissa fall köra kod. Sårbarheten finns i CISA:s lista över utnyttjade sårbarheter. Neat har inte sett att den utnyttjats mot Neat-enheter.",
+    "affects": "Alla Neat-enheter med Neat OS före 26.6.3. Utsatta vägar är Neat Browser (Neat Open Apps) och hantering av captive portals.",
+    "meaning": "Versionen AVradar har registrerad (26.6.5) är senare än 26.6.3, där rättningen finns. Det säger inget om vilken version era enheter kör.",
+    "action": "Uppdatera till Neat OS 26.6.3. Enheter med automatiska uppdateringar behöver ingen åtgärd. Tills dess: undvik captive portals och begränsa Neat Browser.",
+    "sources": [
+     {
+      "label": "Neat: säkerhetsbesked om Brotli",
+      "url": "https://support.neat.no/article/security-advisory-november-2026-brotli-decoder-vulnerability-cve-2026-111497-affecting-neat-devices/"
+     }
+    ],
+    "actionBy": "källa"
+   }
   },
   {
    "m": "Neat",
    "st": "auto",
    "chip": "Hämtad från källan",
    "title": "Neat: NemesIIS (CVE-2026-142748) påverkar inte Neat",
-   "html": "Neats besked 11 dec 2026: varken enheterna eller Neat Pulse använder den drabbade tekniken. Egna Windows-servrar med ASP.NET kan behöva Microsofts uppdatering. <a href=\"https://support.neat.no/article/security-advisory-december-2026-neat-statement-on-the-nemesiis-net-framework-vulnerability/\">Neat, besked</a>"
+   "html": "Neats besked 11 dec 2026: varken enheterna eller Neat Pulse använder den drabbade tekniken. Egna Windows-servrar med ASP.NET kan behöva Microsofts uppdatering. <a href=\"https://support.neat.no/article/security-advisory-december-2026-neat-statement-on-the-nemesiis-net-framework-vulnerability/\">Neat, besked</a>",
+   "detail": {
+    "date": "11 dec 2026",
+    "happened": "CVE-2026-142748 är en kritisk brist i ASP.NET på .NET Framework (CVSS 9,8).",
+    "affects": "Enligt Neat påverkas inga Neat-produkter eller tjänster.",
+    "action": "Ingen åtgärd behövs för Neats produkter. Kör ni egna servrar med ASP.NET på .NET Framework: installera Microsofts uppdateringar från 8 dec.",
+    "sources": [
+     {
+      "label": "Neat: besked om NemesIIS",
+      "url": "https://support.neat.no/article/security-advisory-december-2026-neat-statement-on-the-nemesiis-net-framework-vulnerability/"
+     }
+    ],
+    "actionBy": "källa"
+   }
   },
   {
    "m": "Barco",
    "st": "auto",
    "chip": "Hämtad från källan",
    "title": "Barco ClickShare: fem PHP-CVE bedöms inte utnyttjbara",
-   "html": "CVE-2026-151113, 150630, 151070, 150691 och 128988. Enligt Barcos första bedömning är C- och CX-serien inte praktiskt exponerade, och Hub Core och Pro påverkas inte. Uppdaterad 21 dec 2026. <a href=\"https://www.barco.com/en/support/knowledge-base/16367-clickshare-php-vulnerabilities-cve-2026-151113-cve-2026-150630-cve-2026-151070-cve-2026-150691-cve-2026-128988\">Barco KB 16367</a>"
+   "html": "CVE-2026-151113, 150630, 151070, 150691 och 128988. Enligt Barcos första bedömning är C- och CX-serien inte praktiskt exponerade, och Hub Core och Pro påverkas inte. Uppdaterad 21 dec 2026. <a href=\"https://www.barco.com/en/support/knowledge-base/16367-clickshare-php-vulnerabilities-cve-2026-151113-cve-2026-150630-cve-2026-151070-cve-2026-150691-cve-2026-128988\">Barco KB 16367</a>",
+   "detail": {
+    "date": "21 dec 2026",
+    "happened": "Barco har gjort en första bedömning av fem PHP-sårbarheter: CVE-2026-151113, 150630, 151070, 150691 och 128988.",
+    "affects": "Enligt Barco är C- och CX-seriens basenheter inte praktiskt exponerade. Hub Core och Hub Pro påverkas inte eftersom PHP inte ingår.",
+    "sources": [
+     {
+      "label": "Barco KB 16367",
+      "url": "https://www.barco.com/en/support/knowledge-base/16367-clickshare-php-vulnerabilities-cve-2026-151113-cve-2026-150630-cve-2026-151070-cve-2026-150691-cve-2026-128988"
+     }
+    ],
+    "actionBy": "källa"
+   }
   },
   {
    "m": "Yealink",
@@ -2663,7 +2715,23 @@
    "st": "auto",
    "chip": "Hämtad från källan",
    "title": "Samsung MagicINFO 9 Server före 21.1090.1",
-   "html": "CVE-2026-25200 är en lagrad XSS-sårbarhet. Åtgärdad i 21.1090.1. Uppgifterna publicerades 10 mars 2026 och allvarlighetsgrad och eventuellt utnyttjande är inte kontrollerade. <a href=\"https://www.action1.com/vulnerabilities/cve-2026-25200/\">Källa</a> Observera att två andra MagicINFO 9 Server-sårbarheter, CVE-2024-7399 och CVE-2025-4632, finns i CISA:s lista över aktivt utnyttjade sårbarheter."
+   "html": "CVE-2026-25200 är en lagrad XSS-sårbarhet. Åtgärdad i 21.1090.1. Uppgifterna publicerades 10 mars 2026 och allvarlighetsgrad och eventuellt utnyttjande är inte kontrollerade. <a href=\"https://www.action1.com/vulnerabilities/cve-2026-25200/\">Källa</a> Observera att två andra MagicINFO 9 Server-sårbarheter, CVE-2024-7399 och CVE-2025-4632, finns i CISA:s lista över aktivt utnyttjade sårbarheter.",
+   "detail": {
+    "date": "2 feb 2026",
+    "happened": "CVE-2026-25200 (CVSS 9,8): behöriga användare kan ladda upp HTML-filer utan autentisering, vilket leder till lagrad XSS och kontoövertagande. I samma omgång listar Samsung även CVE-2026-25201 (fjärrkörning av kod) och CVE-2026-25202 (hårdkodade databasuppgifter).",
+    "affects": "MagicINFO 9 Server före 21.1090.1 enligt CVE-postens beskrivning. Postens versionsfält anger däremot 21.1090.1 som berörd.",
+    "sources": [
+     {
+      "label": "Samsung Security Updates",
+      "url": "https://security.samsungtv.com/securityUpdates"
+     },
+     {
+      "label": "CVE-post (Samsung)",
+      "url": "https://cveawg.mitre.org/api/cve/CVE-2026-25200"
+     }
+    ],
+    "actionBy": "källa"
+   }
   },
   {
    "m": "Crestron",
@@ -2673,7 +2741,20 @@
    "html": "Kritisk fjärrkodkörning, CVSS 9.8, uppdaterad 18 dec 2026. Crestron skriver att den utnyttjas aktivt och att CISA lade till den i KEV 9 dec. Berör Windows-baserade Crestron-system med IIS: UC-Engine/Flex, Automate VX Series 2 och Fusion On-Premises. Crestron Fusion Cloud är offline under patchning. Kontrollera att Microsofts säkerhetsuppdatering från 8 dec är installerad. <a href=\"https://www.crestron.com/Security?advisory=CVE-2026-142748:%20.NET%20Framework%20Remote%20Code%20Execution%20Vulnerability\">Crestron-meddelande</a>",
    "meaning": "Windows-baserade Crestron-system med IIS kan vara exponerade tills Microsofts uppdatering från 8 dec är installerad.",
    "action": "Kontrollera att Microsofts säkerhetsuppdatering från 8 dec är installerad på berörda system, som Crestron anger.",
-   "meaning_status": "ai_generated"
+   "meaning_status": "ai_generated",
+   "detail": {
+    "date": "Uppdaterad 21 dec 2026",
+    "happened": "Kritisk brist i ASP.NET på .NET Framework (CVSS 9,8). Enligt Crestron har utnyttjande observerats, och CISA lade till den i KEV 9 dec. Crestron Fusion Cloud är offline medan patchning pågår.",
+    "affects": "UC-Engine/Flex, Automate VX Series 2 och Fusion On-Premises (Windows med IIS), samt Fusion Cloud.",
+    "action": "Kontrollera att Microsofts säkerhetsuppdatering är installerad. Är automatiska uppdateringar avstängda: slå på dem eller installera rätt patch manuellt.",
+    "sources": [
+     {
+      "label": "Crestron-meddelande: CVE-2026-142748",
+      "url": "https://www.crestron.com/Security?advisory=CVE-2026-142748:%20.NET%20Framework%20Remote%20Code%20Execution%20Vulnerability"
+     }
+    ],
+    "actionBy": "källa"
+   }
   },
   {
    "m": "Crestron",
@@ -2683,14 +2764,42 @@
    "html": "Kommandoinjektion via SSH-konsolen, 3 dec 2026. Berör bland annat TSW-x70, AM-3000/3100/3200, Soundbar VB70, CP4/CPN/RMC4 och DM-NVX-35x/38x. Rättat i bland annat TSW-x70 3.003.0015.001, AM-3000-serien 3.0900.0143 och VB70 3.0.4513. För flera produkter finns ingen rättning än. Tillfällig åtgärd enligt Crestron: stäng SSH med kommandot sshport off. <a href=\"https://www.crestron.com/Security?advisory=CVE-2026-7865:%20Hidden%20Console%20Command\">Crestron-meddelande</a>",
    "meaning": "Sårbarheten nås via SSH-konsolen. För flera berörda produkter finns ingen rättning än.",
    "action": "Uppdatera de modeller där en rättad version finns. Där rättning saknas anger Crestron att SSH kan stängas med sshport off.",
-   "meaning_status": "ai_generated"
+   "meaning_status": "ai_generated",
+   "detail": {
+    "date": "Uppdaterad 3 dec 2026",
+    "happened": "Ett dolt konsolkommando kan utnyttjas för kommandoinjektion av en inloggad användare i SSH-konsolen.",
+    "affects": "Bland annat TSW-x70 (3.002.0043.001 och äldre), AM-3000/3100/3200 (3.0800.0157 och äldre), Soundbar VB70, 4-serien och DM-NVX-35x/38x. Hela listan finns hos Crestron.",
+    "meaning": "AVradar har 3.003.0015 registrerad för TSW-x70. Crestron anger 3.003.0015.001 som rättad. Byggnumret saknas hos oss, så vi kan inte säga att den registrerade versionen är rättad.",
+    "action": "Uppdatera där rättning finns, till exempel TSW-x70 3.003.0015.001, AM-3000-serien 3.0900.0143 och VB70 3.0.4513. Stäng annars SSH med kommandot sshport off. För TSW-x60 gäller andra åtgärder enligt Crestron.",
+    "sources": [
+     {
+      "label": "Crestron-meddelande: CVE-2026-7865",
+      "url": "https://www.crestron.com/Security?advisory=CVE-2026-7865:%20Hidden%20Console%20Command"
+     }
+    ],
+    "actionBy": "källa"
+   }
   },
   {
    "m": "Crestron",
    "st": "auto",
    "chip": "Hämtad från källan",
    "title": "Crestron: övriga nya meddelanden",
-   "html": "6 nov 2026: CVE-2026-109618 och CVE-2026-109619, kritiska PHP-sårbarheter (detaljer ej lästa). 4 jun 2026: CVE-2026-31431 \"Copy-Fail\" samt Linux-fel som Fragnesia och DirtyFrag. <a href=\"https://www.crestron.com/Security\">Crestron Security</a>"
+   "html": "6 nov 2026: CVE-2026-109618 och CVE-2026-109619, kritiska PHP-sårbarheter (detaljer ej lästa). 4 jun 2026: CVE-2026-31431 \"Copy-Fail\" samt Linux-fel som Fragnesia och DirtyFrag. <a href=\"https://www.crestron.com/Security\">Crestron Security</a>",
+   "detail": {
+    "date": "6 nov 2026",
+    "happened": "Två kritiska sårbarheter i PHP (CVSS 9,2) kan ge en oautentiserad angripare möjlighet att köra kod.",
+    "affects": "Per 6 nov hade Crestron inte identifierat någon påverkad Crestron-produkt. Två interna system hade uppdaterats.",
+    "action": "Driftar ni PHP själva: uppgradera till 8.5.12, 8.4.27, 8.3.36 eller 8.2.35. Kontakta tillverkaren innan PHP i en produkt ändras.",
+    "sources": [
+     {
+      "label": "Crestron-meddelande: PHP2Shell",
+      "url": "https://www.crestron.com/Security?advisory=CVE-2026-109618,%20CVE-2026-109619:%20Critical%20PHP%20Remote%20Code%20Execution%20Vulnerabilities"
+     }
+    ],
+    "actionBy": "källa",
+    "title": "Crestron: PHP2Shell (CVE-2026-109618 och 109619)"
+   }
   },
   {
    "m": "Extron",
@@ -2698,28 +2807,82 @@
    "chip": "Hämtad från källan",
    "title": "Extron: PHP2Shell berör inte Extron",
    "html": "Extron uppger att deras produkter, programvara och extron.com inte är sårbara för CVE-2026-109618 och CVE-2026-109619 och att ingen kundåtgärd behövs. <a href=\"https://www.extron.com/featured/Security-at-Extron/extron-security\">Extron Security</a>",
-   "kevTone": "neutral"
+   "kevTone": "neutral",
+   "detail": {
+    "happened": "Extron har utvärderat PHP-sårbarheterna CVE-2026-109618 och CVE-2026-109619 (PHP2Shell).",
+    "affects": "Enligt Extron är varken produkter, programvara eller extron.com sårbara.",
+    "action": "Ingen kundåtgärd behövs.",
+    "sources": [
+     {
+      "label": "Extron Security",
+      "url": "https://www.extron.com/featured/Security-at-Extron/extron-security"
+     }
+    ],
+    "actionBy": "källa"
+   }
   },
   {
    "m": "Kramer",
    "st": "auto",
    "chip": "Hämtad från källan",
    "title": "Kramer: säkerhetsfix för VIA VSM Server",
-   "html": "Kramer listar VIA VSM Server Security-Hotfix 4.2.1.402 (2 nov 2026) för VIA Campus², Campus² PLUS, CONNECT³ och GO³. Inget CVE-nummer eller beskrivning visas på nedladdningssidan. <a href=\"https://k.kramerav.com/support/download.asp?f=63630\">Kramer download</a>"
+   "html": "Kramer listar VIA VSM Server Security-Hotfix 4.2.1.402 (2 nov 2026) för VIA Campus², Campus² PLUS, CONNECT³ och GO³. Inget CVE-nummer eller beskrivning visas på nedladdningssidan. <a href=\"https://k.kramerav.com/support/download.asp?f=63630\">Kramer download</a>",
+   "detail": {
+    "date": "2 nov 2026",
+    "happened": "Kramer har publicerat VIA VSM Server Security-Hotfix 4.2.1.402. Vilken brist den rättar anges inte.",
+    "affects": "VIA VSM Server. Berörda versioner anges inte.",
+    "sources": [
+     {
+      "label": "Kramer: VIA-nedladdningar",
+      "url": "https://k.kramerav.com/support/product_downloads.asp?pt=5&pid=4833"
+     },
+     {
+      "label": "Kramer Downloads",
+      "url": "https://k.kramerav.com/support/downloads.asp"
+     }
+    ],
+    "actionBy": "källa"
+   }
   },
   {
    "m": "Biamp",
    "st": "auto",
    "chip": "Hämtad från källan",
    "title": "Biamp Tesira 5.8.0: säkerhetsfixar",
-   "html": "Noten nämner fixar för REST-API:t på TesiraFORTÉ X, hantering av TTP-kommandon, SSH, SSL och CA-certifikat. Tidigare Tesira-versioner 5.7.0 till 5.7.2 uppdaterade OpenSSH. Inga CVE-nummer är lästa. <a href=\"https://support.biamp.com/Tesira/Miscellaneous/Tesira_release_notes\">Källa</a>"
+   "html": "Noten nämner fixar för REST-API:t på TesiraFORTÉ X, hantering av TTP-kommandon, SSH, SSL och CA-certifikat. Tidigare Tesira-versioner 5.7.0 till 5.7.2 uppdaterade OpenSSH. Inga CVE-nummer är lästa. <a href=\"https://support.biamp.com/Tesira/Miscellaneous/Tesira_release_notes\">Källa</a>",
+   "detail": {
+    "date": "Dec 2026",
+    "happened": "Tesira 5.8.0 rättar säkerhetsbrister i REST-API:t på TesiraFORTÉ X, TTP-kommandon, SSH, SSL och CA-certifikat. Den rättar även att SSH på ett skyddat system tillät inloggning utan lösenord. Inga CVE-nummer anges för 5.8.0.",
+    "affects": "Tesira. Vilka tidigare versioner som är sårbara anges inte.",
+    "sources": [
+     {
+      "label": "Biamp: Tesira release notes",
+      "url": "https://support.biamp.com/Tesira/Miscellaneous/Tesira_release_notes"
+     }
+    ],
+    "actionBy": "källa"
+   }
   },
   {
    "m": "Sennheiser",
    "st": "warn",
    "chip": "Äldre notis",
    "title": "Sennheiser TeamConnect Ceiling 2: OpenSSH-sårbarhet rättad i 1.8.8",
-   "html": "Version 1.8.8 från aug 2024 åtgärdar CVE-2024-6387 genom OpenSSH 9.8p1. Äldre firmware än så bör uppdateras. <a href=\"https://sennheiser.com/globalassets/digizuite/48016-en-tcc2-firmware-v1.8.8-release-notes-en.pdf\">Källa</a>"
+   "html": "Version 1.8.8 från aug 2024 åtgärdar CVE-2024-6387 genom OpenSSH 9.8p1. Äldre firmware än så bör uppdateras. <a href=\"https://sennheiser.com/globalassets/digizuite/48016-en-tcc2-firmware-v1.8.8-release-notes-en.pdf\">Källa</a>",
+   "detail": {
+    "date": "12 aug 2024",
+    "happened": "Firmware 1.8.8 rättar CVE-2024-6387 genom OpenSSH 9.8p1.",
+    "affects": "TeamConnect Ceiling 2. Release noten anger inte vilka äldre versioner som är sårbara.",
+    "meaning": "Versionen AVradar har registrerad (1.8.15) är senare än 1.8.8, där rättningen finns. Det säger inget om vilken version era enheter kör.",
+    "action": "Sennheiser rekommenderar starkt att uppgradera till den nya versionen.",
+    "sources": [
+     {
+      "label": "Sennheiser: release note 1.8.8",
+      "url": "https://sennheiser.com/globalassets/digizuite/48016-en-tcc2-firmware-v1.8.8-release-notes-en.pdf"
+     }
+    ],
+    "actionBy": "källa"
+   }
   }
  ],
  "compare": {
@@ -6168,6 +6331,58 @@
      "fixed": "143.87.0.27"
     }
    ]
+  },
+  {
+   "date": "10 apr 2026",
+   "happened": "CVE-2026-25203: felaktiga filbehörigheter gör att en lokal användare kan höja sina rättigheter (CVSS 7,8).",
+   "affects": "MagicINFO 9 Server före 21.1091.1.",
+   "sources": [
+    {
+     "label": "Samsung Security Updates",
+     "url": "https://security.samsungtv.com/securityUpdates"
+    },
+    {
+     "label": "NVD: CVE-2026-25203",
+     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-25203"
+    }
+   ],
+   "actionBy": "källa",
+   "warn": {
+    "row": "samsung-magicinfo",
+    "fixed": "21.1091.1"
+   },
+   "m": "Samsung",
+   "title": "MagicINFO 9 Server: lokal rättighetshöjning (CVSS 7,8)"
+  },
+  {
+   "date": "4 jun 2026",
+   "happened": "CVE-2026-31431 (\"Copy-Fail\"): en lokal Linux-användare med låg behörighet kan få root.",
+   "affects": "VC4, VC4-PC-3 och VC4-Server-25.",
+   "sources": [
+    {
+     "label": "Crestron Security",
+     "url": "https://www.crestron.com/Security"
+    }
+   ],
+   "actionBy": "källa",
+   "m": "Crestron",
+   "title": "Crestron VC4: Copy-Fail (CVE-2026-31431)"
+  },
+  {
+   "date": "Uppdaterad 21 dec 2026",
+   "happened": "PHP-sårbarheterna CVE-2026-109618 och CVE-2026-109619 påverkar flera ClickShare-serier.",
+   "affects": "C-serien, CX-serien, Bar Core och Bar Pro, CS(E)-serien, CSC-1, CSM-1 och wePresent (WiPG).",
+   "meaning": "Versionen AVradar har registrerad (2.27.3.5) är senare än 2.27.01.0009, där rättningen finns. Det säger inget om vilken version era enheter kör.",
+   "action": "C, CX, Bar Core och Bar Pro: installera hotfix v2.27.01.0009 eller högre. CS(E), CSC-1, CSM-1 och WiPG har nått slut på support och får ingen rättning: begränsa nätåtkomsten till ClickShare Configurator.",
+   "sources": [
+    {
+     "label": "Barco KB 16242",
+     "url": "https://www.barco.com/es/support/knowledge-base/16242-clickshare-base-affected-by-php-vulnerabilities-cve-2026-109618-and-cve-2026-109619"
+    }
+   ],
+   "actionBy": "källa",
+   "m": "Barco",
+   "title": "Barco ClickShare: PHP2Shell (CVE-2026-109618 och 109619)"
   }
  ],
  "bulletinNote": {

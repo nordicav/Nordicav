@@ -64,7 +64,9 @@ EN = {
     'Nyheter från tillverkaren': 'News from the manufacturer', 'Utgående produkter': 'End-of-life products',
     'Leverantörer av mötesrumsutrustning: firmware och release notes | AVradar': 'Meeting room equipment vendors: firmware and release notes | AVradar',
     'Alla leverantörer i AVradar: videobars, kameror, ljud, styrsystem, plattformar, rumsbokning och hanteringsverktyg, med senaste kända firmware.': 'All vendors in AVradar: video bars, cameras, audio, control systems, platforms, room booking and management tools, with the latest known firmware.',
-    'Vad betyder det?': 'What does it mean?', 'Vad har hänt?': 'What happened?', 'Berör': 'Affects', 'Åtgärd': 'Action', 'AVradars bedömning': "AVradar's assessment", 'AVradars förslag': "AVradar's suggestion", 'enligt källan': 'according to the source', 'Okänt': 'Unknown', 'Ja': 'Yes',
+    'Vad betyder det?': 'What does it mean?', 'Vad har hänt?': 'What happened?', 'Berör': 'Affects', 'Åtgärd': 'Action', 'AVradars bedömning': "AVradar's assessment", 'AVradars förslag': "AVradar's suggestion", 'enligt källan': 'according to the source', 'Okänt': 'Unknown', 'Ja': 'Yes', 'Senaste version för %s: <b>%%s</b>%%s. AVradar har läst %%d av %%d spår för %%s. %%s': 'Latest version for %s: <b>%%s</b>%%s. AVradar has read %%d of %%d release tracks for %%s. %%s',
+    'Registrerad version berörs enligt Samsungs CVE-uppgift.': "The recorded version is affected according to Samsung's CVE record.", 'Åtgärdad version enligt CVE-uppgiften:': 'Fixed version per the CVE record:',
+    'AVradar har ännu inte verifierat %s hos Samsung.': 'AVradar has not yet verified %s with Samsung.',
     'Senaste Windows-version: <b>%s</b>%s. AVradar har läst %d av %d spår för %s. %s': 'Latest Windows version: <b>%s</b>%s. AVradar has read %d of %d release tracks for %s. %s',
     '%s: senaste Windows-version %s%s. Produkter, firmware, release notes, säkerhetsläge och nyheter samlade för tekniker.': '%s: latest Windows version %s%s. Products, firmware, release notes, security status and news collected for technicians.', 'Registrerad version berörs enligt Yealinks säkerhetsbulletin.': "The recorded version is affected according to Yealink's security bulletin.",
     'Registrerad firmware:': 'Recorded firmware:', 'Åtgärdad version enligt bulletin:': 'Fixed version per bulletin:', 'Berörs enligt Yealinks säkerhetsbulletin': "Affected per Yealink's security bulletin",
@@ -282,7 +284,6 @@ def data_status(k, rows, eol, news, sec, kev):
 
 
 # leverantörer som testar den nya mallen (händelser med fakta och bedömning åtskilda, sammanslagen historik)
-NYMALL = {'Cisco', 'Yealink'}
 
 
 def event(title, d):
@@ -296,7 +297,7 @@ def event(title, d):
         value = esc(tr(text)) if text else '<span class="empty">%s</span>' % missing
         return '<dt%s>%s%s</dt><dd%s>%s</dd>' % (c, label, small, c, value)
     src = ', '.join('<a href="%s" rel="noopener">%s</a>' % (esc(s['url']), esc(tr(s['label']))) for s in d['sources'])
-    judged = bool(d.get('meaning'))
+    judged = bool(d.get('meaning')) and d.get('actionBy') != 'källa'
     return '<li><b>%s</b>%s<dl class="ev">%s%s%s%s<dt>%s</dt><dd>%s</dd></dl></li>' % (
         esc(tr(title)), ('<span class="small">%s</span>' % esc(tr(d['date']))) if d.get('date') else '',
         row(_('Vad har hänt?'), _('enligt källan'), d.get('happened'), _('Okänt')),
@@ -328,7 +329,7 @@ def version_check(k, bulletins, prods):
     fw = {p['name']: p for p in prods}
     need = {}
     for x in bulletins:
-        for f in x['fixes']:
+        for f in x.get('fixes', []):
             need.setdefault((f['product'], vnum(f['fixed'])[:2]), []).append((vnum(f['fixed']), f, x))
     out = []
     for (name, series), items in need.items():
@@ -362,6 +363,17 @@ def affected_box(listed, fixed, extra=''):
     return ('<div class="aff"><b><span aria-hidden="true">🔴</span> %s</b><span class="ln">%s <strong>%s</strong></span><span class="ln">%s <strong>%s</strong></span>%s%s</div>') % (
         esc(_('Registrerad version berörs enligt Yealinks säkerhetsbulletin.')), esc(_('Registrerad firmware:')), esc(listed),
         esc(_('Åtgärdad version enligt bulletin:')), esc(fixed), note, extra)
+
+
+def warned(w):
+    """Varning när den registrerade versionen ligger före rättningen (samma regel som för Yealink)."""
+    r = next((r for r in D['rows'] if r['id'] == w['row']), None)
+    num = lambda s: tuple(int(x) for x in re.findall(r'\d+', s))
+    if not r or num(r['ver']) >= num(w['fixed']):
+        return ''
+    return ('<div class="aff"><b><span aria-hidden="true">🔴</span> %s</b><span class="ln">%s <strong>%s</strong></span><span class="ln">%s <strong>%s</strong></span><span class="ln">%s</span></div>') % (
+        esc(_('Registrerad version berörs enligt Samsungs CVE-uppgift.')), esc(_('Registrerad firmware:')), esc(r['ver']),
+        esc(_('Åtgärdad version enligt CVE-uppgiften:')), esc(w['fixed']), esc(_('AVradar har ännu inte verifierat %s hos Samsung.') % w['fixed']))
 
 
 def check_card(state, name, top, p, items):
@@ -417,6 +429,10 @@ def vendor_page(k):
     o.append('<section><span class="lbl">%s</span><h1>%s</h1>' % (esc(tr(GROUP[k])), _('%s firmware och produkter') % esc(name)))
     if read:
         lead = _('Senast publicerade version: <b>%s</b>%s. AVradar har läst %d av %d spår för %s. %s')
+        # kort produktnamn: första meningen, utan förbehållen om vad som inte är läst
+        scope = re.split(r'<br ?/?>|\. |\s+(?=Övriga |Other |Styrning:|Control:)', (re.findall(r'<small>(.*?)</small>', tr(latest['who']), re.S) or [''])[0])[0].strip(' .')
+        if scope and latest['id'] != 'yealink-windows':
+            lead = _('Senaste version för %s: <b>%%s</b>%%s. AVradar har läst %%d av %%d spår för %%s. %%s') % esc(scope).replace('%', '%%')
         if latest['id'] == 'yealink-windows':
             lead = _('Senaste Windows-version: <b>%s</b>%s. AVradar har läst %d av %d spår för %s. %s')
         o.append('<p class="lead">%s</p>' % (lead % (
@@ -428,11 +444,10 @@ def vendor_page(k):
         o.append('<p class="small">%s</p>' % (_('ISE 2027, Barcelona: stand %s.') % esc(tr(EX[k]))))
     o.append('</section>')
     o.append(data_status(k, rows_all, eol, news, sec, kev))
-    ny = k in NYMALL
-    notes = [n for n in D.get('notes', []) if n['m'] == k and n.get('detail')] if ny else []
+    notes = [n for n in D.get('notes', []) if n['m'] == k and n.get('detail')]
     if notes:
         o.append('<section><h2>%s</h2><div class="card"><ul class="plain">%s</ul></div></section>' % (_('Vad betyder det?'), ''.join(event(n['title'], n['detail']) for n in notes)))
-    bulletins = [x for x in D.get('bulletins', []) if x['m'] == k] if ny else []
+    bulletins = [x for x in D.get('bulletins', []) if x['m'] == k]
     checks = version_check(k, bulletins, prods) if bulletins else []
     if checks:
         o.append('<section><h2>%s</h2><div class="card"><ul class="plain">%s</ul></div></section>' % (_('Går bulletiner och firmware ihop?'), ''.join(check_card(*c) for c in checks)))
@@ -449,6 +464,9 @@ def vendor_page(k):
             o.append(affected_box(r['ver'], hit[0][2][1]['fixed']))
         elif r.get('conflict'):
             o.append(conflict_box(r['conflict']))
+        for x in bulletins:
+            if x.get('warn', {}).get('row') == r['id']:
+                o.append(warned(x['warn']))
         chips = []
         if r['_new']:
             chips.append('<span class="chip ok">%s</span>' % _('Nytt senaste två veckorna'))
@@ -489,7 +507,7 @@ def vendor_page(k):
             o.append('<li><div class="row2"><div><b>%s</b><div class="small">%s</div></div><div>%s</div></div></li>' % (esc(tr(p['name'])), esc(tr(p['kind'])), ver))
         o.append('</ul></div></section>')
     # historik
-    if ny and (rels or prev):
+    if rels or prev:
         o.append('<section><h2>%s</h2><div class="card"><ul class="plain">' % _('Versionshistorik'))
         for _sort, date, text, url in history([x for x in rels if not x['text'].startswith('Avisering:')], prev):
             mark = ''.join('<span class="ln"><span class="chip crit vq">%s</span></span>' % esc(_('Berörs enligt Yealinks säkerhetsbulletin'))
@@ -500,23 +518,19 @@ def vendor_page(k):
         if warn:
             o.append('<section><h2>%s</h2><div class="card"><ul class="plain">%s</ul></div></section>' % (_('Aviseringar från tillverkaren'), ''.join(
                 '<li><span class="small">%s</span><a href="%s" rel="noopener">%s</a></li>' % (esc(tr(x['date'])), esc(x['url']), esc(tr(x['text']))) for x in warn)))
-    elif rels or prev:
-        o.append('<section><h2>%s</h2><div class="card"><ul class="plain">' % _('Versionshistorik'))
-        for x in rels:
-            o.append('<li><span class="small">%s</span><a href="%s" rel="noopener">%s</a></li>' % (esc(tr(x['date'])), esc(x['url']), esc(tr(x['text']))))
-        for r in prev:
-            o.append('<li><span class="small">%s</span><span>%s %s</span></li>' % (esc(tr(r['date'])), esc(tr(r['ver'])), tr(r['src'])))
-        o.append('</ul><p class="small">%s</p></div></section>' % _('Listan är inte komplett: äldre versioner och produkter vi inte har läst saknas.'))
     # säkerhet
     if kev or sec or bulletins:
         o.append('<section id="sakerhet"><h2>%s</h2><div class="card"><ul class="plain">' % _('Säkerhet'))
         for x in bulletins:
-            o.append(event(x['title'], x))
+            html = event(x['title'], x)
+            if x.get('warn') and warned(x['warn']):
+                html = html[:-len('</li>')] + warned(x['warn']) + '</li>'
+            o.append(html)
         if bulletins and D.get('bulletinNote', {}).get(k):
             o.append('<li><span class="small">%s</span></li>' % esc(tr(D['bulletinNote'][k])))
-        for s in ([] if bulletins else sec):
-            if ny and s.get('detail'):
-                o.append(event(s['title'], s['detail']))
+        for s in ([] if k == 'Yealink' and bulletins else sec):
+            if s.get('detail'):
+                o.append(event(s['detail'].get('title', s['title']), s['detail']))
                 continue
             o.append('<li><b>%s</b><span class="small">%s</span></li>' % (esc(tr(s['title'])), esc(strip(tr(s['html'])))))
         for i in sorted(kev, key=lambda i: i['added'], reverse=True)[:10]:
