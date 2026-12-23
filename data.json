@@ -6386,7 +6386,7 @@
    "date": "Uppdaterad 21 dec 2026",
    "happened": "PHP-sårbarheterna CVE-2026-109618 och CVE-2026-109619 påverkar flera ClickShare-serier.",
    "affects": "C-serien, CX-serien, Bar Core och Bar Pro, CS(E)-serien, CSC-1, CSM-1 och wePresent (WiPG).",
-   "meaning": "För CX-50 anger Barco i releasenoten för firmware 2.27.1.9 att PHP-bristerna är lösta. Senare versioner, som 2.27.3.5, har högre nummer än hotfixen.",
+   "meaning": "För CX-50 anger Barco i releasenoten för firmware 2.27.1.9 att PHP-bristerna är lösta. Senare versioner, som 2.27.3.5, har högre nummer än hotfixen. Releasenoten för 2.27.3.5 nämner dock inte PHP.",
    "action": "C, CX, Bar Core och Bar Pro: installera hotfix v2.27.01.0009 eller högre. CS(E), CSC-1, CSM-1 och WiPG har nått slut på support och får ingen rättning: begränsa nätåtkomsten till ClickShare Configurator.",
    "sources": [
     {
@@ -6456,7 +6456,7 @@
    ],
    "happened": "PHP2Shell (CVE-2026-109618 och 109619) påverkar flera ClickShare-serier.",
    "affects": "C-serien, CX-serien, Bar Core och Bar Pro, CS(E), CSC-1, CSM-1 och wePresent (WiPG). Hub Core och Hub Pro påverkas inte.",
-   "meaning": "För CX-50 anger Barco i releasenoten för firmware 2.27.1.9 att PHP-bristerna är lösta. Senare versioner, som 2.27.3.5, har högre nummer än hotfixen.",
+   "meaning": "För CX-50 anger Barco i releasenoten för firmware 2.27.1.9 att PHP-bristerna är lösta. Senare versioner, som 2.27.3.5, har högre nummer än hotfixen. Releasenoten för 2.27.3.5 nämner dock inte PHP.",
    "action": "C, CX och Bar: installera hotfix v2.27.01.0009 eller högre. CS(E), CSC-1, CSM-1 och WiPG får ingen rättning: begränsa åtkomsten till ClickShare Configurator."
   },
   {
