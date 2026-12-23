@@ -5876,5 +5876,304 @@
    "url": "https://www.yealink.com/en/trust-center/security-bulletins/arbitrary-file-read-and-write-vulnerability-in-file-transfer-of-yealink-devices",
    "extra": "Bulletinen har en egen nedladdningslänk till versionen."
   }
- ]
+ ],
+ "bulletins": [
+  {
+   "m": "Yealink",
+   "title": "Filöverföringen i A40 och CTP25 (CVSS 9,6)",
+   "date": "15 dec 2026",
+   "happened": "CVE-2026-156447: filöverföringstjänsten begränsar inte sökvägar. Känslig information kan läsas och filer skrivas över.",
+   "affects": "MeetingBar A40 före 289.320.0.106 och CTP25 före 311.320.0.137. Bulletinens text säger att giltiga inloggningsuppgifter krävs, men dess CVSS-vektor anger att inga behörigheter krävs.",
+   "action": "Uppdatera till 289.320.0.106 (A40) och 311.320.0.137 (CTP25). Bulletinen hänvisar till egna nedladdningslänkar för de fixade versionerna.",
+   "sources": [
+    {
+     "label": "Yealink: filöverföring",
+     "url": "https://www.yealink.com/en/trust-center/security-bulletins/arbitrary-file-read-and-write-vulnerability-in-file-transfer-of-yealink-devices"
+    }
+   ],
+   "fixes": [
+    {
+     "product": "MeetingBar A40",
+     "affected": "Före 289.320.0.106",
+     "fixed": "289.320.0.106"
+    },
+    {
+     "product": "CTP25",
+     "affected": "Före 311.320.0.137",
+     "fixed": "311.320.0.137"
+    }
+   ]
+  },
+  {
+   "m": "Yealink",
+   "title": "Kommandoinjektion via enhetens Wi-Fi-accesspunkt (CVSS 8,8)",
+   "date": "15 dec 2026",
+   "happened": "CVE-2026-156448: tjänsten devctlserver kontrollerar inte indata tillräckligt. Oväntade kommandon kan köras.",
+   "affects": "MeetingBar A40 före 289.320.0.106 och CTP25 före 311.320.0.137. Kräver att den inbyggda accesspunkten är på och att angriparen når det trådlösa nätet.",
+   "action": "Uppdatera till 289.320.0.106 (A40) och 311.320.0.137 (CTP25). Bulletinen hänvisar till egna nedladdningslänkar för de fixade versionerna.",
+   "sources": [
+    {
+     "label": "Yealink: kommandoinjektion",
+     "url": "https://www.yealink.com/en/trust-center/security-bulletins/command-injection-vulnerability-caused-by-insufficient-input-validation-on-yealink-meetingbar-a40"
+    }
+   ],
+   "fixes": [
+    {
+     "product": "MeetingBar A40",
+     "affected": "Före 289.320.0.106",
+     "fixed": "289.320.0.106"
+    },
+    {
+     "product": "CTP25",
+     "affected": "Före 311.320.0.137",
+     "fixed": "311.320.0.137"
+    }
+   ]
+  },
+  {
+   "m": "Yealink",
+   "title": "CTP25: WebSocket-gränssnittet saknar åtkomstkontroll (CVSS 6,8)",
+   "date": "15 dec 2026",
+   "happened": "CVE-2026-156451: en angripare med lokal åtkomst kan köra systemkommandon inom tjänstens behörighet.",
+   "affects": "Tabellen anger MeetingBar A40 före 289.320.0.106 och CTP25 före 311.320.0.137. Rubriken nämner bara CTP25.",
+   "action": "Uppdatera till 289.320.0.106 (A40) och 311.320.0.137 (CTP25). Bulletinen hänvisar till egna nedladdningslänkar för de fixade versionerna.",
+   "sources": [
+    {
+     "label": "Yealink: WebSocket",
+     "url": "https://www.yealink.com/en/trust-center/security-bulletins/insufficient-access-control-vulnerability-on-the-websocket-interface-of-yealink-ctp25"
+    }
+   ],
+   "fixes": [
+    {
+     "product": "MeetingBar A40",
+     "affected": "Före 289.320.0.106",
+     "fixed": "289.320.0.106"
+    },
+    {
+     "product": "CTP25",
+     "affected": "Före 311.320.0.137",
+     "fixed": "311.320.0.137"
+    }
+   ]
+  },
+  {
+   "m": "Yealink",
+   "title": "CTP25: AuthWIFI-gränssnittet kontrollerar inte indata (CVSS 6,8)",
+   "date": "15 dec 2026",
+   "happened": "CVE-2026-156450: en angripare med administratörsinloggning till webbgränssnittet kan köra kommandon.",
+   "affects": "Tabellen anger MeetingBar A40 före 289.320.0.106 och CTP25 före 311.320.0.137. Rubriken nämner bara CTP25.",
+   "action": "Uppdatera till 289.320.0.106 (A40) och 311.320.0.137 (CTP25). Bulletinen hänvisar till egna nedladdningslänkar för de fixade versionerna.",
+   "sources": [
+    {
+     "label": "Yealink: AuthWIFI",
+     "url": "https://www.yealink.com/en/trust-center/security-bulletins/authenticated-improper-input-validation-vulnerability-on-the-authwifi-interface-of-yealink-ctp25"
+    }
+   ],
+   "fixes": [
+    {
+     "product": "MeetingBar A40",
+     "affected": "Före 289.320.0.106",
+     "fixed": "289.320.0.106"
+    },
+    {
+     "product": "CTP25",
+     "affected": "Före 311.320.0.137",
+     "fixed": "311.320.0.137"
+    }
+   ]
+  },
+  {
+   "m": "Yealink",
+   "title": "VCM36-W: firmware signaturkontrolleras inte (CVSS 7,6)",
+   "date": "15 dec 2026",
+   "happened": "CVE-2026-156449: en angripare med fysisk åtkomst kan skriva manipulerad firmware till mikrofonen.",
+   "affects": "VCM36-W med MeetingBar A40 före 289.320.0.106 som värd.",
+   "action": "Uppdatera värdenheten MeetingBar A40 till 289.320.0.106. Tillbehöret har ingen egen firmware.",
+   "sources": [
+    {
+     "label": "Yealink: VCM36-W",
+     "url": "https://www.yealink.com/en/trust-center/security-bulletins/missing-firmware-authenticity-verification-vulnerability-on-yealink-vcm36w-wireless-microphone"
+    }
+   ],
+   "fixes": [
+    {
+     "product": "MeetingBar A40",
+     "affected": "Före 289.320.0.106",
+     "fixed": "289.320.0.106"
+    }
+   ]
+  },
+  {
+   "m": "Yealink",
+   "title": "PA20 och WPP30: brist i USB-gränssnittet (CVSS 7,6)",
+   "date": "15 dec 2026",
+   "happened": "CVE-2026-156446: indata kontrolleras inte fullt ut. Oväntade kommandon kan påverka enhetens funktion.",
+   "affects": "PA20 och WPP30 med MeetingBar A40 före 289.320.0.106 som värd. Kräver åtkomst till USB-värdsidan.",
+   "action": "Uppdatera värdenheten MeetingBar A40 till 289.320.0.106. Tillbehöret har ingen egen firmware.",
+   "sources": [
+    {
+     "label": "Yealink: PA20 och WPP30",
+     "url": "https://www.yealink.com/en/trust-center/security-bulletins/improper-input-validation-vulnerability-in-usb-hid-of-yealink-pa20"
+    }
+   ],
+   "fixes": [
+    {
+     "product": "MeetingBar A40",
+     "affected": "Före 289.320.0.106",
+     "fixed": "289.320.0.106"
+    }
+   ]
+  },
+  {
+   "m": "Yealink",
+   "title": "Svagt standardlösenord på Wi-Fi-accesspunkten (CVSS 7,4)",
+   "date": "15 apr 2026",
+   "happened": "När accesspunkten är på används som standard ett åttasiffrigt lösenord som kan gissas. Bulletinen uppdaterades 5 nov 2026.",
+   "affects": "Bulletinen listar MeetingBar A10, A40, A50, UVC40 E2, UVC86, SmartVision 80, AVHub och MeetingBoard C med egna versionsgränser, se versionerna ovan.",
+   "action": "Byt accesspunktens lösenord (minst 8 tecken, tre teckentyper, inte tre likadana i följd). Alternativt: uppdatera och fabriksåterställ så att ett starkt slumplösenord skapas.",
+   "sources": [
+    {
+     "label": "Yealink: Wi-Fi AP",
+     "url": "https://www.yealink.com/en/trust-center/security-bulletins/wifi-ap-weak-password-vulnerability"
+    }
+   ],
+   "fixes": [
+    {
+     "product": "MeetingBar A10",
+     "affected": "Före 278.320.0.86",
+     "fixed": "278.320.0.86"
+    },
+    {
+     "product": "MeetingBar A40",
+     "affected": "Före 289.320.0.81",
+     "fixed": "289.320.0.81"
+    },
+    {
+     "product": "MeetingBar A50",
+     "affected": "Före 323.320.0.54",
+     "fixed": "323.320.0.54"
+    },
+    {
+     "product": "UVC40 E2",
+     "affected": "Före 319.410.0.66",
+     "fixed": "319.410.0.66"
+    },
+    {
+     "product": "UVC86",
+     "affected": "Före 151.435.0.66",
+     "fixed": "151.435.0.66"
+    },
+    {
+     "product": "SmartVision 80",
+     "affected": "Före 321.435.0.86",
+     "fixed": "321.435.0.86"
+    },
+    {
+     "product": "AVHub",
+     "affected": "Före 153.135.0.76",
+     "fixed": "153.135.0.76"
+    },
+    {
+     "product": "MeetingBoard C EDLA",
+     "affected": "Före 328.321.0.40 (bulletinen skriver MeetingBoard C)",
+     "fixed": "328.321.0.40"
+    }
+   ]
+  },
+  {
+   "m": "Yealink",
+   "title": "UVC40 E2: fysisk åtkomst via USB (CVSS 6,1)",
+   "date": "15 sep 2026",
+   "happened": "CVE-2026-122124: med kortvarig fysisk åtkomst kan Wi-Fi-uppgifter hämtas och root-behörighet uppnås. Därefter kan ljud och bild avlyssnas inom Wi-Fi-räckvidd.",
+   "affects": "UVC40 E2 före 319.410.0.71.",
+   "action": "Uppdatera till 319.410.0.71 eller senare. Bulletinen anger ingen tillfällig lösning.",
+   "sources": [
+    {
+     "label": "Yealink: UVC40 E2",
+     "url": "https://www.yealink.com/en/trust-center/security-bulletins/yealink-uvc40-e2-physical-access-via-usb-interface-allows-extraction-of-sensitive-data-and-root-privilege-acquisition"
+    }
+   ],
+   "fixes": [
+    {
+     "product": "UVC40 E2",
+     "affected": "Före 319.410.0.71",
+     "fixed": "319.410.0.71"
+    }
+   ]
+  },
+  {
+   "m": "Yealink",
+   "title": "MeetingBoard Pro: skärmdump kan tas förbi gränssnittet (CVSS 8,2)",
+   "date": "15 sep 2026",
+   "happened": "CVE-2026-122148: en angripare med administratörsinloggning i det lokala nätet kan kringgå en begränsning i webbgränssnittet och ta skärmdumpar.",
+   "affects": "MeetingBoard Pro 331.320.0.55.",
+   "action": "Uppdatera till 331.320.0.64. Tills dess: använd starka administratörslösenord. Enligt AVradars firmwaredata går 331.320.0.64 inte att nedgradera till 331.320.0.55 eller tidigare.",
+   "sources": [
+    {
+     "label": "Yealink: skärmdump",
+     "url": "https://www.yealink.com/en/trust-center/security-bulletins/web-screenshot-function-front-end-logic-bypass"
+    }
+   ],
+   "fixes": [
+    {
+     "product": "MeetingBoard Pro",
+     "affected": "331.320.0.55",
+     "fixed": "331.320.0.64"
+    }
+   ]
+  },
+  {
+   "m": "Yealink",
+   "title": "MeetingBar A30: kommandoinjektion i diagnostikfunktionen (CVSS 4,3)",
+   "date": "6 feb 2026",
+   "happened": "CVE-2026-1735: en brist i diagnostikfunktionen kan ge kommandoinjektion vid fysisk åtkomst. Bulletinen uppdaterades 30 nov 2026.",
+   "affects": "A30 före 133.320.0.39 (rättad i 133.320.0.135) och före 133.321.0.3 (rättad i 133.321.0.10). Bulletinens text nämner även 133.321.0.3 som sårbar, så gränsen i den serien är oklar.",
+   "action": "Kontrollera versionen och uppdatera till 133.320.0.135 eller senare, respektive 133.321.0.10 eller senare.",
+   "sources": [
+    {
+     "label": "Yealink: A30",
+     "url": "https://www.yealink.com/en/trust-center/security-bulletins/yealink-meetingbar-a30-diagnostic-handler-vulnerability"
+    }
+   ],
+   "fixes": [
+    {
+     "product": "MeetingBar A30",
+     "affected": "Före 133.320.0.39",
+     "fixed": "133.320.0.135"
+    },
+    {
+     "product": "MeetingBar A30",
+     "affected": "Före 133.321.0.3",
+     "fixed": "133.321.0.10"
+    }
+   ]
+  },
+  {
+   "m": "Yealink",
+   "title": "CP965: Wi-Fi-inloggning (802.1X PEAP) kan exponeras (CVSS 4,3)",
+   "date": "21 apr 2026",
+   "happened": "CVE-2026-122116: vanliga användare kan ändra nätverksnamnet, vilket kan läcka inloggningsuppgifter. Bulletinen gäller även många Yealink-telefoner.",
+   "affects": "CP965 före 143.87.0.27, när Wi-Fi med 802.1X PEAP används.",
+   "action": "Begränsa webbanvändarens behörighet (security.web_limited_access_level=user) eller Wi-Fi-behörigheten enligt administratörsguiden.",
+   "sources": [
+    {
+     "label": "Yealink: 802.1X",
+     "url": "https://www.yealink.com/en/trust-center/security-bulletins/wifi-8021x-peap-authentication-credential-leakage-vulnerability"
+    }
+   ],
+   "fixes": [
+    {
+     "product": "CP965 (BYOD-läge)",
+     "affected": "Före 143.87.0.27",
+     "fixed": "143.87.0.27"
+    }
+   ]
+  }
+ ],
+ "bulletinNote": {
+  "Yealink": "Ingen av de lästa bulletinerna nämner MeetingBar A25 eller MeetingEye 500. Det betyder inte att de är opåverkade. Telefoner, mötesservrar och RPS ingår inte."
+ },
+ "firmwareLinks": {
+  "UVC40 E2": "https://support.yealink.com/docs/uvc40-e2/uvc40-e2-319-410-0-65-firmware-release-note/cf62dced657c4e9d876b9a63032a03a9"
+ }
 }

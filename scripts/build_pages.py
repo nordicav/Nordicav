@@ -64,7 +64,10 @@ EN = {
     'Nyheter från tillverkaren': 'News from the manufacturer', 'Utgående produkter': 'End-of-life products',
     'Leverantörer av mötesrumsutrustning: firmware och release notes | AVradar': 'Meeting room equipment vendors: firmware and release notes | AVradar',
     'Alla leverantörer i AVradar: videobars, kameror, ljud, styrsystem, plattformar, rumsbokning och hanteringsverktyg, med senaste kända firmware.': 'All vendors in AVradar: video bars, cameras, audio, control systems, platforms, room booking and management tools, with the latest known firmware.',
-    'Vad betyder det?': 'What does it mean?', 'Vad har hänt?': 'What happened?', 'Berör': 'Affects', 'Åtgärd': 'Action', 'AVradars bedömning': "AVradar's assessment", 'AVradars förslag': "AVradar's suggestion", 'enligt källan': 'according to the source', 'Okänt': 'Unknown', 'Ingen bedömning': 'No assessment', 'Ingen verifierad åtgärd': 'No verified action',
+    'Vad betyder det?': 'What does it mean?', 'Vad har hänt?': 'What happened?', 'Berör': 'Affects', 'Åtgärd': 'Action', 'AVradars bedömning': "AVradar's assessment", 'AVradars förslag': "AVradar's suggestion", 'enligt källan': 'according to the source', 'Okänt': 'Unknown', 'Ja': 'Yes', 'Yealinks firmwaresida': 'Yealink firmware page', 'Yealinks release note': 'Yealink release note', 'Nej, källorna är inte samstämmiga': 'No, the sources do not agree', 'Går versionerna ihop?': 'Do the versions agree?', 'Går bulletiner och firmware ihop?': 'Do the bulletins and firmware agree?',
+    'Berört enligt bulletin': 'Affected per bulletin', 'Fixad enligt bulletin': 'Fixed per bulletin', 'Registrerad i AVradar': 'Recorded in AVradar', 'Aviseringar från tillverkaren': 'Notices from the manufacturer',
+    'Säkerhetsbulletinen anger %s som åtgärdad version. AVradars firmwarekälla visar för närvarande %s. Uppgifterna är inte tillräckligt samstämmiga för att vi ska ersätta firmwareversionen automatiskt.': 'The security bulletin gives %s as the fixed version. AVradar\'s firmware source currently shows %s. The information is not consistent enough for us to replace the firmware version automatically.',
+    'Versionerna tillhör olika serier och går inte att jämföra. Okänt om den registrerade versionen är rättad.': 'The versions belong to different series and cannot be compared. It is unknown whether the recorded version is fixed.', 'Ingen bedömning': 'No assessment', 'Ingen verifierad åtgärd': 'No verified action',
     'Översikt': 'Overview', 'Leverantörer och deras firmware': 'Vendors and their firmware',
     'Välj en tillverkare för att se produkter, senaste versioner, release notes och säkerhetsläge. Sidor där vi ännu inte har läst någon version är markerade.': 'Choose a manufacturer to see products, latest versions, release notes and security status. Pages where we have not yet read any version are marked.',
     'Senast uppdaterade': 'Recently updated', 'inte läst': 'not read',
@@ -193,6 +196,7 @@ ul.plain b{font-weight:600}
 .vlist{columns:2 220px;column-gap:24px;list-style:none;margin:0;padding:0}
 .vlist li{break-inside:avoid;padding:3px 0}
 .empty{color:var(--muted)}
+.vq{white-space:normal}
 dl.ev{margin:8px 0 0;display:grid;grid-template-columns:minmax(0,150px) minmax(0,1fr);gap:6px 14px;font-size:14px}
 dl.ev dt{font-weight:700;font-size:13px}
 dl.ev dd{margin:0;min-width:0;overflow-wrap:anywhere}
@@ -270,7 +274,7 @@ def data_status(k, rows, eol, news, sec, kev):
 
 
 # leverantörer som testar den nya mallen (händelser med fakta och bedömning åtskilda, sammanslagen historik)
-NYMALL = {'Cisco'}
+NYMALL = {'Cisco', 'Yealink'}
 
 
 def event(title, d):
@@ -304,6 +308,59 @@ def history(rels, prev):
         m = re.search(r'href="([^"]+)"', r['src'])
         seen.setdefault(re.sub(r'\s+', ' ', r['ver']).strip().lower(), (d.isoformat() if d else '', r['date'], r['ver'], m.group(1) if m else ''))
     return sorted(seen.values(), key=lambda v: v[0], reverse=True)
+
+
+def vnum(s):
+    m = re.search(r'\d+\.\d+\.\d+\.\d+', s or '')
+    return tuple(int(x) for x in m.group(0).split('.')) if m else None
+
+
+def version_check(k, bulletins, prods):
+    """Jämför bulletinernas fixade versioner med AVradars firmwaredata. Ändrar aldrig firmwaredata."""
+    fw = {p['name']: p for p in prods}
+    need = {}
+    for x in bulletins:
+        for f in x['fixes']:
+            need.setdefault((f['product'], vnum(f['fixed'])[:2]), []).append((vnum(f['fixed']), f, x))
+    out = []
+    for (name, series), items in need.items():
+        top = max(items, key=lambda i: i[0])
+        p = fw.get(name, {})
+        listed = vnum(p.get('ver'))
+        state = 'unknown' if not listed or listed[:2] != series else ('ok' if listed >= top[0] else 'conflict')
+        out.append((state, name, top, p, items))
+    return sorted(out, key=lambda o: ({'conflict': 0, 'unknown': 1, 'ok': 2}[o[0]], o[1]))
+
+
+def conflict_text(fixed, listed):
+    return _('Säkerhetsbulletinen anger %s som åtgärdad version. AVradars firmwarekälla visar för närvarande %s. Uppgifterna är inte tillräckligt samstämmiga för att vi ska ersätta firmwareversionen automatiskt.') % (fixed, listed)
+
+
+def exact_source(p):
+    """Länk till just den sida där versionen står. Finns ingen sådan visas produktlistans länk."""
+    for x in D['releases']:
+        if x['m'] == p['m'] and p['ver'] in x['text'] and not x['text'].startswith('Avisering:'):
+            return '<a href="%s" rel="noopener">%s</a>' % (esc(x['url']), _('Yealinks firmwaresida'))
+    url = D.get('firmwareLinks', {}).get(p['name'])
+    if url:
+        return '<a href="%s" rel="noopener">%s</a>' % (esc(url), _('Yealinks release note'))
+    return tr(p.get('src', ''))
+
+
+def check_card(state, name, top, p, items):
+    fixed, f, _x = top
+    listed = p.get('ver')
+    verdict, cls = {'conflict': (_('Nej, källorna är inte samstämmiga'), 'crit'), 'unknown': (_('Okänt'), 'warn'), 'ok': (_('Ja'), 'ok')}[state]
+    reg = '<b>%s</b>%s %s' % (esc(tr(listed)), (', ' + esc(tr(p['date']))) if p.get('date') else '', exact_source(p)) if listed else _('Okänt')
+    links = ', '.join('<a href="%s" rel="noopener">%s</a> (%s)' % (esc(x['sources'][0]['url']), esc(tr(x['sources'][0]['label'])), esc(g['fixed'])) for _n, g, x in items)
+    extra = ''
+    if state == 'conflict':
+        extra = '<div class="cfl">%s</div>' % esc(conflict_text(f['fixed'], listed))
+    elif state == 'unknown' and listed:
+        extra = '<p class="small">%s</p>' % esc(_('Versionerna tillhör olika serier och går inte att jämföra. Okänt om den registrerade versionen är rättad.'))
+    return ('<li><b>%s</b><span><span class="chip vq %s">%s %s</span></span><dl class="ev"><dt>%s</dt><dd>%s</dd><dt>%s</dt><dd>%s</dd><dt>%s</dt><dd>%s</dd><dt>%s</dt><dd>%s</dd></dl>%s</li>') % (
+        esc(name), cls, _('Går versionerna ihop?'), verdict, _('Berört enligt bulletin'), esc(tr(f['affected'])), _('Fixad enligt bulletin'), esc(f['fixed']),
+        _('Registrerad i AVradar'), reg, _('Källa'), links, extra)
 
 
 def vendor_page(k):
@@ -353,6 +410,10 @@ def vendor_page(k):
     notes = [n for n in D.get('notes', []) if n['m'] == k and n.get('detail')] if ny else []
     if notes:
         o.append('<section><h2>%s</h2><div class="card"><ul class="plain">%s</ul></div></section>' % (_('Vad betyder det?'), ''.join(event(n['title'], n['detail']) for n in notes)))
+    bulletins = [x for x in D.get('bulletins', []) if x['m'] == k] if ny else []
+    checks = version_check(k, bulletins, prods) if bulletins else []
+    if checks:
+        o.append('<section><h2>%s</h2><div class="card"><ul class="plain">%s</ul></div></section>' % (_('Går bulletiner och firmware ihop?'), ''.join(check_card(*c) for c in checks)))
     # spår
     o.append('<section><h2>%s</h2><div class="grid">' % (_('Senaste versioner%s') % (_(', nyast först') if len(srt) > 1 else '')))
     for r in srt:
@@ -397,14 +458,22 @@ def vendor_page(k):
                 ver += '<div class="small">%s</div>' % esc(tr(p['note']))
             if p.get('conflict'):
                 ver += conflict_box(p['conflict'])
+            else:
+                for c in checks:
+                    if c[0] == 'conflict' and c[1] == p['name']:
+                        ver += '<div class="cfl">%s</div>' % esc(conflict_text(c[2][1]['fixed'], p['ver']))
             o.append('<li><div class="row2"><div><b>%s</b><div class="small">%s</div></div><div>%s</div></div></li>' % (esc(tr(p['name'])), esc(tr(p['kind'])), ver))
         o.append('</ul></div></section>')
     # historik
     if ny and (rels or prev):
         o.append('<section><h2>%s</h2><div class="card"><ul class="plain">' % _('Versionshistorik'))
-        for _sort, date, text, url in history(rels, prev):
+        for _sort, date, text, url in history([x for x in rels if not x['text'].startswith('Avisering:')], prev):
             o.append('<li><span class="small">%s</span><a href="%s" rel="noopener">%s</a></li>' % (esc(tr(date)), esc(url), esc(tr(text))))
         o.append('</ul><p class="small">%s</p></div></section>' % _('Listan är inte komplett: äldre versioner och produkter vi inte har läst saknas.'))
+        warn = [x for x in rels if x['text'].startswith('Avisering:')]
+        if warn:
+            o.append('<section><h2>%s</h2><div class="card"><ul class="plain">%s</ul></div></section>' % (_('Aviseringar från tillverkaren'), ''.join(
+                '<li><span class="small">%s</span><a href="%s" rel="noopener">%s</a></li>' % (esc(tr(x['date'])), esc(x['url']), esc(tr(x['text']))) for x in warn)))
     elif rels or prev:
         o.append('<section><h2>%s</h2><div class="card"><ul class="plain">' % _('Versionshistorik'))
         for x in rels:
@@ -413,9 +482,13 @@ def vendor_page(k):
             o.append('<li><span class="small">%s</span><span>%s %s</span></li>' % (esc(tr(r['date'])), esc(tr(r['ver'])), tr(r['src'])))
         o.append('</ul><p class="small">%s</p></div></section>' % _('Listan är inte komplett: äldre versioner och produkter vi inte har läst saknas.'))
     # säkerhet
-    if kev or sec:
+    if kev or sec or bulletins:
         o.append('<section id="sakerhet"><h2>%s</h2><div class="card"><ul class="plain">' % _('Säkerhet'))
-        for s in sec:
+        for x in bulletins:
+            o.append(event(x['title'], x))
+        if bulletins and D.get('bulletinNote', {}).get(k):
+            o.append('<li><span class="small">%s</span></li>' % esc(tr(D['bulletinNote'][k])))
+        for s in ([] if bulletins else sec):
             if ny and s.get('detail'):
                 o.append(event(s['title'], s['detail']))
                 continue
