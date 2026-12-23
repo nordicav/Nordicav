@@ -81,6 +81,13 @@ EN = {
 }
 
 
+EN.update({
+    '%s är en molntjänst som uppdateras av leverantören. Det finns ingen version att installera för själva tjänsten.': '%s is a cloud service updated by the vendor. There is no version to install for the service itself.',
+    '%s: molntjänst för mötesrum. Uppdateras av leverantören.': '%s: cloud service for meeting rooms. Updated by the vendor.',
+    'Molntjänst, uppdateras av leverantören': 'Cloud service, updated by the vendor',
+})
+
+
 def _(s):
     """Mallens egna texter."""
     return EN[s] if LANG == 'en' else s
@@ -397,7 +404,8 @@ def vendor_page(k):
     rows_all = [r for r in D['rows'] if r['m'] == k]
     rows = [r for r in rows_all if not r['id'].endswith('-prev')]
     prev = [r for r in rows_all if r['id'].endswith('-prev')]
-    read = [r for r in rows if not r['ver'].startswith('Ingen version')]
+    cloud = bool(rows) and all(r.get('cloud') for r in rows)
+    read = [r for r in rows if not r['ver'].startswith('Ingen version') and not r.get('cloud')]
     for r in rows:
         r['_d'] = pdate(r['date'])
         r['_new'] = bool(r['_d'] and r['_d'] >= NEWCUT and not r['ver'].startswith('Ingen version'))
@@ -410,12 +418,14 @@ def vendor_page(k):
     sec = [s for s in D.get('security', []) if s.get('m') == k]
     # nytt = nya spår eller nya publicerade versioner i releaselistan (aviseringar räknas inte som versioner)
     anynew = any(r['_new'] for r in rows) or any(x['sort'] >= NEWCUT.isoformat() and not x['text'].startswith('Avisering:') for x in rels)
-    latest = srt[0] if read else None
+    latest = next(r for r in srt if r in read) if read else None
     title = (_('%s firmware och release notes: senaste versioner | AVradar') % name) if read else (_('%s: produkter och firmware | AVradar') % name)
     if latest:
         who0 = split_who(latest['who'])[0]
         desc = (_('%s: senaste Windows-version %s%s. Produkter, firmware, release notes, säkerhetsläge och nyheter samlade för tekniker.') if latest['id'] == 'yealink-windows' else
                 _('%s: senast publicerade version %s%s. Produkter, firmware, release notes, säkerhetsläge och nyheter samlade för tekniker.')) % (name, tr(latest['ver']), (' (' + tr(latest['date']) + ')') if latest['_d'] else '')
+    elif cloud:
+        desc = _('%s: molntjänst för mötesrum. Uppdateras av leverantören.') % name
     else:
         desc = _('%s: produkter och firmware för mötesrum. AVradar har ännu inte läst någon version från tillverkaren.') % name
     base = 'leverantor/en/' if LANG == 'en' else 'leverantor/'
@@ -424,7 +434,7 @@ def vendor_page(k):
         {'@type': 'ListItem', 'position': 1, 'name': 'AVradar', 'item': BASE},
         {'@type': 'ListItem', 'position': 2, 'name': _('Leverantörer'), 'item': BASE + base},
         {'@type': 'ListItem', 'position': 3, 'name': name, 'item': BASE + path}]}
-    o = [head(title, desc, path, None if read else 'noindex,follow', ld, depth=3 if LANG == 'en' else 2)]
+    o = [head(title, desc, path, None if read or cloud else 'noindex,follow', ld, depth=3 if LANG == 'en' else 2)]
     o.append('<p class="crumbs"><a href="%s">AVradar</a> / <a href="../">%s</a> / %s</p>' % ('../' * (3 if LANG == 'en' else 2), _('Leverantörer'), esc(name)))
     o.append('<section><span class="lbl">%s</span><h1>%s</h1>' % (esc(tr(GROUP[k])), _('%s firmware och produkter') % esc(name)))
     if read:
@@ -436,8 +446,10 @@ def vendor_page(k):
         if latest['id'] == 'yealink-windows':
             lead = _('Senaste Windows-version: <b>%s</b>%s. AVradar har läst %d av %d spår för %s. %s')
         o.append('<p class="lead">%s</p>' % (lead % (
-            esc(tr(latest['ver'])), (', ' + esc(tr(latest['date']))) if latest['_d'] else '', len(read), len(rows), esc(name),
+            esc(tr(latest['ver'])), (', ' + esc(tr(latest['date']))) if latest['_d'] else '', len(read), len([r for r in rows if not r.get('cloud')]), esc(name),
             _('Det finns nya uppgifter de senaste två veckorna.' if anynew else 'Inget nytt de senaste två veckorna.'))))
+    elif cloud:
+        o.append('<p class="lead">%s</p>' % (_('%s är en molntjänst som uppdateras av leverantören. Det finns ingen version att installera för själva tjänsten.') % esc(name)))
     else:
         o.append('<p class="lead">%s</p>' % (_('AVradar har inte läst någon version från %s ännu. Produkterna nedan är listade, men utan versionsuppgifter. Använd tillverkarens egen sida för nuvarande firmware.') % esc(name)))
     if k in EX:
@@ -490,6 +502,8 @@ def vendor_page(k):
                 ver = '<b>%s</b>%s%s%s' % (esc(tr(p['ver'])), (', ' + esc(tr(p['date']))) if p.get('date') else '',
                                            (' ' + tr(p['src'])) if p.get('src') else '',
                                            ('<div class="small">%s</div>' % esc(tr(p['note']))) if p.get('note') else '')
+            elif st and st.get('cloud'):
+                ver = '<a href="#%s">%s</a>' % (esc(st['id']), _('Molntjänst, uppdateras av leverantören'))
             elif st and not st['ver'].startswith('Ingen version'):
                 os_name = re.match(r'(RoomOS \d+)', st['ver'])
                 ver = '%s <a href="#%s">%s</a>%s<div class="unv">%s</div>' % (

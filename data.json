@@ -1400,12 +1400,12 @@
    "g": "mg",
    "m": "Neat Pulse",
    "who": "Neat Pulse<small>Molnportal för att hantera Neat-enheter</small>",
-   "ver": "Plattform 2-35",
-   "verNote": "Rullades ut från 24 nov 2026. Stödda NeatOS-versioner 26.1 till 26.5",
+   "ver": "Molntjänst",
+   "verNote": "Uppdateras av leverantören. Senaste nytt: plattform 2-35, stöder NeatOS 26.1 till 26.5",
    "date": "24 nov 2026",
    "dateNote": "",
    "st": "auto",
-   "src": "<a href=\"https://support.neat.no/article/neat-pulse-platform-version-release-notes/\">Neat Pulse release notes</a>",
+   "src": "<a href=\"https://support.neat.no/article/neat-pulse-platform-version-release-notes/\">Neat Pulse, nyheter</a>, <a href=\"https://support.neat.no/article/getting-started-with-neat-pulse\">Om tjänsten</a>",
    "sum": [
     [
      "nytt",
@@ -1420,7 +1420,8 @@
      "Tidsgränserna i audit- och enhetsloggar rättade, och massutrullning av Neat Open Experiences fungerar."
     ]
    ],
-   "reviewed": false
+   "reviewed": false,
+   "cloud": true
   },
   {
    "id": "poly-lens",
@@ -1464,56 +1465,60 @@
    "g": "mg",
    "m": "Cisco Control Hub",
    "who": "Cisco Control Hub<small>Administration av Webex och Cisco-rumsenheter</small>",
-   "ver": "Ingen version hämtad ännu",
-   "verNote": "Ej läst ännu",
-   "date": "–",
+   "ver": "Molntjänst",
+   "verNote": "Uppdateras av leverantören. Senaste nytt: december 2026",
+   "date": "Dec 2026",
    "dateNote": "",
-   "st": "warn",
-   "src": "<a href=\"https://admin.webex.com/\">Webex admin</a>",
+   "st": "auto",
+   "src": "<a href=\"https://help.webex.com/en-us/article/u9dlxd/What%27s-new-in-Control-Hub\">Cisco, nyheter</a>, <a href=\"https://www.cisco.com/c/en/us/products/collateral/conferencing/webex-control-hub/datasheet-c78-740770.html\">Om tjänsten</a>",
    "sum": null,
-   "reviewed": false
+   "reviewed": false,
+   "cloud": true
   },
   {
    "id": "crestron-xio",
    "g": "mg",
    "m": "Crestron XiO Cloud",
    "who": "Crestron XiO Cloud<small>Molnhantering av Crestron-system</small>",
-   "ver": "2.16",
-   "verNote": "Enligt Crestrons manual",
+   "ver": "Molntjänst",
+   "verNote": "Uppdateras av leverantören. Manualen anger version 2.16",
    "date": "–",
-   "dateNote": "datum ej angivet",
+   "dateNote": "",
    "st": "auto",
-   "src": "<a href=\"https://docs.crestron.com/en-us/8214/Content/Topics/Home.htm\">Crestron XiO Cloud-manual</a>",
+   "src": "<a href=\"https://docs.crestron.com/en-us/8214/Content/Topics/Home.htm\">Crestrons manual</a>",
    "sum": null,
-   "reviewed": false
+   "reviewed": false,
+   "cloud": true
   },
   {
    "id": "yealink-ymcs",
    "g": "mg",
    "m": "Yealink YMCS",
    "who": "Yealink YMCS<small>Yealink Management Cloud Service. Hantering av Yealink-enheter</small>",
-   "ver": "Ingen version hämtad ännu",
-   "verNote": "Ej läst ännu",
+   "ver": "Molntjänst",
+   "verNote": "Uppdateras av leverantören. Ingen verifierad nyhetslista",
    "date": "–",
    "dateNote": "",
-   "st": "warn",
-   "src": "<a href=\"https://www.yealink.com/\">yealink.com</a>",
+   "st": "auto",
+   "src": "<a href=\"https://www.yealink.com/en/product-detail/management-cloud-service\">Yealink, om tjänsten</a>",
    "sum": null,
-   "reviewed": false
+   "reviewed": false,
+   "cloud": true
   },
   {
    "id": "pexip-controlcenter",
    "g": "mg",
    "m": "Pexip Control Center",
    "who": "Pexip Control Center<small>Övervakning och hantering av Pexip-miljöer</small>",
-   "ver": "Ingen version hämtad ännu",
-   "verNote": "Ej läst ännu",
-   "date": "–",
+   "ver": "Molntjänst",
+   "verNote": "Uppdateras av leverantören. Senaste nytt: december 2026",
+   "date": "Dec 2026",
    "dateNote": "",
-   "st": "warn",
-   "src": "<a href=\"https://www.pexip.com/\">pexip.com</a>",
+   "st": "auto",
+   "src": "<a href=\"https://help.pexip.com/service/new.htm\">Pexip, nyheter</a>",
    "sum": null,
-   "reviewed": false
+   "reviewed": false,
+   "cloud": true
   },
   {
    "id": "jabra-xpress",
@@ -1539,12 +1544,12 @@
    "g": "mg",
    "m": "Q-SYS Reflect",
    "who": "Q-SYS Reflect<small>Fjärrövervakning av Q-SYS-system</small>",
-   "ver": "Release nov 2026",
-   "verNote": "Ingen versionssiffra anges, bara månad",
+   "ver": "Molntjänst",
+   "verNote": "Uppdateras av leverantören. Senaste nytt: november 2026",
    "date": "Nov 2026",
    "dateNote": "",
    "st": "auto",
-   "src": "<a href=\"https://help.qsys.com/Content/Reflect/Reflect_Release_Notes.htm\">Reflect release notes</a>",
+   "src": "<a href=\"https://help.qsys.com/Content/Reflect/Reflect_Release_Notes.htm\">Q-SYS, nyheter</a>, <a href=\"https://www.qsys.com/products/q-sys/monitoring-management/q-sys-reflect/\">Om tjänsten</a>",
    "sum": [
     [
      "nytt",
@@ -1559,21 +1564,23 @@
      "Beläggningsrapporter jämför bokade och använda timmar och visar bokade men oanvända rum."
     ]
    ],
-   "reviewed": false
+   "reviewed": false,
+   "cloud": true
   },
   {
    "id": "teams-promgmt",
    "g": "mg",
    "m": "Teams Pro Management",
    "who": "Teams Rooms Pro Management<small>Microsofts hanteringstjänst för Teams-rum</small>",
-   "ver": "Ingen version hämtad ännu",
-   "verNote": "Ej läst ännu",
+   "ver": "Molntjänst",
+   "verNote": "Uppdateras av leverantören. Ingen verifierad nyhetslista",
    "date": "–",
    "dateNote": "",
-   "st": "warn",
-   "src": "<a href=\"https://learn.microsoft.com/microsoftteams/rooms/\">Microsoft Learn</a>",
+   "st": "auto",
+   "src": "<a href=\"https://learn.microsoft.com/en-us/microsoftteams/rooms/rooms-pro-management\">Microsoft, om tjänsten</a>",
    "sum": null,
-   "reviewed": false
+   "reviewed": false,
+   "cloud": true
   },
   {
    "id": "mividas",
