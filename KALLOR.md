@@ -13,7 +13,6 @@ Utöver listan hämtar egna skript: CISA KEV, Shure, Yealink och Newline.
 | Neat | neat-releases | https://support.neat.no/c/software-updates/ |
 | Cisco | cisco-room-status | https://www.cisco.com/c/en/us/support/collaboration-endpoints/spark-room-kit-series/series.html |
 | Cisco | cisco-desk-board-status | https://www.cisco.com/c/en/us/support/collaboration-endpoints/desktop-collaboration-experience-dx600-series/series.html |
-| Logitech | logitech-rallybar | https://hub.sync.logitech.com/rallybar/post/collabos-2-2-0-2-2-166-pDLzDkPODOppW3d |
 | Poly | poly-4x | https://h30434.www3.hp.com/t5/Poly-Video-Conferencing-Knowledge-Base/tkb-p/VideoKB |
 | Owl Labs | owl-meeting-owl-5 | https://support.owllabs.com/s/knowledge/meeting-owl-5-software-release-notes |
 | Owl Labs | owl-meeting-owl-5-pro | https://support.owllabs.com/s/knowledge/meeting-owl-5-pro-software-release-notes |
@@ -37,7 +36,15 @@ Utöver listan hämtar egna skript: CISA KEV, Shure, Yealink och Newline.
 | Biamp | biamp-camera-controller | https://support.biamp.com/Parl%C3%A9/Biamp_Camera_Controller_Software/Biamp_Camera_Controller_Release_Notes |
 | Microsoft | teams-rooms-windows | https://learn.microsoft.com/en-us/microsoftteams/rooms/rooms-release-note |
 | Crestron XiO Cloud | crestron-xio | https://docs.crestron.com/en-us/8214/Content/Topics/Home.htm |
-| Lenovo | lenovo-thinksmart | https://smartsupport.lenovo.com/se/sv/ (ThinkSmart nedladdningar) |
+| Lenovo | lenovo-thinksmart | https://smartsupport.lenovo.com/se/sv/products/smart/smart-collaboration/thinksmart-bar/downloads/driver-list |
+| Logitech | logitech-collabos | https://hub.sync.logitech.com/rallybar |
+| Axis | axis-security | https://help.axis.com/en-us/security-advisories |
+| Yealink | yealink-statements | https://www.yealink.com/en/trust-center/resources |
+| Barco ClickShare | barco-clickshare | https://www.barco.com/en/support/software/R3306680 |
+| Barco ClickShare | barco-security | https://www.barco.com/en/support/knowledge-base/16242-clickshare-base-affected-by-php-vulnerabilities-cve-2026-109618-and-cve-2026-109619 |
+| Cisco Control Hub | cisco-controlhub | https://help.webex.com/en-us/article/u9dlxd/What%27s-new-in-Control-Hub |
+| Pexip Control Center | pexip-service | https://help.pexip.com/service/new.htm |
+| AVer | aver-vb350 | https://www.aver.com/Downloads/search?q=VB350 |
 
 ## Inte bevakade eller kräver manuell kontroll
 

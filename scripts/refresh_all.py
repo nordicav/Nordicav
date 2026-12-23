@@ -18,7 +18,6 @@ SOURCES = [
  ('neat-releases', 'Neat', 'https://support.neat.no/c/software-updates/', "[...document.querySelectorAll('a')].map(a=>a.href).filter(h=>/neat-devices-version|neat-pulse-platform|neat-open/.test(h)).join('\\n')"),
  ('cisco-room-status', 'Cisco', 'https://www.cisco.com/c/en/us/support/collaboration-endpoints/spark-room-kit-series/series.html', "[...document.querySelectorAll('a')].filter(a=>/Room (Bar|Kit|USB|55|70|Pan)/.test(a.innerText)).map(a=>a.innerText.trim()+' '+[...a.parentElement.querySelectorAll('img')].map(i=>i.alt||i.title).join(',')).join('\\n')"),
  ('cisco-desk-board-status', 'Cisco', 'https://www.cisco.com/c/en/us/support/collaboration-endpoints/desktop-collaboration-experience-dx600-series/series.html', "[...document.querySelectorAll('a')].filter(a=>/^(Webex )?(Desk|DX)/.test(a.innerText.trim())).map(a=>a.innerText.trim()+' '+[...a.parentElement.querySelectorAll('img')].map(i=>i.alt||i.title).join(',')).join('\\n')"),
- ('logitech-rallybar', 'Logitech', 'https://hub.sync.logitech.com/rallybar/post/collabos-2-2-0-2-2-166-pDLzDkPODOppW3d', "document.querySelector('main').innerText.slice(0,200)"),
  ('poly-4x', 'Poly', 'https://h30434.www3.hp.com/t5/Poly-Video-Conferencing-Knowledge-Base/tkb-p/VideoKB', "[...document.querySelectorAll('a')].map(a=>a.innerText.trim()).filter(t=>/Software\\].*(G7500|Studio X)/.test(t)).slice(0,10).join('\\n')"),
 ]
 
@@ -58,6 +57,23 @@ SOURCES += [
 # Lenovo ThinkSmart: sidans egen nedladdningslista (robots.txt tillåter /se/sv). Bara BIOS, firmware och Management Service.
 LENOVO_JS = r"""(async()=>{const out=[];for(const p of ['thinksmart-bar','thinksmart-bar-180','thinksmart-core-gen-2-teams','thinksmart-core-device-basic','thinksmart-hub-3','thinksmart-hub-teams','thinksmart-one-microsoft-teams-rooms','thinksmart-tiny-kit']){const j=await fetch('/se/sv/api/v4/downloads/drivers?productId='+encodeURIComponent('smart/smart-collaboration/'+p)).then(r=>r.json());for(const x of (j.body?.DownloadItems||[])){if(!/bios (for|update)|^bios|firmware updater|management service/i.test(x.Title))continue;const f=(x.Files||[]).filter(f=>!/TXT|PDF|HTM/i.test(f.TypeString)).sort((a,b)=>b.Date.Unix-a.Date.Unix)[0];if(f)out.push(x.DocId+' | '+f.Version+' | '+new Date(f.Date.Unix).toISOString().slice(0,10)+' | '+x.Title.replace(/\s+/g,' ').slice(0,90))}await new Promise(r=>setTimeout(r,500))}return [...new Set(out)].sort().join('\n')})()"""
 SOURCES += [('lenovo-thinksmart', 'Lenovo', 'https://smartsupport.lenovo.com/se/sv/products/smart/smart-collaboration/thinksmart-bar/downloads/driver-list', LENOVO_JS)]
+
+# Logitech: sajtkartan listar alla CollabOS-inlägg, så nya versioner syns utan att adressen ändras.
+LOGITECH_JS = r"""(async()=>{let out=[];for(const p of ['rallybar','rallybarmini','rallybarhuddle']){const x=await fetch('/'+p+'/sitemap.xml').then(r=>r.text());out=out.concat([...x.matchAll(/<loc>[^<]*\/post\/(collabos-\d[^<]*)<\/loc>(?:\s*<lastmod>([^<T]*))?/g)].map(m=>(m[2]||'')+' | '+p+' | '+m[1]))}return out.sort().slice(-12).join('\n')})()"""
+# Cisco Control Hub och Pexip Service: nyhetssidorna, från den senaste rubriken och nedåt.
+def section(start, size=1200, wait=8):
+    return ("(async()=>{await new Promise(r=>setTimeout(r,%d));const t=document.body.innerText;const i=t.search(%s);"
+            "return i<0?'':t.slice(i,i+%d).split('\\n').map(l=>l.trim()).filter(Boolean).join('\\n')})()") % (wait * 1000, start, size)
+SOURCES += [
+ ('logitech-collabos', 'Logitech', 'https://hub.sync.logitech.com/rallybar', LOGITECH_JS),
+ ('axis-security', 'Axis', 'https://help.axis.com/en-us/security-advisories', lines(r'/^CVE-20(2[6-9])-\d+/', 150, 6, 'tr')),
+ ('yealink-statements', 'Yealink', 'https://www.yealink.com/en/trust-center/resources', lines(r'/Security Statement|Security Bulletin|Vulnerability|^\d\d\/\d\d\/20\d\d$/', 24, 5)),
+ ('barco-clickshare', 'Barco ClickShare', 'https://www.barco.com/en/support/software/R3306680', lines(r'/\b2\.\d+\.\d+(\.\d+)?\b/', 6, 8)),
+ ('barco-security', 'Barco ClickShare', 'https://www.barco.com/en/support/knowledge-base/16242-clickshare-base-affected-by-php-vulnerabilities-cve-2026-109618-and-cve-2026-109619', lines(r'/CVE-20\d\d-\d+|hotfix v?\d/i', 10, 6)),
+ ('cisco-controlhub', 'Cisco Control Hub', 'https://help.webex.com/en-us/article/u9dlxd/What%27s-new-in-Control-Hub', section(r'/(January|February|March|April|May|June|July|August|September|October|November|December) 20\d\d/')),
+ ('pexip-service', 'Pexip Control Center', 'https://help.pexip.com/service/new.htm', section(r'/The changes below are already live/', 1500, 4)),
+ ('aver-vb350', 'AVer', 'https://www.aver.com/Downloads/search?q=VB350', "(async()=>{await new Promise(r=>setTimeout(r,5000));const t=document.body.innerText;const i=t.indexOf('Software/Firmware');return i<0?'':t.slice(i,i+2500).split('\\n').map(l=>l.trim()).filter(l=>l&&l!=='Download').slice(0,40).join('\\n')})()"),
+]
 
 def run(script):
     r = subprocess.run([sys.executable, os.path.join(root, 'scripts', script)], capture_output=True, text=True)
