@@ -258,6 +258,7 @@ h1{font-size:23px;line-height:1.2}
   <div class="logo" aria-label="AVradar"><span aria-hidden="true">AV</span><span class="rd" aria-hidden="true">radar</span><i aria-hidden="true">.</i></div>
   <nav aria-label="Huvudmeny"><a href="#vy">Min vy</a><a href="#firmware">Firmware</a><a href="#kommande">Nytt</a><a href="#partner">Företag</a><a href="#sakerhet">Säkerhet</a><a href="#ise">ISE</a><a href="#event">Event</a><a href="#hur">Hur data hämtas</a></nav>
   <div class="stamp" id="stamp">Beta</div>
+  <div class="lang" role="group" aria-label="Language"><button type="button" data-lang="sv">SV</button><button type="button" data-lang="en">EN</button></div>
 </div></header>
 
 <main class="wrap">
@@ -388,18 +389,70 @@ h1{font-size:23px;line-height:1.2}
 </main>
 
 <script>
+/* i18n: svenska är källspråket. Andra språk ligger som ordlistor i i18n/<språk>.json (svensk text -> översättning). */
+window.AVI={lang:'sv',m:null,ready:null};
+(function(){
+  var L='sv';
+  try{var q=/[?&]lang=([a-z]{2})/.exec(location.search);if(q){L=q[1];try{localStorage.setItem('lang',L)}catch(e){}}
+    else{var s=null;try{s=localStorage.getItem('lang')}catch(e){}
+      L=s||(/^sv\b/i.test(navigator.language||'')?'sv':'en')}}catch(e){}
+  if(!/^(sv|en)$/.test(L))L='en';
+  AVI.lang=L;document.documentElement.lang=L;
+  var MON={jan:'Jan',feb:'Feb',mar:'Mar',mars:'Mar',apr:'Apr',maj:'May',jun:'Jun',juni:'Jun',jul:'Jul',juli:'Jul',aug:'Aug',sep:'Sep',okt:'Oct',nov:'Nov',dec:'Dec'};
+  var DRE=/^(\d{1,2}(?:–\d{1,2})? )?(jan|feb|mars?|apr|maj|juni?|juli?|aug|sep|okt|nov|dec)[a-z]* (\d{4})$/i;
+  function mon(s){return s.replace(DRE,function(m,d,mo,y){return (d||'')+(MON[mo.toLowerCase()]||mo)+' '+y})}
+  AVI.set=function(l){try{localStorage.setItem('lang',l)}catch(e){}location.reload()};
+  if(L==='sv'){AVI.t=function(s){return s};AVI.deep=function(o){return o};AVI.ready=Promise.resolve();return}
+  var D={},U={},R=[];
+  AVI.t=function(s){
+    if(typeof s!=='string'||!s)return s;
+    var t=s.trim();if(!t)return s;
+    var i=s.indexOf(t),a=s.slice(0,i),b=s.slice(i+t.length);
+    var r=U[t];if(r===undefined)r=D[t];
+    if(r!==undefined)return a+r+b;
+    var d=mon(t);if(d!==t)return a+d+b;
+    var o=s;for(var k=0;k<R.length;k++)o=o.replace(R[k][0],R[k][1]);
+    return o};
+  AVI.deep=function(o){
+    if(typeof o==='string'){var r=D[o];if(r!==undefined)return r;var d=mon(o);return d}
+    if(Array.isArray(o)){for(var i=0;i<o.length;i++)o[i]=AVI.deep(o[i]);return o}
+    if(o&&typeof o==='object'){for(var k in o)if(k!=='url'&&k!=='id')o[k]=AVI.deep(o[k]);return o}
+    return o};
+  var AT=['placeholder','aria-label','title','data-l'];
+  function node(n){
+    if(n.nodeType===3){var p=n.parentNode&&n.parentNode.nodeName;if(p==='SCRIPT'||p==='STYLE'||p==='TEXTAREA')return;var v=n.nodeValue,t=AVI.t(v);if(t!==v)n.nodeValue=t;return}
+    if(n.nodeType!==1||n.nodeName==='SCRIPT'||n.nodeName==='STYLE')return;
+    AT.forEach(function(a){if(n.hasAttribute&&n.hasAttribute(a)){var v=n.getAttribute(a),t=AVI.t(v);if(t!==v)n.setAttribute(a,t)}});
+    for(var c=n.firstChild;c;c=c.nextSibling)node(c)}
+  function metas(){
+    document.title=AVI.t(document.title);
+    [['meta[name=description]','content'],['meta[property="og:title"]','content'],['meta[property="og:description"]','content'],['meta[name="claude:search"]','content']].forEach(function(x){var e=document.querySelector(x[0]);if(e)e.setAttribute(x[1],AVI.t(e.getAttribute(x[1])))});
+    var og=document.querySelector('meta[property="og:locale"]');if(og)og.setAttribute('content','en_GB')}
+  AVI.ready=fetch('i18n/'+L+'.json').then(function(r){return r.ok?r.json():null}).catch(function(){return null}).then(function(j){
+    if(!j)return;
+    D=j.data||{};U=j.ui||{};R=(j.rules||[]).map(function(x){return[new RegExp(x[0],'g'),x[1]]});
+    var go=function(){metas();node(document.body);
+      new MutationObserver(function(ms){ms.forEach(function(m){
+        if(m.type==='characterData')node(m.target);
+        else if(m.type==='attributes')node(m.target);
+        else m.addedNodes.forEach(node)})}).observe(document.body,{childList:true,subtree:true,characterData:true,attributes:true,attributeFilter:AT})};
+    if(document.body)go();else document.addEventListener('DOMContentLoaded',go)});
+})();
+</script>
+<script>
 (function(){
   function slug(s){return s.toLowerCase().replace(/[åä]/g,'a').replace(/ö/g,'o').replace(/é/g,'e').replace(/[^a-z0-9]+/g,'-').replace(/^-+|-+$/g,'')}
   function el(t,c,x){var e=document.createElement(t);if(c)e.className=c;if(x!==undefined)e.textContent=x;return e}
   function ld(k){try{var v=JSON.parse(localStorage.getItem(k)||'null');return v}catch(e){return null}}
   function sv(k,v){try{localStorage.setItem(k,JSON.stringify(v))}catch(e){}}
   function arr(k){var v=ld(k);return Array.isArray(v)?v:[]}
-  var MON=['jan','feb','mar','apr','maj','jun','jul','aug','sep','okt','nov','dec'];
+  var MON=AVI.lang==='sv'?['jan','feb','mar','apr','maj','jun','jul','aug','sep','okt','nov','dec']:['Jan','Feb','Mar','Apr','May','Jun','Jul','Aug','Sep','Oct','Nov','Dec'];
   function sd(iso){var p=iso.split('-');return +p[2]+' '+MON[+p[1]-1]+' '+p[0]}
   Promise.all([
     fetch('data.json').then(function(r){if(!r.ok)throw new Error('data.json '+r.status);return r.json()}),
-    fetch('kev.json').then(function(r){return r.ok?r.json():null}).catch(function(){return null})
-  ]).then(function(a){start(a[0],a[1])}).catch(function(e){
+    fetch('kev.json').then(function(r){return r.ok?r.json():null}).catch(function(){return null}),
+    AVI.ready
+  ]).then(function(a){start(AVI.deep(a[0]),a[1])}).catch(function(e){
     document.getElementById('tb').innerHTML='<tr><td colspan="4">Kunde inte läsa data: '+String(e.message).replace(/</g,'')+'. Ladda om sidan.</td></tr>';
   });
 
@@ -670,7 +723,7 @@ h1{font-size:23px;line-height:1.2}
       var n=0;R.forEach(function(r){if(r.sort>=from&&vis(r.m)){L.push('- '+r.date+' '+(N[r.m]||r.m)+': '+r.text+' ('+r.url+')');n++}});
       if(!n)L.push('- inga nya släpp i vår data');
       if(KV){L.push('');L.push('Aktivt utnyttjade sårbarheter (CISA KEV, hämtad '+sd(KV.fetched_at)+'), tillagda de senaste 90 dagarna:');var k=0;KV.items.forEach(function(i){if(i.added>=ago(D.updated,90)&&vis(i.m)){L.push('- '+sd(i.added)+' '+i.cve+' '+i.vendor+' '+i.product+' ('+(N[i.m]||i.m)+')');k++}});if(!k)L.push('- inga poster med vår filtrering')}
-      dg.value=L.join('\n');dgw.hidden=false;
+      dg.value=L.map(function(x){return AVI.t(x)}).join('\n');dgw.hidden=false;
     });
     document.getElementById('dgc').addEventListener('click',function(){
       var done=function(){document.getElementById('dgc').textContent='Kopierat'};
@@ -685,6 +738,7 @@ h1{font-size:23px;line-height:1.2}
 })();
 </script>
 <p class="fine" style="padding:16px max(16px,env(safe-area-inset-left,0px))">Statistik: vi räknar anonymt besök och sidvisningar med Cloudflare Web Analytics. Inga cookies.</p>
+<script>(function(){document.querySelectorAll('.lang button').forEach(function(b){var l=b.getAttribute('data-lang');b.setAttribute('aria-pressed',l===AVI.lang?'true':'false');b.addEventListener('click',function(){if(l!==AVI.lang)AVI.set(l)})})})();</script>
 <script src="stats.js" defer></script>
 </body>
 </html>
