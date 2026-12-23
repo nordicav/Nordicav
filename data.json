@@ -6107,7 +6107,7 @@
    "date": "15 sep 2026",
    "happened": "CVE-2026-122148: en angripare med administratörsinloggning i det lokala nätet kan kringgå en begränsning i webbgränssnittet och ta skärmdumpar.",
    "affects": "MeetingBoard Pro 331.320.0.55.",
-   "action": "Uppdatera till 331.320.0.64. Tills dess: använd starka administratörslösenord. Enligt AVradars firmwaredata går 331.320.0.64 inte att nedgradera till 331.320.0.55 eller tidigare.",
+   "action": "Uppdatera till 331.320.0.64. Tills dess: använd starka administratörslösenord.",
    "sources": [
     {
      "label": "Yealink: skärmdump",
