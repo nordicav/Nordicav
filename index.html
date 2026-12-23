@@ -262,6 +262,12 @@ h1{font-size:23px;line-height:1.2}
 .lead .week{font-size:18px;font-weight:600;color:#fff}.lead .dev{font-size:13px}
 @media (max-width:640px){.stats{grid-template-columns:repeat(2,minmax(0,1fr))}}
 .since #nyhint{padding-bottom:16px}
+.key{padding:12px 16px 16px;border-top:1px solid var(--line);display:flex;flex-direction:column;gap:8px}
+.key h3{margin:0;font-size:16px}.key .fine{margin:0}.key ul{list-style:none;margin:0;padding:0}
+.key li{border-top:1px solid var(--line)}.key li.over{display:none}
+.key summary{cursor:pointer;padding:10px 0;font-weight:600}
+.key dl{margin:0 0 12px;font-size:14px}.key dt{font-weight:600;margin-top:8px}.key dd{margin:2px 0 0;overflow-wrap:anywhere}
+.key dd.no{color:var(--muted)}
 </style>
 </head>
 <body>
@@ -286,6 +292,9 @@ h1{font-size:23px;line-height:1.2}
   <section class="card since" aria-labelledby="since-h">
     <div class="card-h"><span class="lbl">Sedan sist</span><h2 id="since-h">Vad har hänt sedan du var här?</h2></div>
     <p id="nyhint">Läser in…</p>
+    <div class="key" id="keyw" hidden><h3>Viktigast att känna till</h3><p class="fine">Urval av AVradar 23 dec 2026. Uppdateras inte automatiskt.</p><ul id="keyl"></ul>
+      <p class="fine" id="keynone" hidden>Inget i urvalet gäller dina leverantörer. Det betyder inte att de saknar sårbarheter.</p>
+      <div class="tools"><button type="button" class="tb" id="keymore" hidden></button></div></div>
   </section>
 
   <section class="card view" id="vy" aria-labelledby="vy-h">
@@ -544,6 +553,20 @@ window.AVI={lang:'sv',m:null,ready:null};
       a.appendChild(p);maBlocks(o,a);nt.appendChild(a);
     });
 
+    /* viktigast att känna till: handplockat urval, varje post har egen källa */
+    var keyAll=false,keyw=document.getElementById('keyw'),keyl=document.getElementById('keyl'),keyBtn=document.getElementById('keymore');
+    (D.key||[]).forEach(function(o){
+      var li=el('li');li.setAttribute('data-m',o.m);var dt=el('details');dt.appendChild(el('summary',null,o.title));var dl=el('dl');
+      [['Vad har hänt?',o.happened,'Okänt'],['Berör',o.affects,'Okänt'],['Vad betyder det?',o.meaning,'Ingen bedömning'],['Åtgärd',o.action,'Ingen verifierad åtgärd']].forEach(function(x){
+        dl.appendChild(el('dt',null,x[0]));dl.appendChild(el('dd',x[1]?null:'no',x[1]||x[2]))});
+      dl.appendChild(el('dt',null,'Källa'));var dd=el('dd');
+      o.sources.forEach(function(s,n){if(n)dd.appendChild(document.createTextNode(', '));var a=el('a',null,s.label);a.href=s.url;a.rel='noopener';dd.appendChild(a)});
+      dl.appendChild(dd);dt.appendChild(dl);li.appendChild(dt);keyl.appendChild(li);
+    });
+    keyw.hidden=!(D.key||[]).length;
+    function keyPage(){var n=0;keyl.querySelectorAll(':scope>li').forEach(function(li){if(li.hidden){li.classList.remove('over');return}n++;li.classList.toggle('over',!keyAll&&n>5)});keyBtn.hidden=n<=5;keyBtn.textContent=keyAll?'Visa färre':'Visa alla '+n;document.getElementById('keynone').hidden=n>0}
+    keyBtn.addEventListener('click',function(){keyAll=!keyAll;keyPage()});
+
     /* säkerhet */
     var sec=document.getElementById('sec');sec.textContent='';
     var kevLi=el('li');kevLi.id='kevli';sec.appendChild(kevLi);
@@ -662,6 +685,7 @@ window.AVI={lang:'sv',m:null,ready:null};
       vf.querySelectorAll('button').forEach(function(b){var f=b.getAttribute('data-f');b.setAttribute('aria-pressed',(f==='alla'||f==='min')?(f===view?'true':'false'):(view==='min'&&mine.indexOf(f)>-1?'true':'false'))});
       renderKev(vis);
       secPage();
+      keyPage();
       if(window.radarCarUpd)window.radarCarUpd();
       var ne=document.getElementById('nyempty');if(ne){var vc=nl.querySelectorAll('li[data-date]:not([hidden])').length;ne.hidden=vc>0||!nl.querySelector('li[data-date]')}
       var nh=document.getElementById('nyhint'),n=0;

@@ -2531,14 +2531,21 @@
    "st": "auto",
    "chip": "Hämtad från källan",
    "title": "Yealink MeetingBar A40 och CTP25: kritisk sårbarhet i filöverföringen (CVSS 9,6)",
-   "html": "Publicerad 14 dec 2026, uppdaterad 21 dec. Filöverföringstjänsten begränsar inte sökvägar, så känslig information kan läsas och filer skrivas över (CVE-2026-156447). Två relaterade brister gäller CTP25:s gränssnitt (CVE-2026-156450 och CVE-2026-156451, CVSS 6,8). Rättat i A40 289.320.0.106 och CTP25 311.320.0.137. <a href=\"https://www.yealink.com/en/trust-center/security-bulletins/arbitrary-file-read-and-write-vulnerability-in-file-transfer-of-yealink-devices\">Yealink, filöverföring</a>"
+   "html": "Publicerad 15 dec 2026, uppdaterad 22 dec. Filöverföringstjänsten begränsar inte sökvägar, så känslig information kan läsas och filer skrivas över (CVE-2026-156447). Två relaterade brister gäller CTP25:s gränssnitt (CVE-2026-156450 och CVE-2026-156451, CVSS 6,8). Rättat i A40 289.320.0.106 och CTP25 311.320.0.137. <a href=\"https://www.yealink.com/en/trust-center/security-bulletins/arbitrary-file-read-and-write-vulnerability-in-file-transfer-of-yealink-devices\">Yealink, filöverföring</a>"
   },
   {
    "m": "Yealink",
    "st": "auto",
    "chip": "Hämtad från källan",
    "title": "Yealink PA20 och WPP30: brist i USB-gränssnittet (CVSS 7,6)",
-   "html": "CVE-2026-156446, publicerad 14 dec 2026. Kräver åtkomst till USB-värdsidan. Tillbehören har ingen egen firmware, så värdenheten måste uppdateras. <a href=\"https://www.yealink.com/en/trust-center/security-bulletins/improper-input-validation-vulnerability-in-usb-hid-of-yealink-pa20\">Yealinks bulletin med värdversioner</a>"
+   "html": "CVE-2026-156446, publicerad 15 dec 2026. Kräver åtkomst till USB-värdsidan. Tillbehören har ingen egen firmware, så värdenheten måste uppdateras. <a href=\"https://www.yealink.com/en/trust-center/security-bulletins/improper-input-validation-vulnerability-in-usb-hid-of-yealink-pa20\">Yealinks bulletin med värdversioner</a>"
+  },
+  {
+   "m": "Yealink",
+   "st": "auto",
+   "chip": "Hämtad från källan",
+   "title": "Yealink UVC40 E2: avlyssning möjlig efter fysisk åtkomst (CVSS 6,1)",
+   "html": "CVE-2026-122124, publicerad 15 sep 2026, uppdaterad 5 nov. Berör versioner före 319.410.0.71. AVradar har 319.410.0.65 registrerad och har inte hittat .71 i Yealinks publika release notes. <a href=\"https://www.yealink.com/en/trust-center/security-bulletins/yealink-uvc40-e2-physical-access-via-usb-interface-allows-extraction-of-sensitive-data-and-root-privilege-acquisition\" rel=\"noopener\">Yealink, UVC40 E2</a>"
   },
   {
    "m": "Logitech",
@@ -2605,6 +2612,13 @@
    "m": "Barco",
    "st": "auto",
    "chip": "Hämtad från källan",
+   "title": "Barco ClickShare: kritiska PHP-sårbarheter (PHP2Shell), hotfix finns",
+   "html": "CVE-2026-109618 och CVE-2026-109619 påverkar C- och CX-serien, Bar Core och Bar Pro, CS(E), CSC-1, CSM-1 och wePresent. C, CX och Bar: hotfix v2.27.01.0009 eller högre. Övriga får ingen rättning. Uppdaterad 21 dec 2026. <a href=\"https://www.barco.com/en/support/knowledge-base/16242-clickshare-base-affected-by-php-vulnerabilities-cve-2026-109618-and-cve-2026-109619\" rel=\"noopener\">Barco KB 16242</a>"
+  },
+  {
+   "m": "Barco",
+   "st": "auto",
+   "chip": "Hämtad från källan",
    "title": "Barco ClickShare: fem PHP-CVE bedöms inte utnyttjbara",
    "html": "CVE-2026-151113, 150630, 151070, 150691 och 128988. Enligt Barcos första bedömning är C- och CX-serien inte praktiskt exponerade, och Hub Core och Pro påverkas inte. Uppdaterad 21 dec 2026. <a href=\"https://www.barco.com/en/support/knowledge-base/16367-clickshare-php-vulnerabilities-cve-2026-151113-cve-2026-150630-cve-2026-151070-cve-2026-150691-cve-2026-128988\">Barco KB 16367</a>",
    "detail": {
@@ -2625,7 +2639,7 @@
    "st": "auto",
    "chip": "Hämtad från källan",
    "title": "Yealink MeetingBar A40 och CTP25: tre bulletiner, en med CVSS 8,8",
-   "html": "15 dec 2026 publicerade Yealink tre bulletiner. Kommandoinjektion på grund av bristande indatakontroll (CVE-2026-156448, CVSS 8,8) berör MeetingBar A40 och CTP25. VCM36-W-mikrofonen kontrollerar inte firmwarens signatur (CVE-2026-156449, CVSS 7,6) och berör A40:ns värdfirmware. Bristande åtkomstkontroll i WebSocket-gränssnittet (CVSS 6,8) berör A40 och CTP25. Fixade versioner: A40 289.320.0.106 och CTP25 311.320.0.137. <a href=\"https://www.yealink.com/de/trust-center/security-bulletins/command-injection-vulnerability-caused-by-insufficient-input-validation-on-yealink-meetingbar-a40\">Yealink, kommandoinjektion</a>, <a href=\"https://www.yealink.com/de/trust-center/security-bulletins/missing-firmware-authenticity-verification-vulnerability-on-yealink-vcm36w-wireless-microphone\">Yealink, VCM36-W</a>"
+   "html": "15 dec 2026 publicerade Yealink tre bulletiner. Kommandoinjektion på grund av bristande indatakontroll (CVE-2026-156448, CVSS 8,8) berör MeetingBar A40 och CTP25. VCM36-W-mikrofonen kontrollerar inte firmwarens signatur (CVE-2026-156449, CVSS 7,6) och berör A40:ns värdfirmware. Bristande åtkomstkontroll i WebSocket-gränssnittet (CVSS 6,8) berör A40 och CTP25. Fixade versioner: A40 289.320.0.106 och CTP25 311.320.0.137. <a href=\"https://www.yealink.com/en/trust-center/security-bulletins/command-injection-vulnerability-caused-by-insufficient-input-validation-on-yealink-meetingbar-a40\">Yealink, kommandoinjektion</a>, <a href=\"https://www.yealink.com/en/trust-center/security-bulletins/missing-firmware-authenticity-verification-vulnerability-on-yealink-vcm36w-wireless-microphone\">Yealink, VCM36-W</a>"
   },
   {
    "m": "Cisco",
@@ -2714,8 +2728,8 @@
    "m": "Samsung",
    "st": "auto",
    "chip": "Hämtad från källan",
-   "title": "Samsung MagicINFO 9 Server före 21.1090.1",
-   "html": "CVE-2026-25200 är en lagrad XSS-sårbarhet. Åtgärdad i 21.1090.1. Uppgifterna publicerades 10 mars 2026 och allvarlighetsgrad och eventuellt utnyttjande är inte kontrollerade. <a href=\"https://www.action1.com/vulnerabilities/cve-2026-25200/\">Källa</a> Observera att två andra MagicINFO 9 Server-sårbarheter, CVE-2024-7399 och CVE-2025-4632, finns i CISA:s lista över aktivt utnyttjade sårbarheter.",
+   "title": "Samsung MagicINFO 9 Server före 21.1091.1",
+   "html": "CVE-2026-25200 är en lagrad XSS-sårbarhet, publicerad 2 feb 2026. Berör enligt CVE-postens beskrivning versioner före 21.1090.1. En senare sårbarhet, CVE-2026-25203, berör versioner före 21.1091.1, alltså även 21.1090.1. <a href=\"https://security.samsungtv.com/securityUpdates\" rel=\"noopener\">Samsung Security Updates</a>, <a href=\"https://cveawg.mitre.org/api/cve/CVE-2026-25200\" rel=\"noopener\">CVE-2026-25200</a>, <a href=\"https://nvd.nist.gov/vuln/detail/CVE-2026-25203\" rel=\"noopener\">CVE-2026-25203</a> Observera att två andra MagicINFO 9 Server-sårbarheter, CVE-2024-7399 och CVE-2025-4632, finns i CISA:s lista över aktivt utnyttjade sårbarheter.",
    "detail": {
     "date": "2 feb 2026",
     "happened": "CVE-2026-25200 (CVSS 9,8): behöriga användare kan ladda upp HTML-filer utan autentisering, vilket leder till lagrad XSS och kontoövertagande. I samma omgång listar Samsung även CVE-2026-25201 (fjärrkörning av kod) och CVE-2026-25202 (hårdkodade databasuppgifter).",
@@ -2738,7 +2752,7 @@
    "st": "auto",
    "chip": "Hämtad från källan",
    "title": "Crestron: CVE-2026-142748, .NET Framework (\"NemesIIS\")",
-   "html": "Kritisk fjärrkodkörning, CVSS 9.8, uppdaterad 18 dec 2026. Crestron skriver att den utnyttjas aktivt och att CISA lade till den i KEV 9 dec. Berör Windows-baserade Crestron-system med IIS: UC-Engine/Flex, Automate VX Series 2 och Fusion On-Premises. Crestron Fusion Cloud är offline under patchning. Kontrollera att Microsofts säkerhetsuppdatering från 8 dec är installerad. <a href=\"https://www.crestron.com/Security?advisory=CVE-2026-142748:%20.NET%20Framework%20Remote%20Code%20Execution%20Vulnerability\">Crestron-meddelande</a>",
+   "html": "Kritisk fjärrkodkörning, CVSS 9.8, uppdaterad 21 dec 2026. Crestron skriver att den utnyttjas aktivt och att CISA lade till den i KEV 9 dec. Berör Windows-baserade Crestron-system med IIS: UC-Engine/Flex, Automate VX Series 2 och Fusion On-Premises. Crestron Fusion Cloud är offline under patchning. Kontrollera att Microsofts säkerhetsuppdatering från 8 dec är installerad. <a href=\"https://www.crestron.com/Security?advisory=CVE-2026-142748:%20.NET%20Framework%20Remote%20Code%20Execution%20Vulnerability\">Crestron-meddelande</a>",
    "meaning": "Windows-baserade Crestron-system med IIS kan vara exponerade tills Microsofts uppdatering från 8 dec är installerad.",
    "action": "Kontrollera att Microsofts säkerhetsuppdatering från 8 dec är installerad på berörda system, som Crestron anger.",
    "meaning_status": "ai_generated",
@@ -2785,7 +2799,7 @@
    "st": "auto",
    "chip": "Hämtad från källan",
    "title": "Crestron: övriga nya meddelanden",
-   "html": "6 nov 2026: CVE-2026-109618 och CVE-2026-109619, kritiska PHP-sårbarheter (detaljer ej lästa). 4 jun 2026: CVE-2026-31431 \"Copy-Fail\" samt Linux-fel som Fragnesia och DirtyFrag. <a href=\"https://www.crestron.com/Security\">Crestron Security</a>",
+   "html": "6 nov 2026: CVE-2026-109618 och CVE-2026-109619, kritiska PHP-sårbarheter. Crestron hade då inte identifierat någon påverkad Crestron-produkt. 4 jun 2026: CVE-2026-31431 \"Copy-Fail\" samt Linux-fel som Fragnesia och DirtyFrag. <a href=\"https://www.crestron.com/Security?advisory=CVE-2026-109618,%20CVE-2026-109619:%20Critical%20PHP%20Remote%20Code%20Execution%20Vulnerabilities\" rel=\"noopener\">Crestron: PHP2Shell</a>, <a href=\"https://www.crestron.com/Security\">Crestron Security</a>",
    "detail": {
     "date": "6 nov 2026",
     "happened": "Två kritiska sårbarheter i PHP (CVSS 9,2) kan ge en oautentiserad angripare möjlighet att köra kod.",
@@ -6372,12 +6386,16 @@
    "date": "Uppdaterad 21 dec 2026",
    "happened": "PHP-sårbarheterna CVE-2026-109618 och CVE-2026-109619 påverkar flera ClickShare-serier.",
    "affects": "C-serien, CX-serien, Bar Core och Bar Pro, CS(E)-serien, CSC-1, CSM-1 och wePresent (WiPG).",
-   "meaning": "Versionen AVradar har registrerad (2.27.3.5) är senare än 2.27.01.0009, där rättningen finns. Det säger inget om vilken version era enheter kör.",
+   "meaning": "För CX-50 anger Barco i releasenoten för firmware 2.27.1.9 att PHP-bristerna är lösta. Senare versioner, som 2.27.3.5, har högre nummer än hotfixen.",
    "action": "C, CX, Bar Core och Bar Pro: installera hotfix v2.27.01.0009 eller högre. CS(E), CSC-1, CSM-1 och WiPG har nått slut på support och får ingen rättning: begränsa nätåtkomsten till ClickShare Configurator.",
    "sources": [
     {
      "label": "Barco KB 16242",
-     "url": "https://www.barco.com/es/support/knowledge-base/16242-clickshare-base-affected-by-php-vulnerabilities-cve-2026-109618-and-cve-2026-109619"
+     "url": "https://www.barco.com/en/support/knowledge-base/16242-clickshare-base-affected-by-php-vulnerabilities-cve-2026-109618-and-cve-2026-109619"
+    },
+    {
+     "label": "Barco: CX-50 firmware",
+     "url": "https://www.barco.com/en/support/software/R3306680"
     }
    ],
    "actionBy": "källa",
@@ -6390,5 +6408,146 @@
  },
  "firmwareLinks": {
   "UVC40 E2": "https://support.yealink.com/docs/uvc40-e2/uvc40-e2-319-410-0-65-firmware-release-note/cf62dced657c4e9d876b9a63032a03a9"
- }
+ },
+ "key": [
+  {
+   "m": "Yealink",
+   "title": "Yealink A40 och CTP25: kritisk sårbarhet",
+   "sources": [
+    {
+     "label": "Yealink: filöverföring",
+     "url": "https://www.yealink.com/en/trust-center/security-bulletins/arbitrary-file-read-and-write-vulnerability-in-file-transfer-of-yealink-devices"
+    },
+    {
+     "label": "Yealink: kommandoinjektion",
+     "url": "https://www.yealink.com/en/trust-center/security-bulletins/command-injection-vulnerability-caused-by-insufficient-input-validation-on-yealink-meetingbar-a40"
+    }
+   ],
+   "happened": "Bland annat kan filer läsas och skrivas över (CVSS 9,6) och kommandon köras via enhetens Wi-Fi-accesspunkt (CVSS 8,8).",
+   "affects": "A40 före 289.320.0.106 och CTP25 före 311.320.0.137. AVradar har 289.320.0.94 och 311.320.0.122 registrerade.",
+   "meaning": "Versionen som AVradar har registrerad berörs enligt Yealink. Den rättade versionen har vi inte hittat i Yealinks publika firmwarekälla.",
+   "action": "Uppdatera till A40 289.320.0.106 och CTP25 311.320.0.137 via länkarna i Yealinks bulletin."
+  },
+  {
+   "m": "Crestron",
+   "title": "Crestron: .NET-brist som utnyttjas",
+   "sources": [
+    {
+     "label": "Crestron: CVE-2026-142748",
+     "url": "https://www.crestron.com/Security?advisory=CVE-2026-142748:%20.NET%20Framework%20Remote%20Code%20Execution%20Vulnerability"
+    }
+   ],
+   "happened": "Kritisk brist i ASP.NET på .NET Framework (CVE-2026-142748). Utnyttjande har observerats. Fusion Cloud är offline under patchning.",
+   "affects": "UC-Engine/Flex, Automate VX Series 2, Fusion On-Premises och Fusion Cloud.",
+   "action": "Kontrollera att Microsofts säkerhetsuppdatering är installerad på era Windows-system."
+  },
+  {
+   "m": "Barco",
+   "title": "Barco ClickShare: kritiska PHP-sårbarheter",
+   "sources": [
+    {
+     "label": "Barco KB 16242",
+     "url": "https://www.barco.com/en/support/knowledge-base/16242-clickshare-base-affected-by-php-vulnerabilities-cve-2026-109618-and-cve-2026-109619"
+    },
+    {
+     "label": "Barco: CX-50 firmware",
+     "url": "https://www.barco.com/en/support/software/R3306680"
+    }
+   ],
+   "happened": "PHP2Shell (CVE-2026-109618 och 109619) påverkar flera ClickShare-serier.",
+   "affects": "C-serien, CX-serien, Bar Core och Bar Pro, CS(E), CSC-1, CSM-1 och wePresent (WiPG). Hub Core och Hub Pro påverkas inte.",
+   "meaning": "För CX-50 anger Barco i releasenoten för firmware 2.27.1.9 att PHP-bristerna är lösta. Senare versioner, som 2.27.3.5, har högre nummer än hotfixen.",
+   "action": "C, CX och Bar: installera hotfix v2.27.01.0009 eller högre. CS(E), CSC-1, CSM-1 och WiPG får ingen rättning: begränsa åtkomsten till ClickShare Configurator."
+  },
+  {
+   "m": "Cisco",
+   "title": "Cisco RoomOS: utnyttjad Brotli-sårbarhet",
+   "sources": [
+    {
+     "label": "Cisco: RoomOS release notes",
+     "url": "https://help.webex.com/en-us/article/6ger7db/Release-notes-for-RoomOS-software"
+    },
+    {
+     "label": "CISA: utnyttjade sårbarheter",
+     "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog"
+    }
+   ],
+   "happened": "RoomOS rättar CVE-2026-111497 (Google Brotli), som CISA listar som utnyttjad.",
+   "action": "Uppdatera till rättad version i er serie: 27.0.1.3, 26.10.1.8, 26.9.1.10 eller 11.41.1.5, eller senare.",
+   "meaning": "CISA bedömer att sårbarheten utnyttjas, så uppdateringen bör prioriteras. Vi har inte sett någon uppgift om angrepp mot just Cisco-enheter."
+  },
+  {
+   "m": "Neat",
+   "title": "Neat: utnyttjad Brotli-sårbarhet",
+   "sources": [
+    {
+     "label": "Neat: säkerhetsbesked",
+     "url": "https://support.neat.no/article/security-advisory-november-2026-brotli-decoder-vulnerability-cve-2026-111497-affecting-neat-devices/"
+    }
+   ],
+   "happened": "CVE-2026-111497 kan krascha programvaran, läcka minne eller i vissa fall köra kod. Neat har inte sett att den utnyttjats mot Neat-enheter.",
+   "affects": "Neat-enheter med Neat OS före 26.6.3.",
+   "action": "Uppdatera till Neat OS 26.6.3 eller senare. Enheter med automatiska uppdateringar behöver ingen åtgärd."
+  },
+  {
+   "m": "Yealink",
+   "title": "Yealink UVC40 E2: avlyssning efter fysisk åtkomst",
+   "sources": [
+    {
+     "label": "Yealink: UVC40 E2",
+     "url": "https://www.yealink.com/en/trust-center/security-bulletins/yealink-uvc40-e2-physical-access-via-usb-interface-allows-extraction-of-sensitive-data-and-root-privilege-acquisition"
+    }
+   ],
+   "happened": "Med kortvarig USB-åtkomst kan Wi-Fi-uppgifter hämtas och root uppnås, så att ljud och bild kan avlyssnas inom Wi-Fi-räckvidd (CVSS 6,1).",
+   "affects": "UVC40 E2 före 319.410.0.71. AVradar har 319.410.0.65 registrerad.",
+   "meaning": "Versionen som AVradar har registrerad berörs enligt Yealink. Den rättade versionen har vi inte hittat i Yealinks publika firmwarekälla.",
+   "action": "Uppdatera till 319.410.0.71 eller senare. Yealink anger ingen tillfällig lösning."
+  },
+  {
+   "m": "Samsung",
+   "title": "Samsung MagicINFO 9 Server: nyare sårbarhet",
+   "sources": [
+    {
+     "label": "Samsung Security Updates",
+     "url": "https://security.samsungtv.com/securityUpdates"
+    },
+    {
+     "label": "NVD: CVE-2026-25203",
+     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-25203"
+    }
+   ],
+   "happened": "Felaktiga filbehörigheter låter en lokal användare höja sina rättigheter (CVE-2026-25203, CVSS 7,8). Samsung listar rättningen i säkerhetsutgåvan SVP-DEC-2025, utan versionsnummer. Versionsgränsen kommer från CVE-posten.",
+   "affects": "MagicINFO 9 Server före 21.1091.1. AVradar har 21.1090.1 registrerad."
+  },
+  {
+   "m": "Yealink",
+   "title": "Yealink: byt standardlösenord på Wi-Fi-accesspunkten",
+   "sources": [
+    {
+     "label": "Yealink: Wi-Fi AP",
+     "url": "https://www.yealink.com/en/trust-center/security-bulletins/wifi-ap-weak-password-vulnerability"
+    }
+   ],
+   "happened": "När accesspunkten är på används som standard ett åttasiffrigt lösenord som kan gissas (CVSS 7,4).",
+   "affects": "MeetingBar A10, A40, A50, UVC40 E2, UVC86, SmartVision 80, AVHub och MeetingBoard C, i versioner före de gränser Yealink anger. Av de versioner AVradar har registrerat ligger UVC40 E2 319.410.0.65 under gränsen 319.410.0.66.",
+   "action": "Byt accesspunktens lösenord, eller uppdatera och fabriksåterställ så att ett starkt slumplösenord skapas."
+  },
+  {
+   "m": "Yealink",
+   "title": "Yealink MeetingBoard Pro och A30: kontrollera versionen",
+   "sources": [
+    {
+     "label": "Yealink: MeetingBoard Pro",
+     "url": "https://www.yealink.com/en/trust-center/security-bulletins/web-screenshot-function-front-end-logic-bypass"
+    },
+    {
+     "label": "Yealink: A30",
+     "url": "https://www.yealink.com/en/trust-center/security-bulletins/yealink-meetingbar-a30-diagnostic-handler-vulnerability"
+    }
+   ],
+   "happened": "MeetingBoard Pro: en administratör i nätet kan ta skärmdumpar förbi en begränsning (CVSS 8,2). A30: kommandoinjektion vid fysisk åtkomst (CVSS 4,3).",
+   "affects": "MeetingBoard Pro 331.320.0.55. A30 före 133.320.0.39 eller 133.321.0.3. Registrerade 331.320.0.64 och 133.320.0.140 innehåller rättningarna. För A30 i serien 133.321 är gränsen oklar i bulletinen.",
+   "action": "Kör ni äldre versioner: uppdatera MeetingBoard Pro till 331.320.0.64 och A30 till 133.320.0.135 respektive 133.321.0.10 eller senare."
+  }
+ ]
 }
