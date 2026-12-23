@@ -65,7 +65,7 @@ EN = {
     'Leverantörer av mötesrumsutrustning: firmware och release notes | AVradar': 'Meeting room equipment vendors: firmware and release notes | AVradar',
     'Alla leverantörer i AVradar: videobars, kameror, ljud, styrsystem, plattformar, rumsbokning och hanteringsverktyg, med senaste kända firmware.': 'All vendors in AVradar: video bars, cameras, audio, control systems, platforms, room booking and management tools, with the latest known firmware.',
     'Vad betyder det?': 'What does it mean?', 'Vad har hänt?': 'What happened?', 'Berör': 'Affects', 'Åtgärd': 'Action', 'AVradars bedömning': "AVradar's assessment", 'AVradars förslag': "AVradar's suggestion", 'enligt källan': 'according to the source', 'Okänt': 'Unknown', 'Ja': 'Yes', 'Senaste version för %s: <b>%%s</b>%%s. AVradar har läst %%d av %%d spår för %%s. %%s': 'Latest version for %s: <b>%%s</b>%%s. AVradar has read %%d of %%d release tracks for %%s. %%s',
-    'Registrerad version berörs enligt Samsungs CVE-uppgift.': "The recorded version is affected according to Samsung's CVE record.", 'Åtgärdad version enligt CVE-uppgiften:': 'Fixed version per the CVE record:',
+    'Registrerad version ligger under versionsgränsen i CVE-informationen.': "The recorded version is below the version limit in the CVE information.", 'Åtgärdad version enligt CVE-uppgiften:': 'Fixed version per the CVE record:',
     'AVradar har ännu inte verifierat %s hos Samsung.': 'AVradar has not yet verified %s with Samsung.',
     'Senaste Windows-version: <b>%s</b>%s. AVradar har läst %d av %d spår för %s. %s': 'Latest Windows version: <b>%s</b>%s. AVradar has read %d of %d release tracks for %s. %s',
     '%s: senaste Windows-version %s%s. Produkter, firmware, release notes, säkerhetsläge och nyheter samlade för tekniker.': '%s: latest Windows version %s%s. Products, firmware, release notes, security status and news collected for technicians.', 'Registrerad version berörs enligt Yealinks säkerhetsbulletin.': "The recorded version is affected according to Yealink's security bulletin.",
@@ -372,7 +372,7 @@ def warned(w):
     if not r or num(r['ver']) >= num(w['fixed']):
         return ''
     return ('<div class="aff"><b><span aria-hidden="true">🔴</span> %s</b><span class="ln">%s <strong>%s</strong></span><span class="ln">%s <strong>%s</strong></span><span class="ln">%s</span></div>') % (
-        esc(_('Registrerad version berörs enligt Samsungs CVE-uppgift.')), esc(_('Registrerad firmware:')), esc(r['ver']),
+        esc(_('Registrerad version ligger under versionsgränsen i CVE-informationen.')), esc(_('Registrerad firmware:')), esc(r['ver']),
         esc(_('Åtgärdad version enligt CVE-uppgiften:')), esc(w['fixed']), esc(_('AVradar har ännu inte verifierat %s hos Samsung.') % w['fixed']))
 
 

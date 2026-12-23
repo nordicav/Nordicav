@@ -2728,8 +2728,8 @@
    "m": "Samsung",
    "st": "auto",
    "chip": "Hämtad från källan",
-   "title": "Samsung MagicINFO 9 Server före 21.1091.1",
-   "html": "CVE-2026-25200 är en lagrad XSS-sårbarhet, publicerad 2 feb 2026. Berör enligt CVE-postens beskrivning versioner före 21.1090.1. En senare sårbarhet, CVE-2026-25203, berör versioner före 21.1091.1, alltså även 21.1090.1. <a href=\"https://security.samsungtv.com/securityUpdates\" rel=\"noopener\">Samsung Security Updates</a>, <a href=\"https://cveawg.mitre.org/api/cve/CVE-2026-25200\" rel=\"noopener\">CVE-2026-25200</a>, <a href=\"https://nvd.nist.gov/vuln/detail/CVE-2026-25203\" rel=\"noopener\">CVE-2026-25203</a> Observera att två andra MagicINFO 9 Server-sårbarheter, CVE-2024-7399 och CVE-2025-4632, finns i CISA:s lista över aktivt utnyttjade sårbarheter.",
+   "title": "Samsung MagicINFO 9 Server: versionsgräns 21.1091.1 enligt CVE-information",
+   "html": "CVE-2026-25200 är en lagrad XSS-sårbarhet, publicerad 2 feb 2026. Berör enligt CVE-postens beskrivning versioner före 21.1090.1. En senare sårbarhet, CVE-2026-25203, har enligt CVE-informationen versionsgränsen före 21.1091.1. Registrerade 21.1090.1 ligger under den gränsen. <a href=\"https://security.samsungtv.com/securityUpdates\" rel=\"noopener\">Samsung Security Updates</a>, <a href=\"https://cveawg.mitre.org/api/cve/CVE-2026-25200\" rel=\"noopener\">CVE-2026-25200</a>, <a href=\"https://nvd.nist.gov/vuln/detail/CVE-2026-25203\" rel=\"noopener\">CVE-2026-25203</a> Observera att två andra MagicINFO 9 Server-sårbarheter, CVE-2024-7399 och CVE-2025-4632, finns i CISA:s lista över aktivt utnyttjade sårbarheter.",
    "detail": {
     "date": "2 feb 2026",
     "happened": "CVE-2026-25200 (CVSS 9,8): behöriga användare kan ladda upp HTML-filer utan autentisering, vilket leder till lagrad XSS och kontoövertagande. I samma omgång listar Samsung även CVE-2026-25201 (fjärrkörning av kod) och CVE-2026-25202 (hårdkodade databasuppgifter).",
@@ -6349,7 +6349,7 @@
   {
    "date": "10 apr 2026",
    "happened": "CVE-2026-25203: felaktiga filbehörigheter gör att en lokal användare kan höja sina rättigheter (CVSS 7,8).",
-   "affects": "MagicINFO 9 Server före 21.1091.1.",
+   "affects": "MagicINFO 9 Server före 21.1091.1 enligt CVE-informationen.",
    "sources": [
     {
      "label": "Samsung Security Updates",
@@ -6517,7 +6517,8 @@
     }
    ],
    "happened": "Felaktiga filbehörigheter låter en lokal användare höja sina rättigheter (CVE-2026-25203, CVSS 7,8). Samsung listar rättningen i säkerhetsutgåvan SVP-DEC-2025, utan versionsnummer. Versionsgränsen kommer från CVE-posten.",
-   "affects": "MagicINFO 9 Server före 21.1091.1. AVradar har 21.1090.1 registrerad."
+   "affects": "Registrerad version 21.1090.1.",
+   "meaning": "Versionen ligger under den versionsgräns som anges i CVE-informationen (före 21.1091.1)."
   },
   {
    "m": "Yealink",
