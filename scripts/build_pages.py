@@ -64,7 +64,9 @@ EN = {
     'Nyheter från tillverkaren': 'News from the manufacturer', 'Utgående produkter': 'End-of-life products',
     'Leverantörer av mötesrumsutrustning: firmware och release notes | AVradar': 'Meeting room equipment vendors: firmware and release notes | AVradar',
     'Alla leverantörer i AVradar: videobars, kameror, ljud, styrsystem, plattformar, rumsbokning och hanteringsverktyg, med senaste kända firmware.': 'All vendors in AVradar: video bars, cameras, audio, control systems, platforms, room booking and management tools, with the latest known firmware.',
-    'Vad betyder det?': 'What does it mean?', 'Vad har hänt?': 'What happened?', 'Berör': 'Affects', 'Åtgärd': 'Action', 'AVradars bedömning': "AVradar's assessment", 'AVradars förslag': "AVradar's suggestion", 'enligt källan': 'according to the source', 'Okänt': 'Unknown', 'Ja': 'Yes', 'Registrerad version berörs enligt Yealinks säkerhetsbulletin.': "The recorded version is affected according to Yealink's security bulletin.",
+    'Vad betyder det?': 'What does it mean?', 'Vad har hänt?': 'What happened?', 'Berör': 'Affects', 'Åtgärd': 'Action', 'AVradars bedömning': "AVradar's assessment", 'AVradars förslag': "AVradar's suggestion", 'enligt källan': 'according to the source', 'Okänt': 'Unknown', 'Ja': 'Yes',
+    'Senaste Windows-version: <b>%s</b>%s. AVradar har läst %d av %d spår för %s. %s': 'Latest Windows version: <b>%s</b>%s. AVradar has read %d of %d release tracks for %s. %s',
+    '%s: senaste Windows-version %s%s. Produkter, firmware, release notes, säkerhetsläge och nyheter samlade för tekniker.': '%s: latest Windows version %s%s. Products, firmware, release notes, security status and news collected for technicians.', 'Registrerad version berörs enligt Yealinks säkerhetsbulletin.': "The recorded version is affected according to Yealink's security bulletin.",
     'Registrerad firmware:': 'Recorded firmware:', 'Åtgärdad version enligt bulletin:': 'Fixed version per bulletin:', 'Berörs enligt Yealinks säkerhetsbulletin': "Affected per Yealink's security bulletin",
     'AVradar har ännu inte verifierat %s i Yealinks publika firmwarekälla eller release notes.': "AVradar has not yet verified %s in Yealink's public firmware source or release notes.",
     'Uppgifterna är inte tillräckligt samstämmiga för att vi ska ersätta firmwareversionen automatiskt.': 'The information is not consistent enough for us to replace the firmware version automatically.', 'Yealinks firmwaresida': 'Yealink firmware page', 'Yealinks release note': 'Yealink release note', 'Nej, källorna är inte samstämmiga': 'No, the sources do not agree', 'Går versionerna ihop?': 'Do the versions agree?', 'Går bulletiner och firmware ihop?': 'Do the bulletins and firmware agree?',
@@ -394,12 +396,14 @@ def vendor_page(k):
     news = [u for u in D.get('upcoming', []) if u['m'] == k]
     eol = [e for e in D.get('eol', []) if e['m'] == k]
     sec = [s for s in D.get('security', []) if s.get('m') == k]
-    anynew = any(r['_new'] for r in rows)
+    # nytt = nya spår eller nya publicerade versioner i releaselistan (aviseringar räknas inte som versioner)
+    anynew = any(r['_new'] for r in rows) or any(x['sort'] >= NEWCUT.isoformat() and not x['text'].startswith('Avisering:') for x in rels)
     latest = srt[0] if read else None
     title = (_('%s firmware och release notes: senaste versioner | AVradar') % name) if read else (_('%s: produkter och firmware | AVradar') % name)
     if latest:
         who0 = split_who(latest['who'])[0]
-        desc = _('%s: senast publicerade version %s%s. Produkter, firmware, release notes, säkerhetsläge och nyheter samlade för tekniker.') % (name, tr(latest['ver']), (' (' + tr(latest['date']) + ')') if latest['_d'] else '')
+        desc = (_('%s: senaste Windows-version %s%s. Produkter, firmware, release notes, säkerhetsläge och nyheter samlade för tekniker.') if latest['id'] == 'yealink-windows' else
+                _('%s: senast publicerade version %s%s. Produkter, firmware, release notes, säkerhetsläge och nyheter samlade för tekniker.')) % (name, tr(latest['ver']), (' (' + tr(latest['date']) + ')') if latest['_d'] else '')
     else:
         desc = _('%s: produkter och firmware för mötesrum. AVradar har ännu inte läst någon version från tillverkaren.') % name
     base = 'leverantor/en/' if LANG == 'en' else 'leverantor/'
@@ -412,7 +416,10 @@ def vendor_page(k):
     o.append('<p class="crumbs"><a href="%s">AVradar</a> / <a href="../">%s</a> / %s</p>' % ('../' * (3 if LANG == 'en' else 2), _('Leverantörer'), esc(name)))
     o.append('<section><span class="lbl">%s</span><h1>%s</h1>' % (esc(tr(GROUP[k])), _('%s firmware och produkter') % esc(name)))
     if read:
-        o.append('<p class="lead">%s</p>' % (_('Senast publicerade version: <b>%s</b>%s. AVradar har läst %d av %d spår för %s. %s') % (
+        lead = _('Senast publicerade version: <b>%s</b>%s. AVradar har läst %d av %d spår för %s. %s')
+        if latest['id'] == 'yealink-windows':
+            lead = _('Senaste Windows-version: <b>%s</b>%s. AVradar har läst %d av %d spår för %s. %s')
+        o.append('<p class="lead">%s</p>' % (lead % (
             esc(tr(latest['ver'])), (', ' + esc(tr(latest['date']))) if latest['_d'] else '', len(read), len(rows), esc(name),
             _('Det finns nya uppgifter de senaste två veckorna.' if anynew else 'Inget nytt de senaste två veckorna.'))))
     else:
