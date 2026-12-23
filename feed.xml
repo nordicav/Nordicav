@@ -4,6 +4,13 @@
 <id>tag:radar,2026:releases</id>
 <updated>2026-12-23T00:00:00Z</updated>
 <entry>
+<title>Mividas: Core, Rooms och Meeting Portal 2026.2.3</title>
+<id>tag:radar,2026:Mividas:Core, Rooms och Meeting Portal 2026.2.3:2026-12-23</id>
+<updated>2026-12-23T00:00:00Z</updated>
+<link href="https://docs.mividas.com/docs/release-notes/mividas-core-and-rooms/"/>
+<summary>23 dec 2026. Automatiskt hämtad.</summary>
+</entry>
+<entry>
 <title>Kramer: KDS-17-LITE 2.4.15</title>
 <id>tag:radar,2026:Kramer:KDS-17-LITE 2.4.15:2026-12-22</id>
 <updated>2026-12-22T00:00:00Z</updated>
@@ -36,6 +43,13 @@
 <id>tag:radar,2026:Yealink:RoomPanel E2 324.520.0.45:2026-12-21</id>
 <updated>2026-12-21T00:00:00Z</updated>
 <link href="https://support.yealink.com/products/video-conferencing-product/roompanel-e2/0198ab6d46677286b58a9ceb59d84193?resourceType=1"/>
+<summary>21 dec 2026. Automatiskt hämtad.</summary>
+</entry>
+<entry>
+<title>Axis: AXIS OS 13.1.86</title>
+<id>tag:radar,2026:Axis:AXIS OS 13.1.86:2026-12-21</id>
+<updated>2026-12-21T00:00:00Z</updated>
+<link href="https://help.axis.com/en/axis-os-release-notes"/>
 <summary>21 dec 2026. Automatiskt hämtad.</summary>
 </entry>
 <entry>
@@ -74,6 +88,13 @@
 <summary>18 dec 2026. Automatiskt hämtad.</summary>
 </entry>
 <entry>
+<title>Axis: AXIS OS LTS 12.11.187</title>
+<id>tag:radar,2026:Axis:AXIS OS LTS 12.11.187:2026-12-17</id>
+<updated>2026-12-17T00:00:00Z</updated>
+<link href="https://help.axis.com/en/axis-os-release-notes"/>
+<summary>17 dec 2026. Automatiskt hämtad.</summary>
+</entry>
+<entry>
 <title>Kramer: FC-6 2.19.63036</title>
 <id>tag:radar,2026:Kramer:FC-6 2.19.63036:2026-12-16</id>
 <updated>2026-12-16T00:00:00Z</updated>
@@ -102,10 +123,24 @@
 <summary>14 dec 2026. Automatiskt hämtad.</summary>
 </entry>
 <entry>
+<title>Owl Labs: Meeting Owl 5 6.9.42(7)</title>
+<id>tag:radar,2026:Owl Labs:Meeting Owl 5 6.9.42(7):2026-12-14</id>
+<updated>2026-12-14T00:00:00Z</updated>
+<link href="https://support.owllabs.com/s/knowledge/meeting-owl-5-software-release-notes"/>
+<summary>14 dec 2026. Automatiskt hämtad.</summary>
+</entry>
+<entry>
 <title>GoBright: Custom Resource Booking</title>
 <id>tag:radar,2026:GoBright:Custom Resource Booking:2026-12-11</id>
 <updated>2026-12-11T00:00:00Z</updated>
 <link href="https://gobright.com/help-center/release-notes-updates/"/>
+<summary>11 dec 2026. Automatiskt hämtad.</summary>
+</entry>
+<entry>
+<title>Owl Labs: Meeting Owl 5 Pro 6.9.36.21</title>
+<id>tag:radar,2026:Owl Labs:Meeting Owl 5 Pro 6.9.36.21:2026-12-11</id>
+<updated>2026-12-11T00:00:00Z</updated>
+<link href="https://support.owllabs.com/s/knowledge/meeting-owl-5-pro-software-release-notes"/>
 <summary>11 dec 2026. Automatiskt hämtad.</summary>
 </entry>
 <entry>
@@ -184,6 +219,13 @@
 <updated>2026-12-01T00:00:00Z</updated>
 <link href="https://learn.microsoft.com/en-us/microsoftteams/rooms/rooms-release-note?tabs=Android"/>
 <summary>dec 2026. Automatiskt hämtad.</summary>
+</entry>
+<entry>
+<title>Zoom Rooms: Zoom Rooms Controller 7.2.6</title>
+<id>tag:radar,2026:Zoom:Zoom Rooms Controller 7.2.6:2026-11-30</id>
+<updated>2026-11-30T00:00:00Z</updated>
+<link href="https://developers.zoom.us/changelog/zoom-rooms-controller/"/>
+<summary>30 nov 2026. Automatiskt hämtad.</summary>
 </entry>
 <entry>
 <title>Yealink: Avisering: A40 kan misslyckas med firmwareuppdatering (fix 289.320.0.94)</title>
@@ -312,11 +354,39 @@
 <summary>18 nov 2026. Automatiskt hämtad.</summary>
 </entry>
 <entry>
+<title>Mividas: Core, Rooms och Meeting Portal 2026.2.2</title>
+<id>tag:radar,2026:Mividas:Core, Rooms och Meeting Portal 2026.2.2:2026-11-18</id>
+<updated>2026-11-18T00:00:00Z</updated>
+<link href="https://docs.mividas.com/docs/release-notes/mividas-core-and-rooms/"/>
+<summary>18 nov 2026. Automatiskt hämtad.</summary>
+</entry>
+<entry>
+<title>Jabra: PanaCast 40 VBS 5.14.0-21</title>
+<id>tag:radar,2026:Jabra:PanaCast 40 VBS 5.14.0-21:2026-11-17</id>
+<updated>2026-11-17T00:00:00Z</updated>
+<link href="https://www.jabra.com/en-hk/support/release-notes/release-note-jabra-panacast-40-vbs"/>
+<summary>17 nov 2026. Automatiskt hämtad.</summary>
+</entry>
+<entry>
+<title>Jabra: PanaCast 50 VBS 7.13.0</title>
+<id>tag:radar,2026:Jabra:PanaCast 50 VBS 7.13.0:2026-11-17</id>
+<updated>2026-11-17T00:00:00Z</updated>
+<link href="https://www.jabra.com/supportpages/jabra-panacast-50-video-bar-system"/>
+<summary>17 nov 2026. Automatiskt hämtad.</summary>
+</entry>
+<entry>
 <title>Yealink: UVC86 E2 353.410.0.85 (Windows-lösning)</title>
 <id>tag:radar,2026:Yealink:UVC86 E2 353.410.0.85 (Windows-lösning):2026-11-13</id>
 <updated>2026-11-13T00:00:00Z</updated>
 <link href="https://support.yealink.com/products/video-conferencing-product/uvc86-e2/019cb77a9b9f7a0db29bedded7fa1df2"/>
 <summary>13 nov 2026. Automatiskt hämtad.</summary>
+</entry>
+<entry>
+<title>Humly: Humly 2.5.4</title>
+<id>tag:radar,2026:Humly:Humly 2.5.4:2026-11-12</id>
+<updated>2026-11-12T00:00:00Z</updated>
+<link href="https://support.humly.com/release-notes-2.5"/>
+<summary>12 nov 2026. Automatiskt hämtad.</summary>
 </entry>
 <entry>
 <title>Shure: IntelliMix Bar Pro Kit 1.5.0</title>
@@ -445,6 +515,13 @@
 <summary>16 okt 2026. Automatiskt hämtad.</summary>
 </entry>
 <entry>
+<title>Humly: Humly 2.5</title>
+<id>tag:radar,2026:Humly:Humly 2.5:2026-10-16</id>
+<updated>2026-10-16T00:00:00Z</updated>
+<link href="https://support.humly.com/release-notes-2.5"/>
+<summary>16 okt 2026. Automatiskt hämtad.</summary>
+</entry>
+<entry>
 <title>Newline: Lyra (21Q 4 GB) 1.2.77</title>
 <id>tag:radar,2026:Newline:Lyra (21Q 4 GB) 1.2.77:2026-10-15</id>
 <updated>2026-10-15T00:00:00Z</updated>
@@ -499,6 +576,13 @@
 <updated>2026-09-29T00:00:00Z</updated>
 <link href="https://help.qsys.com/Content/Q-Sys_Designer/QDS_Release_Notes.htm"/>
 <summary>29 sep 2026. Automatiskt hämtad.</summary>
+</entry>
+<entry>
+<title>Zoom Rooms: Zoom Rooms Controller 7.2.0</title>
+<id>tag:radar,2026:Zoom:Zoom Rooms Controller 7.2.0:2026-09-28</id>
+<updated>2026-09-28T00:00:00Z</updated>
+<link href="https://developers.zoom.us/changelog/zoom-rooms-controller/"/>
+<summary>28 sep 2026. Automatiskt hämtad.</summary>
 </entry>
 <entry>
 <title>Shure: MXA901 6.11.0</title>
@@ -627,11 +711,25 @@
 <summary>17 aug 2026. Automatiskt hämtad.</summary>
 </entry>
 <entry>
+<title>Owl Labs: Meeting Owl 3 6.8.10.84</title>
+<id>tag:radar,2026:Owl Labs:Meeting Owl 3 6.8.10.84:2026-08-17</id>
+<updated>2026-08-17T00:00:00Z</updated>
+<link href="https://support.owllabs.com/s/knowledge/meeting-owl-3-software-release-notes"/>
+<summary>17 aug 2026. Automatiskt hämtad.</summary>
+</entry>
+<entry>
 <title>Eptura (Condeco): Room Screen-appen 1.1.5</title>
 <id>tag:radar,2026:Eptura:Room Screen-appen 1.1.5:2026-08-12</id>
 <updated>2026-08-12T00:00:00Z</updated>
 <link href="https://knowledge.eptura.com/Engage/Whats_New/Screens_and_devices"/>
 <summary>12 aug 2026. Automatiskt hämtad.</summary>
+</entry>
+<entry>
+<title>Owl Labs: Owl Bar och Meeting Owl 4+ 6.8.20.92</title>
+<id>tag:radar,2026:Owl Labs:Owl Bar och Meeting Owl 4+ 6.8.20.92:2026-08-10</id>
+<updated>2026-08-10T00:00:00Z</updated>
+<link href="https://support.owllabs.com/s/knowledge/owl-bar-software-release-notes"/>
+<summary>10 aug 2026. Automatiskt hämtad.</summary>
 </entry>
 <entry>
 <title>Zoom Rooms: Rooms Controller 7.1.5 (Windows, macOS, Linux)</title>

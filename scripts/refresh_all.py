@@ -22,6 +22,39 @@ SOURCES = [
  ('poly-4x', 'Poly', 'https://h30434.www3.hp.com/t5/Poly-Video-Conferencing-Knowledge-Base/tkb-p/VideoKB', "[...document.querySelectorAll('a')].map(a=>a.innerText.trim()).filter(t=>/Software\\].*(G7500|Studio X)/.test(t)).slice(0,10).join('\\n')"),
 ]
 
+# Gemensamt för källorna nedan: vänta, läs sidans synliga text (även inuti shadow DOM) och behåll raderna som matchar.
+def lines(rx, n=12, wait=8, sel=None):
+    pick = ("[...document.querySelectorAll('%s')].map(e=>e.innerText.replace(/\\s+/g,' ').trim())" % sel) if sel else "t.split('\\n').map(l=>l.trim())"
+    return ("(async()=>{await new Promise(r=>setTimeout(r,%d));"
+            "const W=n=>{let s='';for(const e of n.querySelectorAll('*'))if(e.shadowRoot)s+=W(e.shadowRoot)+'\\n';return (n.body?n.body.innerText:[...n.children].map(c=>c.innerText||'').join('\\n'))+'\\n'+s};"
+            "const t=W(document);return [...new Set(%s.filter(l=>%s.test(l)))].slice(0,%d).join('\\n')})()") % (wait * 1000, pick, rx, n)
+
+OWL = 'https://support.owllabs.com/s/knowledge/'
+SOURCES += [
+ ('owl-meeting-owl-5', 'Owl Labs', OWL + 'meeting-owl-5-software-release-notes', lines(r'/^Version \d+\.\d+/', 4, 10)),
+ ('owl-meeting-owl-5-pro', 'Owl Labs', OWL + 'meeting-owl-5-pro-software-release-notes', lines(r'/^Version \d+\.\d+/', 4, 10)),
+ ('owl-bar', 'Owl Labs', OWL + 'owl-bar-software-release-notes', lines(r'/^Version \d+\.\d+/', 4, 10)),
+ ('owl-meeting-owl-4-plus', 'Owl Labs', OWL + 'meeting-owl-4-plus-software-release-notes', lines(r'/^Version \d+\.\d+/', 4, 10)),
+ ('owl-meeting-owl-3', 'Owl Labs', OWL + 'meeting-owl-3-software-release-notes', lines(r'/^Version \d+\.\d+/', 4, 10)),
+ ('poly-security', 'Poly', 'https://support.hp.com/us-en/security-bulletins', lines(r'/Poly/i', 20, 12, 'tr')),
+ ('zoom-security', 'Zoom', 'https://www.zoom.com/en/trust/security-bulletin/', lines(r'/ZSB-\d+/', 12, 6, 'tr')),
+ ('zoom-controller', 'Zoom', 'https://developers.zoom.us/changelog/zoom-rooms-controller/', lines(r'/^Version \d+\.\d+\.\d+/', 4, 6)),
+ ('pexip-security', 'Pexip', 'https://docs.pexip.com/admin/security_bulletins.htm', lines(r'/CVE-\d{4}-\d+/', 15, 3)),
+ ('mividas-core', 'Mividas', 'https://docs.mividas.com/docs/release-notes/mividas-core-and-rooms/', lines(r'/\b20\d\d\.\d+\.\d+\b/', 5, 3)),
+ ('mividas-portal', 'Mividas', 'https://docs.mividas.com/docs/release-notes/mividas-meeting-portal/', lines(r'/\b20\d\d\.\d+\.\d+\b/', 5, 3)),
+ ('humly-release', 'Humly', 'https://support.humly.com/release-notes-2.5', lines(r'/\b2\.\d+\.\d+\b/', 12, 4)),
+ ('axis-os', 'Axis', 'https://help.axis.com/en-us/axis-os-release-notes', lines(r'/^Release date/i', 4, 6)),
+ ('sennheiser-cc', 'Sennheiser', 'https://docs.cloud.sennheiser.com/en-us/control-cockpit/release-notes.html', lines(r'/^Sennheiser Control Cockpit \d/', 3, 5)),
+ ('bose-vb1', 'Bose Professional', 'https://boseprofessional.com/products/videobars/vb1/videobar-vb1', lines(r'/VB1 Firmware \d/', 3, 5)),
+ ('bose-vbs', 'Bose Professional', 'https://www.boseprofessional.com/en-us/bose-videobar-vb-s', lines(r'/VB-S Firmware \d/', 3, 5)),
+ ('qsys-security', 'Q-SYS', 'https://insights.acuitybrands.com/psirt', "(async()=>{await new Promise(r=>setTimeout(r,5000));return [...new Set([...document.querySelectorAll('a')].filter(a=>/\\/psirt\\//.test(a.href)&&/q-?sys|hardcoded-authorization/i.test(a.href+a.innerText)).map(a=>a.href.split('#')[0]))].sort().join('\\n')})()"),
+ ('jabra-vbs40', 'Jabra', 'https://www.jabra.com/en-hk/support/release-notes/release-note-jabra-panacast-40-vbs', lines(r'/^\d+\.\d+\.\d+-\d+$/', 3, 6)),
+ ('jabra-vbs50', 'Jabra', 'https://www.jabra.com/supportpages/jabra-panacast-50-video-bar-system', lines(r'/^(Version:? ?)?\d+\.\d+\.\d+/', 4, 6)),
+ ('biamp-camera-controller', 'Biamp', 'https://support.biamp.com/Parl%C3%A9/Biamp_Camera_Controller_Software/Biamp_Camera_Controller_Release_Notes', lines(r'/^\d+\.\d+\.\d+$/', 3, 5)),
+ ('teams-rooms-windows', 'Microsoft', 'https://learn.microsoft.com/en-us/microsoftteams/rooms/rooms-release-note', lines(r'/\b5\.\d+\.\d+\.\d+\b/', 5, 4)),
+ ('crestron-xio', 'Crestron XiO Cloud', 'https://docs.crestron.com/en-us/8214/Content/Topics/Home.htm', lines(r'/version \d+\.\d+/i', 3, 5)),
+]
+
 def run(script):
     r = subprocess.run([sys.executable, os.path.join(root, 'scripts', script)], capture_output=True, text=True)
     print(script, 'rc=%d' % r.returncode, (r.stdout + r.stderr).strip()[-300:])
@@ -34,7 +67,9 @@ def read_all():
         for key, vendor, url, js in SOURCES:
             pg = b.new_page()
             try:
-                resp = pg.goto(url, wait_until='networkidle', timeout=60000)
+                resp = pg.goto(url, wait_until='domcontentloaded', timeout=60000)
+                try: pg.wait_for_load_state('networkidle', timeout=20000)
+                except Exception: pass  # vissa sidor tystnar aldrig; läs det som hunnit laddas
                 pg.wait_for_timeout(2500)
                 if resp and resp.status in (401, 403, 429): raise RuntimeError('HTTP %d (bot-kontroll eller blockering)' % resp.status)
                 txt = pg.evaluate(js)

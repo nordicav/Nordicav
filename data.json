@@ -593,7 +593,7 @@
    "id": "jabra-panacast",
    "g": "hw",
    "m": "Jabra",
-   "who": "Jabra<small>PanaCast 50. Övriga PanaCast- och Evolve-modeller är inte lästa</small>",
+   "who": "Jabra<small>PanaCast 50 (USB-kameran)</small>",
    "ver": "9.3.6 Value Pack 6 Service Release 1",
    "verNote": "kan inte nedgraderas förbi 9.3.6",
    "date": "1 okt 2025",
@@ -610,6 +610,34 @@
      "Bluetooth är nu avstängt som standard. Enheter som redan är parade med en PanaCast 50 Remote påverkas inte. Med Jabra Sound+ som fjärrkontroll slår man på Bluetooth genom att hålla Bluetooth-knappen i 5 sekunder."
     ]
    ],
+   "reviewed": false
+  },
+  {
+   "id": "jabra-vbs40",
+   "g": "hw",
+   "m": "Jabra",
+   "who": "Jabra<small>PanaCast 40 VBS</small>",
+   "ver": "5.14.0-21",
+   "verNote": "",
+   "date": "17 nov 2026",
+   "dateNote": "",
+   "st": "auto",
+   "src": "<a href=\"https://www.jabra.com/en-hk/support/release-notes/release-note-jabra-panacast-40-vbs\">Jabra release notes</a>",
+   "sum": null,
+   "reviewed": false
+  },
+  {
+   "id": "jabra-vbs50",
+   "g": "hw",
+   "m": "Jabra",
+   "who": "Jabra<small>PanaCast 50 VBS</small>",
+   "ver": "7.13.0",
+   "verNote": "",
+   "date": "17 nov 2026",
+   "dateNote": "",
+   "st": "auto",
+   "src": "<a href=\"https://www.jabra.com/supportpages/jabra-panacast-50-video-bar-system\">Jabra support</a>",
+   "sum": null,
    "reviewed": false
   },
   {
@@ -792,12 +820,12 @@
    "g": "pl",
    "m": "Zoom",
    "who": "Zoom Rooms<small>Rooms Controller för Windows, macOS, Linux och Android</small>",
-   "ver": "Controller 7.1.5",
-   "verNote": "Android 7.0.5 (11 maj 2026). Zoom Rooms-klienten är inte läst, men Logitechs note för CollabOS 2.2.0 nämner Zoom Rooms Appliance 7.1.5",
-   "date": "3 aug 2026",
-   "dateNote": "Windows, macOS och Linux",
+   "ver": "Controller 7.2.6",
+   "verNote": "Windows och macOS. Linux: 7.2.0 (28 sep 2026). Zoom Rooms-klientens version är inte läst",
+   "date": "30 nov 2026",
+   "dateNote": "",
    "st": "auto",
-   "src": "<a href=\"https://devforum.zoom.us/c/changelog/zoom-rooms-controller/208\">Zoom developer changelog</a>",
+   "src": "<a href=\"https://developers.zoom.us/changelog/zoom-rooms-controller/\">Zoom developer changelog</a>",
    "sum": null,
    "reviewed": false
   },
@@ -806,26 +834,13 @@
    "g": "au",
    "m": "Sennheiser",
    "who": "Sennheiser<small>TeamConnect Ceiling Medium (TCC M)</small>",
-   "ver": "1.6.0",
-   "verNote": "",
-   "date": "12 aug 2025",
-   "dateNote": "nyare kan finnas",
-   "st": "warn",
-   "src": "Uppdateras via Sennheiser Control Cockpit. <a href=\"https://www.sennheiser.com/globalassets/digizuite/51563-en-tcc-m-firmware-release-notes-1.6.0-en.pdf\">Release notes</a>",
-   "sum": [
-    [
-     "sak",
-     "OpenSSH uppgraderad till 9.9p2. Sennheiser rekommenderar starkt att uppdatera, men noten anger inget CVE-nummer."
-    ],
-    [
-     "nytt",
-     "SSC-gränssnitt 1.8 och ny SSC-funktion för att slå av eller på lågkapsfiltret vid 60 Hz."
-    ],
-    [
-     "drift",
-     "Uppdateringen görs med Sennheiser Control Cockpit."
-    ]
-   ],
+   "ver": "1.8.0",
+   "verNote": "Dante-firmware 1.1.1",
+   "date": "–",
+   "dateNote": "releasedatum inte läst",
+   "st": "auto",
+   "src": "Uppdateras via Sennheiser Control Cockpit. <a href=\"https://www.sennheiser.com/en-us/catalog/products/meeting-and-conference-systems/teamconnect-ceiling-medium/teamconnect-ceiling-medium-ct-w-700517\">Sennheiser produktsida</a>",
+   "sum": null,
    "reviewed": false
   },
   {
@@ -839,6 +854,20 @@
    "dateNote": "",
    "st": "warn",
    "src": "Noten är en PDF som vi inte kunde läsa i webbläsaren. Nuvarande Control Cockpit-installer heter 9.2.1. Äldre noten 1.8.8 (aug 2024) rättade CVE-2024-6387. <a href=\"https://www.sennheiser.com/en-se/catalog/products/meeting-and-conference-systems/teamconnect-ceiling-2/teamconnect-ceiling-2-white-507488\">Sennheiser produktsida</a>",
+   "sum": null,
+   "reviewed": false
+  },
+  {
+   "id": "sennheiser-cc",
+   "g": "pl",
+   "m": "Sennheiser",
+   "who": "Sennheiser<small>Control Cockpit, hantering av enheter</small>",
+   "ver": "9.2.1",
+   "verNote": "",
+   "date": "Dec 2026",
+   "dateNote": "dag ej angiven",
+   "st": "auto",
+   "src": "<a href=\"https://docs.cloud.sennheiser.com/en-us/control-cockpit/control-cockpit/release-notes.html\">Sennheiser release notes</a>",
    "sum": null,
    "reviewed": false
   },
@@ -899,7 +928,7 @@
    "m": "Biamp",
    "who": "Biamp<small>Parlé-bars: ABC 2500, VBC 2500, VBC 2800</small>",
    "ver": "1.10.1",
-   "verNote": "",
+   "verNote": "Uppdateras med Biamp Camera Controller, senast 1.11.1 (jul 2026)",
    "date": "Okt 2026",
    "dateNote": "dag ej angiven",
    "st": "auto",
@@ -1219,13 +1248,27 @@
    "id": "owl-meeting-owl",
    "g": "hw",
    "m": "Owl Labs",
-   "who": "Owl Labs<small>360-graderskameror och mötesbars (Meeting Owl)</small>",
-   "ver": "Ingen version hämtad ännu",
-   "verNote": "Release notes ligger i supportportalen bakom inloggning, så de är inte lästa",
-   "date": "–",
+   "who": "Owl Labs<small>Meeting Owl 5 och Meeting Owl 5 Pro</small>",
+   "ver": "Meeting Owl 5: 6.9.42(7)",
+   "verNote": "Meeting Owl 5 Pro: 6.9.36.21 (11 dec 2026)",
+   "date": "14 dec 2026",
    "dateNote": "",
-   "st": "warn",
-   "src": "<a href=\"https://owllabs.com/\">owllabs.com</a>",
+   "st": "auto",
+   "src": "<a href=\"https://support.owllabs.com/s/knowledge/meeting-owl-5-software-release-notes\">Owl Labs, Meeting Owl 5</a>, <a href=\"https://support.owllabs.com/s/knowledge/meeting-owl-5-pro-software-release-notes\">5 Pro</a>",
+   "sum": null,
+   "reviewed": false
+  },
+  {
+   "id": "owl-bar",
+   "g": "hw",
+   "m": "Owl Labs",
+   "who": "Owl Labs<small>Owl Bar, Meeting Owl 4+ och Meeting Owl 3</small>",
+   "ver": "Owl Bar: 6.8.20.92",
+   "verNote": "Meeting Owl 4+: 6.8.20.92. Meeting Owl 3: 6.8.10.84 (17 aug 2026)",
+   "date": "10 aug 2026",
+   "dateNote": "",
+   "st": "auto",
+   "src": "<a href=\"https://support.owllabs.com/s/knowledge/owl-bar-software-release-notes\">Owl Labs, Owl Bar</a>, <a href=\"https://support.owllabs.com/s/knowledge/meeting-owl-4-plus-software-release-notes\">4+</a>, <a href=\"https://support.owllabs.com/s/knowledge/meeting-owl-3-software-release-notes\">Meeting Owl 3</a>",
    "sum": null,
    "reviewed": false
   },
@@ -1233,13 +1276,13 @@
    "id": "axis",
    "g": "hw",
    "m": "Axis",
-   "who": "Axis Communications<small>Nätverkskameror och ljudprodukter som används i mötesrum</small>",
-   "ver": "Ingen version hämtad ännu",
-   "verNote": "Ej läst ännu",
-   "date": "–",
-   "dateNote": "",
-   "st": "warn",
-   "src": "<a href=\"https://www.axis.com/\">axis.com</a>",
+   "who": "Axis Communications<small>AXIS OS för nätverkskameror och ljudprodukter</small>",
+   "ver": "AXIS OS 13.1.86",
+   "verNote": "Aktiva spåret. LTS 2026: 12.11.187. LTS 2024: 11.11.248. LTS 2022: 10.12.364. PSS 9.80: 9.80.166",
+   "date": "21 dec 2026",
+   "dateNote": "utrullning till 25 jan 2027",
+   "st": "auto",
+   "src": "<a href=\"https://help.axis.com/en/axis-os-release-notes\">AXIS OS release notes</a>",
    "sum": null,
    "reviewed": false
   },
@@ -1274,13 +1317,13 @@
    "id": "bose-pro",
    "g": "au",
    "m": "Bose Professional",
-   "who": "Bose Professional<small>Videobar och professionellt ljud för möten</small>",
-   "ver": "Ingen version hämtad ännu",
-   "verNote": "Ej läst ännu",
+   "who": "Bose Professional<small>Videobar VB1 och VB-S</small>",
+   "ver": "VB1: 1.5.1",
+   "verNote": "VB-S: 1.2",
    "date": "–",
-   "dateNote": "",
-   "st": "warn",
-   "src": "<a href=\"https://pro.bose.com/\">pro.bose.com</a>",
+   "dateNote": "datum ej angivet",
+   "st": "auto",
+   "src": "<a href=\"https://boseprofessional.com/products/videobars/vb1/videobar-vb1\">Bose Professional, VB1</a>, <a href=\"https://www.boseprofessional.com/en-us/bose-videobar-vb-s\">VB-S</a>",
    "sum": null,
    "reviewed": false
   },
@@ -1316,12 +1359,12 @@
    "g": "rb",
    "m": "Humly",
    "who": "Humly<small>Rumsbokning och rumsdisplayer</small>",
-   "ver": "Ingen version hämtad ännu",
-   "verNote": "Pressrummets sida gick inte att öppna. Inga versioner lästa",
-   "date": "–",
+   "ver": "Humly 2.5.4",
+   "verNote": "Sviten 2.5 släpptes 16 okt 2026",
+   "date": "12 nov 2026",
    "dateNote": "",
-   "st": "warn",
-   "src": "<a href=\"https://www.mynewsdesk.com/se/humly-solutions-ab\">Humly pressrum</a>",
+   "st": "auto",
+   "src": "<a href=\"https://support.humly.com/release-notes-2.5\">Humly release notes 2.5</a>",
    "sum": null,
    "reviewed": false
   },
@@ -1435,12 +1478,12 @@
    "g": "mg",
    "m": "Crestron XiO Cloud",
    "who": "Crestron XiO Cloud<small>Molnhantering av Crestron-system</small>",
-   "ver": "Ingen version hämtad ännu",
-   "verNote": "Ej läst ännu",
+   "ver": "2.16",
+   "verNote": "Enligt Crestrons manual",
    "date": "–",
-   "dateNote": "",
-   "st": "warn",
-   "src": "<a href=\"https://www.crestron.com/Products/Featured-Solutions/XiO-Cloud\">Crestron XiO Cloud</a>",
+   "dateNote": "datum ej angivet",
+   "st": "auto",
+   "src": "<a href=\"https://docs.crestron.com/en-us/8214/Content/Topics/Home.htm\">Crestron XiO Cloud-manual</a>",
    "sum": null,
    "reviewed": false
   },
@@ -1537,17 +1580,25 @@
    "g": "os",
    "m": "Mividas",
    "who": "Mividas<small>Schemaläggning och deltagaridentifiering (eID/SSO, SMS) för Pexip i säkra miljöer, även utan Exchange. Byggd på Pexip</small>",
-   "ver": "Ingen version hämtad ännu",
-   "verNote": "Ej läst ännu",
-   "date": "–",
+   "ver": "Core och Rooms 2026.2.3",
+   "verNote": "Meeting Portal 2026.2.3. Identify är inte läst",
+   "date": "23 dec 2026",
    "dateNote": "",
-   "st": "warn",
-   "src": "<a href=\"https://www.pexip.com/technology-partners/mividas\">Pexip Marketplace</a>",
+   "st": "auto",
+   "src": "<a href=\"https://docs.mividas.com/docs/release-notes/mividas-core-and-rooms/\">Mividas, Core och Rooms</a>, <a href=\"https://docs.mividas.com/docs/release-notes/mividas-meeting-portal/\">Meeting Portal</a>",
    "sum": null,
    "reviewed": false
   }
  ],
  "releases": [
+  {
+   "m": "Mividas",
+   "text": "Core, Rooms och Meeting Portal 2026.2.3",
+   "sort": "2026-12-23",
+   "date": "23 dec 2026",
+   "st": "auto",
+   "url": "https://docs.mividas.com/docs/release-notes/mividas-core-and-rooms/"
+  },
   {
    "m": "Kramer",
    "text": "KDS-17-LITE 2.4.15",
@@ -1555,6 +1606,46 @@
    "date": "22 dec 2026",
    "st": "auto",
    "url": "https://k.kramerav.com/support/downloads.asp"
+  },
+  {
+   "m": "Yealink",
+   "text": "RoomPanel Plus 269.520.0.65 (slutsåld)",
+   "sort": "2026-12-21",
+   "date": "21 dec 2026",
+   "st": "auto",
+   "url": "https://support.yealink.com/docs/roompanel-plus/roompanel-plus-269-520-0-65-firmware-release-note/05b249e82f144a59a0c6a6a2b3754b06"
+  },
+  {
+   "m": "Yealink",
+   "text": "RoomPanel 147.520.0.70 (slutsåld)",
+   "sort": "2026-12-21",
+   "date": "21 dec 2026",
+   "st": "auto",
+   "url": "https://support.yealink.com/docs/roompanel/roompanel-147-520-0-70-firmware-release-note/16b2d30cb45e413ca0648a60f20ad24d"
+  },
+  {
+   "m": "Newline",
+   "text": "OPS EDLA (3588) 1.1.18",
+   "sort": "2026-12-21",
+   "date": "21 dec 2026",
+   "st": "auto",
+   "url": "https://newline-interactive.com/eu/tech-notes/"
+  },
+  {
+   "m": "Yealink",
+   "text": "RoomPanel E2 324.520.0.45",
+   "sort": "2026-12-21",
+   "date": "21 dec 2026",
+   "st": "auto",
+   "url": "https://support.yealink.com/products/video-conferencing-product/roompanel-e2/0198ab6d46677286b58a9ceb59d84193?resourceType=1"
+  },
+  {
+   "m": "Axis",
+   "text": "AXIS OS 13.1.86",
+   "sort": "2026-12-21",
+   "date": "21 dec 2026",
+   "st": "auto",
+   "url": "https://help.axis.com/en/axis-os-release-notes"
   },
   {
    "m": "Kramer",
@@ -1597,6 +1688,14 @@
    "url": "https://hub.sync.logitech.com/rallyboard65/post/collabos-2-3-2-3-64-srfwwdPJiRDOaWV"
   },
   {
+   "m": "Axis",
+   "text": "AXIS OS LTS 12.11.187",
+   "sort": "2026-12-17",
+   "date": "17 dec 2026",
+   "st": "auto",
+   "url": "https://help.axis.com/en/axis-os-release-notes"
+  },
+  {
    "m": "Kramer",
    "text": "FC-6 2.19.63036",
    "sort": "2026-12-16",
@@ -1629,12 +1728,28 @@
    "url": "https://www.huddly.com/software-releases/"
   },
   {
+   "m": "Owl Labs",
+   "text": "Meeting Owl 5 6.9.42(7)",
+   "sort": "2026-12-14",
+   "date": "14 dec 2026",
+   "st": "auto",
+   "url": "https://support.owllabs.com/s/knowledge/meeting-owl-5-software-release-notes"
+  },
+  {
    "m": "GoBright",
    "text": "Custom Resource Booking",
    "sort": "2026-12-11",
    "date": "11 dec 2026",
    "st": "auto",
    "url": "https://gobright.com/help-center/release-notes-updates/"
+  },
+  {
+   "m": "Owl Labs",
+   "text": "Meeting Owl 5 Pro 6.9.36.21",
+   "sort": "2026-12-11",
+   "date": "11 dec 2026",
+   "st": "auto",
+   "url": "https://support.owllabs.com/s/knowledge/meeting-owl-5-pro-software-release-notes"
   },
   {
    "m": "Microsoft",
@@ -1725,12 +1840,28 @@
    "url": "https://learn.microsoft.com/en-us/microsoftteams/rooms/rooms-release-note?tabs=Android"
   },
   {
+   "m": "Zoom",
+   "text": "Zoom Rooms Controller 7.2.6",
+   "sort": "2026-11-30",
+   "date": "30 nov 2026",
+   "st": "auto",
+   "url": "https://developers.zoom.us/changelog/zoom-rooms-controller/"
+  },
+  {
    "m": "Yealink",
    "text": "Avisering: A40 kan misslyckas med firmwareuppdatering (fix 289.320.0.94)",
    "sort": "2026-11-27",
    "date": "27 nov 2026",
    "st": "auto",
    "url": "https://support.yealink.com/docs/known-issue/a40-insufficient-memory-causing-firmware-upgrade-failure-announcement/073b281e4ebd435d8191dda40d5d4b4e"
+  },
+  {
+   "m": "Yealink",
+   "text": "RoomSensor Pro 284.510.0.35",
+   "sort": "2026-11-27",
+   "date": "27 nov 2026",
+   "st": "auto",
+   "url": "https://support.yealink.com/products/video-conferencing-product/roomsensor-pro/01985eae34e77329875e5b745c63b9da?resourceType=1"
   },
   {
    "m": "Pexip",
@@ -1797,6 +1928,30 @@
    "url": "https://www.shure.com/en-US/support/downloads/software-firmware-archive"
   },
   {
+   "m": "Newline",
+   "text": "S-serien (S26) 1.2.7",
+   "sort": "2026-11-23",
+   "date": "23 nov 2026",
+   "st": "auto",
+   "url": "https://newline-interactive.com/eu/tech-notes/"
+  },
+  {
+   "m": "Poly",
+   "text": "PolyOS 4.7.2 (480045)",
+   "sort": "2026-11-20",
+   "date": "20 nov 2026",
+   "st": "auto",
+   "url": "https://h30434.www3.hp.com/t5/Poly-Video-Conferencing-Knowledge-Base/Software-Studio-G62-amp-Studio-X32-Studio-X52-and-Studio-X72/ta-p/9742401"
+  },
+  {
+   "m": "Poly",
+   "text": "PolyOS 5.1.0 (448936), G62 och X32/X52/X72",
+   "sort": "2026-11-20",
+   "date": "20 nov 2026",
+   "st": "auto",
+   "url": "https://h30434.www3.hp.com/t5/Poly-Video-Conferencing-Knowledge-Base/Software-Studio-G62-amp-Studio-X32-Studio-X52-and-Studio-X72/ta-p/9742419"
+  },
+  {
    "m": "Shure",
    "text": "IntelliMix Room 6.11.1",
    "sort": "2026-11-19",
@@ -1837,6 +1992,30 @@
    "url": "https://www.shure.com/en-US/support/downloads/software-firmware-archive"
   },
   {
+   "m": "Mividas",
+   "text": "Core, Rooms och Meeting Portal 2026.2.2",
+   "sort": "2026-11-18",
+   "date": "18 nov 2026",
+   "st": "auto",
+   "url": "https://docs.mividas.com/docs/release-notes/mividas-core-and-rooms/"
+  },
+  {
+   "m": "Jabra",
+   "text": "PanaCast 40 VBS 5.14.0-21",
+   "sort": "2026-11-17",
+   "date": "17 nov 2026",
+   "st": "auto",
+   "url": "https://www.jabra.com/en-hk/support/release-notes/release-note-jabra-panacast-40-vbs"
+  },
+  {
+   "m": "Jabra",
+   "text": "PanaCast 50 VBS 7.13.0",
+   "sort": "2026-11-17",
+   "date": "17 nov 2026",
+   "st": "auto",
+   "url": "https://www.jabra.com/supportpages/jabra-panacast-50-video-bar-system"
+  },
+  {
    "m": "Yealink",
    "text": "UVC86 E2 353.410.0.85 (Windows-lösning)",
    "sort": "2026-11-13",
@@ -1845,12 +2024,52 @@
    "url": "https://support.yealink.com/products/video-conferencing-product/uvc86-e2/019cb77a9b9f7a0db29bedded7fa1df2"
   },
   {
+   "m": "Humly",
+   "text": "Humly 2.5.4",
+   "sort": "2026-11-12",
+   "date": "12 nov 2026",
+   "st": "auto",
+   "url": "https://support.humly.com/release-notes-2.5"
+  },
+  {
    "m": "Shure",
    "text": "IntelliMix Bar Pro Kit 1.5.0",
    "sort": "2026-11-09",
    "date": "9 nov 2026",
    "st": "auto",
    "url": "https://www.shure.com/en-US/support/downloads/software-firmware-archive"
+  },
+  {
+   "m": "Newline",
+   "text": "DV One+ (DV24Plus) 1.0.94",
+   "sort": "2026-11-05",
+   "date": "5 nov 2026",
+   "st": "auto",
+   "url": "https://newline-interactive.com/eu/tech-notes/"
+  },
+  {
+   "m": "Newline",
+   "text": "DSX (DSX26) 2.0.7",
+   "sort": "2026-11-05",
+   "date": "5 nov 2026",
+   "st": "auto",
+   "url": "https://newline-interactive.com/eu/tech-notes/"
+  },
+  {
+   "m": "Newline",
+   "text": "XRT (XRT26) 1.0.15",
+   "sort": "2026-11-05",
+   "date": "5 nov 2026",
+   "st": "auto",
+   "url": "https://newline-interactive.com/eu/tech-notes/"
+  },
+  {
+   "m": "Newline",
+   "text": "Elara Pro (23QCA+) 3.5.13",
+   "sort": "2026-11-03",
+   "date": "3 nov 2026",
+   "st": "auto",
+   "url": "https://newline-interactive.com/eu/tech-notes/"
   },
   {
    "m": "Cisco",
@@ -1957,6 +2176,54 @@
    "url": "https://www.shure.com/en-US/support/downloads/software-firmware-archive"
   },
   {
+   "m": "Humly",
+   "text": "Humly 2.5",
+   "sort": "2026-10-16",
+   "date": "16 okt 2026",
+   "st": "auto",
+   "url": "https://support.humly.com/release-notes-2.5"
+  },
+  {
+   "m": "Newline",
+   "text": "Lyra (21Q 4 GB) 1.2.77",
+   "sort": "2026-10-15",
+   "date": "15 okt 2026",
+   "st": "auto",
+   "url": "https://newline-interactive.com/eu/tech-notes/"
+  },
+  {
+   "m": "Yealink",
+   "text": "MeetingEye 500 280.320.0.130",
+   "sort": "2026-10-10",
+   "date": "10 okt 2026",
+   "st": "auto",
+   "url": "https://support.yealink.com/products/video-conferencing-product/m500/01985e4f62d6777086e03c87624c7a09?resourceType=1"
+  },
+  {
+   "m": "Newline",
+   "text": "Elara Elite (26Q) 1.5.19",
+   "sort": "2026-10-09",
+   "date": "9 okt 2026",
+   "st": "auto",
+   "url": "https://newline-interactive.com/eu/tech-notes/"
+  },
+  {
+   "m": "Newline",
+   "text": "STV+ (STV24Plus) 2.0.16",
+   "sort": "2026-10-09",
+   "date": "9 okt 2026",
+   "st": "auto",
+   "url": "https://newline-interactive.com/eu/tech-notes/"
+  },
+  {
+   "m": "Yealink",
+   "text": "CTP18 137.320.0.127",
+   "sort": "2026-10-08",
+   "date": "8 okt 2026",
+   "st": "auto",
+   "url": "https://support.yealink.com/products/video-conferencing-product/ctp18/0199273f8f9278219facbfe723ebcd51?resourceType=1"
+  },
+  {
    "m": "GoBright",
    "text": "Multi Gateway firmware 5.16.4, TLS 1.3",
    "sort": "2026-10-02",
@@ -1979,6 +2246,14 @@
    "date": "29 sep 2026",
    "st": "auto",
    "url": "https://help.qsys.com/Content/Q-Sys_Designer/QDS_Release_Notes.htm"
+  },
+  {
+   "m": "Zoom",
+   "text": "Zoom Rooms Controller 7.2.0",
+   "sort": "2026-09-28",
+   "date": "28 sep 2026",
+   "st": "auto",
+   "url": "https://developers.zoom.us/changelog/zoom-rooms-controller/"
   },
   {
    "m": "Shure",
@@ -2029,12 +2304,52 @@
    "url": "https://www.shure.com/en-US/support/downloads/software-firmware-archive"
   },
   {
+   "m": "Shure",
+   "text": "MXA902 6.11.0",
+   "sort": "2026-09-23",
+   "date": "23 sep 2026",
+   "st": "auto",
+   "url": "https://www.shure.com/en-US/support/downloads/software-firmware-archive"
+  },
+  {
    "m": "Yealink",
    "text": "MeetingBoard Pro 331.320.0.64",
    "sort": "2026-09-18",
    "date": "18 sep 2026",
    "st": "auto",
    "url": "https://support.yealink.com/docs/meetingboard-pro/meetingboard-pro-331-320-0-64-firmware-release-note/ccad99a50eb24584b43b5cac9eb5ba03"
+  },
+  {
+   "m": "Yealink",
+   "text": "MeetingBar A50 323.320.0.71",
+   "sort": "2026-09-14",
+   "date": "14 sep 2026",
+   "st": "auto",
+   "url": "https://support.yealink.com/products/video-conferencing-product/a50/01985e4ea57d76d7899799496b921616?resourceType=1"
+  },
+  {
+   "m": "Yealink",
+   "text": "MTouch Plus / E2 / MShare E2 282.440.0.5",
+   "sort": "2026-09-14",
+   "date": "14 sep 2026",
+   "st": "auto",
+   "url": "https://support.yealink.com/products/video-conferencing-product/mtouch-plus/01985ea5b87e775f81a506768c58d208?resourceType=1"
+  },
+  {
+   "m": "Yealink",
+   "text": "CTP25 311.320.0.122",
+   "sort": "2026-09-14",
+   "date": "14 sep 2026",
+   "st": "auto",
+   "url": "https://support.yealink.com/products/video-conferencing-product/ctp25/01985ea6e8ee75c7bc68a537d5efe6b3?resourceType=1"
+  },
+  {
+   "m": "Yealink",
+   "text": "MeetingBar A40 289.320.0.94",
+   "sort": "2026-09-11",
+   "date": "11 sep 2026",
+   "st": "auto",
+   "url": "https://support.yealink.com/products/video-conferencing-product/a40/01985e4dc9e276199365248ec1238db9?resourceType=1"
   },
   {
    "m": "Neat",
@@ -2077,12 +2392,36 @@
    "url": "https://k.kramerav.com/support/downloads.asp"
   },
   {
+   "m": "Newline",
+   "text": "Elara Elite (26QELT) 1.4.29",
+   "sort": "2026-08-17",
+   "date": "17 aug 2026",
+   "st": "auto",
+   "url": "https://newline-interactive.com/eu/tech-notes/"
+  },
+  {
+   "m": "Owl Labs",
+   "text": "Meeting Owl 3 6.8.10.84",
+   "sort": "2026-08-17",
+   "date": "17 aug 2026",
+   "st": "auto",
+   "url": "https://support.owllabs.com/s/knowledge/meeting-owl-3-software-release-notes"
+  },
+  {
    "m": "Eptura",
    "text": "Room Screen-appen 1.1.5",
    "sort": "2026-08-12",
    "date": "12 aug 2026",
    "st": "auto",
    "url": "https://knowledge.eptura.com/Engage/Whats_New/Screens_and_devices"
+  },
+  {
+   "m": "Owl Labs",
+   "text": "Owl Bar och Meeting Owl 4+ 6.8.20.92",
+   "sort": "2026-08-10",
+   "date": "10 aug 2026",
+   "st": "auto",
+   "url": "https://support.owllabs.com/s/knowledge/owl-bar-software-release-notes"
   },
   {
    "m": "Zoom",
@@ -2109,6 +2448,38 @@
    "url": "https://support.biamp.com/Parl%C3%A9/Miscellaneous/Parl%C3%A9_Conferencing_Bars_Firmware_release_notes"
   },
   {
+   "m": "Newline",
+   "text": "Vega Pro (Z24) 1.1.64",
+   "sort": "2026-07-23",
+   "date": "23 jul 2026",
+   "st": "auto",
+   "url": "https://newline-interactive.com/eu/tech-notes/"
+  },
+  {
+   "m": "Yealink",
+   "text": "RoomPanel Plus E2 324.520.0.35",
+   "sort": "2026-07-13",
+   "date": "13 jul 2026",
+   "st": "auto",
+   "url": "https://support.yealink.com/products/video-conferencing-product/roompanel-plus-e2/0198ab6d8d1d7a8d9daa1f5fb290bf86?resourceType=1"
+  },
+  {
+   "m": "Newline",
+   "text": "CA (23QCA) 3.4.19",
+   "sort": "2026-06-30",
+   "date": "30 jun 2026",
+   "st": "auto",
+   "url": "https://newline-interactive.com/eu/tech-notes/"
+  },
+  {
+   "m": "Yealink",
+   "text": "MeetingDisplay 332.320.0.26",
+   "sort": "2026-06-08",
+   "date": "8 jun 2026",
+   "st": "auto",
+   "url": "https://support.yealink.com/products/video-conferencing-product/meetingdisplay/0199177092c1768aa89ee7892ed76e4b?resourceType=1"
+  },
+  {
    "m": "Kramer",
    "text": "VIA Setup, Mac 1.0.0.173",
    "sort": "2026-06-04",
@@ -2131,6 +2502,14 @@
    "date": "jun 2026",
    "st": "auto",
    "url": "https://support.biamp.com/Tesira/Miscellaneous/Tesira_release_notes"
+  },
+  {
+   "m": "Newline",
+   "text": "AS (23QAS) 1.0.87",
+   "sort": "2026-05-19",
+   "date": "19 maj 2026",
+   "st": "auto",
+   "url": "https://newline-interactive.com/eu/tech-notes/"
   },
   {
    "m": "Neat",
@@ -2157,6 +2536,22 @@
    "url": "https://docs.smartsign.se/blog/tags/releases"
   },
   {
+   "m": "Yealink",
+   "text": "MeetingBar A10 278.320.0.86",
+   "sort": "2026-04-15",
+   "date": "15 apr 2026",
+   "st": "auto",
+   "url": "https://support.yealink.com/products/video-conferencing-product/a10/01985e3e58687013a5ed54b491a27638?resourceType=1"
+  },
+  {
+   "m": "Yealink",
+   "text": "MTouch Plus-MB 282.435.0.40",
+   "sort": "2026-04-08",
+   "date": "8 apr 2026",
+   "st": "auto",
+   "url": "https://support.yealink.com/products/video-conferencing-product/mtouch-plus-mb/019b4f0866d775e5aa6b843578eb5413?resourceType=1"
+  },
+  {
    "m": "Biamp",
    "text": "Parlé-bars 1.9.0",
    "sort": "2026-04-00",
@@ -2173,6 +2568,22 @@
    "url": "https://docs.crestron.com/en-us/8525/Content/CP4R/Whats-New/Whats-New.htm"
   },
   {
+   "m": "Yealink",
+   "text": "MeetingBoard (Windows) 155.15.1.122 (slutsåld)",
+   "sort": "2026-03-13",
+   "date": "13 mar 2026",
+   "st": "auto",
+   "url": "https://support.yealink.com/docs/meetingboard-windows/meetingboard-155-15-1-122-firmware-release-note/ff2b1cf6baba40c78d8cffd0fb4d2aa6"
+  },
+  {
+   "m": "Yealink",
+   "text": "MeetingBar A25 346.320.0.32",
+   "sort": "2026-03-06",
+   "date": "6 mar 2026",
+   "st": "auto",
+   "url": "https://support.yealink.com/products/video-conferencing-product/a25/019a32de9c8a7c0cb54706fcc49122c9?resourceType=1"
+  },
+  {
    "m": "Neat",
    "text": "Neat OS 26.1.0",
    "sort": "2026-03-00",
@@ -2187,6 +2598,30 @@
    "date": "mar 2026",
    "st": "auto",
    "url": "https://www.action1.com/vulnerabilities/cve-2026-25200/"
+  },
+  {
+   "m": "Yealink",
+   "text": "MeetingBoard 155.15.0.120 (slutsåld)",
+   "sort": "2026-02-12",
+   "date": "12 feb 2026",
+   "st": "auto",
+   "url": "https://support.yealink.com/docs/meetingboard/meetingboard-155-15-0-120-firmware-release-note/84e935ff81fc4fec81960aa24a2798fa"
+  },
+  {
+   "m": "Yealink",
+   "text": "MeetingBar A30 133.320.0.140",
+   "sort": "2026-02-09",
+   "date": "9 feb 2026",
+   "st": "auto",
+   "url": "https://support.yealink.com/products/video-conferencing-product/a30/01985e4c9d3576ed8e923e95813377d7?resourceType=1"
+  },
+  {
+   "m": "Yealink",
+   "text": "MeetingBar A20 133.320.0.140 (slutsåld)",
+   "sort": "2026-02-09",
+   "date": "9 feb 2026",
+   "st": "auto",
+   "url": "https://support.yealink.com/docs/a20/meetingbar-a20-133-320-0-140-firmware-release-note/8667307544a74f45816090ee48227a6a"
   },
   {
    "m": "Biamp",
@@ -2243,289 +2678,72 @@
    "date": "12 aug 2024",
    "st": "warn",
    "url": "https://sennheiser.com/globalassets/digizuite/48016-en-tcc2-firmware-v1.8.8-release-notes-en.pdf"
-  },
-  {
-   "m": "Shure",
-   "text": "MXA902 6.11.0",
-   "sort": "2026-09-23",
-   "date": "23 sep 2026",
-   "st": "auto",
-   "url": "https://www.shure.com/en-US/support/downloads/software-firmware-archive"
-  },
-  {
-   "m": "Yealink",
-   "text": "MeetingBar A50 323.320.0.71",
-   "sort": "2026-09-14",
-   "date": "14 sep 2026",
-   "st": "auto",
-   "url": "https://support.yealink.com/products/video-conferencing-product/a50/01985e4ea57d76d7899799496b921616?resourceType=1"
-  },
-  {
-   "m": "Yealink",
-   "text": "MeetingBar A40 289.320.0.94",
-   "sort": "2026-09-11",
-   "date": "11 sep 2026",
-   "st": "auto",
-   "url": "https://support.yealink.com/products/video-conferencing-product/a40/01985e4dc9e276199365248ec1238db9?resourceType=1"
-  },
-  {
-   "m": "Yealink",
-   "text": "MeetingBar A30 133.320.0.140",
-   "sort": "2026-02-09",
-   "date": "9 feb 2026",
-   "st": "auto",
-   "url": "https://support.yealink.com/products/video-conferencing-product/a30/01985e4c9d3576ed8e923e95813377d7?resourceType=1"
-  },
-  {
-   "m": "Yealink",
-   "text": "MeetingBar A25 346.320.0.32",
-   "sort": "2026-03-06",
-   "date": "6 mar 2026",
-   "st": "auto",
-   "url": "https://support.yealink.com/products/video-conferencing-product/a25/019a32de9c8a7c0cb54706fcc49122c9?resourceType=1"
-  },
-  {
-   "m": "Yealink",
-   "text": "MeetingBar A10 278.320.0.86",
-   "sort": "2026-04-15",
-   "date": "15 apr 2026",
-   "st": "auto",
-   "url": "https://support.yealink.com/products/video-conferencing-product/a10/01985e3e58687013a5ed54b491a27638?resourceType=1"
-  },
-  {
-   "m": "Yealink",
-   "text": "MeetingEye 500 280.320.0.130",
-   "sort": "2026-10-10",
-   "date": "10 okt 2026",
-   "st": "auto",
-   "url": "https://support.yealink.com/products/video-conferencing-product/m500/01985e4f62d6777086e03c87624c7a09?resourceType=1"
-  },
-  {
-   "m": "Yealink",
-   "text": "RoomPanel Plus 269.520.0.65 (slutsåld)",
-   "sort": "2026-12-21",
-   "date": "21 dec 2026",
-   "st": "auto",
-   "url": "https://support.yealink.com/docs/roompanel-plus/roompanel-plus-269-520-0-65-firmware-release-note/05b249e82f144a59a0c6a6a2b3754b06"
-  },
-  {
-   "m": "Yealink",
-   "text": "RoomPanel 147.520.0.70 (slutsåld)",
-   "sort": "2026-12-21",
-   "date": "21 dec 2026",
-   "st": "auto",
-   "url": "https://support.yealink.com/docs/roompanel/roompanel-147-520-0-70-firmware-release-note/16b2d30cb45e413ca0648a60f20ad24d"
-  },
-  {
-   "m": "Yealink",
-   "text": "MeetingBoard (Windows) 155.15.1.122 (slutsåld)",
-   "sort": "2026-03-13",
-   "date": "13 mar 2026",
-   "st": "auto",
-   "url": "https://support.yealink.com/docs/meetingboard-windows/meetingboard-155-15-1-122-firmware-release-note/ff2b1cf6baba40c78d8cffd0fb4d2aa6"
-  },
-  {
-   "m": "Yealink",
-   "text": "MeetingBoard 155.15.0.120 (slutsåld)",
-   "sort": "2026-02-12",
-   "date": "12 feb 2026",
-   "st": "auto",
-   "url": "https://support.yealink.com/docs/meetingboard/meetingboard-155-15-0-120-firmware-release-note/84e935ff81fc4fec81960aa24a2798fa"
-  },
-  {
-   "m": "Yealink",
-   "text": "MeetingBar A20 133.320.0.140 (slutsåld)",
-   "sort": "2026-02-09",
-   "date": "9 feb 2026",
-   "st": "auto",
-   "url": "https://support.yealink.com/docs/a20/meetingbar-a20-133-320-0-140-firmware-release-note/8667307544a74f45816090ee48227a6a"
-  },
-  {
-   "m": "Newline",
-   "text": "Elara Elite (26QELT) 1.4.29",
-   "sort": "2026-08-17",
-   "date": "17 aug 2026",
-   "st": "auto",
-   "url": "https://newline-interactive.com/eu/tech-notes/"
-  },
-  {
-   "m": "Newline",
-   "text": "Elara Elite (26Q) 1.5.19",
-   "sort": "2026-10-09",
-   "date": "9 okt 2026",
-   "st": "auto",
-   "url": "https://newline-interactive.com/eu/tech-notes/"
-  },
-  {
-   "m": "Newline",
-   "text": "Elara Pro (23QCA+) 3.5.13",
-   "sort": "2026-11-03",
-   "date": "3 nov 2026",
-   "st": "auto",
-   "url": "https://newline-interactive.com/eu/tech-notes/"
-  },
-  {
-   "m": "Newline",
-   "text": "CA (23QCA) 3.4.19",
-   "sort": "2026-06-30",
-   "date": "30 jun 2026",
-   "st": "auto",
-   "url": "https://newline-interactive.com/eu/tech-notes/"
-  },
-  {
-   "m": "Newline",
-   "text": "AS (23QAS) 1.0.87",
-   "sort": "2026-05-19",
-   "date": "19 maj 2026",
-   "st": "auto",
-   "url": "https://newline-interactive.com/eu/tech-notes/"
-  },
-  {
-   "m": "Newline",
-   "text": "Lyra (21Q 4 GB) 1.2.77",
-   "sort": "2026-10-15",
-   "date": "15 okt 2026",
-   "st": "auto",
-   "url": "https://newline-interactive.com/eu/tech-notes/"
-  },
-  {
-   "m": "Newline",
-   "text": "Vega Pro (Z24) 1.1.64",
-   "sort": "2026-07-23",
-   "date": "23 jul 2026",
-   "st": "auto",
-   "url": "https://newline-interactive.com/eu/tech-notes/"
-  },
-  {
-   "m": "Newline",
-   "text": "DV One+ (DV24Plus) 1.0.94",
-   "sort": "2026-11-05",
-   "date": "5 nov 2026",
-   "st": "auto",
-   "url": "https://newline-interactive.com/eu/tech-notes/"
-  },
-  {
-   "m": "Newline",
-   "text": "STV+ (STV24Plus) 2.0.16",
-   "sort": "2026-10-09",
-   "date": "9 okt 2026",
-   "st": "auto",
-   "url": "https://newline-interactive.com/eu/tech-notes/"
-  },
-  {
-   "m": "Newline",
-   "text": "DSX (DSX26) 2.0.7",
-   "sort": "2026-11-05",
-   "date": "5 nov 2026",
-   "st": "auto",
-   "url": "https://newline-interactive.com/eu/tech-notes/"
-  },
-  {
-   "m": "Newline",
-   "text": "XRT (XRT26) 1.0.15",
-   "sort": "2026-11-05",
-   "date": "5 nov 2026",
-   "st": "auto",
-   "url": "https://newline-interactive.com/eu/tech-notes/"
-  },
-  {
-   "m": "Newline",
-   "text": "S-serien (S26) 1.2.7",
-   "sort": "2026-11-23",
-   "date": "23 nov 2026",
-   "st": "auto",
-   "url": "https://newline-interactive.com/eu/tech-notes/"
-  },
-  {
-   "m": "Newline",
-   "text": "OPS EDLA (3588) 1.1.18",
-   "sort": "2026-12-21",
-   "date": "21 dec 2026",
-   "st": "auto",
-   "url": "https://newline-interactive.com/eu/tech-notes/"
-  },
-  {
-   "m": "Yealink",
-   "text": "MTouch Plus / E2 / MShare E2 282.440.0.5",
-   "sort": "2026-09-14",
-   "date": "14 sep 2026",
-   "st": "auto",
-   "url": "https://support.yealink.com/products/video-conferencing-product/mtouch-plus/01985ea5b87e775f81a506768c58d208?resourceType=1"
-  },
-  {
-   "m": "Yealink",
-   "text": "MTouch Plus-MB 282.435.0.40",
-   "sort": "2026-04-08",
-   "date": "8 apr 2026",
-   "st": "auto",
-   "url": "https://support.yealink.com/products/video-conferencing-product/mtouch-plus-mb/019b4f0866d775e5aa6b843578eb5413?resourceType=1"
-  },
-  {
-   "m": "Yealink",
-   "text": "CTP25 311.320.0.122",
-   "sort": "2026-09-14",
-   "date": "14 sep 2026",
-   "st": "auto",
-   "url": "https://support.yealink.com/products/video-conferencing-product/ctp25/01985ea6e8ee75c7bc68a537d5efe6b3?resourceType=1"
-  },
-  {
-   "m": "Yealink",
-   "text": "CTP18 137.320.0.127",
-   "sort": "2026-10-08",
-   "date": "8 okt 2026",
-   "st": "auto",
-   "url": "https://support.yealink.com/products/video-conferencing-product/ctp18/0199273f8f9278219facbfe723ebcd51?resourceType=1"
-  },
-  {
-   "m": "Yealink",
-   "text": "RoomPanel Plus E2 324.520.0.35",
-   "sort": "2026-07-13",
-   "date": "13 jul 2026",
-   "st": "auto",
-   "url": "https://support.yealink.com/products/video-conferencing-product/roompanel-plus-e2/0198ab6d8d1d7a8d9daa1f5fb290bf86?resourceType=1"
-  },
-  {
-   "m": "Yealink",
-   "text": "RoomPanel E2 324.520.0.45",
-   "sort": "2026-12-21",
-   "date": "21 dec 2026",
-   "st": "auto",
-   "url": "https://support.yealink.com/products/video-conferencing-product/roompanel-e2/0198ab6d46677286b58a9ceb59d84193?resourceType=1"
-  },
-  {
-   "m": "Yealink",
-   "text": "MeetingDisplay 332.320.0.26",
-   "sort": "2026-06-08",
-   "date": "8 jun 2026",
-   "st": "auto",
-   "url": "https://support.yealink.com/products/video-conferencing-product/meetingdisplay/0199177092c1768aa89ee7892ed76e4b?resourceType=1"
-  },
-  {
-   "m": "Yealink",
-   "text": "RoomSensor Pro 284.510.0.35",
-   "sort": "2026-11-27",
-   "date": "27 nov 2026",
-   "st": "auto",
-   "url": "https://support.yealink.com/products/video-conferencing-product/roomsensor-pro/01985eae34e77329875e5b745c63b9da?resourceType=1"
-  },
-  {
-   "m": "Poly",
-   "text": "PolyOS 4.7.2 (480045)",
-   "sort": "2026-11-20",
-   "date": "20 nov 2026",
-   "st": "auto",
-   "url": "https://h30434.www3.hp.com/t5/Poly-Video-Conferencing-Knowledge-Base/Software-Studio-G62-amp-Studio-X32-Studio-X52-and-Studio-X72/ta-p/9742401"
-  },
-  {
-   "m": "Poly",
-   "text": "PolyOS 5.1.0 (448936), G62 och X32/X52/X72",
-   "sort": "2026-11-20",
-   "date": "20 nov 2026",
-   "st": "auto",
-   "url": "https://h30434.www3.hp.com/t5/Poly-Video-Conferencing-Knowledge-Base/Software-Studio-G62-amp-Studio-X32-Studio-X52-and-Studio-X72/ta-p/9742419"
   }
  ],
  "security": [
+  {
+   "m": "Humly",
+   "st": "auto",
+   "chip": "Hämtad från källan",
+   "title": "Humly Room Display: uppdatera till 2.0 eller senare före utgången av 2026",
+   "html": "Rotcertifikaten i firmware äldre än 2.0 går ut i april 2027. Skärmarna kan då sluta ansluta till Humly Control Panel och molnet. <a href=\"https://support.humly.com/please-update-your-humly-room-display-to-version-2.0-or-later\">Humly: uppdatera Room Display</a>",
+   "detail": {
+    "happened": "Rotcertifikaten i Room Display-firmware äldre än 2.0 går ut i april 2027.",
+    "sources": [
+     {
+      "label": "Humly: uppdatera Room Display",
+      "url": "https://support.humly.com/please-update-your-humly-room-display-to-version-2.0-or-later"
+     }
+    ],
+    "actionBy": "källa",
+    "affects": "Humly Room Display med firmware äldre än 2.0.",
+    "action": "Uppdatera till 2.0 eller senare före utgången av 2026. Versionen ses och uppdateras i Monitoring-vyn i Humly Control Panel."
+   }
+  },
+  {
+   "m": "Pexip",
+   "st": "auto",
+   "chip": "Hämtad från källan",
+   "title": "Pexip Infinity: två kritiska sårbarheter, rättade i 42.2 och 41.3",
+   "html": "CVE-2026-156884 (CVSS 9,8) och CVE-2026-138585 (CVSS 9,0), december 2026. Kan ge överbelastning och möjlig kodkörning på Conferencing Node. <a href=\"https://docs.pexip.com/admin/security_bulletins.htm\">Pexip säkerhetsbulletiner</a>",
+   "detail": {
+    "happened": "CVE-2026-156884 (CVSS 9,8) och CVE-2026-138585 (CVSS 9,0): brister i indatakontrollen som kan ge överbelastning och möjlig kodkörning på Conferencing Node.",
+    "sources": [
+     {
+      "label": "Pexip säkerhetsbulletiner",
+      "url": "https://docs.pexip.com/admin/security_bulletins.htm"
+     }
+    ],
+    "actionBy": "källa",
+    "date": "Dec 2026",
+    "affects": "Pexip Infinity före 41.3, samt 42.0 och 42.1.",
+    "action": "Uppgradera till 42.2 eller 41.3."
+   }
+  },
+  {
+   "m": "Mividas",
+   "st": "auto",
+   "chip": "Hämtad från källan",
+   "title": "Mividas 2026.2.3: säkerhetsrättningar i Core, Rooms och Meeting Portal",
+   "html": "Rättar bland annat CVE-2026-137992 (överbelastning via XML) och möjliga sätt att gå förbi SAML-inloggningen. <a href=\"https://docs.mividas.com/docs/release-notes/mividas-core-and-rooms/\">Mividas: Core och Rooms</a>, <a href=\"https://docs.mividas.com/docs/release-notes/mividas-meeting-portal/\">Mividas: Meeting Portal</a>",
+   "detail": {
+    "happened": "Version 2026.2.3 rättar bland annat CVE-2026-137992 (överbelastning via XML) och möjliga sätt att gå förbi SAML-inloggningen.",
+    "sources": [
+     {
+      "label": "Mividas: Core och Rooms",
+      "url": "https://docs.mividas.com/docs/release-notes/mividas-core-and-rooms/"
+     },
+     {
+      "label": "Mividas: Meeting Portal",
+      "url": "https://docs.mividas.com/docs/release-notes/mividas-meeting-portal/"
+     }
+    ],
+    "actionBy": "källa",
+    "date": "23 dec 2026",
+    "affects": "Mividas Core, Rooms och Meeting Portal.",
+    "action": "Rättningarna finns i 2026.2.3."
+   }
+  },
   {
    "m": "Yealink",
    "st": "auto",
@@ -2546,6 +2764,233 @@
    "chip": "Hämtad från källan",
    "title": "Yealink UVC40 E2: avlyssning möjlig efter fysisk åtkomst (CVSS 6,1)",
    "html": "CVE-2026-122124, publicerad 15 sep 2026, uppdaterad 5 nov. Berör versioner före 319.410.0.71. AVradar har 319.410.0.65 registrerad och har inte hittat .71 i Yealinks publika release notes. <a href=\"https://www.yealink.com/en/trust-center/security-bulletins/yealink-uvc40-e2-physical-access-via-usb-interface-allows-extraction-of-sensitive-data-and-root-privilege-acquisition\" rel=\"noopener\">Yealink, UVC40 E2</a>"
+  },
+  {
+   "m": "Poly",
+   "st": "auto",
+   "chip": "Hämtad från källan",
+   "title": "Poly PrivateConnect: kritiska NGINX-sårbarheter (CVSS 9,2)",
+   "html": "CVE-2026-123007 och CVE-2026-123633 kan ge fjärrkörning av kod. HP anger v42.1. <a href=\"https://support.hp.com/us-en/document/ish_16075328-16075321-16/HPSBPY04170\">HP HPSBPY04170</a>",
+   "detail": {
+    "happened": "CVE-2026-123007 och CVE-2026-123633 (CVSS 9,2) i Poly PrivateConnect, som bygger på Pexip. Kan ge fjärrkörning av kod.",
+    "sources": [
+     {
+      "label": "HP HPSBPY04170",
+      "url": "https://support.hp.com/us-en/document/ish_16075328-16075321-16/HPSBPY04170"
+     }
+    ],
+    "actionBy": "källa",
+    "date": "25 nov 2026",
+    "affects": "Poly PrivateConnect.",
+    "action": "Uppdatera till v42.1 eller senare."
+   }
+  },
+  {
+   "m": "Poly",
+   "st": "auto",
+   "chip": "Hämtad från källan",
+   "title": "Poly Voice: kritisk sårbarhet när ICE är påslaget (CVSS 9,2)",
+   "html": "CVE-2026-0826 kan ge fjärrkörning av kod på VVX och Trio. <a href=\"https://support.hp.com/us-en/document/ish_15052661-15052687-16/HPSBPY04083\">HP HPSBPY04083</a>",
+   "detail": {
+    "happened": "CVE-2026-0826 (CVSS 9,2): när ICE är påslaget kan ett buffertfel ge fjärrkörning av kod.",
+    "sources": [
+     {
+      "label": "HP HPSBPY04083",
+      "url": "https://support.hp.com/us-en/document/ish_15052661-15052687-16/HPSBPY04083"
+     }
+    ],
+    "actionBy": "källa",
+    "date": "Uppdaterad 28 aug 2026",
+    "affects": "Poly Voice på Linux: VVX, Trio 8300, 8500 och 8800.",
+    "action": "Slå av ICE när det inte behövs. Uppdatera VVX till UCS 6.4.8, Trio 8300 till 8.1.7 och Trio 8500/8800 till 7.2.8."
+   }
+  },
+  {
+   "m": "Poly",
+   "st": "auto",
+   "chip": "Hämtad från källan",
+   "title": "Poly Studio X32, X52, X72 och G62: brist i Qualcomms grafikdrivrutin (CVSS 7,8)",
+   "html": "CVE-2026-21385. HP anger 4.7.51 som lägsta rättade version. <a href=\"https://support.hp.com/us-en/document/ish_15192934-15193000-16/HPSBPY04106\">HP HPSBPY04106</a>",
+   "detail": {
+    "happened": "CVE-2026-21385 (CVSS 7,8): ett minnesfel i grafikdrivrutinen kan ge en angripare åtkomst till skyddat minne.",
+    "sources": [
+     {
+      "label": "HP HPSBPY04106",
+      "url": "https://support.hp.com/us-en/document/ish_15192934-15193000-16/HPSBPY04106"
+     }
+    ],
+    "actionBy": "källa",
+    "date": "Uppdaterad 21 dec 2026",
+    "affects": "Poly Studio X32, X52, X72 och G62.",
+    "action": "HP anger 4.7.51 som lägsta rättade version."
+   }
+  },
+  {
+   "m": "Poly",
+   "st": "auto",
+   "chip": "Hämtad från källan",
+   "title": "Poly på Android: rättighetshöjning (CVSS 8,8)",
+   "html": "CVE-2025-48543 kräver att angriparen redan kan köra kod på enheten. <a href=\"https://support.hp.com/us-en/document/ish_15328146-15328162-16/HPSBPY04132\">HP HPSBPY04132</a>",
+   "detail": {
+    "happened": "CVE-2025-48543 (CVSS 8,8): en lokal angripare som kan köra kod på enheten kan höja sina rättigheter.",
+    "sources": [
+     {
+      "label": "HP HPSBPY04132",
+      "url": "https://support.hp.com/us-en/document/ish_15328146-15328162-16/HPSBPY04132"
+     }
+    ],
+    "actionBy": "källa",
+    "date": "Uppdaterad 28 jul 2026",
+    "affects": "Poly-enheter på Android: PolyOS, TCOS, CCX och Trio C60.",
+    "action": "Uppdatera till PolyOS 4.7.0, TCOS 6.7.0, CCX 9.4.0 eller Trio C60 9.4.0, eller senare."
+   }
+  },
+  {
+   "m": "Zoom",
+   "st": "auto",
+   "chip": "Hämtad från källan",
+   "title": "Zoom Workplace för Windows: kritisk sårbarhet (CVSS 9,6)",
+   "html": "CVE-2026-108186 i versionerna 7.1.0 till före 7.1.8. <a href=\"https://www.zoom.com/en/trust/security-bulletin/ZSB-26023/\">Zoom ZSB-26023</a>",
+   "detail": {
+    "happened": "CVE-2026-108186 (CVSS 9,6): bristande indatakontroll kan låta en oinloggad angripare höja sina rättigheter via nätverket.",
+    "sources": [
+     {
+      "label": "Zoom ZSB-26023",
+      "url": "https://www.zoom.com/en/trust/security-bulletin/ZSB-26023/"
+     }
+    ],
+    "actionBy": "källa",
+    "date": "10 nov 2026",
+    "affects": "Zoom Workplace för Windows från 7.1.0 till före 7.1.8.",
+    "action": "Uppdatera till senaste versionen (7.1.8 eller senare)."
+   }
+  },
+  {
+   "m": "Zoom",
+   "st": "auto",
+   "chip": "Hämtad från källan",
+   "title": "Zoom Rooms för Windows: rättighetshöjning (CVSS 7,8)",
+   "html": "CVE-2026-53409 i versioner före 7.1.0. <a href=\"https://www.zoom.com/en/trust/security-bulletin/ZSB-26011/\">Zoom ZSB-26011</a>",
+   "detail": {
+    "happened": "CVE-2026-53409 (CVSS 7,8): en inloggad användare kan lokalt höja sina rättigheter.",
+    "sources": [
+     {
+      "label": "Zoom ZSB-26011",
+      "url": "https://www.zoom.com/en/trust/security-bulletin/ZSB-26011/"
+     }
+    ],
+    "actionBy": "källa",
+    "date": "14 jul 2026",
+    "affects": "Zoom Rooms för Windows före 7.1.0.",
+    "action": "Uppdatera till senaste versionen (7.1.0 eller senare)."
+   }
+  },
+  {
+   "m": "Q-SYS",
+   "st": "auto",
+   "chip": "Hämtad från källan",
+   "title": "Q-SYS Core: två allvarliga sårbarheter (CVSS 9,9)",
+   "html": "CVE-2026-41528 (fjärrkörning av kod, rättad i Designer 10.2.1) och CVE-2026-41529 (privilegierade åtgärder utan inloggning när Access Control är av). <a href=\"https://insights.acuitybrands.com/psirt/q-sys-core-unauthenticated-remote-code-execution\">Q-SYS: fjärrkörning av kod</a>, <a href=\"https://insights.acuitybrands.com/psirt/q-sys-core-unauthenticated-privileged-operations\">Q-SYS: privilegierade åtgärder</a>",
+   "detail": {
+    "happened": "CVE-2026-41528: en oinloggad angripare kan köra kommandon som root. CVE-2026-41529: privilegierade åtgärder utan inloggning när Access Control är av. Båda CVSS 9,9.",
+    "sources": [
+     {
+      "label": "Q-SYS: fjärrkörning av kod",
+      "url": "https://insights.acuitybrands.com/psirt/q-sys-core-unauthenticated-remote-code-execution"
+     },
+     {
+      "label": "Q-SYS: privilegierade åtgärder",
+      "url": "https://insights.acuitybrands.com/psirt/q-sys-core-unauthenticated-privileged-operations"
+     }
+    ],
+    "actionBy": "källa",
+    "affects": "Q-SYS Core-processorer. För CVE-2026-41528 anger källan både \"lägre än 10.2\" och \"10.2 eller lägre\".",
+    "action": "Uppdatera till Q-SYS Designer 10.2.1 eller senare och slå på Access Control."
+   }
+  },
+  {
+   "m": "Q-SYS",
+   "st": "auto",
+   "chip": "Hämtad från källan",
+   "title": "Q-SYS: fyra säkerhetsmeddelanden, rättningar 29 sep 2026 (CVSS upp till 9,3)",
+   "html": "Fjärrkörning av kod och rättighetshöjning i Core-processorer och kringutrustning. <a href=\"https://insights.acuitybrands.com/psirt/q-sys-devices-remote-code-execution-via-unprotected-endpoint\">Q-SYS: kod via API</a>, <a href=\"https://insights.acuitybrands.com/psirt/q-sys-devices-unnecessary-privileges-via-suid-wrapper\">Q-SYS: SUID-brist</a>, <a href=\"https://insights.acuitybrands.com/psirt/q-sys-peripherals-remote-code-execution-due-to-installation-script\">Q-SYS: paketinstallation</a>, <a href=\"https://insights.acuitybrands.com/psirt/hardcoded-authorization-secrets\">Q-SYS: delade hemligheter</a>",
+   "detail": {
+    "happened": "Fyra brister: fjärrkörning av kod via ett API (CVSS 9,3), rättighetshöjning via ett SUID-program (9,3), delad behörighetsinformation för tjänsten Secure Maintenance & Support (9,3) och installation av paket utan inloggning på kringutrustning (8,8). Q-SYS känner inte till något utnyttjande.",
+    "sources": [
+     {
+      "label": "Q-SYS: kod via API",
+      "url": "https://insights.acuitybrands.com/psirt/q-sys-devices-remote-code-execution-via-unprotected-endpoint"
+     },
+     {
+      "label": "Q-SYS: SUID-brist",
+      "url": "https://insights.acuitybrands.com/psirt/q-sys-devices-unnecessary-privileges-via-suid-wrapper"
+     },
+     {
+      "label": "Q-SYS: paketinstallation",
+      "url": "https://insights.acuitybrands.com/psirt/q-sys-peripherals-remote-code-execution-due-to-installation-script"
+     },
+     {
+      "label": "Q-SYS: delade hemligheter",
+      "url": "https://insights.acuitybrands.com/psirt/hardcoded-authorization-secrets"
+     }
+    ],
+    "actionBy": "källa",
+    "date": "29 sep 2026",
+    "affects": "Core-processorer, NC- och NV-serien, förstärkare och annan kringutrustning. Modellistan finns i varje meddelande.",
+    "action": "Uppdatera till Q-SYS Designer 10.5.0 eller senare (RoomSuite Modular System 1.1.0). Slå på Access Control och lösenordsskydd: SUID-bristen anges för alla versioner."
+   }
+  },
+  {
+   "m": "Jabra",
+   "st": "auto",
+   "chip": "Hämtad från källan",
+   "title": "Jabra PanaCast 40 VBS och 50 VBS: utnyttjad Brotli-sårbarhet rättad",
+   "html": "CVE-2026-111497 är rättad i 40 VBS 5.14.0-21 och 50 VBS 7.13.0. <a href=\"https://www.jabra.com/en-hk/support/release-notes/release-note-jabra-panacast-40-vbs\">Jabra: 40 VBS</a>, <a href=\"https://www.jabra.com/supportpages/jabra-panacast-50-video-bar-system\">Jabra: 50 VBS</a>, <a href=\"https://www.cisa.gov/known-exploited-vulnerabilities-catalog\">CISA: utnyttjade sårbarheter</a>",
+   "detail": {
+    "happened": "CVE-2026-111497 (Brotli) rättas, och ett komprometterat rotcertifikat (emSign ECC Root CA) tas bort. CISA lade sårbarheten i listan över utnyttjade sårbarheter 27 okt 2026.",
+    "sources": [
+     {
+      "label": "Jabra: 40 VBS",
+      "url": "https://www.jabra.com/en-hk/support/release-notes/release-note-jabra-panacast-40-vbs"
+     },
+     {
+      "label": "Jabra: 50 VBS",
+      "url": "https://www.jabra.com/supportpages/jabra-panacast-50-video-bar-system"
+     },
+     {
+      "label": "CISA: utnyttjade sårbarheter",
+      "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog"
+     }
+    ],
+    "actionBy": "källa",
+    "date": "17 nov 2026",
+    "affects": "PanaCast 40 VBS och PanaCast 50 VBS.",
+    "action": "Uppdatera till 5.14.0-21 (40 VBS) eller 7.13.0 (50 VBS)."
+   }
+  },
+  {
+   "m": "Humly",
+   "st": "auto",
+   "chip": "Hämtad från källan",
+   "title": "Humly 2.5.1: utnyttjad Brotli-sårbarhet rättad",
+   "html": "CVE-2026-111497 rättas genom Node.js 22.23.4 i Control Panel och Print Service. <a href=\"https://support.humly.com/release-notes-2.5\">Humly release notes 2.5</a>, <a href=\"https://www.cisa.gov/known-exploited-vulnerabilities-catalog\">CISA: utnyttjade sårbarheter</a>",
+   "detail": {
+    "happened": "CVE-2026-111497 rättas genom Node.js 22.23.4. CISA lade sårbarheten i listan över utnyttjade sårbarheter 27 okt 2026.",
+    "sources": [
+     {
+      "label": "Humly release notes 2.5",
+      "url": "https://support.humly.com/release-notes-2.5"
+     },
+     {
+      "label": "CISA: utnyttjade sårbarheter",
+      "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog"
+     }
+    ],
+    "actionBy": "källa",
+    "date": "26 okt 2026",
+    "affects": "Humly Control Panel och Print Service.",
+    "action": "Uppdatera till 2.5.1 eller senare."
+   }
   },
   {
    "m": "Logitech",
@@ -3198,6 +3643,22 @@
    "date": "2026-10-06",
    "note": "Ny plattform som samlar innehålls- och enhetshantering för digital skyltning.",
    "src": "<a href=\"https://www.allsee-tech.com/digital-signage-blog/introducing-msp-nexus-the-unified-management-platform-for-digital-signage/\">Allsee</a>"
+  },
+  {
+   "m": "Poly Lens",
+   "product": "Poly Lens",
+   "status": "news",
+   "date": "2026-12-15",
+   "note": "Poly Lens får ömsesidig TLS (mTLS) för provisionering. Slås det på gäller det alla enheter i kontot, och enheter som inte klarar mTLS tappar åtkomsten till provisioneringsservern.",
+   "src": "<a href=\"https://info.lens.poly.com/blog/2026/12/15/mtls\">Poly Lens blogg</a>"
+  },
+  {
+   "m": "Teams Pro Management",
+   "product": "Teams Pro Management",
+   "status": "news",
+   "date": "2026-12-16",
+   "note": "Skrivbord får nyttjandeanalys och vyn Analytics & Reports är omgjord.",
+   "src": "<a href=\"https://learn.microsoft.com/en-us/officeupdates/teams-admin\">Microsoft Learn</a>"
   }
  ],
  "upcomingStatus": {
@@ -4034,7 +4495,7 @@
    "m": "Jabra",
    "ver": "7.13.0",
    "date": "17 nov 2026",
-   "src": "<a href=\"https://www.jabra.com/en-gb/support/release-notes/release-note-jabra-panacast-50-video-bar-system\">Jabra release notes</a>",
+   "src": "<a href=\"https://www.jabra.com/supportpages/jabra-panacast-50-video-bar-system\">Jabra support</a>",
    "note": "Föregående utgåva 18 maj 2026: videobar 7.7.0.23 och PanaCast Control 9.10.0-20."
   },
   {
@@ -4042,8 +4503,9 @@
    "kind": "Videobar",
    "stream": null,
    "m": "Jabra",
-   "note": "Ingen egen firmwareversion läst. Jabras sida nämner bara att Jabra Control IP stöds sedan 13 aug 2025.",
-   "src": "<a href=\"https://www.jabra.com/en-gb/support/release-notes/release-note-jabra-panacast-50-video-bar-system\">Jabra release notes</a>"
+   "src": "<a href=\"https://www.jabra.com/en-hk/support/release-notes/release-note-jabra-panacast-40-vbs\">Jabra release notes</a>",
+   "ver": "5.14.0-21",
+   "date": "17 nov 2026"
   },
   {
    "name": "PanaCast 20",
@@ -5450,8 +5912,8 @@
    "kind": "Operativsystem för kameror och ljud",
    "stream": "axis",
    "m": "Axis",
-   "ver": "13.0.123",
-   "date": "14 dec 2026",
+   "ver": "13.1.86",
+   "date": "21 dec 2026",
    "src": "<a href=\"https://help.axis.com/en/axis-os-release-notes\">AXIS OS release notes</a>",
    "note": "Gäller de Axis-produkter som stöds av aktivt spår. Modellistan är inte läst."
   },
@@ -5478,20 +5940,18 @@
    "kind": "Videobar",
    "stream": "bose-pro",
    "m": "Bose Professional",
-   "ver": "1.5",
-   "date": "15 maj 2023",
-   "src": "<a href=\"https://support.bose.com/article/vb1-videobar-software-and-firmware-versions---ka08c000001bufsaaa\">Bose support</a>",
-   "note": "Säljs inte längre enligt Boses supportsida (såld 2021 till 2023). Ingen nyare utgåva listad."
+   "ver": "1.5.1",
+   "src": "<a href=\"https://boseprofessional.com/products/videobars/vb1/videobar-vb1\">Bose Professional</a>",
+   "note": "Datum ej angivet. Bose länkar release notes för 1.5, inte för 1.5.1."
   },
   {
    "name": "Videobar VB-S",
    "kind": "Videobar",
    "stream": "bose-pro",
    "m": "Bose Professional",
-   "ver": "1.1.2",
-   "date": "2 maj 2023",
-   "src": "<a href=\"https://support.bose.com/article/vbs-videobar-software-and-firmware-versions---ka08c000001bufsaaa\">Bose support</a>",
-   "note": "Säljs inte längre enligt Boses supportsida (såld 2022 till 2023). Ingen nyare utgåva listad."
+   "ver": "1.2",
+   "src": "<a href=\"https://www.boseprofessional.com/en-us/bose-videobar-vb-s\">Bose Professional</a>",
+   "note": "Datum ej angivet."
   },
   {
    "name": "ADECIA",
