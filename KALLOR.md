@@ -37,10 +37,11 @@ Utöver listan hämtar egna skript: CISA KEV, Shure, Yealink och Newline.
 | Biamp | biamp-camera-controller | https://support.biamp.com/Parl%C3%A9/Biamp_Camera_Controller_Software/Biamp_Camera_Controller_Release_Notes |
 | Microsoft | teams-rooms-windows | https://learn.microsoft.com/en-us/microsoftteams/rooms/rooms-release-note |
 | Crestron XiO Cloud | crestron-xio | https://docs.crestron.com/en-us/8214/Content/Topics/Home.htm |
+| Lenovo | lenovo-thinksmart | https://smartsupport.lenovo.com/se/sv/ (ThinkSmart nedladdningar) |
 
 ## Inte bevakade eller kräver manuell kontroll
 
 - Shure: ingen lista över säkerhetsmeddelanden hittad.
-- Lenovo: sidan tillåter inte automatisk läsning.
+- Lenovo: ThinkSmart Manager-artikeln på support.lenovo.com läses inte automatiskt (robots.txt). Nedladdningarna på smartsupport.lenovo.com bevakas.
 - Sennheiser TCC M: releasedatum inte läst.
 - Ej genomgångna i december 2026: bland andra Samsung, LG, EPOS, AMX, Philips, Yamaha, AVer, Google och Webex (nya källor).

@@ -579,13 +579,13 @@
    "id": "lenovo-thinksmart",
    "g": "hw",
    "m": "Lenovo",
-   "who": "Lenovo<small>ThinkSmart Bar och Core</small>",
-   "ver": "Ingen version hämtad ännu",
-   "verNote": "",
-   "date": "–",
+   "who": "Lenovo<small>ThinkSmart Core Gen 2, Hub 3 och Tiny (BIOS)</small>",
+   "ver": "Core Gen 2: BIOS M5JKT1BA",
+   "verNote": "Hub 3: M6VKT0FA. Tiny Kit: M5MKT0EA",
+   "date": "11 dec 2026",
    "dateNote": "",
-   "st": "warn",
-   "src": "<a href=\"https://support.lenovo.com/np/en/solutions/ht516025\">Lenovo support</a>",
+   "st": "auto",
+   "src": "<a href=\"https://smartsupport.lenovo.com/se/sv/products/smart/smart-collaboration/thinksmart-core-gen-2-teams/downloads/ds572540\">Lenovo, Core Gen 2</a>, <a href=\"https://smartsupport.lenovo.com/se/sv/products/smart/smart-collaboration/thinksmart-hub-3/downloads/ds583679\">Hub 3</a>, <a href=\"https://smartsupport.lenovo.com/se/sv/products/smart/smart-collaboration/thinksmart-tiny-kit/downloads/ds569839\">Tiny Kit</a>",
    "sum": null,
    "reviewed": false
   },
@@ -745,12 +745,12 @@
    "g": "pl",
    "m": "Lenovo",
    "who": "Lenovo<small>ThinkSmart Manager, hantering av enheter</small>",
-   "ver": "Release 26.10",
+   "ver": "Management Service 26.10.1.5",
    "verNote": "",
-   "date": "14 nov 2026",
+   "date": "1 dec 2026",
    "dateNote": "",
    "st": "auto",
-   "src": "<a href=\"https://support.lenovo.com/us/en/solutions/HT514042\">Lenovo release notes</a>",
+   "src": "<a href=\"https://smartsupport.lenovo.com/se/sv/products/smart/smart-collaboration/thinksmart-bar/downloads/ds542392\">Lenovo, nedladdning</a>",
    "sum": null,
    "reviewed": false
   },
@@ -1752,6 +1752,30 @@
    "url": "https://support.owllabs.com/s/knowledge/meeting-owl-5-pro-software-release-notes"
   },
   {
+   "m": "Lenovo",
+   "text": "ThinkSmart Core Gen 2 BIOS M5JKT1BA",
+   "sort": "2026-12-11",
+   "date": "11 dec 2026",
+   "st": "auto",
+   "url": "https://smartsupport.lenovo.com/se/sv/products/smart/smart-collaboration/thinksmart-core-gen-2-teams/downloads/ds572540"
+  },
+  {
+   "m": "Lenovo",
+   "text": "ThinkSmart Hub 3 BIOS M6VKT0FA",
+   "sort": "2026-12-11",
+   "date": "11 dec 2026",
+   "st": "auto",
+   "url": "https://smartsupport.lenovo.com/se/sv/products/smart/smart-collaboration/thinksmart-hub-3/downloads/ds583679"
+  },
+  {
+   "m": "Lenovo",
+   "text": "ThinkSmart Tiny Kit BIOS M5MKT0EA",
+   "sort": "2026-12-11",
+   "date": "11 dec 2026",
+   "st": "auto",
+   "url": "https://smartsupport.lenovo.com/se/sv/products/smart/smart-collaboration/thinksmart-tiny-kit/downloads/ds569839"
+  },
+  {
    "m": "Microsoft",
    "text": "Teams Rooms Windows 5.7.208.0",
    "sort": "2026-12-10",
@@ -1822,6 +1846,14 @@
    "date": "1 dec 2026",
    "st": "auto",
    "url": "https://www.shure.com/en-US/support/downloads/software-firmware-archive"
+  },
+  {
+   "m": "Lenovo",
+   "text": "ThinkSmart Management Service 26.10.1.5",
+   "sort": "2026-12-01",
+   "date": "1 dec 2026",
+   "st": "auto",
+   "url": "https://smartsupport.lenovo.com/se/sv/products/smart/smart-collaboration/thinksmart-bar/downloads/ds542392"
   },
   {
    "m": "Biamp",
@@ -2342,6 +2374,14 @@
    "date": "14 sep 2026",
    "st": "auto",
    "url": "https://support.yealink.com/products/video-conferencing-product/ctp25/01985ea6e8ee75c7bc68a537d5efe6b3?resourceType=1"
+  },
+  {
+   "m": "Lenovo",
+   "text": "ThinkSmart One BIOS M4QKT20A",
+   "sort": "2026-09-14",
+   "date": "14 sep 2026",
+   "st": "auto",
+   "url": "https://smartsupport.lenovo.com/se/sv/products/smart/smart-collaboration/thinksmart-one-microsoft-teams-rooms/downloads/ds559879"
   },
   {
    "m": "Yealink",
@@ -4447,41 +4487,81 @@
    "kind": "Hanteringsplattform",
    "stream": "lenovo-manager",
    "m": "Lenovo",
-   "ver": "Release 26.10",
-   "date": "14 nov 2026",
-   "src": "<a href=\"https://support.lenovo.com/us/en/solutions/HT514042\">Lenovo ThinkSmart Manager release notes</a>"
+   "ver": "26.10.1.5",
+   "date": "1 dec 2026",
+   "src": "<a href=\"https://smartsupport.lenovo.com/se/sv/products/smart/smart-collaboration/thinksmart-bar/downloads/ds542392\">Lenovo, nedladdning</a>"
   },
   {
    "name": "ThinkSmart Bar",
    "kind": "Videobar",
    "stream": "lenovo-thinksmart",
    "m": "Lenovo",
-   "src": "<a href=\"https://support.lenovo.com/us/en/solutions/HT514042\">Lenovo ThinkSmart Manager release notes</a>",
-   "note": "Firmware för enheten hanteras via ThinkSmart Manager eller Windows Update. Ingen separat versionslista per enhet hittad."
+   "src": "<a href=\"https://smartsupport.lenovo.com/se/sv/products/smart/smart-collaboration/thinksmart-bar/downloads/driver-list\">Lenovo, nedladdningar</a>",
+   "note": "Ingen firmware listad på Lenovos nedladdningssida för Bar och Bar XL."
   },
   {
    "name": "ThinkSmart Bar 180",
    "kind": "Videobar",
    "stream": "lenovo-thinksmart",
    "m": "Lenovo",
-   "src": "<a href=\"https://support.lenovo.com/us/en/solutions/HT514042\">Lenovo ThinkSmart Manager release notes</a>",
-   "note": "Firmware uppdateras med Lenovos Firmware Updater Utility. Versionsnummer inte publicerat på supportsidan."
+   "src": "<a href=\"https://smartsupport.lenovo.com/se/sv/products/smart/smart-collaboration/thinksmart-bar-180/downloads/ds568250\">Lenovo, Firmware Updater</a>",
+   "note": "Firmware uppdateras med Lenovos Firmware Updater Utility.",
+   "ver": "9.3.6.2",
+   "date": "11 mar 2026"
   },
   {
-   "name": "ThinkSmart Core och Core Gen 2",
+   "name": "ThinkSmart Core Gen 2",
    "kind": "Rumsdator",
    "stream": "lenovo-thinksmart",
    "m": "Lenovo",
-   "src": "<a href=\"https://support.lenovo.com/us/en/solutions/HT514042\">Lenovo ThinkSmart Manager release notes</a>",
-   "note": "Firmware för enheten hanteras via ThinkSmart Manager eller Windows Update. Ingen separat versionslista per enhet hittad."
+   "ver": "BIOS M5JKT1BA",
+   "date": "11 dec 2026",
+   "src": "<a href=\"https://smartsupport.lenovo.com/se/sv/products/smart/smart-collaboration/thinksmart-core-gen-2-teams/downloads/ds572540\">Lenovo, BIOS</a>"
   },
   {
-   "name": "ThinkSmart Hub och Hub Gen 3",
+   "name": "ThinkSmart Core",
    "kind": "Rumsdator",
    "stream": "lenovo-thinksmart",
    "m": "Lenovo",
-   "src": "<a href=\"https://support.lenovo.com/us/en/solutions/HT514042\">Lenovo ThinkSmart Manager release notes</a>",
-   "note": "Firmware för enheten hanteras via ThinkSmart Manager eller Windows Update. Ingen separat versionslista per enhet hittad."
+   "ver": "BIOS M4CKT22A",
+   "date": "17 jul 2026",
+   "src": "<a href=\"https://smartsupport.lenovo.com/se/sv/products/smart/smart-collaboration/thinksmart-core-device-basic/downloads/ds551423\">Lenovo, BIOS</a>"
+  },
+  {
+   "name": "ThinkSmart One och One Pro",
+   "kind": "Rumsdator",
+   "stream": "lenovo-thinksmart",
+   "m": "Lenovo",
+   "ver": "BIOS M4QKT20A",
+   "date": "14 sep 2026",
+   "src": "<a href=\"https://smartsupport.lenovo.com/se/sv/products/smart/smart-collaboration/thinksmart-one-microsoft-teams-rooms/downloads/ds559879\">Lenovo, BIOS</a>"
+  },
+  {
+   "name": "ThinkSmart Hub 3",
+   "kind": "Rumsdator",
+   "stream": "lenovo-thinksmart",
+   "m": "Lenovo",
+   "ver": "BIOS M6VKT0FA",
+   "date": "11 dec 2026",
+   "src": "<a href=\"https://smartsupport.lenovo.com/se/sv/products/smart/smart-collaboration/thinksmart-hub-3/downloads/ds583679\">Lenovo, BIOS</a>"
+  },
+  {
+   "name": "ThinkSmart Hub (Teams och Zoom)",
+   "kind": "Rumsdator",
+   "stream": "lenovo-thinksmart",
+   "m": "Lenovo",
+   "ver": "BIOS M2XKT2FA",
+   "date": "28 apr 2026",
+   "src": "<a href=\"https://smartsupport.lenovo.com/se/sv/products/smart/smart-collaboration/thinksmart-hub-teams/downloads/ds546666\">Lenovo, BIOS</a>"
+  },
+  {
+   "name": "ThinkSmart Tiny Kit",
+   "kind": "Rumsdator",
+   "stream": "lenovo-thinksmart",
+   "m": "Lenovo",
+   "ver": "BIOS M5MKT0EA",
+   "date": "11 dec 2026",
+   "src": "<a href=\"https://smartsupport.lenovo.com/se/sv/products/smart/smart-collaboration/thinksmart-tiny-kit/downloads/ds569839\">Lenovo, BIOS</a>"
   },
   {
    "name": "PanaCast 50",

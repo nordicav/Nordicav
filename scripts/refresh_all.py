@@ -55,6 +55,10 @@ SOURCES += [
  ('crestron-xio', 'Crestron XiO Cloud', 'https://docs.crestron.com/en-us/8214/Content/Topics/Home.htm', lines(r'/version \d+\.\d+/i', 3, 5)),
 ]
 
+# Lenovo ThinkSmart: sidans egen nedladdningslista (robots.txt tillåter /se/sv). Bara BIOS, firmware och Management Service.
+LENOVO_JS = r"""(async()=>{const out=[];for(const p of ['thinksmart-bar','thinksmart-bar-180','thinksmart-core-gen-2-teams','thinksmart-core-device-basic','thinksmart-hub-3','thinksmart-hub-teams','thinksmart-one-microsoft-teams-rooms','thinksmart-tiny-kit']){const j=await fetch('/se/sv/api/v4/downloads/drivers?productId='+encodeURIComponent('smart/smart-collaboration/'+p)).then(r=>r.json());for(const x of (j.body?.DownloadItems||[])){if(!/bios (for|update)|^bios|firmware updater|management service/i.test(x.Title))continue;const f=(x.Files||[]).filter(f=>!/TXT|PDF|HTM/i.test(f.TypeString)).sort((a,b)=>b.Date.Unix-a.Date.Unix)[0];if(f)out.push(x.DocId+' | '+f.Version+' | '+new Date(f.Date.Unix).toISOString().slice(0,10)+' | '+x.Title.replace(/\s+/g,' ').slice(0,90))}await new Promise(r=>setTimeout(r,500))}return [...new Set(out)].sort().join('\n')})()"""
+SOURCES += [('lenovo-thinksmart', 'Lenovo', 'https://smartsupport.lenovo.com/se/sv/products/smart/smart-collaboration/thinksmart-bar/downloads/driver-list', LENOVO_JS)]
+
 def run(script):
     r = subprocess.run([sys.executable, os.path.join(root, 'scripts', script)], capture_output=True, text=True)
     print(script, 'rc=%d' % r.returncode, (r.stdout + r.stderr).strip()[-300:])
