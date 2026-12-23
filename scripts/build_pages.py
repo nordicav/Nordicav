@@ -2,6 +2,7 @@
 """Bygger statiska leverantörssidor (leverantor/<namn>/), leverantörsindex, sitemap.xml och robots.txt ur data.json och kev.json.
 Uppdaterar också länklistan och titeln i index.html. Använder bara standardbiblioteket. Körs efter build_feed.py:
     python3 scripts/build_pages.py
+Svenska sidor ligger i leverantor/, engelska i leverantor/en/. Översättningen tas ur i18n/en.json (data) och EN nedan (mallens egna texter).
 Sidor för leverantörer där ingen version är läst får noindex så att sökmotorer inte ser tomma sidor."""
 import json, os, re, html, datetime
 
@@ -19,6 +20,72 @@ except Exception:
     PROV = {}
 MON = {'jan': 1, 'feb': 2, 'mar': 3, 'apr': 4, 'maj': 5, 'jun': 6, 'jul': 7, 'aug': 8, 'sep': 9, 'okt': 10, 'nov': 11, 'dec': 12}
 MONN = ['jan', 'feb', 'mar', 'apr', 'maj', 'jun', 'jul', 'aug', 'sep', 'okt', 'nov', 'dec']
+
+
+LANG = 'sv'
+try:
+    _I18N = json.load(open(os.path.join(root, 'i18n', 'en.json'), encoding='utf-8'))
+except Exception:
+    _I18N = {'data': {}, 'ui': {}}
+MONEN = ['Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun', 'Jul', 'Aug', 'Sep', 'Oct', 'Nov', 'Dec']
+_DRE = re.compile(r'^(\d{1,2}(?:–\d{1,2})? )?(jan|feb|mars?|apr|maj|juni?|juli?|aug|sep|okt|nov|dec)[a-z]* (\d{4})$', re.I)
+
+# mallens egna texter: svenska -> engelska
+EN = {
+    'Säkerhet': 'Security', 'Påverkar drift': 'Affects operations', 'Nytt': 'New', 'Rättat': 'Fixed',
+    'Huvudmeny': 'Main menu', 'AVradar, startsidan': 'AVradar, home', 'Startsidan': 'Home', 'Alla leverantörer': 'All vendors', 'Leverantörer': 'Vendors',
+    'AVradar, nya släpp': 'AVradar, new releases', 'Att se upp med': 'Watch out for',
+    'Uppgifterna är hämtade från tillverkarnas publika sidor och sammanfattningarna är AI-skrivna och inte granskade. Läs alltid tillverkarens egen release note innan du uppdaterar. AVradar tar med professionell mötesrumsutrustning, inte konsumentprodukter. Data uppdaterad %s.':
+        'The information comes from the manufacturers\' public pages, and the summaries are AI-written and not reviewed. Always read the manufacturer\'s own release note before you update. AVradar covers professional meeting room equipment, not consumer products. Data updated %s.',
+    ' Vissa rader är inlästa manuellt.': ' Some rows were entered manually.', ' Ej läsbara senast: %d.': ' Could not be read last time: %d.',
+    'Kontrolleras varje natt': 'Checked every night', 'Senast %s.%s%s': 'Last %s.%s%s', 'Delvis automatisk': 'Partly automatic',
+    'Releaselistan kontrolleras varje natt, senast %s. Tabellraderna uppdateras manuellt.': 'The release list is checked every night, last %s. The table rows are updated manually.',
+    'Automatisk firmwarekontroll: ej tillgänglig': 'Automatic firmware check: not available', 'Ingen offentlig firmwarelista hittad.': 'No public firmware list found.',
+    'Inläst manuellt': 'Entered manually', 'Kontrolleras inte automatiskt. Öppna källan för aktuell version.': 'Not checked automatically. Open the source for the current version.',
+    'Inte läst': 'Not read', 'Ingen version är inläst.': 'No version has been read.', 'Delvis kontrollerad': 'Partly checked',
+    'CISA:s lista över utnyttjade sårbarheter kontrolleras varje natt, senast %s. Tillverkarens egna besked läses manuellt.': 'CISA\'s list of exploited vulnerabilities is checked every night, last %s. The manufacturer\'s own advisories are read manually.',
+    'Inte fullständigt kontrollerad': 'Not fully checked', 'Tillverkarens egna besked är inte inlästa. Att inget visas betyder inte att inget finns.': 'The manufacturer\'s own advisories have not been read. Nothing shown does not mean there is nothing.',
+    'Kontrolleras inte automatiskt.': 'Not checked automatically.', 'Inte inläst': 'Not entered', 'Livscykel': 'Lifecycle', 'Certifiering': 'Certification', 'Produktnyheter': 'Product news', 'Datastatus': 'Data status',
+    '%s firmware och release notes: senaste versioner | AVradar': '%s firmware and release notes: latest versions | AVradar',
+    '%s: produkter och firmware | AVradar': '%s: products and firmware | AVradar',
+    '%s: senast publicerade version %s%s. Produkter, firmware, release notes, säkerhetsläge och nyheter samlade för tekniker.': '%s: latest published version %s%s. Products, firmware, release notes, security status and news collected for technicians.',
+    '%s: produkter och firmware för mötesrum. AVradar har ännu inte läst någon version från tillverkaren.': '%s: meeting room products and firmware. AVradar has not yet read any version from the manufacturer.',
+    '%s firmware och produkter': '%s firmware and products',
+    'Senast publicerade version: <b>%s</b>%s. AVradar har läst %d av %d spår för %s. %s': 'Latest published version: <b>%s</b>%s. AVradar has read %d of %d release tracks for %s. %s',
+    'Det finns nya uppgifter de senaste två veckorna.': 'There is new information from the last two weeks.', 'Inget nytt de senaste två veckorna.': 'Nothing new in the last two weeks.',
+    'AVradar har inte läst någon version från %s ännu. Produkterna nedan är listade, men utan versionsuppgifter. Använd tillverkarens egen sida för nuvarande firmware.': 'AVradar has not read any version from %s yet. The products below are listed without version information. Use the manufacturer\'s own page for current firmware.',
+    'ISE 2027, Barcelona: stand %s.': 'ISE 2027, Barcelona: booth %s.', 'Senaste versioner%s': 'Latest versions%s', ', nyast först': ', newest first',
+    'Version': 'Version', 'Datum': 'Date', 'Källa': 'Source', 'Nytt senaste två veckorna': 'New in the last two weeks', 'Hämtad från källan': 'Retrieved from the source', 'Behöver kontrolleras': 'Needs checking',
+    'Kontrollerad %s': 'Checked %s', 'Sammanfattning (AI-skriven, ej granskad)': 'Summary (AI-written, not reviewed)', 'Produkter och deras firmware': 'Products and their firmware',
+    'Senast publicerad:': 'Latest published:', 'Enhetsspecifikt stöd för %s är ännu inte verifierat.': 'Device-specific support for %s has not been verified yet.', 'den versionen': 'that version',
+    'Version inte läst för just den här produkten': 'Version not read for this particular product', 'Versionshistorik': 'Version history',
+    'Listan är inte komplett: äldre versioner och produkter vi inte har läst saknas.': 'The list is not complete: older versions and products we have not read are missing.',
+    '%s, tillagd i CISA:s lista över utnyttjade sårbarheter %s': '%s, added to CISA\'s list of exploited vulnerabilities %s', 'CISA KEV hämtad %s.': 'CISA KEV retrieved %s.',
+    'Nyheter från tillverkaren': 'News from the manufacturer', 'Utgående produkter': 'End-of-life products',
+    'Leverantörer av mötesrumsutrustning: firmware och release notes | AVradar': 'Meeting room equipment vendors: firmware and release notes | AVradar',
+    'Alla leverantörer i AVradar: videobars, kameror, ljud, styrsystem, plattformar, rumsbokning och hanteringsverktyg, med senaste kända firmware.': 'All vendors in AVradar: video bars, cameras, audio, control systems, platforms, room booking and management tools, with the latest known firmware.',
+    'Översikt': 'Overview', 'Leverantörer och deras firmware': 'Vendors and their firmware',
+    'Välj en tillverkare för att se produkter, senaste versioner, release notes och säkerhetsläge. Sidor där vi ännu inte har läst någon version är markerade.': 'Choose a manufacturer to see products, latest versions, release notes and security status. Pages where we have not yet read any version are marked.',
+    'Senast uppdaterade': 'Recently updated', 'inte läst': 'not read',
+}
+
+
+def _(s):
+    """Mallens egna texter."""
+    return EN[s] if LANG == 'en' else s
+
+
+def tr(s):
+    """Texter ur data. Saknas översättningen visas originalet."""
+    if LANG == 'sv' or not isinstance(s, str) or not s:
+        return s
+    r = _I18N['data'].get(s, _I18N['ui'].get(s.strip()))
+    if r is not None:
+        return r
+    m = _DRE.match(s)
+    if m:
+        return '%s%s %s' % (m.group(1) or '', MONEN[MONN.index(m.group(2).lower()[:3])], m.group(3))
+    return s
 
 
 def esc(s):
@@ -45,7 +112,7 @@ def pdate(s):
 
 def sd(iso):
     y, mo, d = iso.split('-')
-    return '%d %s %s' % (int(d), MONN[int(mo) - 1], y)
+    return '%d %s %s' % (int(d), (MONEN if LANG == 'en' else MONN)[int(mo) - 1], y)
 
 
 def strip(s):
@@ -128,33 +195,37 @@ ul.plain b{font-weight:600}
 """
 
 
-def head(title, desc, path, robots=None, ld=None, depth=2):
+def head(title, desc, path, robots=None, ld=None, depth=2, index=False):
     rel = '../' * depth
     url = BASE + path
-    h = ['<!doctype html><html lang="sv"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">',
+    sub = path.replace('leverantor/en/', '').replace('leverantor/', '')
+    other = 'leverantor/' + ('' if LANG == 'en' else 'en/') + sub
+    h = ['<!doctype html><html lang="%s"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">' % LANG,
          '<title>%s</title>' % esc(title), '<meta name="description" content="%s">' % esc(desc),
-         '<link rel="canonical" href="%s">' % esc(url)]
+         '<link rel="canonical" href="%s">' % esc(url),
+         '<link rel="alternate" hreflang="sv" href="%sleverantor/%s"><link rel="alternate" hreflang="en" href="%sleverantor/en/%s">' % (BASE, sub, BASE, sub)]
     if robots:
         h.append('<meta name="robots" content="%s">' % robots)
-    h += ['<meta property="og:type" content="website"><meta property="og:locale" content="sv_SE"><meta property="og:site_name" content="AVradar">',
+    h += ['<meta property="og:type" content="website"><meta property="og:locale" content="%s"><meta property="og:site_name" content="AVradar">' % ('en_GB' if LANG == 'en' else 'sv_SE'),
           '<meta property="og:title" content="%s"><meta property="og:description" content="%s"><meta property="og:url" content="%s">' % (esc(title), esc(desc), esc(url)),
-          '<link rel="alternate" type="application/atom+xml" title="AVradar, nya släpp" href="%sfeed.xml">' % rel,
-          '<link rel="stylesheet" href="%ssida.css">' % ('../' if depth == 2 else '')]
+          '<link rel="alternate" type="application/atom+xml" title="%s" href="%sfeed.xml">' % (_('AVradar, nya släpp'), rel),
+          '<link rel="stylesheet" href="%ssida.css">' % ('../' * (depth - 1))]
     if ld:
         h.append('<script type="application/ld+json">%s</script>' % json.dumps(ld, ensure_ascii=False).replace('<', '\\u003c'))
     h.append('</head><body>')
-    h.append('<header class="bar"><div class="wrap"><a class="logo" href="%s" aria-label="AVradar, startsidan"><span aria-hidden="true">AV</span><span class="rd" aria-hidden="true">radar</span><i aria-hidden="true">.</i></a>'
-             '<nav aria-label="Huvudmeny"><a href="%s">Startsidan</a><a href="%s">Alla leverantörer</a><a href="%s#sakerhet">Säkerhet</a></nav></div></header><main class="wrap">'
-             % (rel, rel, ('../' if depth == 2 else '') , rel))
+    h.append('<header class="bar"><div class="wrap"><a class="logo" href="%s" aria-label="%s"><span aria-hidden="true">AV</span><span class="rd" aria-hidden="true">radar</span><i aria-hidden="true">.</i></a>'
+             '<nav aria-label="%s"><a href="%s">%s</a><a href="%s">%s</a><a href="%s#sakerhet">%s</a><a href="%s%s" hreflang="%s">%s</a></nav></div></header><main class="wrap">'
+             % (rel, _('AVradar, startsidan'), _('Huvudmeny'), rel, _('Startsidan'), '' if index else '../', _('Alla leverantörer'), rel, _('Säkerhet'),
+                rel, other, 'sv' if LANG == 'en' else 'en', 'Svenska' if LANG == 'en' else 'English'))
     return ''.join(h)
 
 
-FOOT = ('<p class="fine">Uppgifterna är hämtade från tillverkarnas publika sidor och sammanfattningarna är AI-skrivna och inte granskade. Läs alltid tillverkarens egen release note innan du uppdaterar. '
-        'AVradar tar med professionell mötesrumsutrustning, inte konsumentprodukter. Data uppdaterad %s.</p></main></body></html>' % sd(UPD))
+def foot():
+    return ('<p class="fine">%s</p></main></body></html>' % (_('Uppgifterna är hämtade från tillverkarnas publika sidor och sammanfattningarna är AI-skrivna och inte granskade. Läs alltid tillverkarens egen release note innan du uppdaterar. AVradar tar med professionell mötesrumsutrustning, inte konsumentprodukter. Data uppdaterad %s.') % sd(UPD)))
 
 
 def conflict_box(c):
-    return '<div class="cfl"><b>Att se upp med</b>%s %s <a href="%s" rel="noopener">Bulletin</a></div>' % (esc(c['text']), esc(c.get('extra', '')), esc(c['url']))
+    return '<div class="cfl"><b>%s</b>%s %s <a href="%s" rel="noopener">Bulletin</a></div>' % (_('Att se upp med'), esc(tr(c['text'])), esc(tr(c.get('extra', ''))), esc(c['url']))
 
 
 def data_status(k, rows, eol, news, sec, kev):
@@ -166,31 +237,31 @@ def data_status(k, rows, eol, news, sec, kev):
     arch = last(('firmware_archive',))
     hand = any(not r['ver'].startswith('Ingen version') for r in rows)
     if fw:
-        manual = ' Vissa rader är inlästa manuellt.' if any(not r.get('checked') and not r['ver'].startswith('Ingen version') for r in rows) else ''
-        miss = ' Ej läsbara senast: %d.' % len(failed) if failed else ''
-        f = ('warn' if failed else 'ok', 'Kontrolleras varje natt', 'Senast %s.%s%s' % (sd(fw), miss, manual))
+        manual = _(' Vissa rader är inlästa manuellt.') if any(not r.get('checked') and not r['ver'].startswith('Ingen version') for r in rows) else ''
+        miss = _(' Ej läsbara senast: %d.') % len(failed) if failed else ''
+        f = ('warn' if failed else 'ok', _('Kontrolleras varje natt'), _('Senast %s.%s%s') % (sd(fw), miss, manual))
     elif arch:
-        f = ('warn', 'Delvis automatisk', 'Releaselistan kontrolleras varje natt, senast %s. Tabellraderna uppdateras manuellt.' % sd(arch))
+        f = ('warn', _('Delvis automatisk'), _('Releaselistan kontrolleras varje natt, senast %s. Tabellraderna uppdateras manuellt.') % sd(arch))
     elif k == 'Allsee':
-        f = ('off', 'Automatisk firmwarekontroll: ej tillgänglig', 'Ingen offentlig firmwarelista hittad.')
+        f = ('off', _('Automatisk firmwarekontroll: ej tillgänglig'), _('Ingen offentlig firmwarelista hittad.'))
     elif hand:
-        f = ('warn', 'Inläst manuellt', 'Kontrolleras inte automatiskt. Öppna källan för aktuell version.')
+        f = ('warn', _('Inläst manuellt'), _('Kontrolleras inte automatiskt. Öppna källan för aktuell version.'))
     else:
-        f = ('off', 'Inte läst', 'Ingen version är inläst.')
+        f = ('off', _('Inte läst'), _('Ingen version är inläst.'))
     kv = KV['fetched_at'] if KV else None
     if kv and (sec or kev):
-        s = ('warn', 'Delvis kontrollerad', 'CISA:s lista över utnyttjade sårbarheter kontrolleras varje natt, senast %s. Tillverkarens egna besked läses manuellt.' % sd(kv))
+        s = ('warn', _('Delvis kontrollerad'), _('CISA:s lista över utnyttjade sårbarheter kontrolleras varje natt, senast %s. Tillverkarens egna besked läses manuellt.') % sd(kv))
     else:
-        s = ('off', 'Inte fullständigt kontrollerad', 'Tillverkarens egna besked är inte inlästa. Att inget visas betyder inte att inget finns.')
-    man = lambda x: ('warn', 'Inläst manuellt', 'Kontrolleras inte automatiskt.') if x else ('off', 'Inte inläst', '')
+        s = ('off', _('Inte fullständigt kontrollerad'), _('Tillverkarens egna besked är inte inlästa. Att inget visas betyder inte att inget finns.'))
+    man = lambda x: ('warn', _('Inläst manuellt'), _('Kontrolleras inte automatiskt.')) if x else ('off', _('Inte inläst'), '')
     cert = [e for e in eol if e.get('status') == 'cert']
-    out = [('Firmware', f), ('Säkerhet', s), ('Livscykel', man([e for e in eol if e.get('status') != 'cert'])), ('Certifiering', man(cert)), ('Produktnyheter', man(news))]
-    return '<section><h2>Datastatus</h2><div class="card"><ul class="plain ds">%s</ul></div></section>' % ''.join(
-        '<li class="d-%s"><span><i aria-hidden="true"></i><b>%s</b> %s</span><span class="small">%s</span></li>' % (c, a, esc(t), esc(x)) for a, (c, t, x) in out)
+    out = [('Firmware', f), (_('Säkerhet'), s), (_('Livscykel'), man([e for e in eol if e.get('status') != 'cert'])), (_('Certifiering'), man(cert)), (_('Produktnyheter'), man(news))]
+    return '<section><h2>%s</h2><div class="card"><ul class="plain ds">%s</ul></div></section>' % (_('Datastatus'), ''.join(
+        '<li class="d-%s"><span><i aria-hidden="true"></i><b>%s</b> %s</span><span class="small">%s</span></li>' % (c, a, esc(t), esc(x)) for a, (c, t, x) in out))
 
 
 def vendor_page(k):
-    name = N[k]
+    name = tr(N[k])
     rows_all = [r for r in D['rows'] if r['m'] == k]
     rows = [r for r in rows_all if not r['id'].endswith('-prev')]
     prev = [r for r in rows_all if r['id'].endswith('-prev')]
@@ -207,137 +278,152 @@ def vendor_page(k):
     sec = [s for s in D.get('security', []) if s.get('m') == k]
     anynew = any(r['_new'] for r in rows)
     latest = srt[0] if read else None
-    title = ('%s firmware och release notes: senaste versioner | AVradar' % name) if read else ('%s: produkter och firmware | AVradar' % name)
+    title = (_('%s firmware och release notes: senaste versioner | AVradar') % name) if read else (_('%s: produkter och firmware | AVradar') % name)
     if latest:
         who0 = split_who(latest['who'])[0]
-        desc = '%s: senast publicerade version %s%s. Produkter, firmware, release notes, säkerhetsläge och nyheter samlade för tekniker.' % (name, latest['ver'], (' (' + latest['date'] + ')') if latest['_d'] else '')
+        desc = _('%s: senast publicerade version %s%s. Produkter, firmware, release notes, säkerhetsläge och nyheter samlade för tekniker.') % (name, tr(latest['ver']), (' (' + tr(latest['date']) + ')') if latest['_d'] else '')
     else:
-        desc = '%s: produkter och firmware för mötesrum. AVradar har ännu inte läst någon version från tillverkaren.' % name
-    path = 'leverantor/%s/' % slug(k)
+        desc = _('%s: produkter och firmware för mötesrum. AVradar har ännu inte läst någon version från tillverkaren.') % name
+    base = 'leverantor/en/' if LANG == 'en' else 'leverantor/'
+    path = base + slug(k) + '/'
     ld = {'@context': 'https://schema.org', '@type': 'BreadcrumbList', 'itemListElement': [
         {'@type': 'ListItem', 'position': 1, 'name': 'AVradar', 'item': BASE},
-        {'@type': 'ListItem', 'position': 2, 'name': 'Leverantörer', 'item': BASE + 'leverantor/'},
+        {'@type': 'ListItem', 'position': 2, 'name': _('Leverantörer'), 'item': BASE + base},
         {'@type': 'ListItem', 'position': 3, 'name': name, 'item': BASE + path}]}
-    o = [head(title, desc, path, None if read else 'noindex,follow', ld)]
-    o.append('<p class="crumbs"><a href="../../">AVradar</a> / <a href="../">Leverantörer</a> / %s</p>' % esc(name))
-    o.append('<section><span class="lbl">%s</span><h1>%s firmware och produkter</h1>' % (esc(GROUP[k]), esc(name)))
+    o = [head(title, desc, path, None if read else 'noindex,follow', ld, depth=3 if LANG == 'en' else 2)]
+    o.append('<p class="crumbs"><a href="%s">AVradar</a> / <a href="../">%s</a> / %s</p>' % ('../' * (3 if LANG == 'en' else 2), _('Leverantörer'), esc(name)))
+    o.append('<section><span class="lbl">%s</span><h1>%s</h1>' % (esc(tr(GROUP[k])), _('%s firmware och produkter') % esc(name)))
     if read:
-        o.append('<p class="lead">Senast publicerade version: <b>%s</b>%s. AVradar har läst %d av %d spår för %s. %s</p>' % (
-            esc(latest['ver']), (', ' + esc(latest['date'])) if latest['_d'] else '', len(read), len(rows), esc(name),
-            ('Det finns nya uppgifter de senaste två veckorna.' if anynew else 'Inget nytt de senaste två veckorna.')))
+        o.append('<p class="lead">%s</p>' % (_('Senast publicerade version: <b>%s</b>%s. AVradar har läst %d av %d spår för %s. %s') % (
+            esc(tr(latest['ver'])), (', ' + esc(tr(latest['date']))) if latest['_d'] else '', len(read), len(rows), esc(name),
+            _('Det finns nya uppgifter de senaste två veckorna.' if anynew else 'Inget nytt de senaste två veckorna.'))))
     else:
-        o.append('<p class="lead">AVradar har inte läst någon version från %s ännu. Produkterna nedan är listade, men utan versionsuppgifter. Använd tillverkarens egen sida för nuvarande firmware.</p>' % esc(name))
+        o.append('<p class="lead">%s</p>' % (_('AVradar har inte läst någon version från %s ännu. Produkterna nedan är listade, men utan versionsuppgifter. Använd tillverkarens egen sida för nuvarande firmware.') % esc(name)))
     if k in EX:
-        o.append('<p class="small">ISE 2027, Barcelona: stand %s.</p>' % esc(EX[k]))
+        o.append('<p class="small">%s</p>' % (_('ISE 2027, Barcelona: stand %s.') % esc(tr(EX[k]))))
     o.append('</section>')
     o.append(data_status(k, rows_all, eol, news, sec, kev))
     # spår
-    o.append('<section><h2>Senaste versioner%s</h2><div class="grid">' % (', nyast först' if len(srt) > 1 else ''))
+    o.append('<section><h2>%s</h2><div class="grid">' % (_('Senaste versioner%s') % (_(', nyast först') if len(srt) > 1 else '')))
     for r in srt:
-        t, dsc = split_who(r['who'])
+        t, dsc = split_who(tr(r['who']))
         unread = r['ver'].startswith('Ingen version')
         o.append('<article class="card%s" id="%s"><h3>%s</h3>%s' % (' new' if r['_new'] else '', esc(r['id']), esc(t), ('<p class="small">%s</p>' % esc(dsc)) if dsc else ''))
-        o.append('<dl class="kv"><dt>Version</dt><dd><b>%s</b>%s</dd><dt>Datum</dt><dd>%s</dd><dt>Källa</dt><dd>%s</dd></dl>' % (
-            esc(r['ver']), ('<small>%s</small>' % esc(r['verNote'])) if r.get('verNote') else '', esc(r['date']), r['src']))
+        o.append('<dl class="kv"><dt>Version</dt><dd><b>%s</b>%s</dd><dt>%s</dt><dd>%s</dd><dt>%s</dt><dd>%s</dd></dl>' % (
+            esc(tr(r['ver'])), ('<small>%s</small>' % esc(tr(r['verNote']))) if r.get('verNote') else '', _('Datum'), esc(tr(r['date'])), _('Källa'), tr(r['src'])))
         if r.get('conflict'):
             o.append(conflict_box(r['conflict']))
         chips = []
         if r['_new']:
-            chips.append('<span class="chip ok">Nytt senaste två veckorna</span>')
-        chips.append('<span class="chip %s">%s</span>' % ('auto' if r['st'] == 'auto' else 'warn', 'Hämtad från källan' if r['st'] == 'auto' else 'Behöver kontrolleras'))
+            chips.append('<span class="chip ok">%s</span>' % _('Nytt senaste två veckorna'))
+        chips.append('<span class="chip %s">%s</span>' % ('auto' if r['st'] == 'auto' else 'warn', _('Hämtad från källan') if r['st'] == 'auto' else _('Behöver kontrolleras')))
         if r.get('checked'):
-            chips.append('<span class="small">Kontrollerad %s</span>' % esc(sd(r['checked'])))
+            chips.append('<span class="small">%s</span>' % (_('Kontrollerad %s') % esc(sd(r['checked']))))
         o.append('<div class="chips">%s</div>' % ''.join(chips))
         if r.get('sum'):
-            o.append('<details><summary>Sammanfattning (AI-skriven, ej granskad)</summary><ul>%s</ul></details>' % ''.join(
-                '<li><span class="chip %s">%s</span><span>%s</span></li>' % (K[a][1], K[a][0], esc(b)) for a, b in r['sum']))
+            o.append('<details><summary>%s</summary><ul>%s</ul></details>' % (_('Sammanfattning (AI-skriven, ej granskad)'), ''.join(
+                '<li><span class="chip %s">%s</span><span>%s</span></li>' % (K[a][1], _(K[a][0]), esc(tr(b))) for a, b in r['sum'])))
         o.append('</article>')
     o.append('</div></section>')
     # produkter
     if prods:
         byid = {r['id']: r for r in rows_all}
-        o.append('<section><h2>Produkter och deras firmware</h2><div class="card"><ul class="plain">')
+        o.append('<section><h2>%s</h2><div class="card"><ul class="plain">' % _('Produkter och deras firmware'))
         for p in sorted(prods, key=lambda p: (p.get('stream') is None and not p.get('ver'), p['name'])):
             st = byid.get(p.get('stream')) if p.get('stream') else None
             if p.get('ver'):
-                ver = '<b>%s</b>%s%s%s' % (esc(p['ver']), (', ' + esc(p['date'])) if p.get('date') else '',
-                                           (' ' + p['src']) if p.get('src') else '',
-                                           ('<div class="small">%s</div>' % esc(p['note'])) if p.get('note') else '')
+                ver = '<b>%s</b>%s%s%s' % (esc(tr(p['ver'])), (', ' + esc(tr(p['date']))) if p.get('date') else '',
+                                           (' ' + tr(p['src'])) if p.get('src') else '',
+                                           ('<div class="small">%s</div>' % esc(tr(p['note']))) if p.get('note') else '')
             elif st and not st['ver'].startswith('Ingen version'):
                 os_name = re.match(r'(RoomOS \d+)', st['ver'])
-                ver = 'Senast publicerad: <a href="#%s">%s</a>%s<div class="unv">%s</div>' % (
-                    esc(st['id']), esc(st['ver']), (', ' + esc(st['date'])) if st['_d'] else '',
-                    esc('Enhetsspecifikt stöd för %s är ännu inte verifierat.' % (os_name.group(1) if os_name else 'den versionen')))
+                ver = '%s <a href="#%s">%s</a>%s<div class="unv">%s</div>' % (
+                    _('Senast publicerad:'), esc(st['id']), esc(tr(st['ver'])), (', ' + esc(tr(st['date']))) if st['_d'] else '',
+                    esc(_('Enhetsspecifikt stöd för %s är ännu inte verifierat.') % (os_name.group(1) if os_name else _('den versionen'))))
             else:
-                ver = '<span class="empty">Version inte läst för just den här produkten</span>'
+                ver = '<span class="empty">%s</span>' % _('Version inte läst för just den här produkten')
             if not p.get('ver') and p.get('note'):
-                ver += '<div class="small">%s</div>' % esc(p['note'])
+                ver += '<div class="small">%s</div>' % esc(tr(p['note']))
             if p.get('conflict'):
                 ver += conflict_box(p['conflict'])
-            o.append('<li><div class="row2"><div><b>%s</b><div class="small">%s</div></div><div>%s</div></div></li>' % (esc(p['name']), esc(p['kind']), ver))
+            o.append('<li><div class="row2"><div><b>%s</b><div class="small">%s</div></div><div>%s</div></div></li>' % (esc(tr(p['name'])), esc(tr(p['kind'])), ver))
         o.append('</ul></div></section>')
     # historik
     if rels or prev:
-        o.append('<section><h2>Versionshistorik</h2><div class="card"><ul class="plain">')
+        o.append('<section><h2>%s</h2><div class="card"><ul class="plain">' % _('Versionshistorik'))
         for x in rels:
-            o.append('<li><span class="small">%s</span><a href="%s" rel="noopener">%s</a></li>' % (esc(x['date']), esc(x['url']), esc(x['text'])))
+            o.append('<li><span class="small">%s</span><a href="%s" rel="noopener">%s</a></li>' % (esc(tr(x['date'])), esc(x['url']), esc(tr(x['text']))))
         for r in prev:
-            o.append('<li><span class="small">%s</span><span>%s %s</span></li>' % (esc(r['date']), esc(r['ver']), r['src']))
-        o.append('</ul><p class="small">Listan är inte komplett: äldre versioner och produkter vi inte har läst saknas.</p></div></section>')
+            o.append('<li><span class="small">%s</span><span>%s %s</span></li>' % (esc(tr(r['date'])), esc(tr(r['ver'])), tr(r['src'])))
+        o.append('</ul><p class="small">%s</p></div></section>' % _('Listan är inte komplett: äldre versioner och produkter vi inte har läst saknas.'))
     # säkerhet
     if kev or sec:
-        o.append('<section id="sakerhet"><h2>Säkerhet</h2><div class="card"><ul class="plain">')
+        o.append('<section id="sakerhet"><h2>%s</h2><div class="card"><ul class="plain">' % _('Säkerhet'))
         for s in sec:
-            o.append('<li><b>%s</b><span class="small">%s</span></li>' % (esc(s['title']), esc(strip(s['html']))))
+            o.append('<li><b>%s</b><span class="small">%s</span></li>' % (esc(tr(s['title'])), esc(strip(tr(s['html'])))))
         for i in sorted(kev, key=lambda i: i['added'], reverse=True)[:10]:
-            o.append('<li><b>%s %s</b><span class="small">%s, tillagd i CISA:s lista över utnyttjade sårbarheter %s</span></li>' % (esc(i['cve']), esc(i['product']), esc(i.get('vendor', name)), esc(sd(i['added']))))
-        o.append('</ul>%s</div></section>' % ('<p class="small" style="margin-top:10px">CISA KEV hämtad %s.</p>' % esc(sd(KV['fetched_at'])) if KV and kev else ''))
+            o.append('<li><b>%s %s</b><span class="small">%s</span></li>' % (esc(i['cve']), esc(tr(i['product'])), _('%s, tillagd i CISA:s lista över utnyttjade sårbarheter %s') % (esc(i.get('vendor', name)), esc(sd(i['added'])))))
+        o.append('</ul>%s</div></section>' % ('<p class="small" style="margin-top:10px">%s</p>' % (_('CISA KEV hämtad %s.') % esc(sd(KV['fetched_at']))) if KV and kev else ''))
     if news:
-        o.append('<section><h2>Nyheter från tillverkaren</h2><div class="card"><ul class="plain">')
+        o.append('<section><h2>%s</h2><div class="card"><ul class="plain">' % _('Nyheter från tillverkaren'))
         for u in sorted(news, key=lambda u: u['date'], reverse=True):
-            o.append('<li><b>%s</b><span class="small">%s %s</span></li>' % (esc(u['product']), esc(u['note']), u['src']))
+            o.append('<li><b>%s</b><span class="small">%s %s</span></li>' % (esc(tr(u['product'])), esc(tr(u['note'])), tr(u['src'])))
         o.append('</ul></div></section>')
     if eol:
-        o.append('<section><h2>Utgående produkter</h2><div class="card"><ul class="plain">')
+        o.append('<section><h2>%s</h2><div class="card"><ul class="plain">' % _('Utgående produkter'))
         for e in eol:
-            o.append('<li><b>%s</b><span class="small">%s %s</span></li>' % (esc('; '.join(e['items'])), esc(e['note']), e.get('src', '')))
+            o.append('<li><b>%s</b><span class="small">%s %s</span></li>' % (esc('; '.join(tr(x) for x in e['items'])), esc(tr(e['note'])), tr(e.get('src', ''))))
         o.append('</ul></div></section>')
-    o.append(FOOT)
-    return ''.join(o), bool(read), (latest['_d'] if latest else None), anynew, (latest['ver'] if latest else '')
+    o.append(foot())
+    return ''.join(o), bool(read), (latest['_d'] if latest else None), anynew, (tr(latest['ver']) if latest else '')
 
 
-def build():
-    out = os.path.join(root, 'leverantor')
+def build_lang(lang):
+    global LANG
+    LANG = lang
+    base = 'leverantor/en/' if lang == 'en' else 'leverantor/'
+    depth = 2 if lang == 'en' else 1
+    out = os.path.join(root, *base.strip('/').split('/'))
     os.makedirs(out, exist_ok=True)
-    open(os.path.join(out, 'sida.css'), 'w', encoding='utf-8').write(CSS.strip() + '\n')
+    if lang == 'sv':
+        open(os.path.join(out, 'sida.css'), 'w', encoding='utf-8').write(CSS.strip() + '\n')
     info = {}
     for g, lst in D['vendors']:
-        for k, _ in lst:
+        for k, _lab in lst:
             page, idx, dt, nw, ver = vendor_page(k)
             d = os.path.join(out, slug(k))
             os.makedirs(d, exist_ok=True)
             open(os.path.join(d, 'index.html'), 'w', encoding='utf-8').write(page)
             info[k] = (idx, dt, nw, ver)
     # leverantörsindex
-    o = [head('Leverantörer av mötesrumsutrustning: firmware och release notes | AVradar',
-              'Alla leverantörer i AVradar: videobars, kameror, ljud, styrsystem, plattformar, rumsbokning och hanteringsverktyg, med senaste kända firmware.', 'leverantor/', None,
-              {'@context': 'https://schema.org', '@type': 'CollectionPage', 'name': 'Leverantörer', 'url': BASE + 'leverantor/'}, depth=1)]
-    o.append('<p class="crumbs"><a href="../">AVradar</a> / Leverantörer</p><section><span class="lbl">Översikt</span><h1>Leverantörer och deras firmware</h1><p class="lead">Välj en tillverkare för att se produkter, senaste versioner, release notes och säkerhetsläge. Sidor där vi ännu inte har läst någon version är markerade.</p></section>')
+    o = [head(_('Leverantörer av mötesrumsutrustning: firmware och release notes | AVradar'),
+              _('Alla leverantörer i AVradar: videobars, kameror, ljud, styrsystem, plattformar, rumsbokning och hanteringsverktyg, med senaste kända firmware.'), base, None,
+              {'@context': 'https://schema.org', '@type': 'CollectionPage', 'name': _('Leverantörer'), 'url': BASE + base}, depth=depth, index=True)]
+    o.append('<p class="crumbs"><a href="%s">AVradar</a> / %s</p><section><span class="lbl">%s</span><h1>%s</h1><p class="lead">%s</p></section>' % (
+        '../' * depth, _('Leverantörer'), _('Översikt'), _('Leverantörer och deras firmware'), _('Välj en tillverkare för att se produkter, senaste versioner, release notes och säkerhetsläge. Sidor där vi ännu inte har läst någon version är markerade.')))
     newest = sorted([(v[1], k) for k, v in info.items() if v[1]], reverse=True)[:8]
     if newest:
-        o.append('<section><h2>Senast uppdaterade</h2><div class="card"><ul class="plain">')
+        o.append('<section><h2>%s</h2><div class="card"><ul class="plain">' % _('Senast uppdaterade'))
         for dt, k in newest:
-            o.append('<li><b><a href="%s/">%s</a>%s</b><span class="small">%s, %s</span></li>' % (slug(k), esc(N[k]), ' <span class="chip ok">Nytt</span>' if info[k][2] else '', esc(info[k][3]), esc(sd(dt.isoformat()))))
+            o.append('<li><b><a href="%s/">%s</a>%s</b><span class="small">%s, %s</span></li>' % (slug(k), esc(tr(N[k])), ' <span class="chip ok">%s</span>' % _('Nytt') if info[k][2] else '', esc(info[k][3]), esc(sd(dt.isoformat()))))
         o.append('</ul></div></section>')
     for g, lst in D['vendors']:
-        o.append('<section><h2>%s</h2><div class="card"><ul class="vlist">' % esc(g))
+        o.append('<section><h2>%s</h2><div class="card"><ul class="vlist">' % esc(tr(g)))
         for k, lab in lst:
-            o.append('<li><a href="%s/">%s</a>%s</li>' % (slug(k), esc(lab), '' if info[k][0] else ' <span class="small">inte läst</span>'))
+            o.append('<li><a href="%s/">%s</a>%s</li>' % (slug(k), esc(tr(lab)), '' if info[k][0] else ' <span class="small">%s</span>' % _('inte läst')))
         o.append('</ul></div></section>')
-    o.append(FOOT)
+    o.append(foot())
     open(os.path.join(out, 'index.html'), 'w', encoding='utf-8').write(''.join(o))
+    return info
+
+
+def build():
+    global LANG
+    info = build_lang('sv')
+    build_lang('en')
+    LANG = 'sv'
     # sitemap och robots
-    urls = [(BASE, UPD), (BASE + 'leverantor/', UPD)] + [(BASE + 'leverantor/%s/' % slug(k), UPD) for k, v in info.items() if v[0]]
+    urls = [(BASE, UPD)] + [(BASE + b + x, UPD) for b in ('leverantor/', 'leverantor/en/') for x in [''] + [slug(k) + '/' for k, v in info.items() if v[0]]]
     sm = '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' + ''.join(
         '<url><loc>%s</loc><lastmod>%s</lastmod></url>\n' % (esc(u), m) for u, m in urls) + '</urlset>\n'
     open(os.path.join(root, 'sitemap.xml'), 'w', encoding='utf-8').write(sm)

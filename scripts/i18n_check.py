@@ -39,7 +39,7 @@ new = []
 rules = [re.compile(r[0]) for r in en.get('rules', [])]
 for s in [*strings(load('data.json')), *strings(load('kev.json', {}))]:
     if (all(s in d['data'] or s.strip() in d['ui'] for d in dicts) or s in seen or s in new
-            or s.startswith('http') or any(r.search(s) for r in rules)
+            or s.startswith('http') or any(r.fullmatch(s) for r in rules)
             or re.match(r'^<a [^>]*>[^<]*</a>$', s) or DATE.match(s) or not re.search(r'[A-Za-zÅÄÖåäö]{3}', s)):
         continue
     new.append(s)
