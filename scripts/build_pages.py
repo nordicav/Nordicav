@@ -64,7 +64,10 @@ EN = {
     'Nyheter från tillverkaren': 'News from the manufacturer', 'Utgående produkter': 'End-of-life products',
     'Leverantörer av mötesrumsutrustning: firmware och release notes | AVradar': 'Meeting room equipment vendors: firmware and release notes | AVradar',
     'Alla leverantörer i AVradar: videobars, kameror, ljud, styrsystem, plattformar, rumsbokning och hanteringsverktyg, med senaste kända firmware.': 'All vendors in AVradar: video bars, cameras, audio, control systems, platforms, room booking and management tools, with the latest known firmware.',
-    'Vad betyder det?': 'What does it mean?', 'Vad har hänt?': 'What happened?', 'Berör': 'Affects', 'Åtgärd': 'Action', 'AVradars bedömning': "AVradar's assessment", 'AVradars förslag': "AVradar's suggestion", 'enligt källan': 'according to the source', 'Okänt': 'Unknown', 'Ja': 'Yes', 'Yealinks firmwaresida': 'Yealink firmware page', 'Yealinks release note': 'Yealink release note', 'Nej, källorna är inte samstämmiga': 'No, the sources do not agree', 'Går versionerna ihop?': 'Do the versions agree?', 'Går bulletiner och firmware ihop?': 'Do the bulletins and firmware agree?',
+    'Vad betyder det?': 'What does it mean?', 'Vad har hänt?': 'What happened?', 'Berör': 'Affects', 'Åtgärd': 'Action', 'AVradars bedömning': "AVradar's assessment", 'AVradars förslag': "AVradar's suggestion", 'enligt källan': 'according to the source', 'Okänt': 'Unknown', 'Ja': 'Yes', 'Registrerad version berörs enligt Yealinks säkerhetsbulletin.': "The recorded version is affected according to Yealink's security bulletin.",
+    'Registrerad firmware:': 'Recorded firmware:', 'Åtgärdad version enligt bulletin:': 'Fixed version per bulletin:', 'Berörs enligt Yealinks säkerhetsbulletin': "Affected per Yealink's security bulletin",
+    'AVradar har ännu inte verifierat %s i Yealinks publika firmwarekälla eller release notes.': "AVradar has not yet verified %s in Yealink's public firmware source or release notes.",
+    'Uppgifterna är inte tillräckligt samstämmiga för att vi ska ersätta firmwareversionen automatiskt.': 'The information is not consistent enough for us to replace the firmware version automatically.', 'Yealinks firmwaresida': 'Yealink firmware page', 'Yealinks release note': 'Yealink release note', 'Nej, källorna är inte samstämmiga': 'No, the sources do not agree', 'Går versionerna ihop?': 'Do the versions agree?', 'Går bulletiner och firmware ihop?': 'Do the bulletins and firmware agree?',
     'Berört enligt bulletin': 'Affected per bulletin', 'Fixad enligt bulletin': 'Fixed per bulletin', 'Registrerad i AVradar': 'Recorded in AVradar', 'Aviseringar från tillverkaren': 'Notices from the manufacturer',
     'Säkerhetsbulletinen anger %s som åtgärdad version. AVradars firmwarekälla visar för närvarande %s. Uppgifterna är inte tillräckligt samstämmiga för att vi ska ersätta firmwareversionen automatiskt.': 'The security bulletin gives %s as the fixed version. AVradar\'s firmware source currently shows %s. The information is not consistent enough for us to replace the firmware version automatically.',
     'Versionerna tillhör olika serier och går inte att jämföra. Okänt om den registrerade versionen är rättad.': 'The versions belong to different series and cannot be compared. It is unknown whether the recorded version is fixed.', 'Ingen bedömning': 'No assessment', 'Ingen verifierad åtgärd': 'No verified action',
@@ -197,6 +200,9 @@ ul.plain b{font-weight:600}
 .vlist li{break-inside:avoid;padding:3px 0}
 .empty{color:var(--muted)}
 .vq{white-space:normal}
+.aff{margin-top:8px;padding:8px 10px;border-radius:8px;background:var(--crit-soft);font-size:13px}
+.aff b{display:block;color:var(--crit)}
+.ln{display:block;margin-top:4px}
 dl.ev{margin:8px 0 0;display:grid;grid-template-columns:minmax(0,150px) minmax(0,1fr);gap:6px 14px;font-size:14px}
 dl.ev dt{font-weight:700;font-size:13px}
 dl.ev dd{margin:0;min-width:0;overflow-wrap:anywhere}
@@ -347,6 +353,15 @@ def exact_source(p):
     return tr(p.get('src', ''))
 
 
+def affected_box(listed, fixed, extra=''):
+    """Registrerad version som ligger före den version bulletinen anger som rättad. Firmwaredata ändras aldrig."""
+    seen = any(fixed in x['text'] for x in D['releases'] if not x['text'].startswith('Avisering:'))
+    note = '' if seen else '<span class="ln">%s</span>' % esc(_('AVradar har ännu inte verifierat %s i Yealinks publika firmwarekälla eller release notes.') % fixed)
+    return ('<div class="aff"><b><span aria-hidden="true">🔴</span> %s</b><span class="ln">%s <strong>%s</strong></span><span class="ln">%s <strong>%s</strong></span>%s%s</div>') % (
+        esc(_('Registrerad version berörs enligt Yealinks säkerhetsbulletin.')), esc(_('Registrerad firmware:')), esc(listed),
+        esc(_('Åtgärdad version enligt bulletin:')), esc(fixed), note, extra)
+
+
 def check_card(state, name, top, p, items):
     fixed, f, _x = top
     listed = p.get('ver')
@@ -355,7 +370,7 @@ def check_card(state, name, top, p, items):
     links = ', '.join('<a href="%s" rel="noopener">%s</a> (%s)' % (esc(x['sources'][0]['url']), esc(tr(x['sources'][0]['label'])), esc(g['fixed'])) for _n, g, x in items)
     extra = ''
     if state == 'conflict':
-        extra = '<div class="cfl">%s</div>' % esc(conflict_text(f['fixed'], listed))
+        extra = affected_box(listed, f['fixed'], '<span class="ln">%s</span>' % esc(_('Uppgifterna är inte tillräckligt samstämmiga för att vi ska ersätta firmwareversionen automatiskt.')))
     elif state == 'unknown' and listed:
         extra = '<p class="small">%s</p>' % esc(_('Versionerna tillhör olika serier och går inte att jämföra. Okänt om den registrerade versionen är rättad.'))
     return ('<li><b>%s</b><span><span class="chip vq %s">%s %s</span></span><dl class="ev"><dt>%s</dt><dd>%s</dd><dt>%s</dt><dd>%s</dd><dt>%s</dt><dd>%s</dd><dt>%s</dt><dd>%s</dd></dl>%s</li>') % (
@@ -422,7 +437,10 @@ def vendor_page(k):
         o.append('<article class="card%s" id="%s"><h3>%s</h3>%s' % (' new' if r['_new'] else '', esc(r['id']), esc(t), ('<p class="small">%s</p>' % esc(dsc)) if dsc else ''))
         o.append('<dl class="kv"><dt>Version</dt><dd><b>%s</b>%s</dd><dt>%s</dt><dd>%s</dd><dt>%s</dt><dd>%s</dd></dl>' % (
             esc(tr(r['ver'])), ('<small>%s</small>' % esc(tr(r['verNote']))) if r.get('verNote') else '', _('Datum'), esc(tr(r['date'])), _('Källa'), tr(r['src'])))
-        if r.get('conflict'):
+        hit = [c for c in checks if c[0] == 'conflict' and c[3].get('ver') == r['ver']]
+        if hit:
+            o.append(affected_box(r['ver'], hit[0][2][1]['fixed']))
+        elif r.get('conflict'):
             o.append(conflict_box(r['conflict']))
         chips = []
         if r['_new']:
@@ -456,19 +474,20 @@ def vendor_page(k):
                 ver = '<span class="empty">%s</span>' % _('Version inte läst för just den här produkten')
             if not p.get('ver') and p.get('note'):
                 ver += '<div class="small">%s</div>' % esc(tr(p['note']))
-            if p.get('conflict'):
+            hit = [c for c in checks if c[0] == 'conflict' and c[1] == p['name']]
+            if hit:
+                ver += affected_box(p['ver'], hit[0][2][1]['fixed'])
+            elif p.get('conflict'):
                 ver += conflict_box(p['conflict'])
-            else:
-                for c in checks:
-                    if c[0] == 'conflict' and c[1] == p['name']:
-                        ver += '<div class="cfl">%s</div>' % esc(conflict_text(c[2][1]['fixed'], p['ver']))
             o.append('<li><div class="row2"><div><b>%s</b><div class="small">%s</div></div><div>%s</div></div></li>' % (esc(tr(p['name'])), esc(tr(p['kind'])), ver))
         o.append('</ul></div></section>')
     # historik
     if ny and (rels or prev):
         o.append('<section><h2>%s</h2><div class="card"><ul class="plain">' % _('Versionshistorik'))
         for _sort, date, text, url in history([x for x in rels if not x['text'].startswith('Avisering:')], prev):
-            o.append('<li><span class="small">%s</span><a href="%s" rel="noopener">%s</a></li>' % (esc(tr(date)), esc(url), esc(tr(text))))
+            mark = ''.join('<span class="ln"><span class="chip crit vq">%s</span></span>' % esc(_('Berörs enligt Yealinks säkerhetsbulletin'))
+                           for c in checks if c[0] == 'conflict' and c[3]['ver'] in text and c[1] in text)
+            o.append('<li><span class="small">%s</span><a href="%s" rel="noopener">%s</a>%s</li>' % (esc(tr(date)), esc(url), esc(tr(text)), mark))
         o.append('</ul><p class="small">%s</p></div></section>' % _('Listan är inte komplett: äldre versioner och produkter vi inte har läst saknas.'))
         warn = [x for x in rels if x['text'].startswith('Avisering:')]
         if warn:

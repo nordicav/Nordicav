@@ -55,6 +55,9 @@ ul.plain b{font-weight:600}
 .vlist li{break-inside:avoid;padding:3px 0}
 .empty{color:var(--muted)}
 .vq{white-space:normal}
+.aff{margin-top:8px;padding:8px 10px;border-radius:8px;background:var(--crit-soft);font-size:13px}
+.aff b{display:block;color:var(--crit)}
+.ln{display:block;margin-top:4px}
 dl.ev{margin:8px 0 0;display:grid;grid-template-columns:minmax(0,150px) minmax(0,1fr);gap:6px 14px;font-size:14px}
 dl.ev dt{font-weight:700;font-size:13px}
 dl.ev dd{margin:0;min-width:0;overflow-wrap:anywhere}
