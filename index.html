@@ -254,12 +254,20 @@ h1{font-size:23px;line-height:1.2}
 }
 @media (min-width:761px){.csum{display:none!important}}
 
+.stats{list-style:none;margin:6px 0 0;padding:0;display:grid;gap:10px;grid-template-columns:repeat(4,minmax(0,1fr))}
+.stats a{display:flex;flex-direction:column;gap:2px;height:100%;padding:10px 12px;border-radius:10px;border:1px solid rgba(255,255,255,.18);color:#fff;text-decoration:none}
+.stats b{font:600 26px/1.1 var(--font-display)}
+.stats span{font-size:12px;color:#C9D1D9;overflow-wrap:anywhere}
+.stats a.s-crit b{color:#FF8A80}.stats a.s-warn b{color:#F5B35C}.stats a.s-auto b{color:#5EEAD4}.stats a.s-ok b{color:#5AD08A}
+.lead .dev{font-size:13px}
+@media (max-width:640px){.stats{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.since #nyhint{padding-bottom:16px}
 </style>
 </head>
 <body>
 <header class="bar"><div class="wrap">
   <div class="logo" aria-label="AVradar"><span aria-hidden="true">AV</span><span class="rd" aria-hidden="true">radar</span><i aria-hidden="true">.</i></div>
-  <nav aria-label="Huvudmeny"><a href="#vy">Min vy</a><a href="#firmware">Firmware</a><a href="#kommande">Nytt</a><a href="#partner">Företag</a><a href="#sakerhet">Säkerhet</a><a href="#ise">ISE</a><a href="#event">Event</a><a href="#hur">Hur data hämtas</a></nav>
+  <nav aria-label="Huvudmeny"><a href="#vy">Min Radar</a><a href="#nytt">Vad betyder det?</a><a href="#firmware">Firmware</a><a href="#kommande">Nytt</a><a href="#partner">Företag</a><a href="#sakerhet">Säkerhet</a><a href="#ise">ISE</a><a href="#event">Event</a><a href="#hur">Hur data hämtas</a></nav>
   <div class="stamp" id="stamp">Beta</div>
   <div class="lang" role="group" aria-label="Language"><button type="button" data-lang="sv">SV</button><button type="button" data-lang="en">EN</button><button type="button" data-lang="de">DE</button><button type="button" data-lang="fr">FR</button></div>
 </div></header>
@@ -268,43 +276,55 @@ h1{font-size:23px;line-height:1.2}
   <section class="lead" aria-labelledby="lead-h">
     <span class="lbl">Veckans läge</span>
     <h1 id="lead-h">Aktivt utnyttjad .NET-sårbarhet drabbar Crestron-servrar, Cisco släpper RoomOS 27 och Neat rullar ut säkerhetsuppdatering stegvis</h1>
-    <p>AVradar samlar firmware, säkerhetsläge och branschnyheter för dig som underhåller mötesrum. Varje uppgift visar källan och när vi senast kontrollerade den. Det här är en första version med ett urval av tillverkare.</p>
+    <p>AVradar samlar och bevakar förändringar inom professionell AV: firmware, säkerhet, produkter, plattformar och branschnyheter.</p>
+    <p>För dig som installerar, driver, underhåller eller arbetar med AV.</p>
+    <ul class="stats" id="stats" aria-label="Läget i siffror"></ul>
+    <p class="dev">Varje uppgift visar källan. AVradar är under utveckling och byggs ut löpande.</p>
+  </section>
+
+  <section class="card since" aria-labelledby="since-h">
+    <div class="card-h"><span class="lbl">Sedan sist</span><h2 id="since-h">Vad har hänt sedan du var här?</h2></div>
+    <p id="nyhint">Läser in…</p>
   </section>
 
   <section class="card view" id="vy" aria-labelledby="vy-h">
     <div class="card-h">
-      <span class="lbl">Din vy</span>
-      <h2 id="vy-h">Vad ingår i din park?</h2>
-      <p class="sub">Markera dina tillverkare, så visas bara firmware, säkerhetslarm och historik som rör dem. Valet sparas bara i den här webbläsaren.</p>
+      <span class="lbl">Min Radar</span>
+      <h2 id="vy-h">Vad vill du bevaka?</h2>
+      <p class="sub">Välj de tillverkare och plattformar du använder. AVradar visar sedan förändringar som berör dig. Valet sparas bara i den här webbläsaren.</p>
     </div>
     <div class="q"><input type="search" id="q" placeholder="Sök produkt, version eller CVE" aria-label="Sök"><button type="button" class="tb" id="dgb">Veckosammanfattning</button></div>
     <div class="filters" id="vf" role="group" aria-label="Filtrera på tillverkare"></div>
-    <p id="nyhint" hidden></p>
     <p id="hint" hidden>Du har inte valt några leverantörer ännu, så allt visas. Tryck på Välj leverantörer för att välja.</p>
     <div class="vfx"><button type="button" class="tb" id="vfx" aria-expanded="false" aria-controls="vpanel">Välj leverantörer</button></div>
     <div class="vpanel" id="vpanel" hidden><input type="search" id="vsearch" placeholder="Sök leverantör" aria-label="Sök leverantör"><div id="mp" class="pick"></div><button type="button" class="tb vdone" id="vdone">Klar</button></div>
     <div id="dgw" hidden><textarea id="dg" readonly aria-label="Veckosammanfattning"></textarea><div class="tools"><button type="button" class="tb" id="dgc">Kopiera</button></div></div>
   </section>
 
+  <section id="nytt" aria-labelledby="nytt-h" style="display:flex;flex-direction:column;gap:14px">
+    <div style="display:flex;flex-direction:column;gap:4px"><span class="lbl">Analys</span><h2 id="nytt-h">Vad betyder det?</h2><p class="sub">Utvalda händelser där AVradar förklarar vad som har hänt, vad det betyder och vad du kan göra. Faktan kommer från källan, bedömningen är vår.</p></div>
+    <div class="notes" id="notes"></div>
+  </section>
+
   <div class="cols">
     <section class="card" id="firmware" aria-labelledby="fw-h">
       <div class="card-h">
         <span class="lbl">Firmware</span>
-        <h2 id="fw-h">Firmware</h2>
-        <p class="sub">Senaste versionen för din utrustning, eller allt som har släppts på sistone. Kontrollera alltid tillverkarens egen sida innan du uppdaterar.</p>
+        <h2 id="fw-h">Senaste firmware</h2>
+        <p class="sub">Den senaste versionen vi har hittat i källan. Det kan finnas en nyare. Kontrollera alltid tillverkarens egen sida innan du uppdaterar.</p>
       </div>
       <div class="seg" role="group" aria-label="Välj visning av firmware"><button type="button" id="t-mk" aria-pressed="true">Per tillverkare</button><button type="button" id="t-sl" aria-pressed="false">Senaste släppen</button></div>
       <div id="p-mk">
       <div class="tools"><button type="button" id="toggleAll" class="tb">Visa alla sammanfattningar</button></div>
       <div class="tw">
       <table>
-        <thead><tr><th scope="col">Tillverkare och produkter</th><th scope="col">Version</th><th scope="col">Datum</th><th scope="col">Källa</th></tr></thead>
+        <thead><tr><th scope="col">Tillverkare och produkter</th><th scope="col">Senast hittad</th><th scope="col">Datum</th><th scope="col">Källa</th></tr></thead>
         <tbody id="tb"><tr><td colspan="4" class="muted">Läser in data…</td></tr></tbody>
       </table>
       </div>
       </div>
       <div id="slapp" hidden>
-        <p class="fine pad">Nyast först. Listan är inte komplett: äldre versioner och produkter vi inte har läst saknas. Följer din vy. <a href="feed.xml">Atom-flöde</a> för alla släpp.</p>
+        <p class="fine pad">Nyast först. Listan är inte komplett: äldre versioner och produkter vi inte har läst saknas. Följer din radar. <a href="feed.xml">Atom-flöde</a> för alla släpp.</p>
         <ul class="feed" id="feed"></ul>
         <div class="tools"><button type="button" class="tb" id="more" hidden>Visa fler</button></div>
       </div>
@@ -339,7 +359,7 @@ h1{font-size:23px;line-height:1.2}
     <div class="card-h">
       <span class="lbl">Från tillverkarna</span>
       <h2 id="ny-h">Senaste lanseringar och nyheter</h2>
-      <p class="sub">Det tillverkarna själva har meddelat, en post per tillverkare, oavsett din vy. Aldrig rykten. Svep för fler. Poster byts ut när något nyare kommer och försvinner efter 90 dagar.</p>
+      <p class="sub">Det tillverkarna själva har meddelat, en post per tillverkare, oavsett din radar. Aldrig rykten. Svep för fler. Poster byts ut när något nyare kommer och försvinner efter 90 dagar.</p>
     </div>
     <div class="car"><ul class="list" id="nylist"><li class="muted">Läser in data…</li></ul></div>
     <p class="fine pad" id="nyempty" hidden>Inget nytt här sedan ditt förra besök.</p>
@@ -374,19 +394,16 @@ h1{font-size:23px;line-height:1.2}
     </div>
   </section>
 
-  <section id="nytt" aria-labelledby="nytt-h" style="display:flex;flex-direction:column;gap:14px">
-    <div style="display:flex;flex-direction:column;gap:4px"><span class="lbl">Analys</span><h2 id="nytt-h">Det här bör du känna till</h2><p class="sub">Utvalda händelser där AVradar förklarar vad det betyder och vad man kan göra. Faktan kommer från källan, bedömningen är vår.</p></div>
-    <div class="notes" id="notes"></div>
-  </section>
-
   <section id="hur" aria-labelledby="hur-h" style="display:flex;flex-direction:column;gap:14px">
     <div style="display:flex;flex-direction:column;gap:4px"><span class="lbl">Så fungerar AVradar</span><h2 id="hur-h">Vad märkningen betyder</h2></div>
     <div class="how">
-      <div class="card pad"><span class="chip auto">Hämtad från källan</span><p style="margin:10px 0 0">Uppgiften är läst från tillverkarens eller plattformens publika sida. Rader som kontrolleras varje natt visar också datum för senaste kontroll. Övriga är inlästa en gång och kontrolleras inte automatiskt. Ingen från tillverkaren har granskat dem.</p></div>
+      <div class="card pad"><span class="chip auto">Officiell källa</span><p style="margin:10px 0 0">Uppgiften är läst på tillverkarens eller plattformens egen sida. Ingen från tillverkaren har granskat den.</p></div>
+      <div class="card pad"><span class="chip auto">Kontrollerad + datum</span><p style="margin:10px 0 0">Källan kontrolleras automatiskt varje natt, och datumet visar senaste kontrollen. Rader utan datum är inlästa manuellt.</p></div>
+      <div class="card pad"><span class="chip warn">Annan källa</span><p style="margin:10px 0 0">Uppgiften kommer från ett forum eller en tredje part och inte från tillverkarens egna sidor.</p></div>
       <div class="card pad"><span class="chip warn">Behöver kontrolleras</span><p style="margin:10px 0 0">Vi hittade uppgiften men är osäkra på om den är den senaste eller om datumet stämmer.</p></div>
       <div class="card pad"><span class="chip ok">Verifierad av leverantör</span><p style="margin:10px 0 0">Kommer när leverantörer kan bekräfta sina uppgifter. Ingen rad har den här märkningen ännu.</p></div>
     </div>
-    <p class="fine">Sammanfattningarna är AI-skrivna ur releasenoterna och visar bara det vi har läst. Läs alltid noten via källänken. Valet av Crestron, Extron, AMX, Q-SYS och Kramer som styrsystem och av Sennheiser, Shure och Biamp som ljudleverantörer är vårt eget och bygger inte på uppmätta marknadsandelar. AVradar tar med professionell mötesrums- och skyltutrustning samt plattformar, inte konsumentprodukter. AVradar ersätter inte tillverkarnas säkerhetsmeddelanden. Inget i den här versionen är testat av oss. Vyn och veckosammanfattningen sparas bara i din webbläsare. Namnet AVradar är ett arbetsnamn.</p>
+    <p class="fine">Sammanfattningarna är AI-skrivna ur releasenoterna och visar bara det vi har läst. Läs alltid noten via källänken. Valet av Crestron, Extron, AMX, Q-SYS och Kramer som styrsystem och av Sennheiser, Shure och Biamp som ljudleverantörer är vårt eget och bygger inte på uppmätta marknadsandelar. AVradar tar med professionell mötesrums- och skyltutrustning samt plattformar, inte konsumentprodukter. AVradar ersätter inte tillverkarnas säkerhetsmeddelanden. Inget i den här versionen är testat av oss. Vyn och veckosammanfattningen sparas bara i din webbläsare.</p>
   </section>
   <section class="vlinks" id="leverantorer" aria-labelledby="vl-h"><!--VLINKS--><h2 id="vl-h">Leverantörer och firmware</h2><p class="sub">En sida per tillverkare med produkter, senaste versioner och release notes. Välj kategori.</p><details class="vg"><summary>Hårdvara <span class="muted">(18)</span></summary><ul class="vlist"><li><a href="https://avradar.eu/leverantor/cisco/">Cisco</a></li><li><a href="https://avradar.eu/leverantor/neat/">Neat</a></li><li><a href="https://avradar.eu/leverantor/logitech/">Logitech</a></li><li><a href="https://avradar.eu/leverantor/poly/">Poly (HP)</a></li><li><a href="https://avradar.eu/leverantor/yealink/">Yealink</a></li><li><a href="https://avradar.eu/leverantor/lg/">LG</a></li><li><a href="https://avradar.eu/leverantor/lenovo/">Lenovo</a></li><li><a href="https://avradar.eu/leverantor/jabra/">Jabra</a></li><li><a href="https://avradar.eu/leverantor/huddly/">Huddly</a></li><li><a href="https://avradar.eu/leverantor/epos/">EPOS</a></li><li><a href="https://avradar.eu/leverantor/barco/">Barco ClickShare</a></li><li><a href="https://avradar.eu/leverantor/aver/">AVer</a></li><li><a href="https://avradar.eu/leverantor/owl-labs/">Owl Labs</a></li><li><a href="https://avradar.eu/leverantor/axis/">Axis</a></li><li><a href="https://avradar.eu/leverantor/philips/">Philips (kommersiella skärmar)</a></li><li><a href="https://avradar.eu/leverantor/clevertouch/">Clevertouch</a></li><li><a href="https://avradar.eu/leverantor/newline/">Newline</a></li><li><a href="https://avradar.eu/leverantor/allsee/">Allsee</a></li></ul></details><details class="vg"><summary>Plattformar <span class="muted">(7)</span></summary><ul class="vlist"><li><a href="https://avradar.eu/leverantor/microsoft/">Teams Rooms</a></li><li><a href="https://avradar.eu/leverantor/pexip/">Pexip</a></li><li><a href="https://avradar.eu/leverantor/smartsign/">Smartsign</a></li><li><a href="https://avradar.eu/leverantor/samsung/">Samsung</a></li><li><a href="https://avradar.eu/leverantor/webex/">Webex</a></li><li><a href="https://avradar.eu/leverantor/zoom/">Zoom Rooms</a></li><li><a href="https://avradar.eu/leverantor/google-meet/">Google Meet</a></li></ul></details><details class="vg"><summary>Ljud och mikrofoner <span class="muted">(5)</span></summary><ul class="vlist"><li><a href="https://avradar.eu/leverantor/sennheiser/">Sennheiser</a></li><li><a href="https://avradar.eu/leverantor/shure/">Shure</a></li><li><a href="https://avradar.eu/leverantor/biamp/">Biamp</a></li><li><a href="https://avradar.eu/leverantor/bose-professional/">Bose Professional</a></li><li><a href="https://avradar.eu/leverantor/yamaha/">Yamaha</a></li></ul></details><details class="vg"><summary>Styrsystem <span class="muted">(5)</span></summary><ul class="vlist"><li><a href="https://avradar.eu/leverantor/crestron/">Crestron</a></li><li><a href="https://avradar.eu/leverantor/extron/">Extron</a></li><li><a href="https://avradar.eu/leverantor/amx/">AMX</a></li><li><a href="https://avradar.eu/leverantor/q-sys/">Q-SYS</a></li><li><a href="https://avradar.eu/leverantor/kramer/">Kramer</a></li></ul></details><details class="vg"><summary>Rumsbokning <span class="muted">(5)</span></summary><ul class="vlist"><li><a href="https://avradar.eu/leverantor/gobright/">GoBright</a></li><li><a href="https://avradar.eu/leverantor/eptura/">Eptura (Condeco)</a></li><li><a href="https://avradar.eu/leverantor/evoko/">Evoko (Biamp)</a></li><li><a href="https://avradar.eu/leverantor/humly/">Humly</a></li><li><a href="https://avradar.eu/leverantor/joan/">Joan</a></li></ul></details><details class="vg"><summary>Hanteringsverktyg <span class="muted">(10)</span></summary><ul class="vlist"><li><a href="https://avradar.eu/leverantor/neat-pulse/">Neat Pulse</a></li><li><a href="https://avradar.eu/leverantor/poly-lens/">Poly Lens</a></li><li><a href="https://avradar.eu/leverantor/logitech-sync/">Logitech Sync</a></li><li><a href="https://avradar.eu/leverantor/cisco-control-hub/">Cisco Control Hub</a></li><li><a href="https://avradar.eu/leverantor/crestron-xio-cloud/">Crestron XiO Cloud</a></li><li><a href="https://avradar.eu/leverantor/yealink-ymcs/">Yealink YMCS</a></li><li><a href="https://avradar.eu/leverantor/pexip-control-center/">Pexip Control Center</a></li><li><a href="https://avradar.eu/leverantor/jabra-xpress/">Jabra Xpress</a></li><li><a href="https://avradar.eu/leverantor/q-sys-reflect/">Q-SYS Reflect</a></li><li><a href="https://avradar.eu/leverantor/teams-pro-management/">Teams Rooms Pro Management</a></li></ul></details><details class="vg"><summary>Offentlig sektor och vård <span class="muted">(4)</span></summary><ul class="vlist"><li><a href="https://avradar.eu/leverantor/sefos/">SEFOS</a></li><li><a href="https://avradar.eu/leverantor/inera/">Inera</a></li><li><a href="https://avradar.eu/leverantor/visualised/">Visualised</a></li><li><a href="https://avradar.eu/leverantor/mividas/">Mividas</a></li></ul></details><!--/VLINKS--></section>
 </main>
@@ -458,6 +475,8 @@ window.AVI={lang:'sv',m:null,ready:null};
   function sv(k,v){try{localStorage.setItem(k,JSON.stringify(v))}catch(e){}}
   function arr(k){var v=ld(k);return Array.isArray(v)?v:[]}
   var MON=AVI.mon;
+  function other(h){return /action1\.com|h30434\.www3\.hp\.com/.test(h||'')}
+  function stchip(st,h){return st!=='auto'?['warn','Behöver kontrolleras']:other(h)?['warn','Annan källa']:['auto','Officiell källa']}
   function sd(iso){var p=iso.split('-');return +p[2]+' '+MON[+p[1]-1]+' '+p[0]}
   Promise.all([
     fetch('data.json').then(function(r){if(!r.ok)throw new Error('data.json '+r.status);return r.json()}),
@@ -481,9 +500,9 @@ window.AVI={lang:'sv',m:null,ready:null};
       var tr=document.createElement('tr');tr.setAttribute('data-m',r.m);tr.setAttribute('data-g',r.g);
       tr.innerHTML='<th scope="row">'+r.who+'</th><td class="num" data-l="Version">'+esc(r.ver)+(r.verNote?'<small>'+r.verNote+'</small>':'')+(r.conflict?'<small class="cfl"><b>Att se upp med</b> '+esc(r.conflict.text)+' '+esc(r.conflict.extra||'')+' <a href="'+esc(r.conflict.url)+'" rel="noopener">Bulletin</a></small>':'')+'</td><td class="num" data-l="Datum">'+esc(r.date)+(r.dateNote?'<small>'+r.dateNote+'</small>':'')+'</td><td data-l="Källa"></td>';
       var c=tr.cells[3];
-      c.appendChild(el('span','chip '+(r.st==='auto'?'auto':'warn'),r.st==='auto'?'Hämtad från källan':'Behöver kontrolleras'));
+      var sc=stchip(r.st,r.src);c.appendChild(el('span','chip '+sc[0],sc[1]));
       var sm=el('small');sm.innerHTML=r.src;c.appendChild(sm);
-      if(r.checked)c.appendChild(el('small',null,'Kontrollerad '+sd(r.checked)));
+      c.appendChild(el('small',null,r.checked?'Kontrollerad '+sd(r.checked):'Kontrolleras inte automatiskt'));
       var vl=el('a','vl','Alla '+r.m+'-produkter');vl.href=((D.site&&D.site.url)||'')+'leverantor/'+slug(r.m)+'/';c.appendChild(vl);
       var d=el('details','sum');var s=el('summary',null,'Sammanfattning ');d.appendChild(s);
       s.appendChild(el('span','rv',r.reviewed?'(granskad)':'(AI-skriven, ej granskad)'));
@@ -529,7 +548,7 @@ window.AVI={lang:'sv',m:null,ready:null};
     var kevLi=el('li');kevLi.id='kevli';sec.appendChild(kevLi);
     D.security.forEach(function(s){
       var li=el('li');if(s.m)li.setAttribute('data-m',s.m);
-      var top=el('span');top.appendChild(el('span','chip '+(s.st==='auto'?'auto':'warn'),s.chip));
+      var top=el('span');var sc=stchip(s.st,s.html),own=s.chip==='Hämtad från källan';top.appendChild(el('span','chip '+(own?sc[0]:s.st==='auto'?'auto':'warn'),own?sc[1]:s.chip));
       var ids=(s.html.match(/CVE-\d{4}-\d+/g)||[]).concat(s.title.match(/CVE-\d{4}-\d+/g)||[]);
       if(KV){var seen={};ids.forEach(function(id){if(seen[id])return;seen[id]=1;var c=KV.checked&&KV.checked[id];if(!c)return;
         var ch=el('span','chip k '+(c.in?(s.kevTone==='neutral'?'warn':'crit'):'ok'),c.in?id+': i CISA KEV sedan '+sd(c.added)+(c.ransom==='Known'?', ransomware känd':''):id+': ej i CISA KEV');
@@ -623,7 +642,7 @@ window.AVI={lang:'sv',m:null,ready:null};
       var li=el('li');li.setAttribute('data-m',r.m);li.setAttribute('data-sort',r.sort.replace('-00','-01'));
       li.appendChild(el('div','fd',r.date));
       var d=el('div'),t=el('div');t.appendChild(el('span','vn',N[r.m]||r.m));var a=el('a',null,r.text);a.href=r.url;t.appendChild(a);d.appendChild(t);
-      var sm=el('small');sm.appendChild(el('span','chip '+(r.st==='auto'?'auto':'warn'),r.st==='auto'?'Hämtad från källan':'Behöver kontrolleras'));
+      var sm=el('small');var sc=stchip(r.st,r.url);sm.appendChild(el('span','chip '+sc[0],sc[1]));
       if(r.sort>=ago(D.updated,14)){var c2=el('span','chip ok k','Senaste två veckorna');sm.appendChild(c2)}
       d.appendChild(sm);li.appendChild(d);feed.appendChild(li);r.el=li;
     });
@@ -652,15 +671,26 @@ window.AVI={lang:'sv',m:null,ready:null};
       R.forEach(function(r){r.el.setAttribute('data-new',r.el.classList.contains('isnew')?'1':'0')});
       if(onlyNew){document.querySelectorAll('#feed li,#nylist li[data-date]').forEach(function(x){if(x.getAttribute('data-new')!=='1')x.hidden=true})}
       if(seenPrev){nh.hidden=false;nh.textContent='';var tot=n+nProd+nSec;
-        nh.appendChild(el('b',null,tot?tot+(tot===1?' ny sak':' nya saker')+' i din vy sedan '+sd(seenPrev):'Inget nytt i din vy sedan '+sd(seenPrev)));
+        nh.appendChild(el('b',null,tot?tot+(tot===1?' ny sak':' nya saker')+' i din radar sedan '+sd(seenPrev):'Inget nytt i din radar sedan '+sd(seenPrev)));
         var cs=el('span','nsum');
         [[nSec,'Säkerhet','crit','#sakerhet'],[n,'Firmware','warn','#slapp'],[nProd,'Produktnyheter','auto','#kommande']].forEach(function(c){if(!c[0])return;var a=el('a','chip '+c[2],c[1]+' '+c[0]);a.href=c[3];cs.appendChild(a)});
         nh.appendChild(cs);
         if(tot){var lb=el('label','onl');var cb=el('input');cb.type='checkbox';cb.id='onlynew';cb.checked=onlyNew;cb.addEventListener('change',function(){onlyNew=cb.checked;if(onlyNew)showFw('sl');apply()});lb.appendChild(cb);lb.appendChild(el('span',null,'Visa endast nytt'));nh.appendChild(lb)}
       }
+      else{nh.textContent='Nästa gång du kommer tillbaka ser du här vad som är nytt.'}
+      stats();
       document.getElementById('t-sl').textContent='Senaste släppen'+(n?' ('+n+' nya)':'');
       paginate();
       csums(nSec,n,nProd);
+    }
+    function stats(){
+      var box=document.getElementById('stats');if(!box)return;box.textContent='';
+      var from=ago(D.updated,14);
+      var nf=R.filter(function(r){return r.sort>=from&&vis(r.m)}).length;
+      var np=(D.upcoming||[]).filter(function(u){return (u.status==='launched'||u.status==='news')&&u.date>=from&&vis(u.m)}).length;
+      var ns=D.security.filter(function(x){return !x.m||vis(x.m)}).length;
+      [['crit','#sakerhet',ns,'säkerhetsposter att kontrollera'],['warn','#slapp',nf,'firmwaresläpp senaste 14 dagarna'],['auto','#kommande',np,np===1?'produktnyhet senaste 14 dagarna':'produktnyheter senaste 14 dagarna'],['ok','#event',3,'kommande AV-event']].forEach(function(c){
+        var li=el('li'),a=el('a','s-'+c[0]);a.href=c[1];a.appendChild(el('b',null,String(c[2])));a.appendChild(el('span',null,c[3]));li.appendChild(a);box.appendChild(li)});
     }
     /* firmware: två visningar */
     var secAll=false,secBtn=document.getElementById('secmore');
@@ -676,7 +706,7 @@ window.AVI={lang:'sv',m:null,ready:null};
     document.addEventListener('click',function(e){var a=e.target.closest&&e.target.closest('a[href="#slapp"]');if(a){e.preventDefault();toReleases()}});
     if(location.hash==='#slapp')setTimeout(toReleases,0);
     function btn(f,label,cls){var b=el('button',cls||null,label);b.type='button';b.setAttribute('data-f',f);b.setAttribute('aria-pressed','false');b.addEventListener('click',function(){if(f==='alla'||f==='min'){view=f;apply();return}var i=mine.indexOf(f);if(i>-1)mine.splice(i,1);else{mine.push(f);if(window.radarStat)window.radarStat('vy',f)}sv('radar.mine',mine);view=mine.length?'min':'alla';mp.textContent='';buildMine();buildBar();buildIse()});return b}
-    function buildBar(){if(window.vfxCount)window.vfxCount();vf.textContent='';vf.appendChild(btn('alla','Alla'));vf.appendChild(btn('min','Min vy ('+mine.length+')','mine'));V.forEach(function(g){g[1].forEach(function(v){vf.appendChild(btn(v[0],v[1]))})});apply()}
+    function buildBar(){if(window.vfxCount)window.vfxCount();vf.textContent='';vf.appendChild(btn('alla','Alla'));vf.appendChild(btn('min','Min Radar ('+mine.length+')','mine'));V.forEach(function(g){g[1].forEach(function(v){vf.appendChild(btn(v[0],v[1]))})});apply()}
     function box(group,key,label,list,onchg){var l=el('label');var i=el('input');i.type='checkbox';i.id=group+'-'+key;i.checked=list.indexOf(key)>-1;i.addEventListener('change',function(){var p=list.indexOf(key);if(i.checked&&p<0)list.push(key);if(!i.checked&&p>-1)list.splice(p,1);onchg()});l.appendChild(i);l.appendChild(el('span',null,label));return l}
     function buildMine(){V.forEach(function(g){var d=el('div');d.appendChild(el('h3',null,g[0]));g[1].forEach(function(v){d.appendChild(box('m',v[0],v[1],mine,function(){sv('radar.mine',mine);if(view==='alla'&&mine.length===1)view='min';buildBar();buildIse()}))});mp.appendChild(d)})}
     function buildIse(){ip.textContent='';V.forEach(function(g){var items=g[1].filter(function(v){return EX[v[0]]});if(!items.length)return;var d=el('div');d.appendChild(el('h3',null,g[0]));items.forEach(function(v){d.appendChild(box('i',v[0],v[1]+' · stand '+EX[v[0]],ise,function(){sv('radar.ise',ise)}))});ip.appendChild(d)})}
@@ -704,7 +734,7 @@ window.AVI={lang:'sv',m:null,ready:null};
         if(autoOpen&&nw&&OPN.indexOf(id)<0&&MQ.matches)cfSet(s,true)}
       function cnt(sel){return document.querySelectorAll(sel).length}
       function pl(k,a,b){return k+' '+(k===1?a:b)}
-      put('firmware',pl(cnt('#tb tr[data-m]:not([hidden])'),'rad','rader')+' i din vy',n);
+      put('firmware',pl(cnt('#tb tr[data-m]:not([hidden])'),'rad','rader')+' i din radar',n);
       var ks=KV?KV.items.filter(function(i){return vis(i.m)}).length:0;
       put('sakerhet',pl(cnt('#sec li[data-m]:not([hidden])'),'säkerhetspost','säkerhetsposter')+(KV?' och '+pl(ks,'post','poster')+' i CISA:s lista':''),nSec);
       put('event','ISE 2–5 feb, Enterprise Connect 23–25 mars, InfoComm 16–18 juni',0);
@@ -729,7 +759,7 @@ window.AVI={lang:'sv',m:null,ready:null};
     document.getElementById('dgb').addEventListener('click',function(){
       var from=ago(D.updated,14),L=[];
       L.push('AVradar, veckosammanfattning '+sd(D.updated));
-      L.push('Vy: '+(view==='alla'?'alla leverantörer':view==='min'?(mine.length?mine.map(function(k){return N[k]||k}).join(', '):'alla leverantörer'):(N[view]||view)));
+      L.push('Radar: '+(view==='alla'?'alla leverantörer':view==='min'?(mine.length?mine.map(function(k){return N[k]||k}).join(', '):'alla leverantörer'):(N[view]||view)));
       L.push('');L.push('Släpp senaste två veckorna:');
       var n=0;R.forEach(function(r){if(r.sort>=from&&vis(r.m)){L.push('- '+r.date+' '+(N[r.m]||r.m)+': '+r.text+' ('+r.url+')');n++}});
       if(!n)L.push('- inga nya släpp i vår data');
