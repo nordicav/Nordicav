@@ -96,7 +96,7 @@ def main():
             changes.append(dict(key=key, vendor=vendor, url=url, first_run=True))
     old.update(new)
     json.dump(old, open(wp, 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
-    json.dump(dict(date=TODAY, changes=changes, unreadable=bad), open(os.path.join(root, 'changes.json'), 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
+    json.dump(dict(date=TODAY, checked=len(SOURCES), changes=changes, unreadable=bad), open(os.path.join(root, 'changes.json'), 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
     dp = os.path.join(root, 'data.json'); d = json.load(open(dp, encoding='utf-8'))
     # Ändringar på en källa är interna signaler. De sparas i changes.json och läggs inte in i firmwarehistoriken.
     d['updated'] = TODAY

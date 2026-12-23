@@ -2697,7 +2697,8 @@
     ],
     "actionBy": "källa",
     "affects": "Humly Room Display med firmware äldre än 2.0.",
-    "action": "Uppdatera till 2.0 eller senare före utgången av 2026. Versionen ses och uppdateras i Monitoring-vyn i Humly Control Panel."
+    "action": "Uppdatera till 2.0 eller senare före utgången av 2026. Versionen ses och uppdateras i Monitoring-vyn i Humly Control Panel.",
+    "deadline": "2026-12-31"
    }
   },
   {
@@ -2905,7 +2906,7 @@
     ],
     "actionBy": "källa",
     "affects": "Q-SYS Core-processorer. För CVE-2026-41528 anger källan både \"lägre än 10.2\" och \"10.2 eller lägre\".",
-    "action": "Uppdatera till Q-SYS Designer 10.2.1 eller senare och slå på Access Control."
+    "action": "CVE-2026-41528: uppdatera till Q-SYS Designer 10.2.1 eller senare. CVE-2026-41529: slå på Access Control. Version 10.2.1 lägger bara till en varning för den bristen."
    }
   },
   {
@@ -2915,7 +2916,7 @@
    "title": "Q-SYS: fyra säkerhetsmeddelanden, rättningar 29 sep 2026 (CVSS upp till 9,3)",
    "html": "Fjärrkörning av kod och rättighetshöjning i Core-processorer och kringutrustning. <a href=\"https://insights.acuitybrands.com/psirt/q-sys-devices-remote-code-execution-via-unprotected-endpoint\">Q-SYS: kod via API</a>, <a href=\"https://insights.acuitybrands.com/psirt/q-sys-devices-unnecessary-privileges-via-suid-wrapper\">Q-SYS: SUID-brist</a>, <a href=\"https://insights.acuitybrands.com/psirt/q-sys-peripherals-remote-code-execution-due-to-installation-script\">Q-SYS: paketinstallation</a>, <a href=\"https://insights.acuitybrands.com/psirt/hardcoded-authorization-secrets\">Q-SYS: delade hemligheter</a>",
    "detail": {
-    "happened": "Fyra brister: fjärrkörning av kod via ett API (CVSS 9,3), rättighetshöjning via ett SUID-program (9,3), delad behörighetsinformation för tjänsten Secure Maintenance & Support (9,3) och installation av paket utan inloggning på kringutrustning (8,8). Q-SYS känner inte till något utnyttjande.",
+    "happened": "Fyra brister: fjärrkörning av kod via ett API (CVSS 9,3), rättighetshöjning via ett SUID-program (9,3), delad behörighetsinformation för tjänsten Secure Maintenance & Support (9,3) och installation av paket utan inloggning på kringutrustning (8,8). Den tjänsten är avstängd som standard. Q-SYS känner inte till något utnyttjande.",
     "sources": [
      {
       "label": "Q-SYS: kod via API",
