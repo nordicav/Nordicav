@@ -64,6 +64,14 @@ EN = {
     'Nyheter från tillverkaren': 'News from the manufacturer', 'Utgående produkter': 'End-of-life products',
     'Leverantörer av mötesrumsutrustning: firmware och release notes | AVradar': 'Meeting room equipment vendors: firmware and release notes | AVradar',
     'Alla leverantörer i AVradar: videobars, kameror, ljud, styrsystem, plattformar, rumsbokning och hanteringsverktyg, med senaste kända firmware.': 'All vendors in AVradar: video bars, cameras, audio, control systems, platforms, room booking and management tools, with the latest known firmware.',
+    'Programvara': 'Software', '%s: versioner och produkter': '%s: versions and products', '%s versioner och release notes | AVradar': '%s versions and release notes | AVradar',
+    '%s: produkter och versioner | AVradar': '%s: products and versions | AVradar', '%s: produkter och versioner. AVradar har ännu inte läst någon version.': '%s: products and versions. AVradar has not read any version yet.',
+    'Senast hittade version: <b>%s</b>%s. AVradar har läst %d av %d spår för %s. %s': 'Latest version found: <b>%s</b>%s. AVradar has read %d of %d release tracks for %s. %s',
+    'Versioner finns per produkt nedan. De kontrolleras inte automatiskt.': 'Versions are listed per product below. They are not checked automatically.',
+    'Delvis inläst': 'Partly read', 'Release notes med datum, utan versionsnummer.': 'Release notes with dates, without version numbers.',
+    'Versionerna för %s står per produkt nedan. Det är de senast hittade, inte bekräftat de senaste.': 'The versions for %s are listed per product below. They are the latest found, not confirmed to be the latest.',
+    'AVradar har läst release notes från %s, men de anger inga versionsnummer. Datumen står per produkt nedan.': 'AVradar has read release notes from %s, but they state no version numbers. The dates are listed per product below.',
+    'Sidorna AVradar har läst om %s anger inga versionsnummer.': 'The pages AVradar has read about %s state no version numbers.',
     'Vad betyder det?': 'What does it mean?', 'Vad har hänt?': 'What happened?', 'Berör': 'Affects', 'Åtgärd': 'Action', 'AVradars bedömning': "AVradar's assessment", 'AVradars förslag': "AVradar's suggestion", 'enligt källan': 'according to the source', 'Okänt': 'Unknown', 'Ja': 'Yes', 'Senaste version för %s: <b>%%s</b>%%s. AVradar har läst %%d av %%d spår för %%s. %%s': 'Latest version for %s: <b>%%s</b>%%s. AVradar has read %%d of %%d release tracks for %%s. %%s',
     'Registrerad version ligger under versionsgränsen i CVE-informationen.': "The recorded version is below the version limit in the CVE information.", 'Åtgärdad version enligt CVE-uppgiften:': 'Fixed version per the CVE record:',
     'AVradar har ännu inte verifierat %s hos Samsung.': 'AVradar has not yet verified %s with Samsung.',
@@ -258,6 +266,11 @@ def conflict_box(c):
     return '<div class="cfl"><b>%s</b>%s %s <a href="%s" rel="noopener">Bulletin</a></div>' % (_('Att se upp med'), esc(tr(c['text'])), esc(tr(c.get('extra', ''))), esc(c['url']))
 
 
+def software(k, rows):
+    """Tjänster och programvara har versioner, inte firmware."""
+    return k in ('Pexip', 'Smartsign', 'Webex', 'Zoom', 'Microsoft') or bool(rows) and all(r.get('g') in ('os', 'mg') for r in rows)
+
+
 def data_status(k, rows, eol, news, sec, kev):
     """Visar bara grönt när nattkörningen faktiskt har läst uppgiften."""
     def last(kind):
@@ -266,6 +279,8 @@ def data_status(k, rows, eol, news, sec, kev):
     fw = last(('firmware_list', 'tech_notes'))
     arch = last(('firmware_archive',))
     hand = any(not r['ver'].startswith('Ingen version') for r in rows)
+    pp = [p for p in D.get('products', []) if p['m'] == k]
+    soft = software(k, rows)
     if fw:
         manual = _(' Vissa rader är inlästa manuellt.') if any(not r.get('checked') and not r['ver'].startswith('Ingen version') for r in rows) else ''
         miss = _(' Ej läsbara senast: %d.') % len(failed) if failed else ''
@@ -276,6 +291,10 @@ def data_status(k, rows, eol, news, sec, kev):
         f = ('off', _('Automatisk firmwarekontroll: ej tillgänglig'), _('Ingen offentlig firmwarelista hittad.'))
     elif hand:
         f = ('warn', _('Inläst manuellt'), _('Kontrolleras inte automatiskt. Öppna källan för aktuell version.'))
+    elif any(p.get('ver') for p in pp):
+        f = ('warn', _('Inläst manuellt'), _('Versioner finns per produkt nedan. De kontrolleras inte automatiskt.'))
+    elif any(p.get('date') for p in pp):
+        f = ('warn', _('Delvis inläst'), _('Release notes med datum, utan versionsnummer.'))
     else:
         f = ('off', _('Inte läst'), _('Ingen version är inläst.'))
     kv = KV['fetched_at'] if KV else None
@@ -285,7 +304,7 @@ def data_status(k, rows, eol, news, sec, kev):
         s = ('off', _('Inte fullständigt kontrollerad'), _('Tillverkarens egna besked är inte inlästa. Att inget visas betyder inte att inget finns.'))
     man = lambda x: ('warn', _('Inläst manuellt'), _('Kontrolleras inte automatiskt.')) if x else ('off', _('Inte inläst'), '')
     cert = [e for e in eol if e.get('status') == 'cert']
-    out = [('Firmware', f), (_('Säkerhet'), s), (_('Livscykel'), man([e for e in eol if e.get('status') != 'cert'])), (_('Certifiering'), man(cert)), (_('Produktnyheter'), man(news))]
+    out = [(_('Programvara') if soft else 'Firmware', f), (_('Säkerhet'), s), (_('Livscykel'), man([e for e in eol if e.get('status') != 'cert'])), (_('Certifiering'), man(cert)), (_('Produktnyheter'), man(news))]
     return '<section><h2>%s</h2><div class="card"><ul class="plain ds">%s</ul></div></section>' % (_('Datastatus'), ''.join(
         '<li class="d-%s"><span><i aria-hidden="true"></i><b>%s</b> %s</span><span class="small">%s</span></li>' % (c, a, esc(t), esc(x)) for a, (c, t, x) in out))
 
@@ -419,7 +438,8 @@ def vendor_page(k):
     # nytt = nya spår eller nya publicerade versioner i releaselistan (aviseringar räknas inte som versioner)
     anynew = any(r['_new'] for r in rows) or any(x['sort'] >= NEWCUT.isoformat() and not x['text'].startswith('Avisering:') for x in rels)
     latest = next(r for r in srt if r in read) if read else None
-    title = (_('%s firmware och release notes: senaste versioner | AVradar') % name) if read else (_('%s: produkter och firmware | AVradar') % name)
+    soft = software(k, rows)
+    title = (_('%s versioner och release notes | AVradar' if soft else '%s firmware och release notes: senaste versioner | AVradar') % name) if read else (_('%s: produkter och versioner | AVradar' if soft else '%s: produkter och firmware | AVradar') % name)
     if latest:
         who0 = split_who(latest['who'])[0]
         desc = (_('%s: senaste Windows-version %s%s. Produkter, firmware, release notes, säkerhetsläge och nyheter samlade för tekniker.') if latest['id'] == 'yealink-windows' else
@@ -427,7 +447,8 @@ def vendor_page(k):
     elif cloud:
         desc = _('%s: molntjänst för mötesrum. Uppdateras av leverantören.') % name
     else:
-        desc = _('%s: produkter och firmware för mötesrum. AVradar har ännu inte läst någon version från tillverkaren.') % name
+        desc = (_('%s: produkter och versioner. AVradar har ännu inte läst någon version.') if software(k, rows) else
+                _('%s: produkter och firmware för mötesrum. AVradar har ännu inte läst någon version från tillverkaren.')) % name
     base = 'leverantor/en/' if LANG == 'en' else 'leverantor/'
     path = base + slug(k) + '/'
     ld = {'@context': 'https://schema.org', '@type': 'BreadcrumbList', 'itemListElement': [
@@ -436,7 +457,7 @@ def vendor_page(k):
         {'@type': 'ListItem', 'position': 3, 'name': name, 'item': BASE + path}]}
     o = [head(title, desc, path, None if read or cloud else 'noindex,follow', ld, depth=3 if LANG == 'en' else 2)]
     o.append('<p class="crumbs"><a href="%s">AVradar</a> / <a href="../">%s</a> / %s</p>' % ('../' * (3 if LANG == 'en' else 2), _('Leverantörer'), esc(name)))
-    o.append('<section><span class="lbl">%s</span><h1>%s</h1>' % (esc(tr(GROUP[k])), _('%s firmware och produkter') % esc(name)))
+    o.append('<section><span class="lbl">%s</span><h1>%s</h1>' % (esc(tr(GROUP[k])), _('%s: versioner och produkter' if soft else '%s firmware och produkter') % esc(name)))
     if read:
         lead = _('Senast publicerade version: <b>%s</b>%s. AVradar har läst %d av %d spår för %s. %s')
         # kort produktnamn: första meningen, utan förbehållen om vad som inte är läst
@@ -445,11 +466,19 @@ def vendor_page(k):
             lead = _('Senaste version för %s: <b>%%s</b>%%s. AVradar har läst %%d av %%d spår för %%s. %%s') % esc(scope).replace('%', '%%')
         if latest['id'] == 'yealink-windows':
             lead = _('Senaste Windows-version: <b>%s</b>%s. AVradar har läst %d av %d spår för %s. %s')
+        elif latest['st'] != 'auto':
+            lead = _('Senast hittade version: <b>%s</b>%s. AVradar har läst %d av %d spår för %s. %s')
         o.append('<p class="lead">%s</p>' % (lead % (
             esc(tr(latest['ver'])), (', ' + esc(tr(latest['date']))) if latest['_d'] else '', len(read), len([r for r in rows if not r.get('cloud')]), esc(name),
             _('Det finns nya uppgifter de senaste två veckorna.' if anynew else 'Inget nytt de senaste två veckorna.'))))
     elif cloud:
         o.append('<p class="lead">%s</p>' % (_('%s är en molntjänst som uppdateras av leverantören. Det finns ingen version att installera för själva tjänsten.') % esc(name)))
+    elif any(p.get('ver') for p in prods):
+        o.append('<p class="lead">%s</p>' % (_('Versionerna för %s står per produkt nedan. Det är de senast hittade, inte bekräftat de senaste.') % esc(name)))
+    elif any(p.get('date') for p in prods):
+        o.append('<p class="lead">%s</p>' % (_('AVradar har läst release notes från %s, men de anger inga versionsnummer. Datumen står per produkt nedan.') % esc(name)))
+    elif any(r.get('nover') for r in rows):
+        o.append('<p class="lead">%s</p>' % (_('Sidorna AVradar har läst om %s anger inga versionsnummer.') % esc(name)))
     else:
         o.append('<p class="lead">%s</p>' % (_('AVradar har inte läst någon version från %s ännu. Produkterna nedan är listade, men utan versionsuppgifter. Använd tillverkarens egen sida för nuvarande firmware.') % esc(name)))
     if k in EX:

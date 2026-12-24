@@ -1287,9 +1287,9 @@
    "g": "hw",
    "m": "AVer",
    "who": "AVer<small>Videokonferenskameror och videobars för mötesrum</small>",
-   "ver": "HUB30/HUB35 EXT35 KIT 0.0.0000.32",
-   "verNote": "Versionen och datumet kommer från filnamnet på AVers nedladdning. PDF-innehållet gick inte att läsa. Övriga modeller är inte lästa",
-   "date": "3 aug 2026",
+   "ver": "Ingen version hämtad ännu",
+   "verNote": "Vi har ingen exakt källänk för hubbens firmware",
+   "date": "–",
    "dateNote": "",
    "st": "warn",
    "src": "<a href=\"https://www.aver.com/\">aver.com</a>",
@@ -1660,7 +1660,8 @@
    "st": "warn",
    "src": "<a href=\"https://www.nhn.no/tjenester/video\">nhn.no, videotjänster</a>, <a href=\"https://www.nhn.no/tjenester/video/for-fastleger/virtuelle-moterom-join.nhn.no-til-fastleger-og-avtalespesialister-utfases\">avveckling av Join-rum</a>",
    "sum": null,
-   "reviewed": false
+   "reviewed": false,
+   "nover": true
   },
   {
    "id": "vdx",
@@ -1674,14 +1675,15 @@
    "st": "warn",
    "src": "<a href=\"https://medcom.dk/systemforvaltning/videoknudepunktet-vdx/\">MedCom, Videoknudepunktet</a>, <a href=\"https://medcom.dk/systemforvaltning/videoknudepunktet-vdx/infrastruktur/\">infrastruktur</a>",
    "sum": null,
-   "reviewed": false
+   "reviewed": false,
+   "nover": true
   },
   {
    "id": "visio",
    "g": "os",
    "m": "Visio",
    "who": "Visio (LaSuite Meet)<small>Franska statens videomötestjänst, byggd på öppen källkod som kan driftas själv</small>",
-   "ver": "1.42.0",
+   "ver": "LaSuite Meet 1.42.0",
    "verNote": "Version av den öppna källkoden. Vilken version statens tjänst kör anges inte",
    "date": "23 dec 2026",
    "dateNote": "",
@@ -3004,7 +3006,7 @@
     ],
     "actionBy": "källa",
     "affects": "Humly Room Display med firmware äldre än 2.0.",
-    "action": "Uppdatera till 2.0 eller senare före utgången av 2026. Versionen ses och uppdateras i Monitoring-vyn i Humly Control Panel.",
+    "action": "Humly rekommenderar att uppdatera till 2.0 eller senare före utgången av 2026, för att ha marginal innan certifikaten går ut. Versionen ses och uppdateras i Monitoring-vyn i Humly Control Panel.",
     "deadline": "2026-12-31"
    }
   },
@@ -3212,8 +3214,8 @@
      }
     ],
     "actionBy": "källa",
-    "affects": "Q-SYS Core-processorer. För CVE-2026-41528 anger källan både \"lägre än 10.2\" och \"10.2 eller lägre\".",
-    "action": "CVE-2026-41528: uppdatera till Q-SYS Designer 10.2.1 eller senare. CVE-2026-41529: slå på Access Control. Version 10.2.1 lägger bara till en varning för den bristen."
+    "affects": "Källkonflikt, versionsgränsen är inte entydig: Q-SYS Core-processorer. För CVE-2026-41528 anger källan både \"lägre än 10.2\" och \"10.2 eller lägre\".",
+    "action": "Två olika åtgärder. CVE-2026-41528: uppdatera till Q-SYS Designer 10.2.1 eller senare. CVE-2026-41529: slå på Access Control. Uppdateringen löser inte den bristen, 10.2.1 lägger bara till en varning."
    }
   },
   {
@@ -3481,12 +3483,12 @@
    "m": "Samsung",
    "st": "auto",
    "chip": "Hämtad från källan",
-   "title": "Samsung MagicINFO 9 Server: versionsgräns 21.1091.1 enligt CVE-information",
+   "title": "Samsung MagicINFO 9 Server: CVE-2026-25200, versionsgränsen är oklar",
    "html": "CVE-2026-25200 är en lagrad XSS-sårbarhet, publicerad 2 feb 2026. Berör enligt CVE-postens beskrivning versioner före 21.1090.1. En senare sårbarhet, CVE-2026-25203, har enligt CVE-informationen versionsgränsen före 21.1091.1. Registrerade 21.1090.1 ligger under den gränsen. <a href=\"https://security.samsungtv.com/securityUpdates\" rel=\"noopener\">Samsung Security Updates</a>, <a href=\"https://cveawg.mitre.org/api/cve/CVE-2026-25200\" rel=\"noopener\">CVE-2026-25200</a>, <a href=\"https://nvd.nist.gov/vuln/detail/CVE-2026-25203\" rel=\"noopener\">CVE-2026-25203</a> Observera att två andra MagicINFO 9 Server-sårbarheter, CVE-2024-7399 och CVE-2025-4632, finns i CISA:s lista över aktivt utnyttjade sårbarheter.",
    "detail": {
     "date": "2 feb 2026",
     "happened": "CVE-2026-25200 (CVSS 9,8): behöriga användare kan ladda upp HTML-filer utan autentisering, vilket leder till lagrad XSS och kontoövertagande. I samma omgång listar Samsung även CVE-2026-25201 (fjärrkörning av kod) och CVE-2026-25202 (hårdkodade databasuppgifter).",
-    "affects": "MagicINFO 9 Server före 21.1090.1 enligt CVE-postens beskrivning. Postens versionsfält anger däremot 21.1090.1 som berörd.",
+    "affects": "Källkonflikt, versionsgränsen är inte entydig: MagicINFO 9 Server före 21.1090.1 enligt CVE-postens beskrivning. Postens versionsfält anger däremot 21.1090.1 som berörd.",
     "sources": [
      {
       "label": "Samsung Security Updates",
@@ -3641,14 +3643,14 @@
     "happened": "Firmware 1.8.8 rättar CVE-2024-6387 genom OpenSSH 9.8p1.",
     "affects": "TeamConnect Ceiling 2. Release noten anger inte vilka äldre versioner som är sårbara.",
     "meaning": "Versionen AVradar har registrerad (1.8.15) är senare än 1.8.8, där rättningen finns. Det säger inget om vilken version era enheter kör.",
-    "action": "Sennheiser rekommenderar starkt att uppgradera till den nya versionen.",
+    "action": "Kontrollera att era TCC2 kör 1.8.8 eller senare, där rättningen finns.",
     "sources": [
      {
       "label": "Sennheiser: release note 1.8.8",
       "url": "https://sennheiser.com/globalassets/digizuite/48016-en-tcc2-firmware-v1.8.8-release-notes-en.pdf"
      }
     ],
-    "actionBy": "källa"
+    "actionBy": "avradar"
    }
   },
   {
