@@ -1088,11 +1088,11 @@
    "m": "Q-SYS",
    "who": "Q-SYS (QSC)<small>Q-SYS Designer, Core-processorer</small>",
    "ver": "v10.5.2",
-   "verNote": "",
+   "verNote": "Långtidsstödd version (LTS): 9.13.3, 1 dec 2026",
    "date": "19 nov 2026",
    "dateNote": "",
    "st": "auto",
-   "src": "<a href=\"https://help.qsys.com/Content/Q-Sys_Designer/QDS_Release_Notes.htm\">Q-SYS release notes</a>",
+   "src": "<a href=\"https://help.qsys.com/Content/Q-Sys_Designer/QDS_Release_Notes.htm\">Q-SYS release notes</a>, <a href=\"https://www.qsys.com/resources/software-and-firmware/q-sys-designer-software/\">Q-SYS nedladdningssida (LTS)</a>",
    "sum": [
     [
      "sak",
@@ -2211,6 +2211,14 @@
    "date": "19 nov 2026",
    "st": "auto",
    "url": "https://help.qsys.com/Content/Q-Sys_Designer/QDS_Release_Notes.htm"
+  },
+  {
+   "m": "Q-SYS",
+   "text": "Q-SYS v9.13.3 LTS",
+   "sort": "2026-12-01",
+   "date": "1 dec 2026",
+   "st": "auto",
+   "url": "https://www.qsys.com/resources/software-and-firmware/q-sys-designer-software/"
   },
   {
    "m": "Barco",
@@ -4918,8 +4926,9 @@
    "kind": "Kamera",
    "stream": null,
    "m": "Jabra",
-   "note": "Ingen egen firmwareversion läst.",
-   "src": "<a href=\"https://www.jabra.com/en-gb/support/release-notes/release-note-jabra-panacast-50-video-bar-system\">Jabra release notes</a>"
+   "src": "<a href=\"https://www.jabra.com/support/release-notes/release-note-Jabra-PanaCast-20\">Jabra release notes</a>",
+   "ver": "4.2.9",
+   "date": "23 maj 2023"
   },
   {
    "name": "Huddly L1",
@@ -6248,7 +6257,10 @@
    "name": "HUB30 och HUB35 EXT35 KIT",
    "kind": "Hub",
    "stream": "aver-hub",
-   "m": "AVer"
+   "m": "AVer",
+   "ver": "0.0.0000.32",
+   "date": "3 aug 2026",
+   "src": "<a href=\"https://averusa.com/pro-av/downloads/firmware/HUB30,%20HUB35-EXT35%20KIT_Release%20Notes_0.0.0000.32_20260803.pdf\">AVer release notes</a>"
   },
   {
    "name": "MT500",
@@ -6293,9 +6305,10 @@
    "kind": "Videobar",
    "stream": null,
    "m": "AVer",
-   "ver": "0.0.821406",
-   "src": "<a href=\"https://www.averusa.com/business/downloads/firmware/VB350_Release_Note_FW_V0.0.821406.pdf\">AVer release notes</a>",
-   "note": "Senaste jag hittat. Datum inte läst."
+   "ver": "0.0.8214.10",
+   "src": "<a href=\"https://www.aver.com/Downloads/search?q=VB350\">AVer Download Center</a>",
+   "note": "AVer anger bara månad.",
+   "date": "Jan 2026"
   },
   {
    "name": "VB130",
