@@ -239,6 +239,15 @@ STATS = ("<!-- Cloudflare Web Analytics --><script type='module' src='https://st
          "data-cf-beacon='{\"token\": \"9c023e70b9904fffade505dba3a6375d\"}'></script><!-- End Cloudflare Web Analytics -->")
 
 
+# Språkvalet följer med: en svensk sida skickar vidare till den engelska om annat språk än svenska är valt,
+# och språklänken sparar det nya valet (samma nyckel som startsidan använder).
+LANGJS = ("<script>(function(){var d=document,l=d.documentElement.lang,s=null;try{s=localStorage.getItem('lang')}catch(e){}"
+          "if(l==='sv'&&s&&s!=='sv'&&location.pathname.indexOf('/leverantor/en/')<0){"
+          "location.replace(location.pathname.replace('/leverantor/','/leverantor/en/')+location.hash);return}"
+          "d.addEventListener('click',function(e){var a=e.target.closest&&e.target.closest('header a[hreflang]');"
+          "if(a)try{localStorage.setItem('lang',a.getAttribute('hreflang'))}catch(x){}})})()</script>")
+
+
 def head(title, desc, path, robots=None, ld=None, depth=2, index=False):
     rel = '../' * depth
     url = BASE + path
@@ -257,6 +266,7 @@ def head(title, desc, path, robots=None, ld=None, depth=2, index=False):
     if ld:
         h.append('<script type="application/ld+json">%s</script>' % json.dumps(ld, ensure_ascii=False).replace('<', '\\u003c'))
     h.append(STATS)
+    h.append(LANGJS)
     h.append('</head><body>')
     h.append('<header class="bar"><div class="wrap"><a class="logo" href="%s" aria-label="%s"><span aria-hidden="true">AV</span><span class="rd" aria-hidden="true">radar</span><i aria-hidden="true">.</i><small aria-hidden="true">org</small></a>'
              '<nav aria-label="%s"><a href="%s">%s</a><a href="%s">%s</a><a href="%s#sakerhet">%s</a><a href="%s%s" hreflang="%s">%s</a></nav></div></header><main class="wrap">'

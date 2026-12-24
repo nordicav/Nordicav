@@ -460,7 +460,7 @@ window.AVI={lang:'sv',m:null,ready:null};
   function node(n){
     if(n.nodeType===3){var p=n.parentNode&&n.parentNode.nodeName;if(p==='SCRIPT'||p==='STYLE'||p==='TEXTAREA')return;var v=n.nodeValue,t=AVI.t(v);if(t!==v)n.nodeValue=t;return}
     if(n.nodeType!==1||n.nodeName==='SCRIPT'||n.nodeName==='STYLE')return;
-    if(n.nodeName==='A'){var h=n.getAttribute('href');if(h&&/(^|\/)leverantor\/(?!en\/)/.test(h)&&!/^https?:\/\/(?!avradar\.eu)/.test(h))n.setAttribute('href',h.replace('leverantor/','leverantor/en/'))}
+    if(n.nodeName==='A'){var h=n.getAttribute('href');if(h&&/(^|\/)leverantor\/(?!en\/)/.test(h)&&!/^https?:\/\/(?!avradar\.(org|eu)\/)/.test(h))n.setAttribute('href',h.replace('leverantor/','leverantor/en/'))}
     AT.forEach(function(a){if(n.hasAttribute&&n.hasAttribute(a)){var v=n.getAttribute(a),t=AVI.t(v);if(t!==v)n.setAttribute(a,t)}});
     for(var c=n.firstChild;c;c=c.nextSibling)node(c)}
   function metas(){
