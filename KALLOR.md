@@ -45,6 +45,31 @@ Utöver listan hämtar egna skript: CISA KEV, Shure, Yealink och Newline.
 | Cisco Control Hub | cisco-controlhub | https://help.webex.com/en-us/article/u9dlxd/What%27s-new-in-Control-Hub |
 | Pexip Control Center | pexip-service | https://help.pexip.com/service/new.htm |
 | AVer | aver-vb350 | https://www.aver.com/Downloads/search?q=VB350 |
+| Huddly | huddly-releases | https://www.huddly.com/software-releases/ |
+| Smartsign | smartsign-blog | https://docs.smartsign.se/blog |
+| Webex | webex-app | https://help.webex.com/en-us/article/8dmbcr/Webex-App-%7C-What%27s-New |
+| Biamp | biamp-tesira | https://support.biamp.com/Tesira/Miscellaneous/Tesira_release_notes |
+| Biamp | biamp-parle | https://support.biamp.com/Parl%C3%A9/Miscellaneous/Parl%C3%A9_Conferencing_Bars_Firmware_release_notes |
+| Evoko | evoko-naso | https://support.biamp.com/Evoko/Naso/Naso_Firmware_Release_Notes |
+| Evoko | evoko-home | https://support.biamp.com/Evoko/Liso/Evoko_Liso_Software_and_Firmware/Evoko_Home_Software_Release_Notes |
+| Crestron | crestron-home | https://docs.crestron.com/en-us/9599/Content/Topics/Whats-New/Whats-New.htm |
+| Extron | extron-firmware | https://www.extron.com/whatsnew.aspx |
+| Extron | extron-software | https://www.extron.com/whatsnew.aspx |
+| Extron | extron-security | https://www.extron.com/featured/Security-at-Extron/extron-security |
+| AMX | amx-muse | https://help.harmanpro.com/mu-series-controller/muse-mu-xxxx-hotfix-firmware |
+| AMX | amx-nx | https://help.harmanpro.com/nx-series-controllers/nx-master-firmware |
+| GoBright | gobright | https://gobright.com/help-center/release-notes-updates/ |
+| Eptura | eptura-screens | https://knowledge.eptura.com/Engage/Whats_New/Screens_and_devices |
+| Google Meet | google-meet-hw | https://knowledge.workspace.google.com/admin/meet-hardware/whats-new-in-google-meet-hardware?hl=en |
+| Yamaha | yamaha-adecia | https://usa.yamaha.com/business/audio/products/processors/rm-cr/resources.html |
+| Joan | joan-changelog | https://changelog.getjoan.com/ |
+| Logitech Sync | logitech-sync | https://hub.sync.logitech.com/syncapp |
+| Jabra Xpress | jabra-xpress | https://www.jabra.com/Support/release-notes/release-note-jabra-xpress |
+| Clevertouch | clevertouch | https://clevertouch.zendesk.com/hc/en-gb/categories/360002514758 |
+| Barco ClickShare | barco-minimum | https://www.barco.com/en/support/knowledge-base/3294-clickshare-minimal-firmware-version-checklist |
+| Samsung | samsung-security | https://security.samsungtv.com/securityUpdates |
+| Allsee | allsee-news | https://www.allsee-tech.com/digital-signage-blog/category/pr/ |
+| Inera | inera-nyheter | https://www.inera.se/aktuellt/nyheter/ |
 
 ## Inte bevakade eller kräver manuell kontroll
 

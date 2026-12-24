@@ -49,7 +49,7 @@ SOURCES += [
  ('qsys-security', 'Q-SYS', 'https://insights.acuitybrands.com/psirt', "(async()=>{await new Promise(r=>setTimeout(r,5000));return [...new Set([...document.querySelectorAll('a')].filter(a=>/\\/psirt\\//.test(a.href)&&/q-?sys|hardcoded-authorization/i.test(a.href+a.innerText)).map(a=>a.href.split('#')[0]))].sort().join('\\n')})()"),
  ('jabra-vbs40', 'Jabra', 'https://www.jabra.com/en-hk/support/release-notes/release-note-jabra-panacast-40-vbs', lines(r'/^\d+\.\d+\.\d+-\d+$/', 3, 6)),
  ('jabra-vbs50', 'Jabra', 'https://www.jabra.com/supportpages/jabra-panacast-50-video-bar-system', lines(r'/^(Version:? ?)?\d+\.\d+\.\d+/', 4, 6)),
- ('biamp-camera-controller', 'Biamp', 'https://support.biamp.com/Parl%C3%A9/Biamp_Camera_Controller_Software/Biamp_Camera_Controller_Release_Notes', lines(r'/^\d+\.\d+\.\d+$/', 3, 5)),
+ ('biamp-camera-controller', 'Biamp', 'https://support.biamp.com/Parl%C3%A9/Biamp_Camera_Controller_Software/Biamp_Camera_Controller_Release_Notes', lines(r'/^\d+\.\d+\.\d+/', 3, 5)),
  ('teams-rooms-windows', 'Microsoft', 'https://learn.microsoft.com/en-us/microsoftteams/rooms/rooms-release-note', lines(r'/\b5\.\d+\.\d+\.\d+\b/', 5, 4)),
  ('crestron-xio', 'Crestron XiO Cloud', 'https://docs.crestron.com/en-us/8214/Content/Topics/Home.htm', lines(r'/version \d+\.\d+/i', 3, 5)),
 ]
@@ -74,6 +74,48 @@ SOURCES += [
  ('pexip-service', 'Pexip Control Center', 'https://help.pexip.com/service/new.htm', section(r'/The changes below are already live/', 1500, 4)),
  ('aver-vb350', 'AVer', 'https://www.aver.com/Downloads/search?q=VB350', "(async()=>{await new Promise(r=>setTimeout(r,5000));const t=document.body.innerText;const i=t.indexOf('Software/Firmware');return i<0?'':t.slice(i,i+2500).split('\\n').map(l=>l.trim()).filter(l=>l&&l!=='Download').slice(0,40).join('\\n')})()"),
 ]
+
+# Flöden (RSS): tydligare än att läsa sidan. Fungerar även för UTF-16 (Extron).
+def rss(path, n=12):
+    return ("(async()=>{const b=await fetch('%s').then(r=>{if(!r.ok)throw new Error('HTTP '+r.status);return r.arrayBuffer()});const u=new Uint8Array(b);"
+            "const t=new TextDecoder(u[1]===0||u[0]===255?'utf-16le':'utf-8').decode(b).replace(/^\\uFEFF/,'').replace(/^<\\?xml[^>]*>/,'');"
+            "const d=new DOMParser().parseFromString(t,'text/xml');return [...d.querySelectorAll('item')].slice(0,%d).map(i=>(i.querySelector('pubDate')?.textContent||'').slice(5,16)+' | '+i.querySelector('title')?.textContent.trim()).join('\\n')})()") % (path, n)
+
+def links(rx, n=12, wait=5):
+    return ("(async()=>{await new Promise(r=>setTimeout(r,%d));return [...new Set([...document.querySelectorAll('a')].filter(a=>%s.test(a.href+' '+a.innerText)).map(a=>a.innerText.replace(/\\s+/g,' ').trim()).filter(Boolean))].slice(0,%d).join('\\n')})()") % (wait * 1000, rx, n)
+
+BIAMP = 'https://support.biamp.com/'
+HARMAN = 'https://help.harmanpro.com/'
+EXTRON = 'https://www.extron.com/'
+SOURCES += [
+ ('huddly-releases', 'Huddly', 'https://www.huddly.com/software-releases/', lines(r'/Software (Update )?\d+\.\d+\.\d+/', 10, 6)),
+ ('smartsign-blog', 'Smartsign', 'https://docs.smartsign.se/blog', rss('/blog/rss.xml', 14)),
+ ('webex-app', 'Webex', 'https://help.webex.com/en-us/article/8dmbcr/Webex-App-|-What%27s-New', lines(r'/^Windows—\d+\.\d+/', 3, 8)),
+ ('biamp-tesira', 'Biamp', BIAMP + 'Tesira/Miscellaneous/Tesira_release_notes', lines(r'/^Tesira \d+\.\d+/', 4, 5)),
+ ('biamp-parle', 'Biamp', BIAMP + 'Parl%C3%A9/Miscellaneous/Parl%C3%A9_Conferencing_Bars_Firmware_release_notes', lines(r'/^\d+\.\d+\.\d+/', 4, 5)),
+ ('evoko-naso', 'Evoko', BIAMP + 'Evoko/Naso/Naso_Firmware_Release_Notes', lines(r'/^\d+\.\d+\.\d+/', 3, 5)),
+ ('evoko-home', 'Evoko', BIAMP + 'Evoko/Liso/Evoko_Liso_Software_and_Firmware/Evoko_Home_Software_Release_Notes', lines(r'/^\d+\.\d+\.\d+/', 3, 5)),
+ ('crestron-home', 'Crestron', 'https://docs.crestron.com/en-us/9599/Content/Topics/Whats-New/Whats-New.htm', lines(r'/^Crestron Home \d+\.\d+/', 3, 5)),
+ ('extron-firmware', 'Extron', EXTRON + 'whatsnew.aspx', rss('/rss/whatsnew.aspx?section=Firmware&lang=1&region=1', 15)),
+ ('extron-software', 'Extron', EXTRON + 'whatsnew.aspx', rss('/rss/whatsnew.aspx?section=Software&lang=1&region=1', 8)),
+ ('extron-security', 'Extron', EXTRON + 'featured/Security-at-Extron/extron-security', lines(r'/vulnerab|CVE-20\d\d/i', 8, 4)),
+ ('amx-muse', 'AMX', HARMAN + 'mu-series-controller/muse-mu-xxxx-hotfix-firmware', lines(r'/^(MU-XXXX_FW_v)?1\.\d+\.\d+$/', 3, 5)),
+ ('amx-nx', 'AMX', HARMAN + 'nx-series-controllers/nx-master-firmware', lines(r'/^v1\.\d+\.\d+/', 3, 5)),
+ ('gobright', 'GoBright', 'https://gobright.com/help-center/release-notes-updates/', lines(r'/^(RELEASE NOTES \w+ 20\d\d|Release \w+, \d+)/i', 5, 5)),
+ ('eptura-screens', 'Eptura', 'https://knowledge.eptura.com/Engage/Whats_New/Screens_and_devices', lines(r'/^(Version:|General availability:)/', 6, 6)),
+ ('google-meet-hw', 'Google Meet', 'https://knowledge.workspace.google.com/admin/meet-hardware/whats-new-in-google-meet-hardware?hl=en', lines(r'/ChromeOS (version |M)\d/', 4, 5)),
+ ('yamaha-adecia', 'Yamaha', 'https://usa.yamaha.com/business/audio/products/processors/rm-cr/resources.html', lines(r'/Firmware|ProVisionaire/i', 4, 5, 'tr')),
+ ('joan-changelog', 'Joan', 'https://changelog.getjoan.com/', lines(r'/^(Joan Devices|MyJoan Portal) \d+\.\d+/', 4, 5)),
+ ('logitech-sync', 'Logitech Sync', 'https://hub.sync.logitech.com/syncapp',
+  "(async()=>{const x=await fetch('/syncapp/sitemap.xml').then(r=>r.text());return [...x.matchAll(/<loc>[^<]*\\/post\\/(sync-app-\\d[^<]*)<\\/loc>(?:\\s*<lastmod>([^<T]*))?/g)].map(m=>(m[2]||'')+' | '+m[1]).sort().slice(-5).join('\\n')})()"),
+ ('jabra-xpress', 'Jabra Xpress', 'https://www.jabra.com/Support/release-notes/release-note-jabra-xpress', lines(r'/^5\.\d+\.\d+$/', 2, 5)),
+ ('clevertouch', 'Clevertouch', 'https://clevertouch.zendesk.com/hc/en-gb/categories/360002514758', links(r'/release.notes/i', 12, 4)),
+ ('barco-minimum', 'Barco ClickShare', 'https://www.barco.com/en/support/knowledge-base/3294-clickshare-minimal-firmware-version-checklist', lines(r'/^v\d+\.\d+/', 12, 4, 'tr')),
+ ('samsung-security', 'Samsung', 'https://security.samsungtv.com/securityUpdates', "(async()=>{await new Promise(r=>setTimeout(r,4000));return [...new Set(document.body.textContent.match(/CVE-20\\d\\d-\\d+/g)||[])].sort().slice(-20).join('\\n')})()"),
+ ('allsee-news', 'Allsee', 'https://www.allsee-tech.com/digital-signage-blog/category/pr/', rss('/digital-signage-blog/feed/', 8)),
+ ('inera-nyheter', 'Inera', 'https://www.inera.se/aktuellt/nyheter/', links(r'/\/aktuellt\/nyheter\/./', 10, 4)),
+]
+
 
 def run(script):
     r = subprocess.run([sys.executable, os.path.join(root, 'scripts', script)], capture_output=True, text=True)
