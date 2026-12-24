@@ -1197,7 +1197,7 @@
    "m": "GoBright",
    "who": "GoBright<small>Rumsbokning, skrivbord och parkering i portal och app, rumsdisplayer och gateways</small>",
    "ver": "Release 11 dec 2026",
-   "verNote": "Advanced Gateway firmware 1.1.2 (20 okt 2026), Multi Gateway firmware 5.16.4 (2 okt 2026). Panelfirmware per modell är inte läst",
+   "verNote": "Interact Firmware 2.8.6 (30 sep 2026), DeviceApp 15.20 för rumsdisplayer (4 sep 2026), Advanced Gateway firmware 1.1.2 (20 okt 2026), Multi Gateway firmware 5.16.4 (2 okt 2026)",
    "date": "11 dec 2026",
    "dateNote": "",
    "st": "auto",
@@ -6283,6 +6283,26 @@
    "m": "GoBright"
   },
   {
+   "name": "Interact",
+   "kind": "Rumsdisplay",
+   "stream": null,
+   "m": "GoBright",
+   "ver": "Interact Firmware 2.8.6",
+   "date": "30 sep 2026",
+   "src": "<a href=\"https://gobright.com/help-center/release-notes-updates/\">GoBright release notes</a>",
+   "note": "GoBrights egen display för rums- och skrivbordsbokning."
+  },
+  {
+   "name": "GoBright-appen för rumsdisplayer",
+   "kind": "Rumsdisplay",
+   "stream": null,
+   "m": "GoBright",
+   "ver": "DeviceApp 15.20",
+   "date": "4 sep 2026",
+   "src": "<a href=\"https://gobright.com/help-center/release-notes-updates/\">GoBright release notes</a>, <a href=\"https://gobright.com/nl/help-center/installing-the-gobright-android-app/\">installationsguide</a>",
+   "note": "Android-app för certifierade skärmar från andra tillverkare. Skärmarnas egen firmware är inte läst."
+  },
+  {
    "name": "Room Screen v2",
    "kind": "Rumsdisplay",
    "stream": "eptura-screen",
@@ -7500,11 +7520,36 @@
    ],
    "happened": "Kritisk brist i ASP.NET på .NET Framework (CVE-2026-142748). Utnyttjande har observerats. Fusion Cloud är offline under patchning.",
    "affects": "UC-Engine/Flex, Automate VX Series 2, Fusion On-Premises och Fusion Cloud.",
-   "action": "Kontrollera att Microsofts säkerhetsuppdatering är installerad på era Windows-system."
+   "action": "Kontrollera att Microsofts säkerhetsuppdatering är installerad på era Windows-system.",
+   "card": {
+    "severity": "Kritisk · CVSS 9,8 · utnyttjas · uppdaterad 21 dec",
+    "cols": [
+     "Produkt",
+     "Läge"
+    ],
+    "fixed": [
+     [
+      "Fusion Cloud",
+      "Offline under patchning. Ingen tidpunkt angiven."
+     ],
+     [
+      "UC-Engine/Flex, Automate VX Series 2, Fusion On-Premises",
+      "Berörda. Rättas med Microsofts säkerhetsuppdatering."
+     ]
+    ],
+    "action": "Kontrollera att Microsofts säkerhetsuppdatering är installerad. Crestron anger att ingen åtgärd krävs om Windows Update är påslaget, men att installationen bör verifieras. Är automatiska uppdateringar avstängda: slå på dem eller installera uppdateringen manuellt.",
+    "effects": [
+     [
+      "Kodkörning",
+      "en angripare utan behörighet kan köra kod över nätverket."
+     ]
+    ],
+    "note": "Crestron skriver att utnyttjande har observerats, men att listan över berörda produkter inte visar att just dessa har utnyttjats."
+   }
   },
   {
    "m": "Barco",
-   "title": "Barco ClickShare: kritiska PHP-sårbarheter",
+   "title": "Barco ClickShare: PHP-sårbarheter som utnyttjas",
    "sources": [
     {
      "label": "Barco KB 16242",
@@ -7513,12 +7558,32 @@
     {
      "label": "Barco: CX-50 firmware",
      "url": "https://www.barco.com/en/support/software/R3306680"
+    },
+    {
+     "label": "CISA: utnyttjade sårbarheter",
+     "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog"
     }
    ],
    "happened": "PHP2Shell (CVE-2026-109618 och 109619) påverkar flera ClickShare-serier.",
    "affects": "C-serien, CX-serien, Bar Core och Bar Pro, CS(E), CSC-1, CSM-1 och wePresent (WiPG). Hub Core och Hub Pro påverkas inte.",
    "meaning": "För CX-50 anger Barco i releasenoten för firmware 2.27.1.9 att PHP-bristerna är lösta. Senare versioner, som 2.27.3.5, har högre nummer än hotfixen. Releasenoten för 2.27.3.5 nämner dock inte PHP.",
-   "action": "C, CX och Bar: installera hotfix v2.27.01.0009 eller högre. CS(E), CSC-1, CSM-1 och WiPG får ingen rättning: begränsa åtkomsten till ClickShare Configurator."
+   "action": "C, CX och Bar: installera hotfix v2.27.01.0009 eller högre. CS(E), CSC-1, CSM-1 och WiPG får ingen rättning: begränsa åtkomsten till ClickShare Configurator.",
+   "card": {
+    "severity": "Utnyttjas enligt CISA · Barco uppdaterade 21 dec",
+    "fixed": [
+     [
+      "C-serien, CX-serien, Bar Core, Bar Pro",
+      "hotfix v2.27.01.0009 eller högre"
+     ],
+     [
+      "CS(E), CSC-1, CSM-1, wePresent (WiPG)",
+      "Ingen rättning"
+     ]
+    ],
+    "affected": "Hub Core och Hub Pro påverkas inte.",
+    "action": "Installera hotfixen via XMS Cloud eller från Barcos webbplats. Produkter utan rättning: begränsa åtkomsten till ClickShare Configurator, byt Wi-Fi-standardlösenordet och stäng där det går av det interna Wi-Fi-nätet vid nätverksintegration.",
+    "note": "CX-50-firmware 2.27.3.5 (8 dec) har högre versionsnummer än hotfixen, men dess releasenote nämner inte PHP-sårbarheterna."
+   }
   },
   {
    "m": "Cisco",
@@ -7535,7 +7600,34 @@
    ],
    "happened": "RoomOS rättar CVE-2026-111497 (Google Brotli), som CISA listar som utnyttjad.",
    "action": "Uppdatera till rättad version i er serie: 27.0.1.3, 26.10.1.8, 26.9.1.10 eller 11.41.1.5, eller senare.",
-   "meaning": "CISA bedömer att sårbarheten utnyttjas, så uppdateringen bör prioriteras. Vi har inte sett någon uppgift om angrepp mot just Cisco-enheter."
+   "meaning": "CISA bedömer att sårbarheten utnyttjas, så uppdateringen bör prioriteras. Vi har inte sett någon uppgift om angrepp mot just Cisco-enheter.",
+   "card": {
+    "severity": "Utnyttjas enligt CISA sedan 27 okt",
+    "cols": [
+     "Serie",
+     "Rättad i"
+    ],
+    "fixed": [
+     [
+      "RoomOS 27",
+      "27.0.1.3"
+     ],
+     [
+      "RoomOS 26.10",
+      "26.10.1.8"
+     ],
+     [
+      "RoomOS 26.9",
+      "26.9.1.10"
+     ],
+     [
+      "RoomOS 11.41",
+      "11.41.1.5"
+     ]
+    ],
+    "action": "Uppdatera till rättad version i er serie, eller senare.",
+    "note": "CISA bedömer att Brotli-sårbarheten utnyttjas. Vi har inte sett någon uppgift om angrepp mot just Cisco-enheter."
+   }
   },
   {
    "m": "Neat",
@@ -7548,7 +7640,25 @@
    ],
    "happened": "CVE-2026-111497 kan krascha programvaran, läcka minne eller i vissa fall köra kod. Neat har inte sett att den utnyttjats mot Neat-enheter.",
    "affects": "Neat-enheter med Neat OS före 26.6.3.",
-   "action": "Uppdatera till Neat OS 26.6.3 eller senare. Enheter med automatiska uppdateringar behöver ingen åtgärd."
+   "action": "Uppdatera till Neat OS 26.6.3 eller senare. Enheter med automatiska uppdateringar behöver ingen åtgärd.",
+   "card": {
+    "severity": "Hög · CVSS 8,1 · utnyttjas enligt CISA · publicerad 2 nov",
+    "fixed": [
+     [
+      "Alla Neat-enheter med Neat OS",
+      "Neat OS 26.6.3 eller senare"
+     ]
+    ],
+    "affected": "Äldre versioner berörs.",
+    "action": "Uppdatera till Neat OS 26.6.3 eller senare. Enheter med automatiska uppdateringar får den utan åtgärd.",
+    "effects": [
+     [
+      "Specialgjord komprimerad fil",
+      "kan krascha programvaran, läcka minnesinnehåll eller i vissa fall köra kod. Gäller främst Neat Browser och inloggningssidor i gästnät (captive portal)."
+     ]
+    ],
+    "note": "Neats besked är daterat 2 nov och beskriver rättningen som kommande, planerad till 21 nov. Neat har inte sett att sårbarheten utnyttjats mot Neat-enheter."
+   }
   },
   {
    "m": "Yealink",
@@ -7562,7 +7672,25 @@
    "happened": "Med kortvarig USB-åtkomst kan Wi-Fi-uppgifter hämtas och root uppnås, så att ljud och bild kan avlyssnas inom Wi-Fi-räckvidd (CVSS 6,1).",
    "affects": "UVC40 E2 före 319.410.0.71. AVradar har 319.410.0.65 registrerad.",
    "meaning": "Versionen som AVradar har registrerad berörs enligt Yealink. Den rättade versionen har vi inte hittat i Yealinks publika firmwarekälla.",
-   "action": "Uppdatera till 319.410.0.71 eller senare. Yealink anger ingen tillfällig lösning."
+   "action": "Uppdatera till 319.410.0.71 eller senare. Yealink anger ingen tillfällig lösning.",
+   "card": {
+    "severity": "Medel · CVSS 6,1 · publicerad 15 sep, uppdaterad 5 nov",
+    "fixed": [
+     [
+      "UVC40 E2",
+      "319.410.0.71"
+     ]
+    ],
+    "affected": "Äldre versioner berörs.",
+    "action": "Uppdatera till 319.410.0.71 eller senare. Bulletinen anger ingen tillfällig lösning. Den rättade versionen har vi inte hittat i Yealinks publika firmwarekälla.",
+    "effects": [
+     [
+      "Avlyssning",
+      "med kortvarig fysisk åtkomst via USB kan Wi-Fi-uppgifter hämtas och root uppnås. Inom Wi-Fi-räckvidd kan ljud och bild sedan avlyssnas utan att lampan tänds."
+     ]
+    ],
+    "calm": true
+   }
   },
   {
    "m": "Samsung",
@@ -7579,7 +7707,29 @@
    ],
    "happened": "Felaktiga filbehörigheter låter en lokal användare höja sina rättigheter (CVE-2026-25203, CVSS 7,8). Samsung listar rättningen i säkerhetsutgåvan SVP-DEC-2025, utan versionsnummer. Versionsgränsen kommer från CVE-posten.",
    "affects": "Registrerad version 21.1090.1.",
-   "meaning": "Versionen ligger under den versionsgräns som anges i CVE-informationen (före 21.1091.1)."
+   "meaning": "Versionen ligger under den versionsgräns som anges i CVE-informationen (före 21.1091.1).",
+   "card": {
+    "severity": "Hög · CVSS 7,8 (Samsungs bedömning)",
+    "cols": [
+     "Produkt",
+     "Berörd"
+    ],
+    "fixed": [
+     [
+      "MagicINFO 9 Server",
+      "före 21.1091.1"
+     ]
+    ],
+    "affected": "AVradar har 21.1090.1 registrerad, som ligger under gränsen.",
+    "action": "Ingen verifierad åtgärd. Samsung listar rättningen i säkerhetsutgåvan SVP-DEC-2025 utan versionsnummer.",
+    "effects": [
+     [
+      "Behörighetshöjning",
+      "en lokal användare kan höja sina rättigheter på grund av felaktiga filbehörigheter."
+     ]
+    ],
+    "note": "Versionsgränsen kommer från CVE-posten hos NVD, inte från text vi läst på Samsungs egen sida."
+   }
   },
   {
    "m": "Yealink",
@@ -7592,7 +7742,52 @@
    ],
    "happened": "När accesspunkten är på används som standard ett åttasiffrigt lösenord som kan gissas (CVSS 7,4).",
    "affects": "MeetingBar A10, A40, A50, UVC40 E2, UVC86, SmartVision 80, AVHub och MeetingBoard C, i versioner före de gränser Yealink anger. Av de versioner AVradar har registrerat ligger UVC40 E2 319.410.0.65 under gränsen 319.410.0.66.",
-   "action": "Byt accesspunktens lösenord, eller uppdatera och fabriksåterställ så att ett starkt slumplösenord skapas."
+   "action": "Byt accesspunktens lösenord, eller uppdatera och fabriksåterställ så att ett starkt slumplösenord skapas.",
+   "card": {
+    "severity": "Hög · CVSS 7,4 · publicerad 15 apr, uppdaterad 5 nov",
+    "fixed": [
+     [
+      "AVHub",
+      "153.135.0.76"
+     ],
+     [
+      "UVC86",
+      "151.435.0.66"
+     ],
+     [
+      "SmartVision 80",
+      "321.435.0.86"
+     ],
+     [
+      "UVC40 E2",
+      "319.410.0.66"
+     ],
+     [
+      "MeetingBoard C",
+      "328.321.0.40"
+     ],
+     [
+      "MeetingBar A10",
+      "278.320.0.86"
+     ],
+     [
+      "MeetingBar A40",
+      "289.320.0.81"
+     ],
+     [
+      "MeetingBar A50",
+      "323.320.0.54"
+     ]
+    ],
+    "affected": "Äldre versioner berörs när accesspunkten är påslagen. Av de versioner AVradar har registrerat ligger UVC40 E2 319.410.0.65 under gränsen.",
+    "action": "Byt accesspunktens lösenord (minst 8 tecken, tre teckentyper, inte tre likadana i rad), eller uppdatera och fabriksåterställ så att ett starkt slumplösenord skapas.",
+    "effects": [
+     [
+      "Gissat lösenord",
+      "standardlösenordet har åtta siffror och kan knäckas, vilket kan ge obehörig nätåtkomst och läcka Wi-Fi-trafik."
+     ]
+    ]
+   }
   },
   {
    "m": "Yealink",
@@ -7609,7 +7804,37 @@
    ],
    "happened": "MeetingBoard Pro: en administratör i nätet kan ta skärmdumpar förbi en begränsning (CVSS 8,2). A30: kommandoinjektion vid fysisk åtkomst (CVSS 4,3).",
    "affects": "MeetingBoard Pro 331.320.0.55. A30 före 133.320.0.39 eller 133.321.0.3. Registrerade 331.320.0.64 och 133.320.0.140 innehåller rättningarna. För A30 i serien 133.321 är gränsen oklar i bulletinen.",
-   "action": "Kör ni äldre versioner: uppdatera MeetingBoard Pro till 331.320.0.64 och A30 till 133.320.0.135 respektive 133.321.0.10 eller senare."
+   "action": "Kör ni äldre versioner: uppdatera MeetingBoard Pro till 331.320.0.64 och A30 till 133.320.0.135 respektive 133.321.0.10 eller senare.",
+   "card": {
+    "severity": "MeetingBoard Pro: hög, CVSS 8,2 · A30: medel, CVSS 4,3",
+    "fixed": [
+     [
+      "MeetingBoard Pro",
+      "331.320.0.64"
+     ],
+     [
+      "MeetingBar A30 (133.320)",
+      "133.320.0.135"
+     ],
+     [
+      "MeetingBar A30 (133.321)",
+      "133.321.0.10"
+     ]
+    ],
+    "affected": "Berörda enligt Yealink: MeetingBoard Pro 331.320.0.55, A30 före 133.320.0.39 eller före 133.321.0.3.",
+    "action": "Uppdatera till versionen i tabellen eller senare. Kan MeetingBoard Pro inte uppdateras direkt: byt till starka administratörslösenord.",
+    "effects": [
+     [
+      "MeetingBoard Pro",
+      "en administratör i nätet kan ta skärmdumpar förbi en begränsning."
+     ],
+     [
+      "A30",
+      "kommandoinjektion vid fysisk åtkomst."
+     ]
+    ],
+    "note": "A30-bulletinen anger att versioner före 133.321.0.3 berörs men ber ändå om uppdatering till 133.321.0.10. Om 133.321.0.3–0.9 berörs är oklart."
+   }
   }
  ]
 }

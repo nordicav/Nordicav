@@ -274,6 +274,7 @@ h1{font-size:23px;line-height:1.2}
 .key .kc ul.fx{list-style:disc;padding-left:18px}.key .kc ul.fx li{border:0;margin:4px 0;display:list-item}
 .key .kc .srcnote{border:1px solid var(--line);border-left:4px solid #b7791f;border-radius:6px;padding:8px 10px;margin:14px 0 10px}
 @media(prefers-color-scheme:dark){.key .kc .sev{color:#ff9a94}}
+.key .kc .sev.calm{color:inherit}
 </style>
 </head>
 <body>
@@ -563,13 +564,13 @@ window.AVI={lang:'sv',m:null,ready:null};
     var keyAll=false,keyw=document.getElementById('keyw'),keyl=document.getElementById('keyl'),keyBtn=document.getElementById('keymore');
     (D.key||[]).forEach(function(o){
       var li=el('li');li.setAttribute('data-m',o.m);var dt=el('details');dt.appendChild(el('summary',null,o.title));var dl=el('dl');
-      if(o.card){var c=o.card,bx=el('div','kc');bx.appendChild(el('p','sev',c.severity));
-        var tb=el('table'),hr=el('tr');['Produkt','Rättad i'].forEach(function(t){hr.appendChild(el('th',null,t))});tb.appendChild(hr);
+      if(o.card){var c=o.card,bx=el('div','kc');bx.appendChild(el('p',c.calm?'sev calm':'sev',c.severity));
+        var tb=el('table'),hr=el('tr');(c.cols||['Produkt','Rättad i']).forEach(function(t){hr.appendChild(el('th',null,t))});tb.appendChild(hr);
         c.fixed.forEach(function(r){var tr=el('tr');r.forEach(function(t){tr.appendChild(el('td',null,t))});tb.appendChild(tr)});bx.appendChild(tb);
-        bx.appendChild(el('p','aff',c.affected));
+        if(c.affected)bx.appendChild(el('p','aff',c.affected));
         bx.appendChild(el('h4',null,'Åtgärd'));bx.appendChild(el('p',null,c.action));
-        bx.appendChild(el('h4',null,'Vad kan hända?'));var ul=el('ul','fx');c.effects.forEach(function(x){var i=el('li');i.appendChild(el('b',null,x[0]));i.appendChild(document.createTextNode(': '));i.appendChild(el('span',null,x[1]));ul.appendChild(i)});bx.appendChild(ul);
-        var w=el('div','srcnote');w.appendChild(el('b',null,'Viktig källanmärkning'));w.appendChild(el('p',null,c.note));bx.appendChild(w);
+        if(c.effects){bx.appendChild(el('h4',null,'Vad kan hända?'));var ul=el('ul','fx');c.effects.forEach(function(x){var i=el('li');i.appendChild(el('b',null,x[0]));i.appendChild(document.createTextNode(': '));i.appendChild(el('span',null,x[1]));ul.appendChild(i)});bx.appendChild(ul)}
+        if(c.note){var w=el('div','srcnote');w.appendChild(el('b',null,'Viktig källanmärkning'));w.appendChild(el('p',null,c.note));bx.appendChild(w)}
         var sp=el('p');sp.appendChild(el('span',null,'Källa'));sp.appendChild(document.createTextNode(': '));o.sources.forEach(function(x,n){if(n)sp.appendChild(document.createTextNode(' · '));var l=el('a',null,x.label);l.href=x.url;l.rel='noopener';sp.appendChild(l)});bx.appendChild(sp);
         dt.appendChild(bx);li.appendChild(dt);keyl.appendChild(li);return}
       [['Vad har hänt?',o.happened,'Okänt'],['Berör',o.affects,'Okänt'],['Vad betyder det?',o.meaning,'Ingen bedömning'],['Åtgärd',o.action,'Ingen verifierad åtgärd']].forEach(function(x){
