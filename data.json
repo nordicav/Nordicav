@@ -337,7 +337,7 @@
    "id": "cisco-roomos-prev",
    "g": "hw",
    "m": "Cisco",
-   "who": "Cisco<small>Föregående utgåva</small>",
+   "who": "Cisco<small>Förra versionen av RoomOS, inte den senaste</small>",
    "ver": "RoomOS 27.0.1.3",
    "verNote": "",
    "date": "2 nov 2026",
