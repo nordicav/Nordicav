@@ -244,7 +244,9 @@ def diff(log, now, stamp, **flags):
         if old and all(old.get(k) == f.get(k) for k in same):
             continue
         change = kind_of_change(old, f)
-        seen = old['first_seen'] if change == 'text' else first.get((key, f['value']), day)
+        # Slutdatum och besked: upptäckt den dag källan lästes, även om nattkörningen skriver raden senare.
+        found = iso(f.get('read_on')) or day
+        seen = old['first_seen'] if change == 'text' else first.get((key, f['value']), found)
         e = dict(f, first_seen=seen, change=change, replaces=old['id'] if old else None)
         if old and old['value'] != f['value']:
             e['previous_value'] = old['value']
