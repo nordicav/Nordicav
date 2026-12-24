@@ -72,7 +72,7 @@ EN = {
     'Versionerna för %s står per produkt nedan. Det är de senast hittade, inte bekräftat de senaste.': 'The versions for %s are listed per product below. They are the latest found, not confirmed to be the latest.',
     'AVradar har läst release notes från %s, men de anger inga versionsnummer. Datumen står per produkt nedan.': 'AVradar has read release notes from %s, but they state no version numbers. The dates are listed per product below.',
     'Sidorna AVradar har läst om %s anger inga versionsnummer.': 'The pages AVradar has read about %s state no version numbers.',
-    'Vad betyder det?': 'What does it mean?', 'Vad har hänt?': 'What happened?', 'Berör': 'Affects', 'Åtgärd': 'Action', 'AVradars bedömning': "AVradar's assessment", 'AVradars förslag': "AVradar's suggestion", 'enligt källan': 'according to the source', 'Okänt': 'Unknown', 'Ja': 'Yes', 'Senaste version för %s: <b>%%s</b>%%s. AVradar har läst %%d av %%d spår för %%s. %%s': 'Latest version for %s: <b>%%s</b>%%s. AVradar has read %%d of %%d release tracks for %%s. %%s',
+    'Vad betyder det?': 'What does it mean?', 'Viktiga händelser i korthet': 'Key events in brief', 'Vad har hänt?': 'What happened?', 'Berör': 'Affects', 'Åtgärd': 'Action', 'AVradars bedömning': "AVradar's assessment", 'AVradars förslag': "AVradar's suggestion", 'enligt källan': 'according to the source', 'Okänt': 'Unknown', 'Ja': 'Yes', 'Senaste version för %s: <b>%%s</b>%%s. AVradar har läst %%d av %%d spår för %%s. %%s': 'Latest version for %s: <b>%%s</b>%%s. AVradar has read %%d of %%d release tracks for %%s. %%s',
     'Registrerad version ligger under versionsgränsen i CVE-informationen.': "The recorded version is below the version limit in the CVE information.", 'Åtgärdad version enligt CVE-uppgiften:': 'Fixed version per the CVE record:',
     'AVradar har ännu inte verifierat %s hos Samsung.': 'AVradar has not yet verified %s with Samsung.',
     'Senaste Windows-version: <b>%s</b>%s. AVradar har läst %d av %d spår för %s. %s': 'Latest Windows version: <b>%s</b>%s. AVradar has read %d of %d release tracks for %s. %s',
@@ -487,7 +487,7 @@ def vendor_page(k):
     o.append(data_status(k, rows_all, eol, news, sec, kev))
     notes = [n for n in D.get('notes', []) if n['m'] == k and n.get('detail')]
     if notes:
-        o.append('<section><h2>%s</h2><div class="card"><ul class="plain">%s</ul></div></section>' % (_('Vad betyder det?'), ''.join(event(n['title'], n['detail']) for n in notes)))
+        o.append('<section><h2>%s</h2><div class="card"><ul class="plain">%s</ul></div></section>' % (_('Viktiga händelser i korthet'), ''.join(event(n['title'], n['detail']) for n in notes)))
     bulletins = [x for x in D.get('bulletins', []) if x['m'] == k]
     checks = version_check(k, bulletins, prods) if bulletins else []
     if checks:
