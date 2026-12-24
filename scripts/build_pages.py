@@ -34,7 +34,7 @@ _DRE = re.compile(r'^(\d{1,2}(?:–\d{1,2})? )?(jan|feb|mars?|apr|maj|juni?|juli
 EN = {
     'Säkerhet': 'Security', 'Påverkar drift': 'Affects operations', 'Nytt': 'New', 'Rättat': 'Fixed',
     'Huvudmeny': 'Main menu', 'AVradar, startsidan': 'AVradar, home', 'Startsidan': 'Home', 'Alla leverantörer': 'All vendors', 'Leverantörer': 'Vendors',
-    'AVradar, nya släpp': 'AVradar, new releases', 'Att se upp med': 'Watch out for',
+    'AVradar, nya releaser': 'AVradar, new releases', 'Att se upp med': 'Watch out for',
     'Uppgifterna är hämtade från tillverkarnas publika sidor och sammanfattningarna är AI-skrivna och inte granskade. Läs alltid tillverkarens egen release note innan du uppdaterar. AVradar tar med professionell mötesrumsutrustning, inte konsumentprodukter. Data uppdaterad %s.':
         'The information comes from the manufacturers\' public pages, and the summaries are AI-written and not reviewed. Always read the manufacturer\'s own release note before you update. AVradar covers professional meeting room equipment, not consumer products. Data updated %s.',
     ' Vissa rader är inlästa manuellt.': ' Some rows were entered manually.', ' Ej läsbara senast: %d.': ' Could not be read last time: %d.',
@@ -246,7 +246,7 @@ def head(title, desc, path, robots=None, ld=None, depth=2, index=False):
         h.append('<meta name="robots" content="%s">' % robots)
     h += ['<meta property="og:type" content="website"><meta property="og:locale" content="%s"><meta property="og:site_name" content="AVradar">' % ('en_GB' if LANG == 'en' else 'sv_SE'),
           '<meta property="og:title" content="%s"><meta property="og:description" content="%s"><meta property="og:url" content="%s">' % (esc(title), esc(desc), esc(url)),
-          '<link rel="alternate" type="application/atom+xml" title="%s" href="%sfeed.xml">' % (_('AVradar, nya släpp'), rel),
+          '<link rel="alternate" type="application/atom+xml" title="%s" href="%sfeed.xml">' % (_('AVradar, nya releaser'), rel),
           '<link rel="stylesheet" href="%ssida.css">' % ('../' * (depth - 1))]
     if ld:
         h.append('<script type="application/ld+json">%s</script>' % json.dumps(ld, ensure_ascii=False).replace('<', '\\u003c'))

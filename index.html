@@ -323,18 +323,18 @@ h1{font-size:23px;line-height:1.2}
         <h2 id="fw-h">Senaste firmware</h2>
         <p class="sub">Den senaste versionen vi har hittat i källan. Det kan finnas en nyare. Kontrollera alltid tillverkarens egen sida innan du uppdaterar.</p>
       </div>
-      <div class="seg" role="group" aria-label="Välj visning av firmware"><button type="button" id="t-mk" aria-pressed="true">Per tillverkare</button><button type="button" id="t-sl" aria-pressed="false">Senaste släppen</button></div>
+      <div class="seg" role="group" aria-label="Välj visning av firmware"><button type="button" id="t-mk" aria-pressed="true">Per tillverkare</button><button type="button" id="t-sl" aria-pressed="false">Senaste releaser</button></div>
       <div id="p-mk">
       <div class="tools"><button type="button" id="toggleAll" class="tb">Visa alla sammanfattningar</button></div>
       <div class="tw">
       <table>
-        <thead><tr><th scope="col">Tillverkare och produkter</th><th scope="col">Senast hittad</th><th scope="col">Datum</th><th scope="col">Källa</th></tr></thead>
+        <thead><tr><th scope="col">Tillverkare och produkter</th><th scope="col">Senaste version</th><th scope="col">Datum</th><th scope="col">Källa</th></tr></thead>
         <tbody id="tb"><tr><td colspan="4" class="muted">Läser in data…</td></tr></tbody>
       </table>
       </div>
       </div>
       <div id="slapp" hidden>
-        <p class="fine pad">Nyast först. Listan är inte komplett: äldre versioner och produkter vi inte har läst saknas. Följer din radar. <a href="feed.xml">Atom-flöde</a> för alla släpp.</p>
+        <p class="fine pad">Nyast först. Listan är inte komplett: äldre versioner och produkter vi inte har läst saknas. Följer din radar. <a href="feed.xml">Atom-flöde</a> för alla releaser.</p>
         <ul class="feed" id="feed"></ul>
         <div class="tools"><button type="button" class="tb" id="more" hidden>Visa fler</button></div>
       </div>
@@ -704,7 +704,7 @@ window.AVI={lang:'sv',m:null,ready:null};
       }
       else{nh.textContent='Nästa gång du kommer tillbaka ser du här vad som är nytt.'}
       stats();
-      document.getElementById('t-sl').textContent='Senaste släppen'+(n?' ('+n+' nya)':'');
+      document.getElementById('t-sl').textContent='Senaste releaser'+(n?' ('+n+' nya)':'');
       paginate();
       csums(nSec,n,nProd);
     }
@@ -715,7 +715,7 @@ window.AVI={lang:'sv',m:null,ready:null};
       var nf=R.filter(function(r){return r.sort>=from&&vis(r.m)}).length;
       var np=(D.upcoming||[]).filter(function(u){return (u.status==='launched'||u.status==='news')&&u.date>=from&&vis(u.m)}).length;
       var ns=D.security.filter(function(x){return !x.m||vis(x.m)}).length;
-      [['crit','#sakerhet',ns,'säkerhetsnotiser i listan'],['warn','#slapp',nf,'firmwaresläpp senaste 14 dagarna'],['auto','#kommande',np,np===1?'produktnyhet senaste 14 dagarna':'produktnyheter senaste 14 dagarna'],['ok','#event',ne,'kommande AV-event']].forEach(function(c){if(c[0]==='ok'&&!c[2])return;
+      [['crit','#sakerhet',ns,'säkerhetsnotiser i listan'],['warn','#slapp',nf,'firmwarereleaser senaste 14 dagarna'],['auto','#kommande',np,np===1?'produktnyhet senaste 14 dagarna':'produktnyheter senaste 14 dagarna'],['ok','#event',ne,'kommande AV-event']].forEach(function(c){if(c[0]==='ok'&&!c[2])return;
         var li=el('li'),a=el('a','s-'+c[0]);a.href=c[1];a.appendChild(el('b',null,String(c[2])));a.appendChild(el('span',null,c[3]));li.appendChild(a);box.appendChild(li)});
     }
     /* firmware: två visningar */
@@ -786,9 +786,9 @@ window.AVI={lang:'sv',m:null,ready:null};
       var from=ago(D.updated,14),L=[];
       L.push('AVradar, veckosammanfattning '+sd(D.updated));
       L.push('Radar: '+(view==='alla'?'alla leverantörer':view==='min'?(mine.length?mine.map(function(k){return N[k]||k}).join(', '):'alla leverantörer'):(N[view]||view)));
-      L.push('');L.push('Släpp senaste två veckorna:');
+      L.push('');L.push('Releaser senaste två veckorna:');
       var n=0;R.forEach(function(r){if(r.sort>=from&&vis(r.m)){L.push('- '+r.date+' '+(N[r.m]||r.m)+': '+r.text+' ('+r.url+')');n++}});
-      if(!n)L.push('- inga nya släpp i vår data');
+      if(!n)L.push('- inga nya releaser i vår data');
       if(KV){L.push('');L.push('Aktivt utnyttjade sårbarheter (CISA KEV, hämtad '+sd(KV.fetched_at)+'), tillagda de senaste 90 dagarna:');var k=0;KV.items.forEach(function(i){if(i.added>=ago(D.updated,90)&&vis(i.m)){L.push('- '+sd(i.added)+' '+i.cve+' '+i.vendor+' '+i.product+' ('+(N[i.m]||i.m)+')');k++}});if(!k)L.push('- inga poster med vår filtrering')}
       dg.value=L.map(function(x){return AVI.t(x)}).join('\n');dgw.hidden=false;
     });
