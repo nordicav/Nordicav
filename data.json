@@ -232,6 +232,10 @@
     [
      "Teams Pro Management",
      "Teams Rooms Pro Management"
+    ],
+    [
+     "Mividas",
+     "Mividas"
     ]
    ]
   ],
@@ -249,10 +253,6 @@
     [
      "Visualised",
      "Visualised"
-    ],
-    [
-     "Mividas",
-     "Mividas"
     ],
     [
      "Norsk Helsenett",
@@ -1736,15 +1736,15 @@
   },
   {
    "id": "mividas",
-   "g": "os",
+   "g": "mg",
    "m": "Mividas",
-   "who": "Mividas<small>Schemaläggning och deltagaridentifiering (eID/SSO, SMS) för Pexip i säkra miljöer, även utan Exchange. Byggd på Pexip</small>",
+   "who": "Mividas<small>Hantering och schemaläggning för Cisco Meeting Server, Pexip Infinity och Cisco Webex-rumssystem</small>",
    "ver": "Core och Rooms 2026.2.3",
    "verNote": "Meeting Portal 2026.2.3. Identify är inte läst",
    "date": "23 dec 2026",
    "dateNote": "",
    "st": "auto",
-   "src": "<a href=\"https://docs.mividas.com/docs/release-notes/mividas-core-and-rooms/\">Mividas, Core och Rooms</a>, <a href=\"https://docs.mividas.com/docs/release-notes/mividas-meeting-portal/\">Meeting Portal</a>",
+   "src": "<a href=\"https://docs.mividas.com/docs/release-notes/mividas-core-and-rooms/\">Mividas, Core och Rooms</a>, <a href=\"https://docs.mividas.com/docs/release-notes/mividas-meeting-portal/\">Meeting Portal</a>, <a href=\"https://docs.mividas.com/?p=114\">om produkterna</a>",
    "sum": null,
    "reviewed": false
   },
@@ -6366,7 +6366,7 @@
   },
   {
    "name": "Mividas-schemaläggning",
-   "kind": "Schemaläggning för Pexip",
+   "kind": "Hantering och schemaläggning",
    "stream": "mividas",
    "m": "Mividas"
   },
