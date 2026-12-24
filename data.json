@@ -1688,7 +1688,8 @@
    "st": "auto",
    "src": "<a href=\"https://github.com/suitenumerique/meet/releases/tag/v1.42.0\">LaSuite Meet 1.42.0</a>, <a href=\"https://github.com/suitenumerique/meet\">om Visio</a>",
    "sum": null,
-   "reviewed": false
+   "reviewed": false,
+   "noscope": true
   },
   {
    "id": "opentalk",
@@ -1702,7 +1703,8 @@
    "st": "auto",
    "src": "<a href=\"https://docs.opentalk.eu/releases/26.3.3/\">OpenTalk, release 26.3.3</a>",
    "sum": null,
-   "reviewed": false
+   "reviewed": false,
+   "noscope": true
   },
   {
    "id": "alfaview",
@@ -1716,7 +1718,8 @@
    "st": "auto",
    "src": "<a href=\"https://support.alfaview.com/en/release-notes/\">alfaview, release notes</a>",
    "sum": null,
-   "reviewed": false
+   "reviewed": false,
+   "noscope": true
   },
   {
    "id": "tixeo",
@@ -1730,7 +1733,8 @@
    "st": "auto",
    "src": "<a href=\"https://packages.tixeo.com/ChangeLog.html\">Tixeo, ändringslogg</a>, <a href=\"https://www.tixeo.com/en/\">om tjänsten</a>",
    "sum": null,
-   "reviewed": false
+   "reviewed": false,
+   "noscope": true
   }
  ],
  "releases": [

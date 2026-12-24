@@ -441,7 +441,7 @@ def vendor_page(k):
         lead = _('Senast publicerade version: <b>%s</b>%s. AVradar har läst %d av %d spår för %s. %s')
         # kort produktnamn: första meningen, utan förbehållen om vad som inte är läst
         scope = re.split(r'<br ?/?>|\. |\s+(?=Övriga |Other |Styrning:|Control:)', (re.findall(r'<small>(.*?)</small>', tr(latest['who']), re.S) or [''])[0])[0].strip(' .')
-        if scope and latest['id'] != 'yealink-windows':
+        if scope and latest['id'] != 'yealink-windows' and not latest.get('noscope'):
             lead = _('Senaste version för %s: <b>%%s</b>%%s. AVradar har läst %%d av %%d spår för %%s. %%s') % esc(scope).replace('%', '%%')
         if latest['id'] == 'yealink-windows':
             lead = _('Senaste Windows-version: <b>%s</b>%s. AVradar har läst %d av %d spår för %s. %s')
