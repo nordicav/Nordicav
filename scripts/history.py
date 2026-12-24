@@ -17,13 +17,19 @@ Radtyper:
                   value      nytt värde
                   text       samma versionsnummer eller annan källa, bara text/status ändrad
   removed       uppgiften visas inte längre i AVradar (säger inget om tillverkaren)
-  verified      de rader vars värde den dagen lästes i källan av nattkontrollen
+  verified      de rader vars värde den dagen lästes i källan
   correction    en tidigare rad var AVradars fel
 
 first_seen    första dagen AVradar visade just det värdet
 last_seen     senaste 'verified' för raden. Saknas den har värdet inte kunnat kontrolleras automatiskt.
 observed_at   när raden skrevs (för baseline: när värdet sparades i AVradar)
 published_at  tillverkarens datum, bara när ett helt datum är känt
+previous_value       AVradars egen tidigare observation: AVradar har alltså sett ändringen
+previous_per_source  vad källan själv säger gällde förut. Det är inte en AVradar-observation
+change=precision     samma datum angivet mer exakt, inget har flyttats
+
+Slutdatum kommer från lifecycle.json och tillverkarbesked från statements.json. Försvinner en post
+eller en fil, eller går en källa inte att läsa, skrivs ingenting: senaste raden står kvar.
 
 En ändring i AVradar är inte samma sak som ett släpp hos tillverkaren. Som tillverkarobservation räknas
 bara en rad som har lästs i källan (verified) och inte har rättats.
@@ -84,6 +90,30 @@ def link(s):
     s = str(s or '')
     m = re.search(r'href="(https?://[^"]+)"', s)
     return m.group(1) if m else (s if s.startswith('http') else None)
+
+
+# Poster i de här filerna tas aldrig som bortplockade: tystnad säger inget om tillverkaren.
+KEEP = ('end_date:', 'statement:', 'version_status')
+END_TYPES = ('service-end', 'feature-end', 'cert-expiry', 'support-end', 'cert-end', 'full-sw-end', 'security-end')
+STATUSES = {'cve': ('affected', 'not_affected', 'fixed', 'investigating', 'none_found'),
+            'version': ('withdrawn', 'corrected')}
+
+
+def checked(name):
+    """Poster ur lifecycle.json eller statements.json. En ofullständig post hoppas över, inget gissas."""
+    for x in load(name, {}).get('items', []):
+        src = x.get('source') or {}
+        url = str(src.get('url') or '').startswith('https://')
+        if name == 'lifecycle.json':
+            ok = x.get('id') and x.get('m') and url and x.get('type') in END_TYPES and re.match(
+                r'\d{4}-(0[1-9]|1[0-2])(-(0[1-9]|[12]\d|3[01]))?$', str(x.get('date')))
+        else:
+            ok = (x.get('m') and x.get('subject') and x.get('status') in STATUSES.get(x.get('kind'), ())
+                  and (x.get('searched') if x.get('status') == 'none_found' else url))
+        if ok:
+            yield x
+        else:
+            print('Hoppar över ofullständig post i %s: %s' % (name, x.get('id') or x.get('subject')))
 
 
 def facts(d, kev, ids):
@@ -149,6 +179,17 @@ def facts(d, kev, ids):
     for g in d.get('eol', []):
         for item in g.get('items', []):
             add('lifecycle', g['m'], item, 'status', g.get('status'), product=item, source_url=link(g.get('src')))
+    for x in checked('lifecycle.json'):
+        add('enddate', x['m'], x['id'], 'end_date:' + x['type'], x['date'], label=x.get('product'),
+            source=x['source'].get('label'), source_url=x['source']['url'],
+            published_at=iso(x.get('source_published')), source_updated=x.get('source_updated'),
+            previous_per_source=x.get('previous_per_source'), read_on=x.get('read'))
+    for x in checked('statements.json'):
+        src = x.get('source') or {}
+        field = 'statement:cve' if x['kind'] == 'cve' else 'version_status'
+        add('statement', x['m'], x['subject'], field, x['status'], label=x.get('product'),
+            versions=x.get('versions'), searched=x.get('searched'), source=src.get('label'),
+            source_url=src.get('url'), published_at=iso(x.get('source_published')), read_on=x.get('read'))
     return out
 
 
@@ -172,6 +213,8 @@ def nums(s):
 def kind_of_change(old, f):
     if not old:
         return 'new'
+    if f['field'].startswith('end_date:') and f['value'] != old['value'] and f['value'].startswith(old['value']):
+        return 'precision'
     if old['value'] == f['value'] or (f['field'] in ('version', 'security_fixed_version') and nums(f['value'])
                                       and nums(old['value']) == nums(f['value'])):
         return 'text'
@@ -187,7 +230,8 @@ def diff(log, now, stamp, **flags):
     day = stamp.astimezone(TZ).date().isoformat()
     at = stamp.astimezone(datetime.timezone.utc).strftime('%Y-%m-%dT%H:%M:%SZ')
     # Produktkopplingen (product) är intern och ger aldrig en egen rad.
-    same = ('value', 'source_url', 'status', 'affects', 'action', 'published_at', 'published_text')
+    same = ('value', 'source_url', 'status', 'affects', 'action', 'published_at', 'published_text',
+            'previous_per_source', 'versions')
     new = []
 
     def rec(kind, f):
@@ -201,8 +245,12 @@ def diff(log, now, stamp, **flags):
             continue
         change = kind_of_change(old, f)
         seen = old['first_seen'] if change == 'text' else first.get((key, f['value']), day)
-        new.append(rec('observation', dict(f, first_seen=seen, change=change, replaces=old['id'] if old else None)))
-    gone = [e for k, e in cur.items() if k not in now and not k.startswith('release|')]
+        e = dict(f, first_seen=seen, change=change, replaces=old['id'] if old else None)
+        if old and old['value'] != f['value']:
+            e['previous_value'] = old['value']
+        new.append(rec('observation', e))
+    gone = [e for k, e in cur.items() if k not in now and not k.startswith('release|')
+            and not e['field'].startswith(KEEP)]
     if len(cur) > 50 and len(gone) > len(cur) * 0.3:
         sys.exit('Stoppar: %d av %d uppgifter saknas. Kontrollera data.json innan historiken skrivs.' % (len(gone), len(cur)))
     for e in gone:
@@ -238,6 +286,20 @@ def verified(log, today):
     return ok
 
 
+def read_in_source(log):
+    """Slutdatum och besked: 'read' i indatafilen säger vilken dag källan lästes. {dag: [rad-id]}."""
+    now = facts({}, {}, load('ids.json', {}))
+    done = {(e['date'], i) for e in log if e['type'] == 'verified' for i in e['records']}
+    out = {}
+    for key, e in current(log).items():
+        f = now.get(key)
+        if f and e['field'].startswith(KEEP) and f['value'] == e['value'] and f.get('source_url') == e.get('source_url'):
+            day = iso(f.get('read_on'))
+            if day and (day, e['id']) not in done:
+                out.setdefault(day, []).append(e['id'])
+    return out
+
+
 def may_write():
     return '--skriv' in sys.argv or (os.environ.get('GITHUB_ACTIONS') == 'true'
                                      and os.environ.get('GITHUB_REF') == 'refs/heads/main')
@@ -251,12 +313,14 @@ def update(stamp=None):
     new = diff(log, facts(load('data.json', {}), load('kev.json', {'items': []}), load('ids.json', {})), stamp)
     today = stamp.astimezone(TZ).date().isoformat()
     ok = verified(log + new, today)
+    days = read_in_source(log + new)
+    if ok:
+        days.setdefault(today, []).extend(ok)
     if may_write():
         append(new)
-        if ok:
-            append([{'type': 'verified', 'date': today, 'records': sorted(ok)}])
+        append([{'type': 'verified', 'date': d, 'records': sorted(days[d])} for d in sorted(days)])
     print('%s: %d nya rader, %d värden kontrollerade i källan'
-          % ('Historik' if may_write() else 'Provkörning, inget sparat', len(new), len(ok)))
+          % ('Historik' if may_write() else 'Provkörning, inget sparat', len(new), sum(map(len, days.values()))))
 
 
 def backfill():
@@ -297,7 +361,11 @@ def backfill():
 
 def show(q):
     log = read_log()
-    seen = {i: e['date'] for e in log if e['type'] == 'verified' for i in e['records']}
+    seen = {}
+    for e in log:
+        if e['type'] == 'verified':
+            for i in e['records']:
+                seen[i] = max(e['date'], seen.get(i, ''))
     wrong = {e['ref']: e['note'] for e in log if e['type'] == 'correction'}
     for e in log:
         if e['type'] in ('observation', 'removed') and q.lower() in (e['key'] + ' ' + e['value']).lower():

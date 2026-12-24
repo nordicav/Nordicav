@@ -1,0 +1,222 @@
+{
+ "about": "Slutdatum lästa hos källan. Värdet ändras bara när källan anger ett nytt datum. 'read' sätts bara när källan verkligen har lästs den dagen. Ta aldrig bort poster.",
+ "items": [
+  {
+   "id": "nhn-join-2026",
+   "m": "Norsk Helsenett",
+   "product": "Virtuella mötesrum join.nhn.no (husläkare och avtalsspecialister)",
+   "type": "service-end",
+   "date": "2026-12-31",
+   "what": "Tjänsten avvecklas för dessa grupper",
+   "meaning": "De som redan använder den kan fortsätta året 2026 ut.",
+   "source": {
+    "label": "Norsk Helsenett",
+    "url": "https://www.nhn.no/tjenester/video/for-fastleger/virtuelle-moterom-join.nhn.no-til-fastleger-og-avtalespesialister-utfases"
+   },
+   "read": "2026-12-24"
+  },
+  {
+   "id": "pexip-s4b-2027",
+   "m": "Pexip",
+   "product": "Pexip Service",
+   "type": "feature-end",
+   "date": "2027-03-10",
+   "what": "Skype for Business-samtal upphör (End of Service)",
+   "meaning": "Både inkommande samtal från Skype for Business och utgående samtal dit upphör.",
+   "source": {
+    "label": "Pexip Service, nyheter",
+    "url": "https://help.pexip.com/service/new.htm"
+   },
+   "source_updated": "2026-11-05",
+   "read": "2026-12-24"
+  },
+  {
+   "id": "humly-ca-2027",
+   "m": "Humly",
+   "product": "Humly Room Display med firmware äldre än 2.0",
+   "type": "cert-expiry",
+   "date": "2027-04",
+   "what": "Rotcertifikaten går ut",
+   "meaning": "Skärmarna kan därefter sluta ansluta till Humly Control Panel och molntjänsterna. Humly rekommenderar uppdatering före utgången av 2026.",
+   "source": {
+    "label": "Humly: uppdatera Room Display",
+    "url": "https://support.humly.com/please-update-your-humly-room-display-to-version-2.0-or-later"
+   },
+   "read": "2026-12-24"
+  },
+  {
+   "id": "webex-h323-2027",
+   "m": "Cisco",
+   "product": "H.323-registrerade enheter i Webex-möten",
+   "type": "feature-end",
+   "date": "2027-08-17",
+   "what": "Stödet upphör och IP-uppringning tas bort",
+   "meaning": "Enheterna kan inte längre ansluta till möten. Registrera med SIP före datumet.",
+   "source": {
+    "label": "Webex, What's New (16 dec 2026)",
+    "url": "https://help.webex.com/en-us/article/8dmbcr/Webex-%7C-What's-New"
+   },
+   "read": "2026-12-24"
+  },
+  {
+   "id": "neat-bar-teams",
+   "m": "Neat",
+   "product": "Neat Bar, Microsoft Teams",
+   "type": "support-end",
+   "date": "2027-09-03",
+   "what": "Neats support upphör för plattformen",
+   "meaning": "Inga fler programuppdateringar, säkerhetspatchar eller teknisk hjälp på Teams. Enheten kan fortsätta köras i Neat Open-läge.",
+   "source": {
+    "label": "Neat End of Sale and End of Support",
+    "url": "https://support.neat.no/article/neat-end-of-sale-and-end-of-support"
+   },
+   "source_updated": "2026-10-15",
+   "read": "2026-12-24"
+  },
+  {
+   "id": "neat-board-teams",
+   "m": "Neat",
+   "product": "Neat Board, Microsoft Teams",
+   "type": "support-end",
+   "date": "2027-09-03",
+   "what": "Neats support upphör för plattformen",
+   "meaning": "Inga fler programuppdateringar, säkerhetspatchar eller teknisk hjälp på Teams. Enheten kan fortsätta köras i Neat Open-läge.",
+   "source": {
+    "label": "Neat End of Sale and End of Support",
+    "url": "https://support.neat.no/article/neat-end-of-sale-and-end-of-support"
+   },
+   "source_updated": "2026-10-15",
+   "read": "2026-12-24"
+  },
+  {
+   "id": "neat-board-zoom",
+   "m": "Neat",
+   "product": "Neat Board, Zoom Rooms och BYOD/Neat Open",
+   "type": "support-end",
+   "date": "2028-02-24",
+   "what": "Neats support upphör för plattformarna",
+   "meaning": "Inga fler programuppdateringar, säkerhetspatchar eller teknisk hjälp för dessa plattformar.",
+   "source": {
+    "label": "Neat End of Sale and End of Support",
+    "url": "https://support.neat.no/article/neat-end-of-sale-and-end-of-support"
+   },
+   "source_updated": "2026-10-15",
+   "read": "2026-12-24"
+  },
+  {
+   "id": "cisco-deskpro-sw",
+   "m": "Cisco",
+   "product": "Desk Pro",
+   "type": "full-sw-end",
+   "date": "2028-03-16",
+   "what": "Sista datum för full programvarusupport (End of SW Maintenance Releases)",
+   "meaning": "Cisco garanterar därefter inte nya funktioner eller icke-kritiska felrättningar.",
+   "source": {
+    "label": "Cisco: Desk Pro EOL",
+    "url": "https://www.cisco.com/c/en/us/products/collateral/collaboration-endpoints/webex-desk-series/desk-pro-eol.html"
+   },
+   "read": "2026-12-24"
+  },
+  {
+   "id": "cisco-kitpro-sw",
+   "m": "Cisco",
+   "product": "Room Kit Pro och Codec Pro",
+   "type": "full-sw-end",
+   "date": "2028-05-18",
+   "what": "Sista datum för full programvarusupport (End of SW Maintenance Releases)",
+   "meaning": "Cisco garanterar därefter inte nya funktioner eller icke-kritiska felrättningar.",
+   "source": {
+    "label": "Cisco: Codec Pro och Room Kit Pro EOL",
+    "url": "https://www.cisco.com/c/en/us/products/collateral/collaboration-endpoints/spark-room-kit-series/codec-pro-room-kit-pro-eol.html"
+   },
+   "read": "2026-12-24"
+  },
+  {
+   "id": "neat-bar-zoom",
+   "m": "Neat",
+   "product": "Neat Bar, Zoom Rooms",
+   "type": "support-end",
+   "date": "2028-09",
+   "what": "Neats support upphör för plattformen",
+   "meaning": "Inga fler programuppdateringar, säkerhetspatchar eller teknisk hjälp på Zoom Rooms.",
+   "source": {
+    "label": "Neat End of Sale and End of Support",
+    "url": "https://support.neat.no/article/neat-end-of-sale-and-end-of-support"
+   },
+   "source_updated": "2026-10-15",
+   "read": "2026-12-24"
+  },
+  {
+   "id": "cisco-deskpro-sec",
+   "m": "Cisco",
+   "product": "Desk Pro",
+   "type": "security-end",
+   "date": "2031-03-31",
+   "what": "Sista datum för säkerhets- och sårbarhetsrättningar",
+   "meaning": "Fram till dess levereras endast kritiska rättningar och säkerhetsrättningar, om det är möjligt.",
+   "source": {
+    "label": "Cisco: Desk Pro EOL",
+    "url": "https://www.cisco.com/c/en/us/products/collateral/collaboration-endpoints/webex-desk-series/desk-pro-eol.html"
+   },
+   "read": "2026-12-24"
+  },
+  {
+   "id": "cisco-kitpro-sec",
+   "m": "Cisco",
+   "product": "Room Kit Pro och Codec Pro",
+   "type": "security-end",
+   "date": "2031-05-31",
+   "what": "Sista datum för säkerhets- och sårbarhetsrättningar",
+   "meaning": "Fram till dess levereras endast kritiska rättningar och säkerhetsrättningar, om det är möjligt.",
+   "source": {
+    "label": "Cisco: Codec Pro och Room Kit Pro EOL",
+    "url": "https://www.cisco.com/c/en/us/products/collateral/collaboration-endpoints/spark-room-kit-series/codec-pro-room-kit-pro-eol.html"
+   },
+   "read": "2026-12-24"
+  },
+  {
+   "id": "ms-a10-a11-support",
+   "m": "Microsoft",
+   "product": "Teams-enheter med Android 10 och 11",
+   "type": "support-end",
+   "date": "2027-09-03",
+   "what": "Microsofts support upphör",
+   "meaning": "Certifieringen för dessa versioner upphörde 3 sep 2026. Stöd för enhetens firmware får du fråga tillverkaren om.",
+   "source": {
+    "label": "Microsoft Learn: Android-versioner för Teams-enheter",
+    "url": "https://learn.microsoft.com/en-us/microsoftteams/devices/android-version-support"
+   },
+   "source_updated": "2026-09-28",
+   "read": "2026-12-24"
+  },
+  {
+   "id": "ms-a12-a13-cert",
+   "m": "Microsoft",
+   "product": "Teams-enheter med Android 12 och 13",
+   "type": "cert-end",
+   "date": "2028-08-15",
+   "what": "Teams-certifieringen upphör",
+   "source": {
+    "label": "Microsoft Learn: Android-versioner för Teams-enheter",
+    "url": "https://learn.microsoft.com/en-us/microsoftteams/devices/android-version-support"
+   },
+   "source_updated": "2026-09-28",
+   "previous_per_source": "2026-10-06",
+   "read": "2026-12-24"
+  },
+  {
+   "id": "ms-a12-a13-support",
+   "m": "Microsoft",
+   "product": "Teams-enheter med Android 12 och 13",
+   "type": "support-end",
+   "date": "2030-08-15",
+   "what": "Microsofts support upphör",
+   "source": {
+    "label": "Microsoft Learn: Android-versioner för Teams-enheter",
+    "url": "https://learn.microsoft.com/en-us/microsoftteams/devices/android-version-support"
+   },
+   "source_updated": "2026-09-28",
+   "read": "2026-12-24"
+  }
+ ]
+}

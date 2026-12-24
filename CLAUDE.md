@@ -23,3 +23,8 @@ Undantag (ägaren 24 dec 2026): det dagliga jobbet (före kl. 06) får publicera
 - Bara växande. Ändra eller ta aldrig bort rader. Bara nattkörningen skriver observationer.
 - Rättar vi ett eget fel i data: `python3 scripts/history.py rattelse <id> fel` (eller `ostyrkt`), så att det inte ser ut som att tillverkaren ändrat sig.
 - Inga testvärden och inga interna förklaringar i loggen. Fyll inte på historik bakåt.
+- Slutdatum ligger i `lifecycle.json`, tillverkarbesked i `statements.json`. Kalendern är inte publicerad förrän ägaren säger till.
+- Ändra ett värde bara när det står ordagrant i källan. Ingen tolkning, inget uträknat datum.
+- Ändras ett datum: uppdatera eller ta bort `previous_per_source` efter vad källan säger nu, så att en gammal uppgift inte hänger kvar.
+- Går källan inte att läsa: rör varken värde, status eller `read`. Ta aldrig bort en post.
+- "Tillverkaren ändrade datumet" får vi skriva bara om källan säger det (`previous_per_source`). "AVradar upptäckte ändringen" bara om en tidigare AVradar-observation finns i loggen (`previous_value`).
