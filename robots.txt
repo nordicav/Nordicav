@@ -1,3 +1,3 @@
 User-agent: *
 Allow: /
-Sitemap: https://avradar.eu/sitemap.xml
+Sitemap: https://avradar.org/sitemap.xml
