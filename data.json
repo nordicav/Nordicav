@@ -857,7 +857,12 @@
    "dateNote": "",
    "st": "warn",
    "src": "<a href=\"https://help.webex.com/en-us/article/8dmbcr/Webex-App-|-What%27s-New\">Webex What's New</a>",
-   "sum": null,
+   "sum": [
+    [
+     "drift",
+     "Stödet för H.323-registrerade enheter i Webex-möten upphör 17 augusti 2027, då IP-uppringning tas bort. Registrera enheterna med SIP före dess (besked 16 dec 2026)."
+    ]
+   ],
    "reviewed": false
   },
   {
@@ -1370,6 +1375,29 @@
    "reviewed": false
   },
   {
+   "id": "clevertouch-lux-mini",
+   "g": "hw",
+   "m": "Clevertouch",
+   "who": "Clevertouch<small>Lux Mini, OPS-dator med Google EDLA</small>",
+   "ver": "Android 15",
+   "verNote": "Trådlös uppdatering (OTA)",
+   "date": "12 nov 2026",
+   "dateNote": "",
+   "st": "warn",
+   "src": "<a href=\"https://clevertouch.zendesk.com/hc/en-gb/articles/40682581057938-Clevertouch-Lux-Mini-Android-15-Update-12-11-2026\">Clevertouch support</a>",
+   "sum": [
+    [
+     "fix",
+     "Rättar fel med HDMI OUT och att inställningslåset kunde kringgås."
+    ],
+    [
+     "drift",
+     "Menyer och inställningar kan se annorlunda ut. Bryt inte strömmen under uppdateringen och kontrollera nätverks- och bildinställningarna efteråt."
+    ]
+   ],
+   "reviewed": false
+  },
+  {
    "id": "google-meet-hw",
    "g": "pl",
    "m": "Google Meet",
@@ -1540,7 +1568,12 @@
    "dateNote": "",
    "st": "warn",
    "src": "<a href=\"https://hub.sync.logitech.com/syncapp\">Logitech Sync App</a>",
-   "sum": null,
+   "sum": [
+    [
+     "nytt",
+     "3.12.310: Speaker Boost på Rally Board 65 och Rally Bar 2 (högre maxvolym, endast anslutna Rally Mic Pod 2 tar upp ljudet) och hantering av två seriekopplade Sight."
+    ]
+   ],
    "reviewed": false
   },
   {
@@ -1622,7 +1655,20 @@
    "dateNote": "",
    "st": "auto",
    "src": "<a href=\"https://help.pexip.com/service/new.htm\">Pexip, nyheter</a>",
-   "sum": null,
+   "sum": [
+    [
+     "drift",
+     "Skype for Business-samtal upphör i Pexip Service 10 mars 2027, både in och ut."
+    ],
+    [
+     "drift",
+     "Kortare sessioner i Control Center: utloggning efter 8 timmar utan förnyad session och senast 16 timmar efter inloggning, även med SSO (dec 2026)."
+    ],
+    [
+     "nytt",
+     "Användare kan bjudas in och hanteras direkt i Control Center (dec 2026)."
+    ]
+   ],
    "reviewed": false,
    "cloud": true
   },
