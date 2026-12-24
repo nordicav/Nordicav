@@ -214,6 +214,10 @@
      "Yealink YMCS"
     ],
     [
+     "Yealink YDMP",
+     "Yealink YDMP"
+    ],
+    [
      "Pexip Control Center",
      "Pexip Control Center"
     ],
@@ -1461,20 +1465,20 @@
    "g": "mg",
    "m": "Poly Lens",
    "who": "Poly Lens<small>Molnbaserad hantering av Poly-enheter, från HP</small>",
-   "ver": "Lens Desktop 2.3.1",
-   "verNote": "Senaste versionen jag hittade. Själva molnportalen publicerar ingen versionssida jag kunde läsa",
-   "date": "27 okt 2025",
+   "ver": "Studio Desktop 5.2.0",
+   "verNote": "Datorappen, tidigare Poly Lens Desktop. Molnportalens egen version är inte läst",
+   "date": "28 sep 2026",
    "dateNote": "",
    "st": "auto",
-   "src": "<a href=\"https://h30434.www3.hp.com/t5/Poly-Software/Software-Poly-Lens-Version-2-3-1-Windows-amp-Apple-Mac/m-p/9523861\">HP Community, Lens 2.3.1</a>",
+   "src": "<a href=\"https://info.lens.poly.com/lens-dt-rn/2026/09/28/version-5.2.0\">Studio Desktop 5.2.0</a>, <a href=\"https://info.lens.poly.com/lens-dt-rn\">Alla versioner</a>",
    "sum": [
     [
      "nytt",
-     "Mac-versionen kräver Apple-chip (M1 eller senare). Intel-Mac stöds inte längre."
+     "Delade enheter syns i användarens lista bara när de är anslutna. Videoenheter som stöds kan nu döpas om."
     ],
     [
      "fix",
-     "Poly Studio V72 och V12 visade inte nuvarande programvaruversion efter uppdatering, vilket gav felaktiga uppdateringsförslag. Rättat."
+     "Distribution av Mac-appen via Jamf kunde misslyckas. Samtalsloggar skickades inte till Poly Lens. Båda är rättade."
     ]
    ],
    "reviewed": false
@@ -1537,6 +1541,29 @@
    "sum": null,
    "reviewed": false,
    "cloud": true
+  },
+  {
+   "id": "yealink-ydmp",
+   "g": "mg",
+   "m": "Yealink YDMP",
+   "who": "Yealink YDMP<small>Yealink Device Management Platform. Installeras i egen miljö (on-prem)</small>",
+   "ver": "YDMP 41.0.0.3",
+   "verNote": "Senaste versionen jag hittade. Nyare kan finnas",
+   "date": "30 okt 2025",
+   "dateNote": "",
+   "st": "auto",
+   "src": "<a href=\"https://support.yealink.com/pt-pt/docs/plataforma-de-gestao-de-dispositivos-yealink-ydmp/ydmp-41-0-0-3-nota-de-lancamento/17df35f9707f4a22b3b7658000b0013f\">YDMP release note (portugisiska)</a>",
+   "sum": [
+    [
+     "nytt",
+     "Nytt PC-verktyg för att installera plattformen på egen server. OAuth 2.0 för e-postutskick (SMTP)."
+    ],
+    [
+     "drift",
+     "Befintliga API-kopplingar från version 40 fortsätter fungera. Nya installationer ska följa den uppdaterade API-specifikationen. Plattformen använder ett nytt servercertifikat."
+    ]
+   ],
+   "reviewed": false
   },
   {
    "id": "pexip-controlcenter",
@@ -2050,6 +2077,14 @@
    "url": "https://smartsupport.lenovo.com/se/sv/products/smart/smart-collaboration/thinksmart-bar/downloads/ds542392"
   },
   {
+   "m": "Q-SYS",
+   "text": "Q-SYS v9.13.3 LTS",
+   "sort": "2026-12-01",
+   "date": "1 dec 2026",
+   "st": "auto",
+   "url": "https://www.qsys.com/resources/software-and-firmware/q-sys-designer-software/"
+  },
+  {
    "m": "Biamp",
    "text": "Tesira 5.8.0, med säkerhetsfixar",
    "sort": "2026-12-00",
@@ -2192,14 +2227,6 @@
    "date": "19 nov 2026",
    "st": "auto",
    "url": "https://help.qsys.com/Content/Q-Sys_Designer/QDS_Release_Notes.htm"
-  },
-  {
-   "m": "Q-SYS",
-   "text": "Q-SYS v9.13.3 LTS",
-   "sort": "2026-12-01",
-   "date": "1 dec 2026",
-   "st": "auto",
-   "url": "https://www.qsys.com/resources/software-and-firmware/q-sys-designer-software/"
   },
   {
    "m": "Barco",
@@ -2522,6 +2549,14 @@
    "url": "https://developers.zoom.us/changelog/zoom-rooms-controller/"
   },
   {
+   "m": "Poly Lens",
+   "text": "HP Poly Studio Desktop 5.2.0",
+   "sort": "2026-09-28",
+   "date": "28 sep 2026",
+   "st": "auto",
+   "url": "https://info.lens.poly.com/lens-dt-rn/2026/09/28/version-5.2.0"
+  },
+  {
    "m": "Shure",
    "text": "MXA901 6.11.0",
    "sort": "2026-09-23",
@@ -2572,6 +2607,14 @@
   {
    "m": "Shure",
    "text": "MXA902 6.11.0",
+   "sort": "2026-09-23",
+   "date": "23 sep 2026",
+   "st": "auto",
+   "url": "https://www.shure.com/en-US/support/downloads/software-firmware-archive"
+  },
+  {
+   "m": "Shure",
+   "text": "MXN-AMP 6.11.0",
    "sort": "2026-09-23",
    "date": "23 sep 2026",
    "st": "auto",
@@ -2938,6 +2981,14 @@
    "url": "https://support.yealink.com/products/video-conferencing-product/roomcast-e2/01985ea47a5b7348a0b6da18fd6b4b1c"
   },
   {
+   "m": "Yealink YDMP",
+   "text": "YDMP 41.0.0.3",
+   "sort": "2025-10-30",
+   "date": "30 okt 2025",
+   "st": "auto",
+   "url": "https://support.yealink.com/pt-pt/docs/plataforma-de-gestao-de-dispositivos-yealink-ydmp/ydmp-41-0-0-3-nota-de-lancamento/17df35f9707f4a22b3b7658000b0013f"
+  },
+  {
    "m": "Jabra",
    "text": "PanaCast 50 9.3.6 Value Pack 6 SR1",
    "sort": "2025-10-01",
@@ -2968,14 +3019,6 @@
    "date": "12 aug 2024",
    "st": "warn",
    "url": "https://sennheiser.com/globalassets/digizuite/48016-en-tcc2-firmware-v1.8.8-release-notes-en.pdf"
-  },
-  {
-   "m": "Shure",
-   "text": "MXN-AMP 6.11.0",
-   "sort": "2026-09-23",
-   "date": "23 sep 2026",
-   "st": "auto",
-   "url": "https://www.shure.com/en-US/support/downloads/software-firmware-archive"
   }
  ],
  "security": [
@@ -4983,16 +5026,17 @@
    "stream": "epos-expand",
    "m": "EPOS",
    "ver": "V1.7.23199.02",
-   "src": "<a href=\"https://eposaudio.com/en/be/support/knowledge-base/service-notes/expand-vision/expand-vision-5---service-notes\">EPOS service notes</a>",
-   "note": "Senaste av två listade versioner (Service Note 0280). Sidan anger inget datum."
+   "src": "<a href=\"https://eposaudio.com/en/be/support/knowledge-base/service-notes/expand-vision/expand-vision-5---service-notes\">EPOS service notes</a>, <a href=\"https://www.eposaudio.com/en/ae/support/knowledge-base/expand-line/expand-control/expand-control---important-announcement-end-of-microsoft-teams-and-zoom-certifications\">EPOS om certifieringen</a>",
+   "note": "Senaste av två listade versioner (Service Note 0280). Sidan anger inget datum. Enligt EPOS löpte Teams- och Zoom-certifieringen ut i september 2025 utan förnyelse."
   },
   {
    "name": "EXPAND Vision 3T",
    "kind": "Kamera",
    "stream": null,
    "m": "EPOS",
-   "note": "Egen version inte läst. EPOS har en servicenotessida för modellen.",
-   "src": "<a href=\"https://eposaudio.com/en/ru/support/knowledge-base/service-notes/expand-vision/expand-vision-3t---service-notes\">EPOS service notes</a>"
+   "note": "Datum anges inte. EPOS avslutade modellen 28 feb 2024.",
+   "src": "<a href=\"https://eposaudio.com/en/ru/support/knowledge-base/service-notes/expand-vision/expand-vision-3t---service-notes\">EPOS service notes</a>, <a href=\"https://www.eposaudio.com/en/ae/support/knowledge-base/expand-line/expand-vision-3t/end-of-life-announcement-for-epos-expand-vision-3t\">EPOS EOL-besked</a>",
+   "ver": "V1.7.23195.03"
   },
   {
    "name": "ClickShare CX-20 och CX-30",
@@ -6397,6 +6441,12 @@
    "kind": "Hanteringsverktyg",
    "stream": "yealink-ymcs",
    "m": "Yealink YMCS"
+  },
+  {
+   "name": "Yealink YDMP",
+   "kind": "Hanteringsverktyg",
+   "stream": "yealink-ydmp",
+   "m": "Yealink YDMP"
   },
   {
    "name": "Pexip Control Center",

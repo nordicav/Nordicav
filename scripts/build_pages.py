@@ -174,6 +174,7 @@ header.bar .wrap{display:flex;align-items:center;gap:20px;min-height:60px;flex-w
 .logo{font-weight:700;font-size:20px;letter-spacing:-.02em;color:#fff;text-decoration:none}
 .logo i{color:var(--bar-accent);font-style:normal}
 .logo .rd{font-weight:400}
+.logo small{font-size:.7em;font-weight:400;opacity:.65}
 header.bar nav{display:flex;gap:18px;flex-wrap:wrap;font-size:14px;font-weight:500}
 header.bar nav a{color:var(--bar-ink);text-decoration:none}
 main{display:flex;flex-direction:column;gap:26px;padding-block:24px 56px}
@@ -251,7 +252,7 @@ def head(title, desc, path, robots=None, ld=None, depth=2, index=False):
     if ld:
         h.append('<script type="application/ld+json">%s</script>' % json.dumps(ld, ensure_ascii=False).replace('<', '\\u003c'))
     h.append('</head><body>')
-    h.append('<header class="bar"><div class="wrap"><a class="logo" href="%s" aria-label="%s"><span aria-hidden="true">AV</span><span class="rd" aria-hidden="true">radar</span><i aria-hidden="true">.</i></a>'
+    h.append('<header class="bar"><div class="wrap"><a class="logo" href="%s" aria-label="%s"><span aria-hidden="true">AV</span><span class="rd" aria-hidden="true">radar</span><i aria-hidden="true">.</i><small aria-hidden="true">org</small></a>'
              '<nav aria-label="%s"><a href="%s">%s</a><a href="%s">%s</a><a href="%s#sakerhet">%s</a><a href="%s%s" hreflang="%s">%s</a></nav></div></header><main class="wrap">'
              % (rel, _('AVradar, startsidan'), _('Huvudmeny'), rel, _('Startsidan'), '' if index else '../', _('Alla leverantörer'), rel, _('Säkerhet'),
                 rel, other, 'sv' if LANG == 'en' else 'en', 'Svenska' if LANG == 'en' else 'English'))

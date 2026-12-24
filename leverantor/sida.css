@@ -10,6 +10,7 @@ header.bar .wrap{display:flex;align-items:center;gap:20px;min-height:60px;flex-w
 .logo{font-weight:700;font-size:20px;letter-spacing:-.02em;color:#fff;text-decoration:none}
 .logo i{color:var(--bar-accent);font-style:normal}
 .logo .rd{font-weight:400}
+.logo small{font-size:.7em;font-weight:400;opacity:.65}
 header.bar nav{display:flex;gap:18px;flex-wrap:wrap;font-size:14px;font-weight:500}
 header.bar nav a{color:var(--bar-ink);text-decoration:none}
 main{display:flex;flex-direction:column;gap:26px;padding-block:24px 56px}
