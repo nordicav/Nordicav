@@ -1,9 +1,9 @@
 {
- "fetched_at": "2026-12-23",
+ "fetched_at": "2026-12-24",
  "source": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
- "catalog_version": "2026.12.22",
- "catalog_released": "2026-12-22T17:44:22.387Z",
- "total_entries": 1863,
+ "catalog_version": "2026.12.23",
+ "catalog_released": "2026-12-23T17:48:01.4745Z",
+ "total_entries": 1867,
  "filter": "Leverantör och produkt, se refresh/refresh_kev.py",
  "clean": [
   "Neat",
@@ -39,7 +39,18 @@
    "added": "2025-05-22",
    "product": "Samsung MagicINFO 9 Server"
   },
+  "CVE-2025-48543": {
+   "in": true,
+   "added": "2025-09-04",
+   "product": "Android Runtime"
+  },
+  "CVE-2026-0826": {
+   "in": false
+  },
   "CVE-2026-106070": {
+   "in": false
+  },
+  "CVE-2026-108186": {
    "in": false
   },
   "CVE-2026-109618": {
@@ -57,7 +68,28 @@
    "added": "2026-10-27",
    "product": "Google Brotli"
   },
+  "CVE-2026-122116": {
+   "in": false
+  },
+  "CVE-2026-122124": {
+   "in": false
+  },
+  "CVE-2026-122148": {
+   "in": false
+  },
+  "CVE-2026-123007": {
+   "in": false
+  },
+  "CVE-2026-123633": {
+   "in": false
+  },
   "CVE-2026-124953": {
+   "in": false
+  },
+  "CVE-2026-137992": {
+   "in": false
+  },
+  "CVE-2026-138585": {
    "in": false
   },
   "CVE-2026-142748": {
@@ -87,6 +119,12 @@
   "CVE-2026-156451": {
    "in": false
   },
+  "CVE-2026-156884": {
+   "in": false
+  },
+  "CVE-2026-1735": {
+   "in": false
+  },
   "CVE-2026-20119": {
    "in": false
   },
@@ -99,13 +137,36 @@
   "CVE-2026-20302": {
    "in": false
   },
+  "CVE-2026-21385": {
+   "in": true,
+   "added": "2026-03-03",
+   "product": "Qualcomm Multiple Chipsets"
+  },
   "CVE-2026-25200": {
+   "in": false
+  },
+  "CVE-2026-25201": {
+   "in": false
+  },
+  "CVE-2026-25202": {
+   "in": false
+  },
+  "CVE-2026-25203": {
    "in": false
   },
   "CVE-2026-31431": {
    "in": true,
    "added": "2026-05-01",
    "product": "Linux Kernel"
+  },
+  "CVE-2026-41528": {
+   "in": false
+  },
+  "CVE-2026-41529": {
+   "in": false
+  },
+  "CVE-2026-53409": {
+   "in": false
   },
   "CVE-2026-7865": {
    "in": false
@@ -143,7 +204,7 @@
    "ransom": "Unknown"
   },
   {
-   "m": "Neat",
+   "m": "Jabra",
    "vendor": "Google",
    "product": "Brotli",
    "cve": "CVE-2026-111497",
@@ -153,7 +214,7 @@
    "ransom": "Unknown"
   },
   {
-   "m": "Crestron",
+   "m": "Barco",
    "vendor": "PHP Group",
    "product": "PHP",
    "cve": "CVE-2026-109618",
@@ -163,7 +224,7 @@
    "ransom": "Unknown"
   },
   {
-   "m": "Crestron",
+   "m": "Barco",
    "vendor": "PHP Group",
    "product": "PHP",
    "cve": "CVE-2026-109619",
@@ -203,6 +264,16 @@
    "ransom": "Unknown"
   },
   {
+   "m": "Poly",
+   "vendor": "Qualcomm",
+   "product": "Multiple Chipsets",
+   "cve": "CVE-2026-21385",
+   "name": "Qualcomm Multiple Chipsets Memory Corruption Vulnerability",
+   "added": "2026-03-03",
+   "due": "2026-03-24",
+   "ransom": "Unknown"
+  },
+  {
    "m": "Cisco",
    "vendor": "Cisco",
    "product": "Unified Communications Manager",
@@ -210,6 +281,16 @@
    "name": "Cisco Unified Communications Products Code Injection Vulnerability",
    "added": "2026-01-21",
    "due": "2026-02-11",
+   "ransom": "Unknown"
+  },
+  {
+   "m": "Poly",
+   "vendor": "Android",
+   "product": "Runtime",
+   "cve": "CVE-2025-48543",
+   "name": "Android Runtime Use-After-Free Vulnerability",
+   "added": "2025-09-04",
+   "due": "2025-09-25",
    "ransom": "Unknown"
   },
   {

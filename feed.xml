@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
 <title>AVradar mötesrum: alla släpp</title>
 <id>tag:radar,2026:releases</id>
-<updated>2026-12-23T00:00:00Z</updated>
+<updated>2026-12-24T00:00:00Z</updated>
 <entry>
 <title>Mividas: Core, Rooms och Meeting Portal 2026.2.3</title>
 <id>tag:radar,2026:Mividas:Core, Rooms och Meeting Portal 2026.2.3:2026-12-23</id>
@@ -657,6 +657,13 @@
 <entry>
 <title>Shure: MXA902 6.11.0</title>
 <id>tag:radar,2026:Shure:MXA902 6.11.0:2026-09-23</id>
+<updated>2026-09-23T00:00:00Z</updated>
+<link href="https://www.shure.com/en-US/support/downloads/software-firmware-archive"/>
+<summary>23 sep 2026. Automatiskt hämtad.</summary>
+</entry>
+<entry>
+<title>Shure: MXN-AMP 6.11.0</title>
+<id>tag:radar,2026:Shure:MXN-AMP 6.11.0:2026-09-23</id>
 <updated>2026-09-23T00:00:00Z</updated>
 <link href="https://www.shure.com/en-US/support/downloads/software-firmware-archive"/>
 <summary>23 sep 2026. Automatiskt hämtad.</summary>

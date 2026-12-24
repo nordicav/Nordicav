@@ -1,9 +1,172 @@
 {
- "date": "2026-12-23",
- "changes": [],
+ "date": "2026-12-24",
+ "checked": 39,
+ "changes": [
+  {
+   "key": "cisco-room-status",
+   "vendor": "Cisco",
+   "url": "https://www.cisco.com/c/en/us/support/collaboration-endpoints/spark-room-kit-series/series.html",
+   "first_run": true
+  },
+  {
+   "key": "cisco-desk-board-status",
+   "vendor": "Cisco",
+   "url": "https://www.cisco.com/c/en/us/support/collaboration-endpoints/desktop-collaboration-experience-dx600-series/series.html",
+   "first_run": true
+  },
+  {
+   "key": "owl-meeting-owl-5",
+   "vendor": "Owl Labs",
+   "url": "https://support.owllabs.com/s/knowledge/meeting-owl-5-software-release-notes",
+   "first_run": true
+  },
+  {
+   "key": "owl-meeting-owl-5-pro",
+   "vendor": "Owl Labs",
+   "url": "https://support.owllabs.com/s/knowledge/meeting-owl-5-pro-software-release-notes",
+   "first_run": true
+  },
+  {
+   "key": "owl-bar",
+   "vendor": "Owl Labs",
+   "url": "https://support.owllabs.com/s/knowledge/owl-bar-software-release-notes",
+   "first_run": true
+  },
+  {
+   "key": "owl-meeting-owl-4-plus",
+   "vendor": "Owl Labs",
+   "url": "https://support.owllabs.com/s/knowledge/meeting-owl-4-plus-software-release-notes",
+   "first_run": true
+  },
+  {
+   "key": "owl-meeting-owl-3",
+   "vendor": "Owl Labs",
+   "url": "https://support.owllabs.com/s/knowledge/meeting-owl-3-software-release-notes",
+   "first_run": true
+  },
+  {
+   "key": "poly-security",
+   "vendor": "Poly",
+   "url": "https://support.hp.com/us-en/security-bulletins",
+   "first_run": true
+  },
+  {
+   "key": "zoom-security",
+   "vendor": "Zoom",
+   "url": "https://www.zoom.com/en/trust/security-bulletin/",
+   "first_run": true
+  },
+  {
+   "key": "zoom-controller",
+   "vendor": "Zoom",
+   "url": "https://developers.zoom.us/changelog/zoom-rooms-controller/",
+   "first_run": true
+  },
+  {
+   "key": "pexip-security",
+   "vendor": "Pexip",
+   "url": "https://docs.pexip.com/admin/security_bulletins.htm",
+   "first_run": true
+  },
+  {
+   "key": "mividas-core",
+   "vendor": "Mividas",
+   "url": "https://docs.mividas.com/docs/release-notes/mividas-core-and-rooms/",
+   "first_run": true
+  },
+  {
+   "key": "mividas-portal",
+   "vendor": "Mividas",
+   "url": "https://docs.mividas.com/docs/release-notes/mividas-meeting-portal/",
+   "first_run": true
+  },
+  {
+   "key": "humly-release",
+   "vendor": "Humly",
+   "url": "https://support.humly.com/release-notes-2.5",
+   "first_run": true
+  },
+  {
+   "key": "axis-os",
+   "vendor": "Axis",
+   "url": "https://help.axis.com/en-us/axis-os-release-notes",
+   "first_run": true
+  },
+  {
+   "key": "sennheiser-cc",
+   "vendor": "Sennheiser",
+   "url": "https://docs.cloud.sennheiser.com/en-us/control-cockpit/release-notes.html",
+   "first_run": true
+  },
+  {
+   "key": "bose-vb1",
+   "vendor": "Bose Professional",
+   "url": "https://boseprofessional.com/products/videobars/vb1/videobar-vb1",
+   "first_run": true
+  },
+  {
+   "key": "bose-vbs",
+   "vendor": "Bose Professional",
+   "url": "https://www.boseprofessional.com/en-us/bose-videobar-vb-s",
+   "first_run": true
+  },
+  {
+   "key": "jabra-vbs40",
+   "vendor": "Jabra",
+   "url": "https://www.jabra.com/en-hk/support/release-notes/release-note-jabra-panacast-40-vbs",
+   "first_run": true
+  },
+  {
+   "key": "teams-rooms-windows",
+   "vendor": "Microsoft",
+   "url": "https://learn.microsoft.com/en-us/microsoftteams/rooms/rooms-release-note",
+   "first_run": true
+  },
+  {
+   "key": "crestron-xio",
+   "vendor": "Crestron XiO Cloud",
+   "url": "https://docs.crestron.com/en-us/8214/Content/Topics/Home.htm",
+   "first_run": true
+  },
+  {
+   "key": "logitech-collabos",
+   "vendor": "Logitech",
+   "url": "https://hub.sync.logitech.com/rallybar",
+   "first_run": true
+  },
+  {
+   "key": "axis-security",
+   "vendor": "Axis",
+   "url": "https://help.axis.com/en-us/security-advisories",
+   "first_run": true
+  },
+  {
+   "key": "yealink-statements",
+   "vendor": "Yealink",
+   "url": "https://www.yealink.com/en/trust-center/resources",
+   "first_run": true
+  },
+  {
+   "key": "cisco-controlhub",
+   "vendor": "Cisco Control Hub",
+   "url": "https://help.webex.com/en-us/article/u9dlxd/What%27s-new-in-Control-Hub",
+   "first_run": true
+  },
+  {
+   "key": "pexip-service",
+   "vendor": "Pexip Control Center",
+   "url": "https://help.pexip.com/service/new.htm",
+   "first_run": true
+  }
+ ],
  "unreadable": {
-  "cisco-room-status": "Page.goto: Timeout 60000ms exceeded.\nCall log:\n  - navigating to \"https://www.cisco.com/c/en/us/support/collaboration-endpoints/spark-room-kit-series/series.htm",
-  "cisco-desk-board-status": "Page.goto: Timeout 60000ms exceeded.\nCall log:\n  - navigating to \"https://www.cisco.com/c/en/us/support/collaboration-endpoints/desktop-collaboration-experience",
-  "poly-4x": "Page.goto: Timeout 60000ms exceeded.\nCall log:\n  - navigating to \"https://h30434.www3.hp.com/t5/Poly-Video-Conferencing-Knowledge-Base/tkb-p/VideoKB\", waiting u"
+  "poly-4x": "HTTP 403 (bot-kontroll eller blockering)",
+  "qsys-security": "HTTP 403 (bot-kontroll eller blockering)",
+  "jabra-vbs50": "tomt svar",
+  "biamp-camera-controller": "HTTP 403 (bot-kontroll eller blockering)",
+  "lenovo-thinksmart": "HTTP 403 (bot-kontroll eller blockering)",
+  "barco-clickshare": "HTTP 403 (bot-kontroll eller blockering)",
+  "barco-security": "HTTP 403 (bot-kontroll eller blockering)",
+  "aver-vb350": "HTTP 403 (bot-kontroll eller blockering)"
  }
 }

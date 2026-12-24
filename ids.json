@@ -1454,6 +1454,30 @@
   "yealink-roomsensor": {
    "vendor": "yealink",
    "name": "RoomSensor"
+  },
+  "lenovo-thinksmart-core-gen-2": {
+   "vendor": "lenovo",
+   "name": "ThinkSmart Core Gen 2"
+  },
+  "lenovo-thinksmart-core": {
+   "vendor": "lenovo",
+   "name": "ThinkSmart Core"
+  },
+  "lenovo-thinksmart-one-och-one-pro": {
+   "vendor": "lenovo",
+   "name": "ThinkSmart One och One Pro"
+  },
+  "lenovo-thinksmart-hub-3": {
+   "vendor": "lenovo",
+   "name": "ThinkSmart Hub 3"
+  },
+  "lenovo-thinksmart-hub-teams-och-zoom": {
+   "vendor": "lenovo",
+   "name": "ThinkSmart Hub (Teams och Zoom)"
+  },
+  "lenovo-thinksmart-tiny-kit": {
+   "vendor": "lenovo",
+   "name": "ThinkSmart Tiny Kit"
   }
  }
 }

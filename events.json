@@ -1,7 +1,17 @@
 {
  "vertical": "av",
- "updated": "2026-12-23",
+ "updated": "2026-12-24",
  "events": [
+  {
+   "id": "ca7bb5aaf708",
+   "type": "firmware",
+   "vendor_id": "mividas",
+   "product_ids": [],
+   "date": "2026-12-23",
+   "title": "Core, Rooms och Meeting Portal 2026.2.3",
+   "url": "https://docs.mividas.com/docs/release-notes/mividas-core-and-rooms/",
+   "check": "source"
+  },
   {
    "id": "5995e2c4ba30",
    "type": "firmware",
@@ -20,6 +30,16 @@
    "date": "2026-12-21",
    "title": "RoomPanel Plus 269.520.0.65 (slutsåld)",
    "url": "https://support.yealink.com/docs/roompanel-plus/roompanel-plus-269-520-0-65-firmware-release-note/05b249e82f144a59a0c6a6a2b3754b06",
+   "check": "source"
+  },
+  {
+   "id": "cc887b0f192b",
+   "type": "firmware",
+   "vendor_id": "axis",
+   "product_ids": [],
+   "date": "2026-12-21",
+   "title": "AXIS OS 13.1.86",
+   "url": "https://help.axis.com/en/axis-os-release-notes",
    "check": "source"
   },
   {
@@ -113,6 +133,16 @@
    "check": "source"
   },
   {
+   "id": "c5bb22c72c22",
+   "type": "firmware",
+   "vendor_id": "axis",
+   "product_ids": [],
+   "date": "2026-12-17",
+   "title": "AXIS OS LTS 12.11.187",
+   "url": "https://help.axis.com/en/axis-os-release-notes",
+   "check": "source"
+  },
+  {
    "id": "8ad76c2de887",
    "type": "firmware",
    "vendor_id": "kramer",
@@ -121,6 +151,16 @@
    "title": "FC-6 2.19.63036",
    "url": "https://k.kramerav.com/support/downloads.asp",
    "check": "source"
+  },
+  {
+   "id": "6a260043fcb4",
+   "type": "product",
+   "vendor_id": "teams-pro-management",
+   "product_ids": [],
+   "date": "2026-12-16",
+   "title": "Teams Pro Management",
+   "url": "https://learn.microsoft.com/en-us/officeupdates/teams-admin",
+   "status": "news"
   },
   {
    "id": "52cb44e313d4",
@@ -167,6 +207,18 @@
    "fixed_version": "311.320.0.137"
   },
   {
+   "id": "8bee06704dca",
+   "type": "product",
+   "vendor_id": "poly-lens",
+   "product_ids": [
+    "poly-lens-poly-lens"
+   ],
+   "date": "2026-12-15",
+   "title": "Poly Lens",
+   "url": "https://info.lens.poly.com/blog/2026/12/15/mtls",
+   "status": "news"
+  },
+  {
    "id": "80eb3707f3a4",
    "type": "product",
    "vendor_id": "barco",
@@ -177,6 +229,16 @@
    "status": "news"
   },
   {
+   "id": "e04f43c5ed4d",
+   "type": "firmware",
+   "vendor_id": "owl-labs",
+   "product_ids": [],
+   "date": "2026-12-14",
+   "title": "Meeting Owl 5 6.9.42(7)",
+   "url": "https://support.owllabs.com/s/knowledge/meeting-owl-5-software-release-notes",
+   "check": "source"
+  },
+  {
    "id": "61fe870f6dfc",
    "type": "firmware",
    "vendor_id": "huddly",
@@ -184,6 +246,46 @@
    "date": "2026-12-14",
    "title": "L1 och S1 2.0.7",
    "url": "https://www.huddly.com/software-releases/",
+   "check": "source"
+  },
+  {
+   "id": "f98710aa0187",
+   "type": "firmware",
+   "vendor_id": "lenovo",
+   "product_ids": [],
+   "date": "2026-12-11",
+   "title": "ThinkSmart Hub 3 BIOS M6VKT0FA",
+   "url": "https://smartsupport.lenovo.com/se/sv/products/smart/smart-collaboration/thinksmart-hub-3/downloads/ds583679",
+   "check": "source"
+  },
+  {
+   "id": "ec339918867d",
+   "type": "firmware",
+   "vendor_id": "owl-labs",
+   "product_ids": [],
+   "date": "2026-12-11",
+   "title": "Meeting Owl 5 Pro 6.9.36.21",
+   "url": "https://support.owllabs.com/s/knowledge/meeting-owl-5-pro-software-release-notes",
+   "check": "source"
+  },
+  {
+   "id": "cb330339e45d",
+   "type": "firmware",
+   "vendor_id": "lenovo",
+   "product_ids": [],
+   "date": "2026-12-11",
+   "title": "ThinkSmart Tiny Kit BIOS M5MKT0EA",
+   "url": "https://smartsupport.lenovo.com/se/sv/products/smart/smart-collaboration/thinksmart-tiny-kit/downloads/ds569839",
+   "check": "source"
+  },
+  {
+   "id": "7e6b537ba7b7",
+   "type": "firmware",
+   "vendor_id": "lenovo",
+   "product_ids": [],
+   "date": "2026-12-11",
+   "title": "ThinkSmart Core Gen 2 BIOS M5JKT1BA",
+   "url": "https://smartsupport.lenovo.com/se/sv/products/smart/smart-collaboration/thinksmart-core-gen-2-teams/downloads/ds572540",
    "check": "source"
   },
   {
@@ -317,6 +419,16 @@
    "check": "source"
   },
   {
+   "id": "defe3d78fd09",
+   "type": "firmware",
+   "vendor_id": "lenovo",
+   "product_ids": [],
+   "date": "2026-12-01",
+   "title": "ThinkSmart Management Service 26.10.1.5",
+   "url": "https://smartsupport.lenovo.com/se/sv/products/smart/smart-collaboration/thinksmart-bar/downloads/ds542392",
+   "check": "source"
+  },
+  {
    "id": "6efcfc8e145e",
    "type": "firmware",
    "vendor_id": "extron",
@@ -334,6 +446,16 @@
    "date": "2026-12-01",
    "title": "MXN-5 takhögtalare 6.11.0",
    "url": "https://www.shure.com/en-US/support/downloads/software-firmware-archive",
+   "check": "source"
+  },
+  {
+   "id": "eb012c82570e",
+   "type": "firmware",
+   "vendor_id": "zoom",
+   "product_ids": [],
+   "date": "2026-11-30",
+   "title": "Zoom Rooms Controller 7.2.6",
+   "url": "https://developers.zoom.us/changelog/zoom-rooms-controller/",
    "check": "source"
   },
   {
@@ -537,6 +659,36 @@
    "check": "source"
   },
   {
+   "id": "3e0f2d788239",
+   "type": "firmware",
+   "vendor_id": "mividas",
+   "product_ids": [],
+   "date": "2026-11-18",
+   "title": "Core, Rooms och Meeting Portal 2026.2.2",
+   "url": "https://docs.mividas.com/docs/release-notes/mividas-core-and-rooms/",
+   "check": "source"
+  },
+  {
+   "id": "1f325f76f38c",
+   "type": "firmware",
+   "vendor_id": "jabra",
+   "product_ids": [],
+   "date": "2026-11-17",
+   "title": "PanaCast 40 VBS 5.14.0-21",
+   "url": "https://www.jabra.com/en-hk/support/release-notes/release-note-jabra-panacast-40-vbs",
+   "check": "source"
+  },
+  {
+   "id": "1c90adc970d4",
+   "type": "firmware",
+   "vendor_id": "jabra",
+   "product_ids": [],
+   "date": "2026-11-17",
+   "title": "PanaCast 50 VBS 7.13.0",
+   "url": "https://www.jabra.com/supportpages/jabra-panacast-50-video-bar-system",
+   "check": "source"
+  },
+  {
    "id": "1cd291037401",
    "type": "firmware",
    "vendor_id": "yealink",
@@ -544,6 +696,16 @@
    "date": "2026-11-13",
    "title": "UVC86 E2 353.410.0.85 (Windows-lösning)",
    "url": "https://support.yealink.com/products/video-conferencing-product/uvc86-e2/019cb77a9b9f7a0db29bedded7fa1df2",
+   "check": "source"
+  },
+  {
+   "id": "5ba714e0154a",
+   "type": "firmware",
+   "vendor_id": "humly",
+   "product_ids": [],
+   "date": "2026-11-12",
+   "title": "Humly 2.5.4",
+   "url": "https://support.humly.com/release-notes-2.5",
    "check": "source"
   },
   {
@@ -667,6 +829,16 @@
    "check": "source"
   },
   {
+   "id": "ae9d63bc1a87",
+   "type": "security",
+   "vendor_id": "jabra",
+   "product_ids": [],
+   "date": "2026-10-27",
+   "title": "CVE-2026-111497 Brotli: aktivt utnyttjad",
+   "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
+   "cve": "CVE-2026-111497"
+  },
+  {
    "id": "a8bcb6c27617",
    "type": "firmware",
    "vendor_id": "q-sys",
@@ -687,16 +859,6 @@
    "check": "source"
   },
   {
-   "id": "2e10a4dfd494",
-   "type": "security",
-   "vendor_id": "neat",
-   "product_ids": [],
-   "date": "2026-10-27",
-   "title": "CVE-2026-111497 Brotli: aktivt utnyttjad",
-   "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
-   "cve": "CVE-2026-111497"
-  },
-  {
    "id": "2b6b8191acac",
    "type": "firmware",
    "vendor_id": "cisco",
@@ -707,24 +869,24 @@
    "check": "source"
   },
   {
-   "id": "e80443d30f00",
+   "id": "95a9e28d82cb",
    "type": "security",
-   "vendor_id": "crestron",
-   "product_ids": [],
-   "date": "2026-10-26",
-   "title": "CVE-2026-109619 PHP: aktivt utnyttjad",
-   "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
-   "cve": "CVE-2026-109619"
-  },
-  {
-   "id": "2e0531ebfd0d",
-   "type": "security",
-   "vendor_id": "crestron",
+   "vendor_id": "barco",
    "product_ids": [],
    "date": "2026-10-26",
    "title": "CVE-2026-109618 PHP: aktivt utnyttjad",
    "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
    "cve": "CVE-2026-109618"
+  },
+  {
+   "id": "1bf3e04363b1",
+   "type": "security",
+   "vendor_id": "barco",
+   "product_ids": [],
+   "date": "2026-10-26",
+   "title": "CVE-2026-109619 PHP: aktivt utnyttjad",
+   "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
+   "cve": "CVE-2026-109619"
   },
   {
    "id": "0b4a27c385df",
@@ -754,6 +916,16 @@
    "date": "2026-10-20",
    "title": "Advanced Gateway firmware 1.1.2",
    "url": "https://gobright.com/help-center/release-notes-updates/",
+   "check": "source"
+  },
+  {
+   "id": "d15a4a5e32c8",
+   "type": "firmware",
+   "vendor_id": "humly",
+   "product_ids": [],
+   "date": "2026-10-16",
+   "title": "Humly 2.5",
+   "url": "https://support.humly.com/release-notes-2.5",
    "check": "source"
   },
   {
@@ -907,6 +1079,16 @@
    "check": "source"
   },
   {
+   "id": "d1ba92fcd3f3",
+   "type": "firmware",
+   "vendor_id": "zoom",
+   "product_ids": [],
+   "date": "2026-09-28",
+   "title": "Zoom Rooms Controller 7.2.0",
+   "url": "https://developers.zoom.us/changelog/zoom-rooms-controller/",
+   "check": "source"
+  },
+  {
    "id": "fcf5322e7620",
    "type": "firmware",
    "vendor_id": "shure",
@@ -923,6 +1105,16 @@
    "product_ids": [],
    "date": "2026-09-23",
    "title": "MXN5W-C Networked Loudspeaker 6.11.0",
+   "url": "https://www.shure.com/en-US/support/downloads/software-firmware-archive",
+   "check": "source"
+  },
+  {
+   "id": "afe403c23701",
+   "type": "firmware",
+   "vendor_id": "shure",
+   "product_ids": [],
+   "date": "2026-09-23",
+   "title": "MXN-AMP 6.11.0",
    "url": "https://www.shure.com/en-US/support/downloads/software-firmware-archive",
    "check": "source"
   },
@@ -1007,6 +1199,16 @@
    "check": "source"
   },
   {
+   "id": "68f95e90146b",
+   "type": "firmware",
+   "vendor_id": "lenovo",
+   "product_ids": [],
+   "date": "2026-09-14",
+   "title": "ThinkSmart One BIOS M4QKT20A",
+   "url": "https://smartsupport.lenovo.com/se/sv/products/smart/smart-collaboration/thinksmart-one-microsoft-teams-rooms/downloads/ds559879",
+   "check": "source"
+  },
+  {
    "id": "2cfcf43019d5",
    "type": "firmware",
    "vendor_id": "yealink",
@@ -1077,6 +1279,16 @@
    "check": "source"
   },
   {
+   "id": "5263cf66b4ec",
+   "type": "firmware",
+   "vendor_id": "owl-labs",
+   "product_ids": [],
+   "date": "2026-08-17",
+   "title": "Meeting Owl 3 6.8.10.84",
+   "url": "https://support.owllabs.com/s/knowledge/meeting-owl-3-software-release-notes",
+   "check": "source"
+  },
+  {
    "id": "9fd174d4f6a5",
    "type": "firmware",
    "vendor_id": "eptura",
@@ -1084,6 +1296,16 @@
    "date": "2026-08-12",
    "title": "Room Screen-appen 1.1.5",
    "url": "https://knowledge.eptura.com/Engage/Whats_New/Screens_and_devices",
+   "check": "source"
+  },
+  {
+   "id": "3c4e374a6d85",
+   "type": "firmware",
+   "vendor_id": "owl-labs",
+   "product_ids": [],
+   "date": "2026-08-10",
+   "title": "Owl Bar och Meeting Owl 4+ 6.8.20.92",
+   "url": "https://support.owllabs.com/s/knowledge/owl-bar-software-release-notes",
    "check": "source"
   },
   {
@@ -1267,6 +1489,16 @@
    "check": "source"
   },
   {
+   "id": "d4b996404196",
+   "type": "security",
+   "vendor_id": "poly",
+   "product_ids": [],
+   "date": "2026-03-03",
+   "title": "CVE-2026-21385 Multiple Chipsets: aktivt utnyttjad",
+   "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
+   "cve": "CVE-2026-21385"
+  },
+  {
    "id": "bea4f4369dfe",
    "type": "firmware",
    "vendor_id": "yealink",
@@ -1325,6 +1557,16 @@
    "title": "PanaCast 50 9.3.6 Value Pack 6 SR1",
    "url": "https://www.jabra.com/support/release-notes/release-note-jabra-panacast-50",
    "check": "source"
+  },
+  {
+   "id": "2b2142b60674",
+   "type": "security",
+   "vendor_id": "poly",
+   "product_ids": [],
+   "date": "2025-09-04",
+   "title": "CVE-2025-48543 Runtime: aktivt utnyttjad",
+   "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
+   "cve": "CVE-2025-48543"
   },
   {
    "id": "cfc16a88dd46",
@@ -1417,6 +1659,16 @@
    "status": "eos"
   },
   {
+   "id": "f9c8e83f8da2",
+   "type": "security",
+   "vendor_id": "pexip",
+   "product_ids": [],
+   "date": null,
+   "title": "Pexip Infinity: två kritiska sårbarheter, rättade i 42.2 och 41.3",
+   "url": "https://docs.pexip.com/admin/security_bulletins.htm",
+   "check": "source"
+  },
+  {
    "id": "f79acf291328",
    "type": "lifecycle",
    "vendor_id": "logitech",
@@ -1447,6 +1699,36 @@
    "check": "source"
   },
   {
+   "id": "f4345062217c",
+   "type": "security",
+   "vendor_id": "mividas",
+   "product_ids": [],
+   "date": null,
+   "title": "Mividas 2026.2.3: säkerhetsrättningar i Core, Rooms och Meeting Portal",
+   "url": "https://docs.mividas.com/docs/release-notes/mividas-core-and-rooms/",
+   "check": "source"
+  },
+  {
+   "id": "f0d16abbb508",
+   "type": "security",
+   "vendor_id": "zoom",
+   "product_ids": [],
+   "date": null,
+   "title": "Zoom Workplace för Windows: kritisk sårbarhet (CVSS 9,6)",
+   "url": "https://www.zoom.com/en/trust/security-bulletin/ZSB-26023/",
+   "check": "source"
+  },
+  {
+   "id": "ee30ebca58ca",
+   "type": "security",
+   "vendor_id": "poly",
+   "product_ids": [],
+   "date": null,
+   "title": "Poly på Android: rättighetshöjning (CVSS 8,8)",
+   "url": "https://support.hp.com/us-en/document/ish_15328146-15328162-16/HPSBPY04132",
+   "check": "source"
+  },
+  {
    "id": "ecc328c81086",
    "type": "lifecycle",
    "vendor_id": "cisco",
@@ -1465,6 +1747,26 @@
    "title": "MeetingBoard (Windows): eos",
    "url": "https://support.yealink.com/categories/video-conferencing-product/01985e29c13c770bbc41c9e7fed61696",
    "status": "eos"
+  },
+  {
+   "id": "e46f079746b7",
+   "type": "security",
+   "vendor_id": "humly",
+   "product_ids": [],
+   "date": null,
+   "title": "Humly 2.5.1: utnyttjad Brotli-sårbarhet rättad",
+   "url": "https://support.humly.com/release-notes-2.5",
+   "check": "source"
+  },
+  {
+   "id": "e425de760f69",
+   "type": "security",
+   "vendor_id": "humly",
+   "product_ids": [],
+   "date": null,
+   "title": "Humly Room Display: uppdatera till 2.0 eller senare före utgången av 2026",
+   "url": "https://support.humly.com/please-update-your-humly-room-display-to-version-2.0-or-later",
+   "check": "source"
   },
   {
    "id": "e2d4c6cbde18",
@@ -1507,7 +1809,7 @@
    "product_ids": [],
    "date": null,
    "title": "Cisco RoomOS: Brotli-sårbarheten i fixlistan är aktivt utnyttjad",
-   "url": "https://help.webex.com/article/llygcp",
+   "url": "https://help.webex.com/en-us/article/6ger7db/Release-notes-for-RoomOS-software",
    "check": "source"
   },
   {
@@ -1537,7 +1839,7 @@
    "product_ids": [],
    "date": null,
    "title": "Crestron: övriga nya meddelanden",
-   "url": "https://www.crestron.com/Security",
+   "url": "https://www.crestron.com/Security?advisory=CVE-2026-109618,%20CVE-2026-109619:%20Critical%20PHP%20Remote%20Code%20Execution%20Vulnerabilities",
    "check": "source"
   },
   {
@@ -1597,7 +1899,7 @@
    "product_ids": [],
    "date": null,
    "title": "Cisco RoomOS: två medelhöga sårbarheter i augusti 2026",
-   "url": "https://www.cisco.com/c/ja_jp/support/docs/csa/2026/cisco-sa-roomos-bof-vTMANZgu.html",
+   "url": "https://www.cisco.com/c/en/us/support/docs/csa/cisco-sa-roomos-bof-vTMANZgu.html",
    "check": "source"
   },
   {
@@ -1659,6 +1961,16 @@
    "title": "RoomPanel, RoomPanel Plus, RoomCast, RoomCast for Zoom Rooms, RCH40, VCH51, CTP20: eos",
    "url": "https://support.yealink.com/categories/video-conferencing-product/01985e29c13c770bbc41c9e7fed61696",
    "status": "eos"
+  },
+  {
+   "id": "ae1c9d76b41a",
+   "type": "security",
+   "vendor_id": "poly",
+   "product_ids": [],
+   "date": null,
+   "title": "Poly Studio X32, X52, X72 och G62: brist i Qualcomms grafikdrivrutin (CVSS 7,8)",
+   "url": "https://support.hp.com/us-en/document/ish_15192934-15193000-16/HPSBPY04106",
+   "check": "source"
   },
   {
    "id": "abc0946dac24",
@@ -1765,6 +2077,16 @@
    "status": "eos"
   },
   {
+   "id": "7bbb92837a2a",
+   "type": "security",
+   "vendor_id": "yealink",
+   "product_ids": [],
+   "date": null,
+   "title": "Yealink UVC40 E2: avlyssning möjlig efter fysisk åtkomst (CVSS 6,1)",
+   "url": "https://www.yealink.com/en/trust-center/security-bulletins/yealink-uvc40-e2-physical-access-via-usb-interface-allows-extraction-of-sensitive-data-and-root-privilege-acquisition",
+   "check": "source"
+  },
+  {
    "id": "76c62f12254d",
    "type": "firmware",
    "vendor_id": "evoko",
@@ -1783,6 +2105,16 @@
    "title": "Room Kit Pro (Codec Pro): eos",
    "url": "https://www.cisco.com/c/en/us/support/collaboration-endpoints/category.html",
    "status": "eos"
+  },
+  {
+   "id": "734a30f63e3a",
+   "type": "security",
+   "vendor_id": "zoom",
+   "product_ids": [],
+   "date": null,
+   "title": "Zoom Rooms för Windows: rättighetshöjning (CVSS 7,8)",
+   "url": "https://www.zoom.com/en/trust/security-bulletin/ZSB-26011/",
+   "check": "source"
   },
   {
    "id": "73159c21af74",
@@ -1817,6 +2149,16 @@
    "status": "eos"
   },
   {
+   "id": "5d4d7818dc53",
+   "type": "security",
+   "vendor_id": "samsung",
+   "product_ids": [],
+   "date": null,
+   "title": "Samsung MagicINFO 9 Server: versionsgräns 21.1091.1 enligt CVE-information",
+   "url": "https://security.samsungtv.com/securityUpdates",
+   "check": "source"
+  },
+  {
    "id": "5d2507f69a98",
    "type": "firmware",
    "vendor_id": "biamp",
@@ -1845,6 +2187,16 @@
    "title": "ZVC860, ZVC840, ZVC800, ZVC640, ZVC500, ZVC400, ZVC300: eos",
    "url": "https://support.yealink.com/categories/video-conferencing-product/01985e29c13c770bbc41c9e7fed61696",
    "status": "eos"
+  },
+  {
+   "id": "544f9288fc13",
+   "type": "security",
+   "vendor_id": "jabra",
+   "product_ids": [],
+   "date": null,
+   "title": "Jabra PanaCast 40 VBS och 50 VBS: utnyttjad Brotli-sårbarhet rättad",
+   "url": "https://www.jabra.com/en-hk/support/release-notes/release-note-jabra-panacast-40-vbs",
+   "check": "source"
   },
   {
    "id": "53ec9e44aefa",
@@ -1919,6 +2271,16 @@
    "status": "eos"
   },
   {
+   "id": "40eff6ddbfd9",
+   "type": "security",
+   "vendor_id": "poly",
+   "product_ids": [],
+   "date": null,
+   "title": "Poly PrivateConnect: kritiska NGINX-sårbarheter (CVSS 9,2)",
+   "url": "https://support.hp.com/us-en/document/ish_16075328-16075321-16/HPSBPY04170",
+   "check": "source"
+  },
+  {
    "id": "3ea2e33da448",
    "type": "lifecycle",
    "vendor_id": "cisco",
@@ -1935,7 +2297,7 @@
    "product_ids": [],
    "date": null,
    "title": "Yealink MeetingBar A40 och CTP25: tre bulletiner, en med CVSS 8,8",
-   "url": "https://www.yealink.com/de/trust-center/security-bulletins/command-injection-vulnerability-caused-by-insufficient-input-validation-on-yealink-meetingbar-a40",
+   "url": "https://www.yealink.com/en/trust-center/security-bulletins/command-injection-vulnerability-caused-by-insufficient-input-validation-on-yealink-meetingbar-a40",
    "check": "source"
   },
   {
@@ -1949,6 +2311,16 @@
    "title": "Board Pro G2 (55 och 75): eos_announced",
    "url": "https://www.cisco.com/c/en/us/support/collaboration-endpoints/category.html",
    "status": "eos_announced"
+  },
+  {
+   "id": "336d387ef2c4",
+   "type": "security",
+   "vendor_id": "q-sys",
+   "product_ids": [],
+   "date": null,
+   "title": "Q-SYS Core: två allvarliga sårbarheter (CVSS 9,9)",
+   "url": "https://insights.acuitybrands.com/psirt/q-sys-core-unauthenticated-remote-code-execution",
+   "check": "source"
   },
   {
    "id": "33475924dbd9",
@@ -1993,6 +2365,16 @@
    "check": "source"
   },
   {
+   "id": "2a46655c82d7",
+   "type": "security",
+   "vendor_id": "barco",
+   "product_ids": [],
+   "date": null,
+   "title": "Barco ClickShare: kritiska PHP-sårbarheter (PHP2Shell), hotfix finns",
+   "url": "https://www.barco.com/en/support/knowledge-base/16242-clickshare-base-affected-by-php-vulnerabilities-cve-2026-109618-and-cve-2026-109619",
+   "check": "source"
+  },
+  {
    "id": "255683ea763c",
    "type": "lifecycle",
    "vendor_id": "logitech",
@@ -2001,16 +2383,6 @@
    "title": "Logi Dock (UC- och Teams-modeller), slutsåld 31 dec 2025: eos",
    "url": "https://hub.sync.logitech.com/collabosguides/post/logitech-s-end-of-support-policy-for-collabos-devices-Zq1wFaeI79KBd7y",
    "status": "eos"
-  },
-  {
-   "id": "1c4acc6fe9e1",
-   "type": "security",
-   "vendor_id": "samsung",
-   "product_ids": [],
-   "date": null,
-   "title": "Samsung MagicINFO 9 Server före 21.1090.1",
-   "url": "https://www.action1.com/vulnerabilities/cve-2026-25200/",
-   "check": "source"
   },
   {
    "id": "1af763c1dfdd",
@@ -2075,6 +2447,16 @@
    "status": "eos"
   },
   {
+   "id": "069e22d932be",
+   "type": "security",
+   "vendor_id": "q-sys",
+   "product_ids": [],
+   "date": null,
+   "title": "Q-SYS: fyra säkerhetsmeddelanden, rättningar 29 sep 2026 (CVSS upp till 9,3)",
+   "url": "https://insights.acuitybrands.com/psirt/q-sys-devices-remote-code-execution-via-unprotected-endpoint",
+   "check": "source"
+  },
+  {
    "id": "060218cce8f3",
    "type": "lifecycle",
    "vendor_id": "cisco",
@@ -2104,6 +2486,16 @@
    "date": null,
    "title": "MagicINFO 9 Server 21.1090.1, åtgärdar CVE-2026-25200",
    "url": "https://www.action1.com/vulnerabilities/cve-2026-25200/",
+   "check": "source"
+  },
+  {
+   "id": "0375d3870801",
+   "type": "security",
+   "vendor_id": "poly",
+   "product_ids": [],
+   "date": null,
+   "title": "Poly Voice: kritisk sårbarhet när ICE är påslaget (CVSS 9,2)",
+   "url": "https://support.hp.com/us-en/document/ish_15052661-15052687-16/HPSBPY04083",
    "check": "source"
   },
   {
