@@ -7447,7 +7447,7 @@
  "key": [
   {
    "m": "Yealink",
-   "title": "Yealink A40 och CTP25: kritisk sårbarhet",
+   "title": "Yealink A40 och CTP25: uppdatera firmware",
    "sources": [
     {
      "label": "Yealink: filöverföring",
@@ -7461,7 +7461,33 @@
    "happened": "Bland annat kan filer läsas och skrivas över (CVSS 9,6) och kommandon köras via enhetens Wi-Fi-accesspunkt (CVSS 8,8).",
    "affects": "A40 före 289.320.0.106 och CTP25 före 311.320.0.137. AVradar har 289.320.0.94 och 311.320.0.122 registrerade.",
    "meaning": "Versionen som AVradar har registrerad berörs enligt Yealink. Den rättade versionen har vi inte hittat i Yealinks publika firmwarekälla.",
-   "action": "Uppdatera till A40 289.320.0.106 och CTP25 311.320.0.137 via länkarna i Yealinks bulletin."
+   "action": "Uppdatera till A40 289.320.0.106 och CTP25 311.320.0.137 via länkarna i Yealinks bulletin.",
+   "card": {
+    "severity": "Kritisk · CVSS 9,6 · publicerad 15 dec, uppdaterad 22 dec",
+    "fixed": [
+     [
+      "MeetingBar A40",
+      "289.320.0.106"
+     ],
+     [
+      "CTP25",
+      "311.320.0.137"
+     ]
+    ],
+    "affected": "Äldre versioner berörs.",
+    "action": "Uppdatera via länkarna i Yealinks bulletin. De rättade versionerna har vi inte hittat i Yealinks vanliga publika firmwarelista.",
+    "effects": [
+     [
+      "Filöverföring",
+      "läsa information och skriva över filer. Yealink anger att giltiga inloggningsuppgifter krävs."
+     ],
+     [
+      "Kommandoinjektion",
+      "kommandon kan köras via enhetens Wi-Fi-accesspunkt när den är aktiverad."
+     ]
+    ],
+    "note": "Yealinks bulletin anger krav på giltiga inloggningsuppgifter för filöverföringssårbarheten, samtidigt som bulletinens CVSS-information anger att inga behörigheter krävs. AVradar har inte försökt tolka eller lösa den motsägelsen."
+   }
   },
   {
    "m": "Crestron",

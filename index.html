@@ -269,6 +269,11 @@ h1{font-size:23px;line-height:1.2}
 .key summary{cursor:pointer;padding:10px 0;font-weight:600}
 .key dl{margin:0 0 12px;font-size:14px}.key dt{font-weight:600;margin-top:8px}.key dd{margin:2px 0 0;overflow-wrap:anywhere}
 .key dd.no{color:var(--muted)}
+.key .kc{font-size:14px;margin:0 0 14px}.key .kc p{margin:4px 0}.key .kc h4{margin:14px 0 2px;font-size:14px}.key .kc .sev{font-weight:600;color:#a12622;margin:0 0 8px}
+.key .kc table{width:100%;border-collapse:collapse;font-variant-numeric:tabular-nums}.key .kc th,.key .kc td{text-align:left;padding:6px 8px 6px 0;border-bottom:1px solid var(--line);vertical-align:top}.key .kc th{font-size:12px;color:var(--muted);font-weight:600}
+.key .kc ul.fx{list-style:disc;padding-left:18px}.key .kc ul.fx li{border:0;margin:4px 0;display:list-item}
+.key .kc .srcnote{border:1px solid var(--line);border-left:4px solid #b7791f;border-radius:6px;padding:8px 10px;margin:14px 0 10px}
+@media(prefers-color-scheme:dark){.key .kc .sev{color:#ff9a94}}
 </style>
 </head>
 <body>
@@ -293,7 +298,7 @@ h1{font-size:23px;line-height:1.2}
   <section class="card since" aria-labelledby="since-h">
     <div class="card-h"><span class="lbl">Sedan sist</span><h2 id="since-h">Vad har hänt sedan du var här?</h2></div>
     <p id="nyhint">Läser in…</p>
-    <div class="key" id="keyw" hidden><h3>Viktigast att känna till</h3><p class="fine">Urval av AVradar 23 dec 2026. Uppdateras inte automatiskt.</p><ul id="keyl"></ul>
+    <div class="key" id="keyw" hidden><h3>Viktigast att känna till</h3><p class="fine">Urval av AVradar 24 dec 2026. Uppdateras inte automatiskt.</p><ul id="keyl"></ul>
       <p class="fine" id="keynone" hidden>Inget i urvalet gäller dina leverantörer. Det betyder inte att de saknar sårbarheter.</p>
       <div class="tools"><button type="button" class="tb" id="keymore" hidden></button></div></div>
   </section>
@@ -558,6 +563,15 @@ window.AVI={lang:'sv',m:null,ready:null};
     var keyAll=false,keyw=document.getElementById('keyw'),keyl=document.getElementById('keyl'),keyBtn=document.getElementById('keymore');
     (D.key||[]).forEach(function(o){
       var li=el('li');li.setAttribute('data-m',o.m);var dt=el('details');dt.appendChild(el('summary',null,o.title));var dl=el('dl');
+      if(o.card){var c=o.card,bx=el('div','kc');bx.appendChild(el('p','sev',c.severity));
+        var tb=el('table'),hr=el('tr');['Produkt','Rättad i'].forEach(function(t){hr.appendChild(el('th',null,t))});tb.appendChild(hr);
+        c.fixed.forEach(function(r){var tr=el('tr');r.forEach(function(t){tr.appendChild(el('td',null,t))});tb.appendChild(tr)});bx.appendChild(tb);
+        bx.appendChild(el('p','aff',c.affected));
+        bx.appendChild(el('h4',null,'Åtgärd'));bx.appendChild(el('p',null,c.action));
+        bx.appendChild(el('h4',null,'Vad kan hända?'));var ul=el('ul','fx');c.effects.forEach(function(x){var i=el('li');i.appendChild(el('b',null,x[0]));i.appendChild(document.createTextNode(': '));i.appendChild(el('span',null,x[1]));ul.appendChild(i)});bx.appendChild(ul);
+        var w=el('div','srcnote');w.appendChild(el('b',null,'Viktig källanmärkning'));w.appendChild(el('p',null,c.note));bx.appendChild(w);
+        var sp=el('p');sp.appendChild(el('span',null,'Källa'));sp.appendChild(document.createTextNode(': '));o.sources.forEach(function(x,n){if(n)sp.appendChild(document.createTextNode(' · '));var l=el('a',null,x.label);l.href=x.url;l.rel='noopener';sp.appendChild(l)});bx.appendChild(sp);
+        dt.appendChild(bx);li.appendChild(dt);keyl.appendChild(li);return}
       [['Vad har hänt?',o.happened,'Okänt'],['Berör',o.affects,'Okänt'],['Vad betyder det?',o.meaning,'Ingen bedömning'],['Åtgärd',o.action,'Ingen verifierad åtgärd']].forEach(function(x){
         dl.appendChild(el('dt',null,x[0]));dl.appendChild(el('dd',x[1]?null:'no',x[1]||x[2]))});
       dl.appendChild(el('dt',null,'Källa'));var dd=el('dd');
