@@ -400,8 +400,17 @@
    "verNote": "Även för G62 och Studio X32, X52, X72. För dem finns också PolyOS 5.1.0, som inte kan backas. X30, X50, X70 och G7500 stöds inte av 5.x.",
    "date": "Nov 2026",
    "st": "auto",
-   "src": "<a href=\"https://h30434.www3.hp.com/t5/Poly-Video-Conferencing-Knowledge-Base/Software-Studio-G62-amp-Studio-X32-Studio-X52-and-Studio-X72/ta-p/9742401\">HP, release 4.7.2</a>, <a href=\"https://h30434.www3.hp.com/t5/Poly-Video-Conferencing-Knowledge-Base/Software-Studio-G62-amp-Studio-X32-Studio-X52-and-Studio-X72/ta-p/9742419\">5.1.0</a>",
-   "sum": null,
+   "src": "<a href=\"https://h30434.www3.hp.com/t5/Poly-Video-Conferencing-Knowledge-Base/Software-Studio-G62-amp-Studio-X32-Studio-X52-and-Studio-X72/ta-p/9742401\">HP, release 4.7.2</a>, <a href=\"https://h30434.www3.hp.com/t5/Poly-Video-Conferencing-Knowledge-Base/Software-Studio-G62-amp-Studio-X32-Studio-X52-and-Studio-X72/ta-p/9742419\">5.1.0</a>, <a href=\"https://support.hp.com/bg-en/document/ish_14105024-13147809-16\">HP: VideoOS 5.x release notes</a>",
+   "sum": [
+    [
+     "drift",
+     "VideoOS 5.1.0 (Studio G62, X32, X52, X72): kameranumreringen är ändrad, så kontrollera integrationer med styrsystem. Nedgradering från VideoOS 5.x till 4.x stöds inte."
+    ],
+    [
+     "nytt",
+     "Nytt i 5.1.0: HP Direct Connect för Teams, blandning av USB- och IP-kameror och nytt webbgränssnitt."
+    ]
+   ],
    "reviewed": false
   },
   {
@@ -732,7 +741,16 @@
    "dateNote": "",
    "st": "auto",
    "src": "Läst direkt från Microsoft Learn 21 dec. <a href=\"https://learn.microsoft.com/en-us/microsoftteams/rooms/rooms-release-note?tabs=Windows\">Microsoft Learn</a>",
-   "sum": null,
+   "sum": [
+    [
+     "fix",
+     "5.7.208.0 rättar två fel: flera startsidor i Edge och hämtning av inloggningsuppgifter med Autologin och Autopilot."
+    ],
+    [
+     "nytt",
+     "Nytt i 5.7.112.0 (sep): appen uppdateras bara via Pro Management Portal, PTZ-styrning från konsolen och AI-anteckningar för möten på plats."
+    ]
+   ],
    "reviewed": false
   },
   {
@@ -773,8 +791,17 @@
    "date": "Dec 2026",
    "dateNote": "datum på nedladdningssidan",
    "st": "warn",
-   "src": "<a href=\"https://docs.pexip.com/admin/new.htm\">Pexip Whats new</a>",
-   "sum": null,
+   "src": "<a href=\"https://docs.pexip.com/admin/new.htm\">Pexip Whats new</a>, <a href=\"https://docs.pexip.com/files/v42/Pexip_Infinity_Release_Notes_v42.2.a.pdf\">Release notes 42.2</a>",
+   "sum": [
+    [
+     "sak",
+     "42.2 innehåller rättningar för kritiska säkerhetsproblem. Se Pexips säkerhetsbulletiner för berörda versioner och åtgärder."
+    ],
+    [
+     "nytt",
+     "Version 42 ger Secure Scheduler för Exchange stöd för Microsoft Graph."
+    ]
+   ],
    "reviewed": false
   },
   {
@@ -839,12 +866,21 @@
    "m": "Zoom",
    "who": "Zoom Rooms<small>Rooms Controller för Windows, macOS, Linux och Android</small>",
    "ver": "Controller 7.2.6",
-   "verNote": "Windows och macOS. Linux: 7.2.0 (28 sep 2026). Zoom Rooms-klientens version är inte läst",
+   "verNote": "Windows och macOS. Linux: 7.2.0 (28 sep 2026). Zoom Rooms-klienten: 7.2.6 (30 nov 2026)",
    "date": "30 nov 2026",
    "dateNote": "",
    "st": "auto",
-   "src": "<a href=\"https://developers.zoom.us/changelog/zoom-rooms-controller/\">Zoom developer changelog</a>",
-   "sum": null,
+   "src": "<a href=\"https://developers.zoom.us/changelog/zoom-rooms-controller/\">Zoom developer changelog</a>, <a href=\"https://support.zoom.com/hc/en/article?id=zm_kb&sysparm_article=KB0063542\">Zoom Rooms release notes</a>",
+   "sum": [
+    [
+     "fix",
+     "Zoom Rooms 7.2.6 (30 nov): mindre felrättningar, och säkerhetsförbättringar för iPad."
+    ],
+    [
+     "nytt",
+     "Nytt i 7.2.0 (sep): fler inställningar i konfigurationsprofiler, omstart av rumsdatorer och styrpaneler från webbportalen och förenklat val av kameraläge."
+    ]
+   ],
    "reviewed": false
   },
   {
@@ -886,7 +922,12 @@
    "dateNote": "dag ej angiven",
    "st": "auto",
    "src": "<a href=\"https://docs.cloud.sennheiser.com/en-us/control-cockpit/control-cockpit/release-notes.html\">Sennheiser release notes</a>",
-   "sum": null,
+   "sum": [
+    [
+     "drift",
+     "9.2.1 är en säkerhetsuppdatering: alla måste logga in på nytt, och Device API måste köras på samma dator som Control Cockpit, annars startar inte tjänsten."
+    ]
+   ],
    "reviewed": false
   },
   {
@@ -913,8 +954,13 @@
    "date": "16 dec 2026",
    "dateNote": "",
    "st": "auto",
-   "src": "Läst direkt från Shures arkiv 21 dec. <a href=\"https://www.shure.com/en-US/support/downloads/software-firmware-archive\">Shure software</a>",
-   "sum": null,
+   "src": "Läst direkt från Shures arkiv 21 dec. <a href=\"https://www.shure.com/en-US/support/downloads/software-firmware-archive\">Shure software</a>, <a href=\"https://www.shure.com/en-US/support/downloads/software-firmware-archive/designer\">Shure Designer release notes</a>",
+   "sum": [
+    [
+     "fix",
+     "6.11.2: mindre prestandaförbättringar och felrättningar, bland annat för antalet rum online och för lösenord och kryptering på macOS."
+    ]
+   ],
    "reviewed": false
   },
   {
