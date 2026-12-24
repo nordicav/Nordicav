@@ -25,6 +25,20 @@
 <summary>22 dec 2026. Automatiskt hämtad.</summary>
 </entry>
 <entry>
+<title>Extron: UCS SR 501 1.00.0004-b004</title>
+<id>tag:radar,2026:Extron:UCS SR 501 1.00.0004-b004:2026-12-22</id>
+<updated>2026-12-22T00:00:00Z</updated>
+<link href="https://www.extron.com/rss/whatsnew.aspx?section=Firmware&amp;lang=1&amp;region=1"/>
+<summary>22 dec 2026. Automatiskt hämtad.</summary>
+</entry>
+<entry>
+<title>Extron: UCS T 503 1.00.0003-b000</title>
+<id>tag:radar,2026:Extron:UCS T 503 1.00.0003-b000:2026-12-22</id>
+<updated>2026-12-22T00:00:00Z</updated>
+<link href="https://www.extron.com/rss/whatsnew.aspx?section=Firmware&amp;lang=1&amp;region=1"/>
+<summary>22 dec 2026. Automatiskt hämtad.</summary>
+</entry>
+<entry>
 <title>Yealink: RoomPanel Plus 269.520.0.65 (slutsåld)</title>
 <id>tag:radar,2026:Yealink:RoomPanel Plus 269.520.0.65 (slutsåld):2026-12-21</id>
 <updated>2026-12-21T00:00:00Z</updated>
@@ -116,6 +130,13 @@
 <summary>17 dec 2026. Automatiskt hämtad.</summary>
 </entry>
 <entry>
+<title>Smartsign: Molnversion 11.26.12</title>
+<id>tag:radar,2026:Smartsign:Molnversion 11.26.12:2026-12-17</id>
+<updated>2026-12-17T00:00:00Z</updated>
+<link href="https://docs.smartsign.se/releases/Release_Notes_11.26.12"/>
+<summary>17 dec 2026. Automatiskt hämtad.</summary>
+</entry>
+<entry>
 <title>Kramer: FC-6 2.19.63036</title>
 <id>tag:radar,2026:Kramer:FC-6 2.19.63036:2026-12-16</id>
 <updated>2026-12-16T00:00:00Z</updated>
@@ -135,6 +156,13 @@
 <updated>2026-12-16T00:00:00Z</updated>
 <link href="https://www.shure.com/en-US/support/downloads/software-firmware-archive"/>
 <summary>16 dec 2026. Automatiskt hämtad.</summary>
+</entry>
+<entry>
+<title>Crestron: Crestron Home 4.13</title>
+<id>tag:radar,2026:Crestron:Crestron Home 4.13:2026-12-15</id>
+<updated>2026-12-15T00:00:00Z</updated>
+<link href="https://docs.crestron.com/en-us/9599/Content/Topics/Whats-New/Whats-New.htm"/>
+<summary>15 dec 2026. Automatiskt hämtad.</summary>
 </entry>
 <entry>
 <title>Huddly: L1 och S1 2.0.7</title>
@@ -445,6 +473,13 @@
 <summary>12 nov 2026. Automatiskt hämtad.</summary>
 </entry>
 <entry>
+<title>Smartsign: On-premises 11.26.9</title>
+<id>tag:radar,2026:Smartsign:On-premises 11.26.9:2026-11-10</id>
+<updated>2026-11-10T00:00:00Z</updated>
+<link href="https://docs.smartsign.se/releases/Release_Notes_11.26.9_onprem"/>
+<summary>10 nov 2026. Automatiskt hämtad.</summary>
+</entry>
+<entry>
 <title>Shure: IntelliMix Bar Pro Kit 1.5.0</title>
 <id>tag:radar,2026:Shure:IntelliMix Bar Pro Kit 1.5.0:2026-11-09</id>
 <updated>2026-11-09T00:00:00Z</updated>
@@ -718,6 +753,13 @@
 <summary>23 sep 2026. Automatiskt hämtad.</summary>
 </entry>
 <entry>
+<title>Crestron: Crestron Home 4.12</title>
+<id>tag:radar,2026:Crestron:Crestron Home 4.12:2026-09-22</id>
+<updated>2026-09-22T00:00:00Z</updated>
+<link href="https://docs.crestron.com/en-us/9599/Content/Topics/Whats-New/Whats-New.htm"/>
+<summary>22 sep 2026. Automatiskt hämtad.</summary>
+</entry>
+<entry>
 <title>Yealink: MeetingBoard Pro 331.320.0.64</title>
 <id>tag:radar,2026:Yealink:MeetingBoard Pro 331.320.0.64:2026-09-18</id>
 <updated>2026-09-18T00:00:00Z</updated>
@@ -917,8 +959,8 @@
 <title>Smartsign: On-premises 11.26.2</title>
 <id>tag:radar,2026:Smartsign:On-premises 11.26.2:2026-04-27</id>
 <updated>2026-04-27T00:00:00Z</updated>
-<link href="https://docs.smartsign.se/blog/tags/releases"/>
-<summary>27 apr 2026. Behöver kontrolleras.</summary>
+<link href="https://docs.smartsign.se/releases/Release_Notes_11_onprem"/>
+<summary>27 apr 2026. Automatiskt hämtad.</summary>
 </entry>
 <entry>
 <title>Yealink: MeetingBar A10 278.320.0.86</title>
@@ -1010,6 +1052,13 @@
 <updated>2026-02-01T00:00:00Z</updated>
 <link href="https://support.biamp.com/Evoko/Liso/Evoko_Liso_Software_and_Firmware/Evoko_Home_Software_Release_Notes"/>
 <summary>feb 2026. Automatiskt hämtad.</summary>
+</entry>
+<entry>
+<title>Yamaha: ADECIA firmware V3.0.1</title>
+<id>tag:radar,2026:Yamaha:ADECIA firmware V3.0.1:2026-01-21</id>
+<updated>2026-01-21T00:00:00Z</updated>
+<link href="https://usa.yamaha.com/business/audio/products/processors/rm-cr/resources.html"/>
+<summary>21 jan 2026. Automatiskt hämtad.</summary>
 </entry>
 <entry>
 <title>Yealink: RoomCast E2 333.320.0.17</title>

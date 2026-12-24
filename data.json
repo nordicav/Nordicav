@@ -715,11 +715,11 @@
    "m": "Barco",
    "who": "Barco ClickShare<small>CX-50 basenhet. Övriga ClickShare-modeller och Buttons är inte lästa</small>",
    "ver": "2.27.3.5",
-   "verNote": "Kan inte nedgraderas till före 02.27.03",
+   "verNote": "Kan inte nedgraderas till före 02.27.03. Barcos minimiversion för Bar Core/Pro, CX-20, CX-30, CX-50 och C-5/C-10 är 2.27.1.9 (27 okt 2026)",
    "date": "8 dec 2026",
    "dateNote": "",
    "st": "auto",
-   "src": "<a href=\"https://www.barco.com/en/support/software/R3306680\">Barco CX-50 firmware</a>",
+   "src": "<a href=\"https://www.barco.com/en/support/software/R3306680\">Barco CX-50 firmware</a>, <a href=\"https://www.barco.com/en/support/knowledge-base/3294-clickshare-minimal-firmware-version-checklist\">minimum firmware</a>",
    "sum": [
     [
      "sak",
@@ -797,13 +797,22 @@
    "g": "pl",
    "m": "Smartsign",
    "who": "Smartsign<small>Digital skyltning, on-premises</small>",
-   "ver": "11.26.2",
-   "verNote": "",
-   "date": "27 apr 2026",
-   "dateNote": "nyare kan finnas",
-   "st": "warn",
-   "src": "<a href=\"https://docs.smartsign.se/blog/tags/releases\">Smartsign release notes</a>",
-   "sum": null,
+   "ver": "11.26.9",
+   "verNote": "On-premises. Molnversionen är 11.26.12 (17 dec 2026). Nedladdningen begärs hos supporten",
+   "date": "10 nov 2026",
+   "dateNote": "",
+   "st": "auto",
+   "src": "<a href=\"https://docs.smartsign.se/releases/Release_Notes_11.26.9_onprem\">Smartsign 11.26.9 on-premise</a>, <a href=\"https://docs.smartsign.se/releases/Release_Notes_11.26.12\">moln 11.26.12</a>",
+   "sum": [
+    [
+     "drift",
+     "RabbitMQ behövs inte längre, intern meddelandehantering går via MongoDB. .NET 8 Hosting Bundle krävs fortfarande."
+    ],
+    [
+     "nytt",
+     "En bokning kan ha flera scheman, och serverinstallationen har en ny guide för HTTPS."
+    ]
+   ],
    "reviewed": false
   },
   {
@@ -978,12 +987,12 @@
    "g": "ct",
    "m": "Crestron",
    "who": "Crestron<small>CP4-R och Crestron Home</small>",
-   "ver": "Crestron Home 4.10",
-   "verNote": "enligt dokumentationen",
-   "date": "31 mar 2026",
-   "dateNote": "nyare kan finnas",
-   "st": "warn",
-   "src": "DM NVX, DM NAX och övriga produkter saknar data. <a href=\"https://docs.crestron.com/en-us/8525/Content/CP4R/Whats-New/Whats-New.htm\">Crestron docs</a>",
+   "ver": "Crestron Home 4.13",
+   "verNote": "enligt Crestrons manual",
+   "date": "15 dec 2026",
+   "dateNote": "",
+   "st": "auto",
+   "src": "DM NVX, DM NAX och övriga produkter saknar data. <a href=\"https://docs.crestron.com/en-us/9599/Content/Topics/Whats-New/Whats-New.htm\">Crestron docs</a>",
    "sum": [
     [
      "sak",
@@ -995,7 +1004,7 @@
     ],
     [
      "nytt",
-     "Dokumentationen för 4.10 lägger till tredjepartsknappsatser i listan över Works with Crestron Home och uppdaterar riktlinjer för maximal systemstorlek."
+     "4.13 lägger till Apple CarPlay, fjärråtkomst via Configure Pro, kopiera och klistra in för knappsatser samt kroatiska, serbiska och turkiska."
     ]
    ],
    "reviewed": false
@@ -1023,6 +1032,25 @@
     [
      "sak",
      "Inga säkerhetsrättningar listas i sammanfattningen."
+    ]
+   ],
+   "reviewed": false
+  },
+  {
+   "id": "amx-muse",
+   "g": "ct",
+   "m": "AMX",
+   "who": "AMX by Harman<small>MUSE-kontroller (MU-1000, MU-1300, MU-2300, MU-3300)</small>",
+   "ver": "v1.4.118",
+   "verNote": "",
+   "date": "Datum ej angivet",
+   "dateNote": "",
+   "st": "auto",
+   "src": "<a href=\"https://help.harmanpro.com/mu-series-controller/muse-mu-xxxx-hotfix-firmware\">Harman Anytime Help</a>",
+   "sum": [
+    [
+     "fix",
+     "Rättar ett Python-cachefel som efter omstart kunde göra att kommandot send_action till AMX pekpaneler misslyckades."
     ]
    ],
    "reviewed": false
@@ -1356,12 +1384,12 @@
    "g": "au",
    "m": "Yamaha",
    "who": "Yamaha Unified Communications<small>Högtalartelefoner och ljudlösningar för mötesrum</small>",
-   "ver": "ADECIA firmware V3.0",
-   "verNote": "Datum från Yamahas nyhet om ProVisionaire Cloud. Högtalartelefoner (YVC) är inte lästa",
-   "date": "20 jan 2026",
+   "ver": "ADECIA firmware V3.0.1",
+   "verNote": "Högtalartelefoner (YVC) är inte lästa",
+   "date": "21 jan 2026",
    "dateNote": "",
    "st": "auto",
-   "src": "<a href=\"https://usa.yamaha.com/business/audio/news/2026/yamaha-expands-provisionairecloud.html\">Yamaha, ProVisionaire Cloud</a>",
+   "src": "<a href=\"https://usa.yamaha.com/business/audio/products/processors/rm-cr/resources.html\">Yamaha, resurser för RM-CR</a>, <a href=\"https://usa.yamaha.com/business/audio/news/2026/yamaha-expands-provisionairecloud.html\">nyhet om V3.0</a>",
    "sum": [
     [
      "nytt",
@@ -1731,6 +1759,22 @@
    "url": "https://k.kramerav.com/support/downloads.asp"
   },
   {
+   "m": "Extron",
+   "text": "UCS SR 501 1.00.0004-b004",
+   "sort": "2026-12-22",
+   "date": "22 dec 2026",
+   "st": "auto",
+   "url": "https://www.extron.com/rss/whatsnew.aspx?section=Firmware&lang=1&region=1"
+  },
+  {
+   "m": "Extron",
+   "text": "UCS T 503 1.00.0003-b000",
+   "sort": "2026-12-22",
+   "date": "22 dec 2026",
+   "st": "auto",
+   "url": "https://www.extron.com/rss/whatsnew.aspx?section=Firmware&lang=1&region=1"
+  },
+  {
    "m": "Yealink",
    "text": "RoomPanel Plus 269.520.0.65 (slutsåld)",
    "sort": "2026-12-21",
@@ -1835,6 +1879,14 @@
    "url": "https://github.com/suitenumerique/meet/releases/tag/v1.41.0"
   },
   {
+   "m": "Smartsign",
+   "text": "Molnversion 11.26.12",
+   "sort": "2026-12-17",
+   "date": "17 dec 2026",
+   "st": "auto",
+   "url": "https://docs.smartsign.se/releases/Release_Notes_11.26.12"
+  },
+  {
    "m": "Kramer",
    "text": "FC-6 2.19.63036",
    "sort": "2026-12-16",
@@ -1857,6 +1909,14 @@
    "date": "16 dec 2026",
    "st": "auto",
    "url": "https://www.shure.com/en-US/support/downloads/software-firmware-archive"
+  },
+  {
+   "m": "Crestron",
+   "text": "Crestron Home 4.13",
+   "sort": "2026-12-15",
+   "date": "15 dec 2026",
+   "st": "auto",
+   "url": "https://docs.crestron.com/en-us/9599/Content/Topics/Whats-New/Whats-New.htm"
   },
   {
    "m": "Huddly",
@@ -2211,6 +2271,14 @@
    "url": "https://support.humly.com/release-notes-2.5"
   },
   {
+   "m": "Smartsign",
+   "text": "On-premises 11.26.9",
+   "sort": "2026-11-10",
+   "date": "10 nov 2026",
+   "st": "auto",
+   "url": "https://docs.smartsign.se/releases/Release_Notes_11.26.9_onprem"
+  },
+  {
    "m": "Shure",
    "text": "IntelliMix Bar Pro Kit 1.5.0",
    "sort": "2026-11-09",
@@ -2515,6 +2583,14 @@
    "url": "https://www.shure.com/en-US/support/downloads/software-firmware-archive"
   },
   {
+   "m": "Crestron",
+   "text": "Crestron Home 4.12",
+   "sort": "2026-09-22",
+   "date": "22 sep 2026",
+   "st": "auto",
+   "url": "https://docs.crestron.com/en-us/9599/Content/Topics/Whats-New/Whats-New.htm"
+  },
+  {
    "m": "Yealink",
    "text": "MeetingBoard Pro 331.320.0.64",
    "sort": "2026-09-18",
@@ -2743,8 +2819,8 @@
    "text": "On-premises 11.26.2",
    "sort": "2026-04-27",
    "date": "27 apr 2026",
-   "st": "warn",
-   "url": "https://docs.smartsign.se/blog/tags/releases"
+   "st": "auto",
+   "url": "https://docs.smartsign.se/releases/Release_Notes_11_onprem"
   },
   {
    "m": "Yealink",
@@ -2849,6 +2925,14 @@
    "date": "feb 2026",
    "st": "auto",
    "url": "https://support.biamp.com/Evoko/Liso/Evoko_Liso_Software_and_Firmware/Evoko_Home_Software_Release_Notes"
+  },
+  {
+   "m": "Yamaha",
+   "text": "ADECIA firmware V3.0.1",
+   "sort": "2026-01-21",
+   "date": "21 jan 2026",
+   "st": "auto",
+   "url": "https://usa.yamaha.com/business/audio/products/processors/rm-cr/resources.html"
   },
   {
    "m": "Yealink",
@@ -3558,6 +3642,52 @@
      {
       "label": "Sennheiser: release note 1.8.8",
       "url": "https://sennheiser.com/globalassets/digizuite/48016-en-tcc2-firmware-v1.8.8-release-notes-en.pdf"
+     }
+    ],
+    "actionBy": "källa"
+   }
+  },
+  {
+   "m": "Smartsign",
+   "st": "auto",
+   "chip": "Hämtad från källan",
+   "title": "Smartsign: on-premises med IIS berörs av CVE-2026-142748",
+   "html": "Kritisk fjärrkodkörning i ASP.NET på .NET Framework. Enligt Smartsign berörs installationer med IIS. Smartsigns molntjänst är patchad. <a href=\"https://docs.smartsign.se/blog/2026/12/10/security/smartsign-response-to-cve-2026-142748\">Smartsign: CVE-2026-142748</a>",
+   "action": "Installera Microsofts säkerhetsuppdateringar för .NET Framework från december 2026 och starta om servern. Smartsign beskriver även en tillfällig lösning, som inte ersätter uppdateringen.",
+   "detail": {
+    "date": "10 dec 2026",
+    "happened": "Kritisk fjärrkodkörning i ASP.NET på .NET Framework. Enligt Smartsign berörs installationer med IIS. Smartsigns molntjänst är patchad.",
+    "affects": "Smartsign on-premises på Windows-servrar med IIS.",
+    "action": "Installera Microsofts säkerhetsuppdateringar för .NET Framework från december 2026 och starta om servern. Smartsign beskriver även en tillfällig lösning, som inte ersätter uppdateringen.",
+    "sources": [
+     {
+      "label": "Smartsign: CVE-2026-142748",
+      "url": "https://docs.smartsign.se/blog/2026/12/10/security/smartsign-response-to-cve-2026-142748"
+     }
+    ],
+    "actionBy": "källa"
+   }
+  },
+  {
+   "m": "Smartsign",
+   "st": "auto",
+   "chip": "Hämtad från källan",
+   "title": "Smartsign: två nya sårbarheter berör inte on-premises",
+   "html": "Smartsign anger att on-premises-produkterna inte berörs av CVE-2026-143945 (Node.js) eller CVE-2026-105519 (IIS). Vissa stödtjänster i molnet använde drabbade Node.js-versioner och har uppdaterats. <a href=\"https://docs.smartsign.se/blog/2026/12/19/security/smartsign-response-to-cve-2026-143945\">Smartsign: CVE-2026-143945</a> <a href=\"https://docs.smartsign.se/blog/2026/12/11/security/smartsign-response-to-cve-2026-105519\">Smartsign: CVE-2026-105519</a>",
+   "action": "Ingen åtgärd krävs för Smartsign. För IIS-servrar rekommenderar Smartsign ändå Microsofts säkerhetsuppdatering.",
+   "detail": {
+    "date": "19 dec 2026",
+    "happened": "Smartsign anger att on-premises-produkterna inte berörs av CVE-2026-143945 (Node.js) eller CVE-2026-105519 (IIS). Vissa stödtjänster i molnet använde drabbade Node.js-versioner och har uppdaterats.",
+    "affects": "Inga kundinstallationer, enligt Smartsign.",
+    "action": "Ingen åtgärd krävs för Smartsign. För IIS-servrar rekommenderar Smartsign ändå Microsofts säkerhetsuppdatering.",
+    "sources": [
+     {
+      "label": "Smartsign: CVE-2026-143945",
+      "url": "https://docs.smartsign.se/blog/2026/12/19/security/smartsign-response-to-cve-2026-143945"
+     },
+     {
+      "label": "Smartsign: CVE-2026-105519",
+      "url": "https://docs.smartsign.se/blog/2026/12/11/security/smartsign-response-to-cve-2026-105519"
      }
     ],
     "actionBy": "källa"
@@ -5385,10 +5515,9 @@
    "m": "Crestron",
    "name": "Crestron Home (CP4-R)",
    "kind": "Styrsystem",
-   "ver": "Crestron Home OS 4.12",
-   "date": "sep 2026",
-   "src": "<a href=\"https://www.cepro.com/news/crestron-home-os-4-12-adds-multiview-for-multiple-video-sources/628830/\">CEPro</a>",
-   "note": "Version och datum enligt branschpress. Crestrons egen sida är inte läst. Vår rad visar 4.10 (31 mar 2026) från Crestrons manual."
+   "ver": "Crestron Home 4.13",
+   "date": "15 dec 2026",
+   "src": "<a href=\"https://docs.crestron.com/en-us/9599/Content/Topics/Whats-New/Whats-New.htm\">Crestron docs</a>"
   },
   {
    "name": "IPCP Pro xi-serien",
@@ -6774,6 +6903,28 @@
    "kind": "Videoinfrastruktur",
    "stream": "vdx",
    "m": "MedCom VDX"
+  },
+  {
+   "name": "MUSE-kontroller",
+   "kind": "Styrsystem",
+   "stream": "amx-muse",
+   "m": "AMX"
+  },
+  {
+   "name": "UCS SR 501",
+   "kind": "UCS-serien",
+   "m": "Extron",
+   "ver": "1.00.0004-b004",
+   "date": "22 dec 2026",
+   "src": "<a href=\"https://www.extron.com/rss/whatsnew.aspx?section=Firmware&lang=1&region=1\">Extron firmware (RSS)</a>"
+  },
+  {
+   "name": "UCS T 503",
+   "kind": "UCS-serien",
+   "m": "Extron",
+   "ver": "1.00.0003-b000",
+   "date": "22 dec 2026",
+   "src": "<a href=\"https://www.extron.com/rss/whatsnew.aspx?section=Firmware&lang=1&region=1\">Extron firmware (RSS)</a>"
   }
  ],
  "advisories": [

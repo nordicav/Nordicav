@@ -47,6 +47,7 @@ Utöver listan hämtar egna skript: CISA KEV, Shure, Yealink och Newline.
 | AVer | aver-vb350 | https://www.aver.com/Downloads/search?q=VB350 |
 | Huddly | huddly-releases | https://www.huddly.com/software-releases/ |
 | Smartsign | smartsign-blog | https://docs.smartsign.se/blog |
+| Smartsign | smartsign-releases | https://docs.smartsign.se/releases |
 | Webex | webex-app | https://help.webex.com/en-us/article/8dmbcr/Webex-App-%7C-What%27s-New |
 | Biamp | biamp-tesira | https://support.biamp.com/Tesira/Miscellaneous/Tesira_release_notes |
 | Biamp | biamp-parle | https://support.biamp.com/Parl%C3%A9/Miscellaneous/Parl%C3%A9_Conferencing_Bars_Firmware_release_notes |
