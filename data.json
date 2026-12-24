@@ -232,7 +232,7 @@
    ]
   ],
   [
-   "Offentlig sektor och vård",
+   "Säker video, offentlig sektor och vård",
    [
     [
      "Sefos",
@@ -249,6 +249,30 @@
     [
      "Mividas",
      "Mividas"
+    ],
+    [
+     "Norsk Helsenett",
+     "Norsk Helsenett"
+    ],
+    [
+     "MedCom VDX",
+     "MedCom VDX"
+    ],
+    [
+     "Visio",
+     "Visio"
+    ],
+    [
+     "OpenTalk",
+     "OpenTalk"
+    ],
+    [
+     "alfaview",
+     "alfaview"
+    ],
+    [
+     "Tixeo",
+     "Tixeo"
     ]
    ]
   ]
@@ -278,7 +302,7 @@
   "au": "Ljud och mikrofoner",
   "ct": "Styrsystem och AV-infrastruktur",
   "rb": "Rumsbokning och rumsskärmar",
-  "os": "Offentlig sektor och vård",
+  "os": "Säker video, offentlig sektor och vård",
   "mg": "Hanteringsverktyg och molnportaler"
  },
  "rows": [
@@ -1595,6 +1619,90 @@
    "src": "<a href=\"https://docs.mividas.com/docs/release-notes/mividas-core-and-rooms/\">Mividas, Core och Rooms</a>, <a href=\"https://docs.mividas.com/docs/release-notes/mividas-meeting-portal/\">Meeting Portal</a>",
    "sum": null,
    "reviewed": false
+  },
+  {
+   "id": "nhn",
+   "g": "os",
+   "m": "Norsk Helsenett",
+   "who": "Norsk Helsenett, video<small>Nationell videoplattform för den norska hälso- och sjukvården. Kräver medlemskap i Helsenettet</small>",
+   "ver": "Ingen version hämtad ännu",
+   "verNote": "Sidan anger inga versioner",
+   "date": "–",
+   "dateNote": "",
+   "st": "warn",
+   "src": "<a href=\"https://www.nhn.no/tjenester/video\">nhn.no, videotjänster</a>, <a href=\"https://www.nhn.no/tjenester/video/for-fastleger/virtuelle-moterom-join.nhn.no-til-fastleger-og-avtalespesialister-utfases\">avveckling av Join-rum</a>",
+   "sum": null,
+   "reviewed": false
+  },
+  {
+   "id": "vdx",
+   "g": "os",
+   "m": "MedCom VDX",
+   "who": "MedCom VDX<small>Gemensam offentlig videoinfrastruktur för staten, regionerna och kommunerna i Danmark. Byggd på Pexip</small>",
+   "ver": "Ingen version hämtad ännu",
+   "verNote": "Sidorna anger inga versioner",
+   "date": "–",
+   "dateNote": "",
+   "st": "warn",
+   "src": "<a href=\"https://medcom.dk/systemforvaltning/videoknudepunktet-vdx/\">MedCom, Videoknudepunktet</a>, <a href=\"https://medcom.dk/systemforvaltning/videoknudepunktet-vdx/infrastruktur/\">infrastruktur</a>",
+   "sum": null,
+   "reviewed": false
+  },
+  {
+   "id": "visio",
+   "g": "os",
+   "m": "Visio",
+   "who": "Visio (LaSuite Meet)<small>Franska statens videomötestjänst, byggd på öppen källkod som kan driftas själv</small>",
+   "ver": "1.42.0",
+   "verNote": "Version av den öppna källkoden. Vilken version statens tjänst kör anges inte",
+   "date": "23 dec 2026",
+   "dateNote": "",
+   "st": "auto",
+   "src": "<a href=\"https://github.com/suitenumerique/meet/releases/tag/v1.42.0\">LaSuite Meet 1.42.0</a>, <a href=\"https://github.com/suitenumerique/meet\">om Visio</a>",
+   "sum": null,
+   "reviewed": false
+  },
+  {
+   "id": "opentalk",
+   "g": "os",
+   "m": "OpenTalk",
+   "who": "OpenTalk<small>Videokonferens med öppen källkod, hos tillverkaren i Tyskland eller i egen drift</small>",
+   "ver": "26.3.3",
+   "verNote": "",
+   "date": "18 dec 2026",
+   "dateNote": "",
+   "st": "auto",
+   "src": "<a href=\"https://docs.opentalk.eu/releases/26.3.3/\">OpenTalk, release 26.3.3</a>",
+   "sum": null,
+   "reviewed": false
+  },
+  {
+   "id": "alfaview",
+   "g": "os",
+   "m": "alfaview",
+   "who": "alfaview<small>Videokonferens som enligt tillverkaren drivs helt i Tyskland</small>",
+   "ver": "9.31.3",
+   "verNote": "Klientversion",
+   "date": "8 dec 2026",
+   "dateNote": "",
+   "st": "auto",
+   "src": "<a href=\"https://support.alfaview.com/en/release-notes/\">alfaview, release notes</a>",
+   "sum": null,
+   "reviewed": false
+  },
+  {
+   "id": "tixeo",
+   "g": "os",
+   "m": "Tixeo",
+   "who": "Tixeo<small>Videosamarbete i moln eller egen drift. Tillverkaren uppger CSPN-certifiering av franska ANSSI sedan 2017</small>",
+   "ver": "18.2.1",
+   "verNote": "",
+   "date": "2 nov 2026",
+   "dateNote": "",
+   "st": "auto",
+   "src": "<a href=\"https://packages.tixeo.com/ChangeLog.html\">Tixeo, ändringslogg</a>, <a href=\"https://www.tixeo.com/en/\">om tjänsten</a>",
+   "sum": null,
+   "reviewed": false
   }
  ],
  "releases": [
@@ -1605,6 +1713,14 @@
    "date": "23 dec 2026",
    "st": "auto",
    "url": "https://docs.mividas.com/docs/release-notes/mividas-core-and-rooms/"
+  },
+  {
+   "m": "Visio",
+   "text": "LaSuite Meet 1.42.0",
+   "sort": "2026-12-23",
+   "date": "23 dec 2026",
+   "st": "auto",
+   "url": "https://github.com/suitenumerique/meet/releases/tag/v1.42.0"
   },
   {
    "m": "Kramer",
@@ -1695,12 +1811,28 @@
    "url": "https://hub.sync.logitech.com/rallyboard65/post/collabos-2-3-2-3-64-srfwwdPJiRDOaWV"
   },
   {
+   "m": "OpenTalk",
+   "text": "OpenTalk 26.3.3",
+   "sort": "2026-12-18",
+   "date": "18 dec 2026",
+   "st": "auto",
+   "url": "https://docs.opentalk.eu/releases/26.3.3/"
+  },
+  {
    "m": "Axis",
    "text": "AXIS OS LTS 12.11.187",
    "sort": "2026-12-17",
    "date": "17 dec 2026",
    "st": "auto",
    "url": "https://help.axis.com/en/axis-os-release-notes"
+  },
+  {
+   "m": "Visio",
+   "text": "LaSuite Meet 1.41.0",
+   "sort": "2026-12-17",
+   "date": "17 dec 2026",
+   "st": "auto",
+   "url": "https://github.com/suitenumerique/meet/releases/tag/v1.41.0"
   },
   {
    "m": "Kramer",
@@ -1821,6 +1953,14 @@
    "date": "8 dec 2026",
    "st": "auto",
    "url": "https://help.webex.com/article/6ger7db/What-s-New-in-RoomOS"
+  },
+  {
+   "m": "alfaview",
+   "text": "alfaview-klient 9.31.3",
+   "sort": "2026-12-08",
+   "date": "8 dec 2026",
+   "st": "auto",
+   "url": "https://support.alfaview.com/en/release-notes/"
   },
   {
    "m": "Neat",
@@ -2135,6 +2275,14 @@
    "url": "https://www.huddly.com/software-releases/"
   },
   {
+   "m": "Tixeo",
+   "text": "Tixeo 18.2.1",
+   "sort": "2026-11-02",
+   "date": "2 nov 2026",
+   "st": "auto",
+   "url": "https://packages.tixeo.com/ChangeLog.html"
+  },
+  {
    "m": "Biamp",
    "text": "Tesira 5.7.2, OpenSSH-uppdatering",
    "sort": "2026-11-00",
@@ -2157,6 +2305,14 @@
    "date": "30 okt 2026",
    "st": "auto",
    "url": "https://support.yealink.com/docs/firmware-version-matching-list/v35-2-0-matching-list/938718d825b64da4965690ceb7abea34"
+  },
+  {
+   "m": "alfaview",
+   "text": "alfaview-klient 9.30.5",
+   "sort": "2026-10-29",
+   "date": "29 okt 2026",
+   "st": "auto",
+   "url": "https://support.alfaview.com/en/release-notes/"
   },
   {
    "m": "Cisco",
@@ -2189,6 +2345,14 @@
    "date": "20 okt 2026",
    "st": "auto",
    "url": "https://gobright.com/help-center/release-notes-updates/"
+  },
+  {
+   "m": "Tixeo",
+   "text": "Tixeo 18.2.0",
+   "sort": "2026-10-19",
+   "date": "19 okt 2026",
+   "st": "auto",
+   "url": "https://packages.tixeo.com/ChangeLog.html"
   },
   {
    "m": "Shure",
@@ -3569,6 +3733,15 @@
    ],
    "note": "Microsofts certifiering för Android 10-enheter gäller till sep 2026, enligt en moderator i HP:s community i jul 2025. Det betyder inte att HP har gjort enheterna EOL eller slutat ge support, men Teams Rooms-stödet kan påverkas. Gäller en peer-forumpost, inte ett officiellt HP-meddelande. Kontrollera mot Microsofts och HP:s egna meddelanden.",
    "src": "<a href=\"https://h30434.www3.hp.com/t5/Meeting-Room-Solutions/Poly-Studio-Devices-End-of-Life-Road-Map/m-p/9432637\">HP-community</a>"
+  },
+  {
+   "m": "Norsk Helsenett",
+   "status": "eol",
+   "items": [
+    "Virtuella mötesrum (join.nhn.no) för husläkare och avtalsspecialister"
+   ],
+   "note": "Norsk Helsenett avvecklar tjänsten för dessa grupper. De som redan använder den kan fortsätta året 2026 ut. Ersättningsrum i den nya videolösningen kostar 89 NOK exkl. moms per rum och månad till 31 mars 2027, därefter 499 NOK per behandlare och månad. Uppsägning senast 28 februari 2027 för att slippa det ordinarie priset.",
+   "src": "<a href=\"https://www.nhn.no/tjenester/video/for-fastleger/virtuelle-moterom-join.nhn.no-til-fastleger-og-avtalespesialister-utfases\">Norsk Helsenett</a>"
   }
  ],
  "upcoming": [
@@ -6589,6 +6762,18 @@
    "src": "<a href=\"https://support.yealink.com/categories/video-conferencing-product/01985e29c13c770bbc41c9e7fed61696\">Yealink Support</a>",
    "ver": "8.510.0.60",
    "date": "10 okt 2025"
+  },
+  {
+   "name": "Videotjänster för vården",
+   "kind": "Nationell videoplattform",
+   "stream": "nhn",
+   "m": "Norsk Helsenett"
+  },
+  {
+   "name": "Videoknudepunktet (VDX)",
+   "kind": "Videoinfrastruktur",
+   "stream": "vdx",
+   "m": "MedCom VDX"
   }
  ],
  "advisories": [

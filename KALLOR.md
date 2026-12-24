@@ -73,6 +73,17 @@ Utöver listan hämtar egna skript: CISA KEV, Shure, Yealink och Newline.
 | Sennheiser | sennheiser-tccm | https://www.sennheiser.com/en-us/catalog/products/meeting-and-conference-systems/teamconnect-ceiling-medium/teamconnect-ceiling-medium-ct-w-700517 |
 | Sennheiser | sennheiser-tcc2 | https://www.sennheiser.com/en-se/catalog/products/meeting-and-conference-systems/teamconnect-ceiling-2/teamconnect-ceiling-2-white-507488 |
 | Jabra | jabra-panacast50 | https://www.jabra.com/support/release-notes/release-note-jabra-panacast-50 |
+| Norsk Helsenett | nhn-video | https://www.nhn.no/tjenester/video |
+| Norsk Helsenett | nhn-join | https://www.nhn.no/tjenester/video/for-fastleger/virtuelle-moterom-join.nhn.no-til-fastleger-og-avtalespesialister-utfases |
+| MedCom VDX | vdx | https://medcom.dk/systemforvaltning/videoknudepunktet-vdx/ |
+| Visio | visio-releases | https://github.com/suitenumerique/meet/releases |
+| OpenTalk | opentalk | https://docs.opentalk.eu/releases/ |
+| alfaview | alfaview | https://support.alfaview.com/en/release-notes/ |
+| Tixeo | tixeo | https://packages.tixeo.com/ChangeLog.html |
+| Upptäckt: KBV (DE) | discover-kbv | https://www.kbv.de/praxis/digitalisierung/anwendungen/videosprechstunde |
+| Upptäckt: Datenschutz Cert (DE) | discover-dscert-it | https://www.datenschutz-cert.de/zertifikatslisten/videosprechstunde-informationstechniksicherheit |
+| Upptäckt: Datenschutz Cert (DE) | discover-dscert-ds | https://www.datenschutz-cert.de/zertifikatslisten/videosprechstunde-datenschutz |
+| Upptäckt: ANS (FR) | discover-ans | https://esante.gouv.fr/actualites/teleconsultation-liste-solutions-certifiees-en-cours-evaluation |
 
 ## Inte bevakade eller kräver manuell kontroll
 
@@ -80,3 +91,21 @@ Utöver listan hämtar egna skript: CISA KEV, Shure, Yealink och Newline.
 - Lenovo: ThinkSmart Manager-artikeln på support.lenovo.com läses inte automatiskt (robots.txt). Nedladdningarna på smartsupport.lenovo.com bevakas.
 - Sennheiser TCC M: releasedatum inte läst.
 - Ej bevakade (24 dec 2026): LG (kräver inloggning), Philips/PPDS och EPOS (ingen öppen versionssida hittad), AMX Varia (versionerna går inte att läsa ur sidan), Poly Lens (ingen listsida hittad), Sefos och MeetID (ingen källa hittad).
+
+## Ny källa upptäckt – behöver verifieras
+
+Inget här visas på sajten. Posterna är bara spår från sökningar eller register och har inte kontrollerats mot leverantörens egen källa.
+P1 = direkt AV/IT (egen version eller säkerhetskälla att bevaka), P2 = vård-IT, P3 = trend eller uppföljning senare.
+
+| Prio | Namn | Land | Nästa steg |
+|---|---|---|---|
+| P1 | Skiffer (Tutus) | SE | Läs tutus.se och hitta versionskälla |
+| P1 | HIN Meeting | CH | Hitta officiell sida och versionskälla |
+| P1 | Telsy Antares | IT | Kräver officiell källa först |
+| P1 | fairmeeting | AT | Hitta officiell sida och versionskälla |
+| P2 | MeetOne | DE | Bekräfta KBV-certifiering i registret, hitta release notes |
+| P2 | Visiba Care | SE | releasenotes.visibacare.com, läs och bedöm |
+| P2 | Attend Anywhere / Near Me | GB, IE | Hitta officiell nyhets- eller statussida |
+| P2 | Accurx | GB | Hitta officiell nyhetssida |
+| P2 | Doctolib, Qare, Medadom, Livi, TeleClinic, RED Medical | FR, DE | Följ via registren KBV och ANS |
+| P3 | Consularia Live, Meedio, WeSeeDo, BeterDichtbij, MyMeeting, Curoflow, Near Real, Psido, Gesundo, CITA.iO | flera | Bedöm relevans innan de läggs till |

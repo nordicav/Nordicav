@@ -127,6 +127,31 @@ SOURCES += [
 ]
 
 
+# Säker video, offentlig sektor och vård.
+NHN = 'https://www.nhn.no/tjenester/video'
+VDX = 'https://medcom.dk/systemforvaltning/videoknudepunktet-vdx/'
+SOURCES += [
+ ('nhn-video', 'Norsk Helsenett', NHN, lines(r'/\S/', 40, 4, 'main h1, main h2, main h3, main p')),
+ ('nhn-join', 'Norsk Helsenett', NHN + '/for-fastleger/virtuelle-moterom-join.nhn.no-til-fastleger-og-avtalespesialister-utfases', lines(r'/\S/', 30, 4, 'main h1, main h2, main h3, main p')),
+ ('vdx', 'MedCom VDX', VDX, lines(r'/\S/', 50, 4, '.entry-content h2, .entry-content h3, .entry-content p, .entry-content li')),
+ ('visio-releases', 'Visio', 'https://github.com/suitenumerique/meet/releases',
+  "(async()=>{const x=await fetch('/suitenumerique/meet/releases.atom').then(r=>{if(!r.ok)throw new Error('HTTP '+r.status);return r.text()});const d=new DOMParser().parseFromString(x,'text/xml');return [...d.querySelectorAll('entry')].slice(0,5).map(e=>e.querySelector('updated').textContent.slice(0,10)+' | '+e.querySelector('title').textContent.trim()).join('\\n')})()"),
+ ('opentalk', 'OpenTalk', 'https://docs.opentalk.eu/releases/',
+  "(async()=>{await new Promise(r=>setTimeout(r,4000));return [...new Set([...document.querySelectorAll('a[href]')].map(a=>(a.pathname.match(/^\\/releases\\/(\\d\\d\\.\\d+(\\.\\d+)?)\\/?$/)||[])[1]).filter(Boolean))].sort().slice(-8).join('\\n')})()"),
+ ('alfaview', 'alfaview', 'https://support.alfaview.com/en/release-notes/', lines(r'/^alfaview .*\(\d\d\.\d\d\.20\d\d\)/', 5, 5)),
+ ('tixeo', 'Tixeo', 'https://packages.tixeo.com/ChangeLog.html', lines(r'/^v\d\d\.\d+\.\d+/', 4, 3)),
+]
+
+# Upptäcktskällor: register över certifierade videotjänster. En ändring betyder bara "behöver verifieras", aldrig publicering.
+SOURCES += [
+ ('discover-kbv', 'Upptäckt: KBV (behöver verifieras)', 'https://www.kbv.de/praxis/digitalisierung/anwendungen/videosprechstunde',
+  "(async()=>{const r=await fetch('/documents/praxis/digitalisierung/videosprechstunde/videosprechstunde-zertifizierte-anbieter-liste.pdf',{cache:'no-store'});if(!r.ok)throw new Error('HTTP '+r.status);const b=await r.arrayBuffer();return 'Leverantörslistan ändrad: '+(r.headers.get('last-modified')||'okänt datum')+' | '+b.byteLength+' byte'})()"),
+ ('discover-dscert-it', 'Upptäckt: Datenschutz Cert (behöver verifieras)', 'https://www.datenschutz-cert.de/zertifikatslisten/videosprechstunde-informationstechniksicherheit', lines(r'/\S/', 80, 4, 'main tr')),
+ ('discover-dscert-ds', 'Upptäckt: Datenschutz Cert (behöver verifieras)', 'https://www.datenschutz-cert.de/zertifikatslisten/videosprechstunde-datenschutz', lines(r'/\S/', 80, 4, 'main tr')),
+ ('discover-ans', 'Upptäckt: ANS (behöver verifieras)', 'https://esante.gouv.fr/actualites/teleconsultation-liste-solutions-certifiees-en-cours-evaluation', lines(r'/\d\d\/\d\d\/20\d\d/', 60, 4, 'tr')),
+]
+
+
 def run(script):
     r = subprocess.run([sys.executable, os.path.join(root, 'scripts', script)], capture_output=True, text=True)
     print(script, 'rc=%d' % r.returncode, (r.stdout + r.stderr).strip()[-300:])
