@@ -26,10 +26,18 @@ jobs:
       - name: Bygg händelselista
         continue-on-error: true   # får inte stoppa den vanliga uppdateringen
         run: python scripts/build_events.py
+      - name: Spara historik
+        continue-on-error: true   # får inte stoppa den vanliga uppdateringen
+        run: |
+          python scripts/history.py
+          # Loggen får bara växa. Har någon rad försvunnit sparas den inte.
+          if [ "$(git diff --numstat -- history/log.jsonl | cut -f2)" -gt 0 ] 2>/dev/null; then
+            git checkout -- history/log.jsonl; echo "Historiken minskade, sparas inte"; exit 1
+          fi
       - name: Spara ändringar
         run: |
           git config user.name "radar-bot"
           git config user.email "radar-bot@users.noreply.github.com"
           git add data.json kev.json feed.xml watch.json changes.json index.html sitemap.xml robots.txt leverantor provenance.json source_health.json
-          for f in ids.json events.json; do if [ -f $f ]; then git add $f; fi; done
+          for f in ids.json events.json history/log.jsonl; do if [ -f $f ]; then git add $f; fi; done
           if git diff --cached --quiet; then echo "Inget nytt"; else git commit -m "Automatisk uppdatering $(date -u +%F)"; git push; fi

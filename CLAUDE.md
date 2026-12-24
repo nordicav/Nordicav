@@ -17,3 +17,8 @@ Gäller all data och all text, även det som skrivs av AI och nattliga jobb.
 Vad har hänt, Berör, Vad betyder det, Åtgärd, Källa (fältet `detail` i data.json).
 Mallen gäller alla leverantörssidor. Skriv `detail` först när källorna är lästa.
 Ägaren godkänner innan något nytt publiceras.
+
+## Historikloggen (history/log.jsonl)
+- Bara växande. Ändra eller ta aldrig bort rader. Bara nattkörningen skriver observationer.
+- Rättar vi ett eget fel i data: `python3 scripts/history.py rattelse <id> fel` (eller `ostyrkt`), så att det inte ser ut som att tillverkaren ändrat sig.
+- Inga testvärden och inga interna förklaringar i loggen. Fyll inte på historik bakåt.
