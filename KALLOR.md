@@ -70,10 +70,13 @@ Utöver listan hämtar egna skript: CISA KEV, Shure, Yealink och Newline.
 | Samsung | samsung-security | https://security.samsungtv.com/securityUpdates |
 | Allsee | allsee-news | https://www.allsee-tech.com/digital-signage-blog/category/pr/ |
 | Inera | inera-nyheter | https://www.inera.se/aktuellt/nyheter/ |
+| Sennheiser | sennheiser-tccm | https://www.sennheiser.com/en-us/catalog/products/meeting-and-conference-systems/teamconnect-ceiling-medium/teamconnect-ceiling-medium-ct-w-700517 |
+| Sennheiser | sennheiser-tcc2 | https://www.sennheiser.com/en-se/catalog/products/meeting-and-conference-systems/teamconnect-ceiling-2/teamconnect-ceiling-2-white-507488 |
+| Jabra | jabra-panacast50 | https://www.jabra.com/support/release-notes/release-note-jabra-panacast-50 |
 
 ## Inte bevakade eller kräver manuell kontroll
 
 - Shure: ingen lista över säkerhetsmeddelanden hittad.
 - Lenovo: ThinkSmart Manager-artikeln på support.lenovo.com läses inte automatiskt (robots.txt). Nedladdningarna på smartsupport.lenovo.com bevakas.
 - Sennheiser TCC M: releasedatum inte läst.
-- Ej genomgångna i december 2026: bland andra Samsung, LG, EPOS, AMX, Philips, Yamaha, AVer, Google och Webex (nya källor).
+- Ej bevakade (24 dec 2026): LG (kräver inloggning), Philips/PPDS och EPOS (ingen öppen versionssida hittad), AMX Varia (versionerna går inte att läsa ur sidan), Poly Lens (ingen listsida hittad), Sefos och MeetID (ingen källa hittad).

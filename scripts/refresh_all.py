@@ -113,7 +113,17 @@ SOURCES += [
  ('barco-minimum', 'Barco ClickShare', 'https://www.barco.com/en/support/knowledge-base/3294-clickshare-minimal-firmware-version-checklist', lines(r'/^v\d+\.\d+/', 12, 4, 'tr')),
  ('samsung-security', 'Samsung', 'https://security.samsungtv.com/securityUpdates', "(async()=>{await new Promise(r=>setTimeout(r,4000));return [...new Set(document.body.textContent.match(/CVE-20\\d\\d-\\d+/g)||[])].sort().slice(-20).join('\\n')})()"),
  ('allsee-news', 'Allsee', 'https://www.allsee-tech.com/digital-signage-blog/category/pr/', rss('/digital-signage-blog/feed/', 8)),
- ('inera-nyheter', 'Inera', 'https://www.inera.se/aktuellt/nyheter/', links(r'/\/aktuellt\/nyheter\/./', 10, 4)),
+ ('inera-nyheter', 'Inera', 'https://www.inera.se/aktuellt/nyheter/', "(async()=>{await new Promise(r=>setTimeout(r,4000));return [...new Set([...document.querySelectorAll('main a[href*=\"/aktuellt/nyheter/\"]')].filter(a=>!a.hash).map(a=>a.innerText.replace(/\\s+/g,' ').trim()).filter(Boolean))].slice(0,10).join('\\n')})()"),
+]
+
+
+# Sennheiser: firmwaredokumentens filnamn på produktsidan.
+SENN = "(async()=>{await new Promise(r=>setTimeout(r,5000));return [...new Set([...document.querySelectorAll('a')].map(a=>(a.href.match(/\\/assets\\/([^\\/?]*(Firmware|Release_?Notes)[^\\/?]*)/i)||[])[1]).filter(Boolean))].sort().join('\\n')})()"
+SENN_URL = 'https://www.sennheiser.com/%s/catalog/products/meeting-and-conference-systems/'
+SOURCES += [
+ ('sennheiser-tccm', 'Sennheiser', SENN_URL % 'en-us' + 'teamconnect-ceiling-medium/teamconnect-ceiling-medium-ct-w-700517', SENN),
+ ('sennheiser-tcc2', 'Sennheiser', SENN_URL % 'en-se' + 'teamconnect-ceiling-2/teamconnect-ceiling-2-white-507488', SENN),
+ ('jabra-panacast50', 'Jabra', 'https://www.jabra.com/support/release-notes/release-note-jabra-panacast-50', lines(r'/^(\d+\.\d+\.\d+.*|(January|February|March|April|May|June|July|August|September|October|November|December) \d\d, 20\d\d)$/', 6, 5)),
 ]
 
 
