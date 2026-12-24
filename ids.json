@@ -216,6 +216,30 @@
   "mividas": {
    "key": "Mividas",
    "name": "Mividas"
+  },
+  "norsk-helsenett": {
+   "key": "Norsk Helsenett",
+   "name": "Norsk Helsenett"
+  },
+  "medcom-vdx": {
+   "key": "MedCom VDX",
+   "name": "MedCom VDX"
+  },
+  "visio": {
+   "key": "Visio",
+   "name": "Visio"
+  },
+  "opentalk": {
+   "key": "OpenTalk",
+   "name": "OpenTalk"
+  },
+  "alfaview": {
+   "key": "alfaview",
+   "name": "alfaview"
+  },
+  "tixeo": {
+   "key": "Tixeo",
+   "name": "Tixeo"
   }
  },
  "products": {
@@ -1478,6 +1502,26 @@
   "lenovo-thinksmart-tiny-kit": {
    "vendor": "lenovo",
    "name": "ThinkSmart Tiny Kit"
+  },
+  "norsk-helsenett-videotjanster-for-varden": {
+   "vendor": "norsk-helsenett",
+   "name": "Videotjänster för vården"
+  },
+  "medcom-vdx-videoknudepunktet-vdx": {
+   "vendor": "medcom-vdx",
+   "name": "Videoknudepunktet (VDX)"
+  },
+  "amx-muse-kontroller": {
+   "vendor": "amx",
+   "name": "MUSE-kontroller"
+  },
+  "extron-ucs-sr-501": {
+   "vendor": "extron",
+   "name": "UCS SR 501"
+  },
+  "extron-ucs-t-503": {
+   "vendor": "extron",
+   "name": "UCS T 503"
   }
  }
 }

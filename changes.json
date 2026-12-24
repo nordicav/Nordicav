@@ -1,161 +1,185 @@
 {
  "date": "2026-12-24",
- "checked": 39,
+ "checked": 79,
  "changes": [
   {
-   "key": "cisco-room-status",
-   "vendor": "Cisco",
-   "url": "https://www.cisco.com/c/en/us/support/collaboration-endpoints/spark-room-kit-series/series.html",
+   "key": "huddly-releases",
+   "vendor": "Huddly",
+   "url": "https://www.huddly.com/software-releases/",
    "first_run": true
   },
   {
-   "key": "cisco-desk-board-status",
-   "vendor": "Cisco",
-   "url": "https://www.cisco.com/c/en/us/support/collaboration-endpoints/desktop-collaboration-experience-dx600-series/series.html",
+   "key": "smartsign-blog",
+   "vendor": "Smartsign",
+   "url": "https://docs.smartsign.se/blog",
    "first_run": true
   },
   {
-   "key": "owl-meeting-owl-5",
-   "vendor": "Owl Labs",
-   "url": "https://support.owllabs.com/s/knowledge/meeting-owl-5-software-release-notes",
+   "key": "smartsign-releases",
+   "vendor": "Smartsign",
+   "url": "https://docs.smartsign.se/releases",
    "first_run": true
   },
   {
-   "key": "owl-meeting-owl-5-pro",
-   "vendor": "Owl Labs",
-   "url": "https://support.owllabs.com/s/knowledge/meeting-owl-5-pro-software-release-notes",
+   "key": "webex-app",
+   "vendor": "Webex",
+   "url": "https://help.webex.com/en-us/article/8dmbcr/Webex-App-|-What%27s-New",
    "first_run": true
   },
   {
-   "key": "owl-bar",
-   "vendor": "Owl Labs",
-   "url": "https://support.owllabs.com/s/knowledge/owl-bar-software-release-notes",
+   "key": "crestron-home",
+   "vendor": "Crestron",
+   "url": "https://docs.crestron.com/en-us/9599/Content/Topics/Whats-New/Whats-New.htm",
    "first_run": true
   },
   {
-   "key": "owl-meeting-owl-4-plus",
-   "vendor": "Owl Labs",
-   "url": "https://support.owllabs.com/s/knowledge/meeting-owl-4-plus-software-release-notes",
+   "key": "amx-muse",
+   "vendor": "AMX",
+   "url": "https://help.harmanpro.com/mu-series-controller/muse-mu-xxxx-hotfix-firmware",
    "first_run": true
   },
   {
-   "key": "owl-meeting-owl-3",
-   "vendor": "Owl Labs",
-   "url": "https://support.owllabs.com/s/knowledge/meeting-owl-3-software-release-notes",
+   "key": "amx-nx",
+   "vendor": "AMX",
+   "url": "https://help.harmanpro.com/nx-series-controllers/nx-master-firmware",
    "first_run": true
   },
   {
-   "key": "poly-security",
-   "vendor": "Poly",
-   "url": "https://support.hp.com/us-en/security-bulletins",
+   "key": "gobright",
+   "vendor": "GoBright",
+   "url": "https://gobright.com/help-center/release-notes-updates/",
    "first_run": true
   },
   {
-   "key": "zoom-security",
-   "vendor": "Zoom",
-   "url": "https://www.zoom.com/en/trust/security-bulletin/",
+   "key": "google-meet-hw",
+   "vendor": "Google Meet",
+   "url": "https://knowledge.workspace.google.com/admin/meet-hardware/whats-new-in-google-meet-hardware?hl=en",
    "first_run": true
   },
   {
-   "key": "zoom-controller",
-   "vendor": "Zoom",
-   "url": "https://developers.zoom.us/changelog/zoom-rooms-controller/",
+   "key": "yamaha-adecia",
+   "vendor": "Yamaha",
+   "url": "https://usa.yamaha.com/business/audio/products/processors/rm-cr/resources.html",
    "first_run": true
   },
   {
-   "key": "pexip-security",
-   "vendor": "Pexip",
-   "url": "https://docs.pexip.com/admin/security_bulletins.htm",
+   "key": "joan-changelog",
+   "vendor": "Joan",
+   "url": "https://changelog.getjoan.com/",
    "first_run": true
   },
   {
-   "key": "mividas-core",
-   "vendor": "Mividas",
-   "url": "https://docs.mividas.com/docs/release-notes/mividas-core-and-rooms/",
+   "key": "logitech-sync",
+   "vendor": "Logitech Sync",
+   "url": "https://hub.sync.logitech.com/syncapp",
    "first_run": true
   },
   {
-   "key": "mividas-portal",
-   "vendor": "Mividas",
-   "url": "https://docs.mividas.com/docs/release-notes/mividas-meeting-portal/",
+   "key": "jabra-xpress",
+   "vendor": "Jabra Xpress",
+   "url": "https://www.jabra.com/Support/release-notes/release-note-jabra-xpress",
    "first_run": true
   },
   {
-   "key": "humly-release",
-   "vendor": "Humly",
-   "url": "https://support.humly.com/release-notes-2.5",
+   "key": "samsung-security",
+   "vendor": "Samsung",
+   "url": "https://security.samsungtv.com/securityUpdates",
    "first_run": true
   },
   {
-   "key": "axis-os",
-   "vendor": "Axis",
-   "url": "https://help.axis.com/en-us/axis-os-release-notes",
+   "key": "allsee-news",
+   "vendor": "Allsee",
+   "url": "https://www.allsee-tech.com/digital-signage-blog/category/pr/",
    "first_run": true
   },
   {
-   "key": "sennheiser-cc",
+   "key": "inera-nyheter",
+   "vendor": "Inera",
+   "url": "https://www.inera.se/aktuellt/nyheter/",
+   "first_run": true
+  },
+  {
+   "key": "sennheiser-tccm",
    "vendor": "Sennheiser",
-   "url": "https://docs.cloud.sennheiser.com/en-us/control-cockpit/release-notes.html",
+   "url": "https://www.sennheiser.com/en-us/catalog/products/meeting-and-conference-systems/teamconnect-ceiling-medium/teamconnect-ceiling-medium-ct-w-700517",
    "first_run": true
   },
   {
-   "key": "bose-vb1",
-   "vendor": "Bose Professional",
-   "url": "https://boseprofessional.com/products/videobars/vb1/videobar-vb1",
+   "key": "sennheiser-tcc2",
+   "vendor": "Sennheiser",
+   "url": "https://www.sennheiser.com/en-se/catalog/products/meeting-and-conference-systems/teamconnect-ceiling-2/teamconnect-ceiling-2-white-507488",
    "first_run": true
   },
   {
-   "key": "bose-vbs",
-   "vendor": "Bose Professional",
-   "url": "https://www.boseprofessional.com/en-us/bose-videobar-vb-s",
-   "first_run": true
-  },
-  {
-   "key": "jabra-vbs40",
+   "key": "jabra-panacast50",
    "vendor": "Jabra",
-   "url": "https://www.jabra.com/en-hk/support/release-notes/release-note-jabra-panacast-40-vbs",
+   "url": "https://www.jabra.com/support/release-notes/release-note-jabra-panacast-50",
    "first_run": true
   },
   {
-   "key": "teams-rooms-windows",
-   "vendor": "Microsoft",
-   "url": "https://learn.microsoft.com/en-us/microsoftteams/rooms/rooms-release-note",
+   "key": "nhn-video",
+   "vendor": "Norsk Helsenett",
+   "url": "https://www.nhn.no/tjenester/video",
    "first_run": true
   },
   {
-   "key": "crestron-xio",
-   "vendor": "Crestron XiO Cloud",
-   "url": "https://docs.crestron.com/en-us/8214/Content/Topics/Home.htm",
+   "key": "nhn-join",
+   "vendor": "Norsk Helsenett",
+   "url": "https://www.nhn.no/tjenester/video/for-fastleger/virtuelle-moterom-join.nhn.no-til-fastleger-og-avtalespesialister-utfases",
    "first_run": true
   },
   {
-   "key": "logitech-collabos",
-   "vendor": "Logitech",
-   "url": "https://hub.sync.logitech.com/rallybar",
+   "key": "vdx",
+   "vendor": "MedCom VDX",
+   "url": "https://medcom.dk/systemforvaltning/videoknudepunktet-vdx/",
    "first_run": true
   },
   {
-   "key": "axis-security",
-   "vendor": "Axis",
-   "url": "https://help.axis.com/en-us/security-advisories",
+   "key": "visio-releases",
+   "vendor": "Visio",
+   "url": "https://github.com/suitenumerique/meet/releases",
    "first_run": true
   },
   {
-   "key": "yealink-statements",
-   "vendor": "Yealink",
-   "url": "https://www.yealink.com/en/trust-center/resources",
+   "key": "opentalk",
+   "vendor": "OpenTalk",
+   "url": "https://docs.opentalk.eu/releases/",
    "first_run": true
   },
   {
-   "key": "cisco-controlhub",
-   "vendor": "Cisco Control Hub",
-   "url": "https://help.webex.com/en-us/article/u9dlxd/What%27s-new-in-Control-Hub",
+   "key": "alfaview",
+   "vendor": "alfaview",
+   "url": "https://support.alfaview.com/en/release-notes/",
    "first_run": true
   },
   {
-   "key": "pexip-service",
-   "vendor": "Pexip Control Center",
-   "url": "https://help.pexip.com/service/new.htm",
+   "key": "tixeo",
+   "vendor": "Tixeo",
+   "url": "https://packages.tixeo.com/ChangeLog.html",
+   "first_run": true
+  },
+  {
+   "key": "discover-kbv",
+   "vendor": "Upptäckt: KBV (behöver verifieras)",
+   "url": "https://www.kbv.de/praxis/digitalisierung/anwendungen/videosprechstunde",
+   "first_run": true
+  },
+  {
+   "key": "discover-dscert-it",
+   "vendor": "Upptäckt: Datenschutz Cert (behöver verifieras)",
+   "url": "https://www.datenschutz-cert.de/zertifikatslisten/videosprechstunde-informationstechniksicherheit",
+   "first_run": true
+  },
+  {
+   "key": "discover-dscert-ds",
+   "vendor": "Upptäckt: Datenschutz Cert (behöver verifieras)",
+   "url": "https://www.datenschutz-cert.de/zertifikatslisten/videosprechstunde-datenschutz",
+   "first_run": true
+  },
+  {
+   "key": "discover-ans",
+   "vendor": "Upptäckt: ANS (behöver verifieras)",
+   "url": "https://esante.gouv.fr/actualites/teleconsultation-liste-solutions-certifiees-en-cours-evaluation",
    "first_run": true
   }
  ],
@@ -167,6 +191,16 @@
   "lenovo-thinksmart": "HTTP 403 (bot-kontroll eller blockering)",
   "barco-clickshare": "HTTP 403 (bot-kontroll eller blockering)",
   "barco-security": "HTTP 403 (bot-kontroll eller blockering)",
-  "aver-vb350": "HTTP 403 (bot-kontroll eller blockering)"
+  "aver-vb350": "HTTP 403 (bot-kontroll eller blockering)",
+  "biamp-tesira": "HTTP 403 (bot-kontroll eller blockering)",
+  "biamp-parle": "HTTP 403 (bot-kontroll eller blockering)",
+  "evoko-naso": "HTTP 403 (bot-kontroll eller blockering)",
+  "evoko-home": "HTTP 403 (bot-kontroll eller blockering)",
+  "extron-firmware": "tomt svar",
+  "extron-software": "tomt svar",
+  "extron-security": "tomt svar",
+  "eptura-screens": "HTTP 403 (bot-kontroll eller blockering)",
+  "clevertouch": "HTTP 403 (bot-kontroll eller blockering)",
+  "barco-minimum": "HTTP 403 (bot-kontroll eller blockering)"
  }
 }

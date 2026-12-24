@@ -47,6 +47,11 @@
   "CVE-2026-0826": {
    "in": false
   },
+  "CVE-2026-105519": {
+   "in": true,
+   "added": "2026-12-10",
+   "product": "Microsoft Windows"
+  },
   "CVE-2026-106070": {
    "in": false
   },
@@ -97,6 +102,9 @@
    "added": "2026-12-09",
    "product": "Microsoft .NET Framework",
    "ransom": "Known"
+  },
+  "CVE-2026-143945": {
+   "in": false
   },
   "CVE-2026-151113": {
    "in": false
@@ -173,6 +181,16 @@
   }
  },
  "items": [
+  {
+   "m": "Smartsign",
+   "vendor": "Microsoft",
+   "product": "Windows",
+   "cve": "CVE-2026-105519",
+   "name": "Microsoft Windows Improper Resolution of Path Equivalence Vulnerability",
+   "added": "2026-12-10",
+   "due": "2026-12-13",
+   "ransom": "Unknown"
+  },
   {
    "m": "Neat",
    "vendor": "Microsoft",

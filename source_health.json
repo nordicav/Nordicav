@@ -26,7 +26,7 @@
  },
  "Biamp": {
   "checked": "2026-12-24",
-  "reason": "0 lästa, 0 misslyckade, bevakade sidor som inte gick att läsa: biamp-camera-controller",
+  "reason": "0 lästa, 0 misslyckade, bevakade sidor som inte gick att läsa: biamp-camera-controller, biamp-tesira, biamp-parle",
   "status": "yellow"
  },
  "Bose Professional": {
@@ -46,8 +46,8 @@
  },
  "Clevertouch": {
   "checked": "2026-12-24",
-  "reason": "ingen version läst",
-  "status": "red"
+  "reason": "0 lästa, 0 misslyckade, bevakade sidor som inte gick att läsa: clevertouch",
+  "status": "yellow"
  },
  "Crestron": {
   "checked": "2026-12-24",
@@ -66,17 +66,17 @@
  },
  "Eptura": {
   "checked": "2026-12-24",
-  "reason": "bara manuellt inläst, ingen automatisk firmwarekontroll",
+  "reason": "0 lästa, 0 misslyckade, bevakade sidor som inte gick att läsa: eptura-screens",
   "status": "yellow"
  },
  "Evoko": {
   "checked": "2026-12-24",
-  "reason": "bara manuellt inläst, ingen automatisk firmwarekontroll",
+  "reason": "0 lästa, 0 misslyckade, bevakade sidor som inte gick att läsa: evoko-naso, evoko-home",
   "status": "yellow"
  },
  "Extron": {
   "checked": "2026-12-24",
-  "reason": "bara manuellt inläst, ingen automatisk firmwarekontroll",
+  "reason": "0 lästa, 0 misslyckade, bevakade sidor som inte gick att läsa: extron-firmware, extron-software, extron-security",
   "status": "yellow"
  },
  "GoBright": {
@@ -144,6 +144,11 @@
   "reason": "bara manuellt inläst, ingen automatisk firmwarekontroll",
   "status": "yellow"
  },
+ "MedCom VDX": {
+  "checked": "2026-12-24",
+  "reason": "ingen version läst",
+  "status": "red"
+ },
  "Microsoft": {
   "checked": "2026-12-24",
   "reason": "bara manuellt inläst, ingen automatisk firmwarekontroll",
@@ -168,6 +173,16 @@
   "checked": "2026-12-24",
   "reason": "26 uppgifter lästa automatiskt",
   "status": "green"
+ },
+ "Norsk Helsenett": {
+  "checked": "2026-12-24",
+  "reason": "ingen version läst",
+  "status": "red"
+ },
+ "OpenTalk": {
+  "checked": "2026-12-24",
+  "reason": "bara manuellt inläst, ingen automatisk firmwarekontroll",
+  "status": "yellow"
  },
  "Owl Labs": {
   "checked": "2026-12-24",
@@ -239,6 +254,16 @@
   "reason": "bara manuellt inläst, ingen automatisk firmwarekontroll",
   "status": "yellow"
  },
+ "Tixeo": {
+  "checked": "2026-12-24",
+  "reason": "bara manuellt inläst, ingen automatisk firmwarekontroll",
+  "status": "yellow"
+ },
+ "Visio": {
+  "checked": "2026-12-24",
+  "reason": "bara manuellt inläst, ingen automatisk firmwarekontroll",
+  "status": "yellow"
+ },
  "Visualised": {
   "checked": "2026-12-24",
   "reason": "ingen version läst",
@@ -265,6 +290,11 @@
   "status": "yellow"
  },
  "Zoom": {
+  "checked": "2026-12-24",
+  "reason": "bara manuellt inläst, ingen automatisk firmwarekontroll",
+  "status": "yellow"
+ },
+ "alfaview": {
   "checked": "2026-12-24",
   "reason": "bara manuellt inläst, ingen automatisk firmwarekontroll",
   "status": "yellow"

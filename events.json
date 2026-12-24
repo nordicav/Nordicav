@@ -13,6 +13,26 @@
    "check": "source"
   },
   {
+   "id": "08a8b86f7df1",
+   "type": "firmware",
+   "vendor_id": "visio",
+   "product_ids": [],
+   "date": "2026-12-23",
+   "title": "LaSuite Meet 1.42.0",
+   "url": "https://github.com/suitenumerique/meet/releases/tag/v1.42.0",
+   "check": "source"
+  },
+  {
+   "id": "fa42b76ef453",
+   "type": "firmware",
+   "vendor_id": "extron",
+   "product_ids": [],
+   "date": "2026-12-22",
+   "title": "UCS SR 501 1.00.0004-b004",
+   "url": "https://www.extron.com/rss/whatsnew.aspx?section=Firmware&lang=1&region=1",
+   "check": "source"
+  },
+  {
    "id": "5995e2c4ba30",
    "type": "firmware",
    "vendor_id": "kramer",
@@ -20,6 +40,16 @@
    "date": "2026-12-22",
    "title": "KDS-17-LITE 2.4.15",
    "url": "https://k.kramerav.com/support/downloads.asp",
+   "check": "source"
+  },
+  {
+   "id": "27a64979f0c8",
+   "type": "firmware",
+   "vendor_id": "extron",
+   "product_ids": [],
+   "date": "2026-12-22",
+   "title": "UCS T 503 1.00.0003-b000",
+   "url": "https://www.extron.com/rss/whatsnew.aspx?section=Firmware&lang=1&region=1",
    "check": "source"
   },
   {
@@ -133,6 +163,16 @@
    "check": "source"
   },
   {
+   "id": "123267a9daf3",
+   "type": "firmware",
+   "vendor_id": "opentalk",
+   "product_ids": [],
+   "date": "2026-12-18",
+   "title": "OpenTalk 26.3.3",
+   "url": "https://docs.opentalk.eu/releases/26.3.3/",
+   "check": "source"
+  },
+  {
    "id": "c5bb22c72c22",
    "type": "firmware",
    "vendor_id": "axis",
@@ -140,6 +180,26 @@
    "date": "2026-12-17",
    "title": "AXIS OS LTS 12.11.187",
    "url": "https://help.axis.com/en/axis-os-release-notes",
+   "check": "source"
+  },
+  {
+   "id": "612784221bf1",
+   "type": "firmware",
+   "vendor_id": "smartsign",
+   "product_ids": [],
+   "date": "2026-12-17",
+   "title": "Molnversion 11.26.12",
+   "url": "https://docs.smartsign.se/releases/Release_Notes_11.26.12",
+   "check": "source"
+  },
+  {
+   "id": "0ce4db195d22",
+   "type": "firmware",
+   "vendor_id": "visio",
+   "product_ids": [],
+   "date": "2026-12-17",
+   "title": "LaSuite Meet 1.41.0",
+   "url": "https://github.com/suitenumerique/meet/releases/tag/v1.41.0",
    "check": "source"
   },
   {
@@ -229,6 +289,16 @@
    "status": "news"
   },
   {
+   "id": "00e3cd31e5bd",
+   "type": "firmware",
+   "vendor_id": "crestron",
+   "product_ids": [],
+   "date": "2026-12-15",
+   "title": "Crestron Home 4.13",
+   "url": "https://docs.crestron.com/en-us/9599/Content/Topics/Whats-New/Whats-New.htm",
+   "check": "source"
+  },
+  {
    "id": "e04f43c5ed4d",
    "type": "firmware",
    "vendor_id": "owl-labs",
@@ -299,6 +369,16 @@
    "check": "source"
   },
   {
+   "id": "b17b2cc6f973",
+   "type": "security",
+   "vendor_id": "smartsign",
+   "product_ids": [],
+   "date": "2026-12-10",
+   "title": "CVE-2026-105519 Windows: aktivt utnyttjad",
+   "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
+   "cve": "CVE-2026-105519"
+  },
+  {
    "id": "942223bba6e1",
    "type": "firmware",
    "vendor_id": "microsoft",
@@ -336,6 +416,16 @@
    "date": "2026-12-08",
    "title": "ClickShare CX-50 2.27.3.5",
    "url": "https://www.barco.com/en/support/software/R3306680",
+   "check": "source"
+  },
+  {
+   "id": "d9a1c630d7f2",
+   "type": "firmware",
+   "vendor_id": "alfaview",
+   "product_ids": [],
+   "date": "2026-12-08",
+   "title": "alfaview-klient 9.31.3",
+   "url": "https://support.alfaview.com/en/release-notes/",
    "check": "source"
   },
   {
@@ -715,7 +805,7 @@
    "product_ids": [],
    "date": "2026-11-11",
    "title": "Arbetar för att SITHS ska godkännas på tillitsnivå 4",
-   "url": "https://www.inera.se/aktuellt/nyheter/",
+   "url": "https://www.inera.se/aktuellt/nyheter/inera-arbetar-for-att-siths-ska-godkannas-pa-hogsta-tillitsniva/",
    "status": "news"
   },
   {
@@ -727,6 +817,16 @@
    "title": "CVE-2026-20320 BroadWorks: aktivt utnyttjad",
    "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
    "cve": "CVE-2026-20320"
+  },
+  {
+   "id": "20a1a431da46",
+   "type": "firmware",
+   "vendor_id": "smartsign",
+   "product_ids": [],
+   "date": "2026-11-10",
+   "title": "On-premises 11.26.9",
+   "url": "https://docs.smartsign.se/releases/Release_Notes_11.26.9_onprem",
+   "check": "source"
   },
   {
    "id": "50a8dc31b835",
@@ -799,6 +899,16 @@
    "check": "source"
   },
   {
+   "id": "9ec6653bfbbe",
+   "type": "firmware",
+   "vendor_id": "tixeo",
+   "product_ids": [],
+   "date": "2026-11-02",
+   "title": "Tixeo 18.2.1",
+   "url": "https://packages.tixeo.com/ChangeLog.html",
+   "check": "source"
+  },
+  {
    "id": "8c5f3a5bcc88",
    "type": "firmware",
    "vendor_id": "huddly",
@@ -826,6 +936,16 @@
    "date": "2026-10-30",
    "title": "Windows-lösningen V35.2.0",
    "url": "https://support.yealink.com/docs/firmware-version-matching-list/v35-2-0-matching-list/938718d825b64da4965690ceb7abea34",
+   "check": "source"
+  },
+  {
+   "id": "59a804f1e299",
+   "type": "firmware",
+   "vendor_id": "alfaview",
+   "product_ids": [],
+   "date": "2026-10-29",
+   "title": "alfaview-klient 9.30.5",
+   "url": "https://support.alfaview.com/en/release-notes/",
    "check": "source"
   },
   {
@@ -916,6 +1036,16 @@
    "date": "2026-10-20",
    "title": "Advanced Gateway firmware 1.1.2",
    "url": "https://gobright.com/help-center/release-notes-updates/",
+   "check": "source"
+  },
+  {
+   "id": "7aadeb108484",
+   "type": "firmware",
+   "vendor_id": "tixeo",
+   "product_ids": [],
+   "date": "2026-10-19",
+   "title": "Tixeo 18.2.0",
+   "url": "https://packages.tixeo.com/ChangeLog.html",
    "check": "source"
   },
   {
@@ -1166,6 +1296,16 @@
    "date": "2026-09-23",
    "title": "MXA320 6.11.0",
    "url": "https://www.shure.com/en-US/support/downloads/software-firmware-archive",
+   "check": "source"
+  },
+  {
+   "id": "8bec54edb331",
+   "type": "firmware",
+   "vendor_id": "crestron",
+   "product_ids": [],
+   "date": "2026-09-22",
+   "title": "Crestron Home 4.12",
+   "url": "https://docs.crestron.com/en-us/9599/Content/Topics/Whats-New/Whats-New.htm",
    "check": "source"
   },
   {
@@ -1425,8 +1565,8 @@
    "product_ids": [],
    "date": "2026-04-27",
    "title": "On-premises 11.26.2",
-   "url": "https://docs.smartsign.se/blog/tags/releases",
-   "check": "needs_check"
+   "url": "https://docs.smartsign.se/releases/Release_Notes_11_onprem",
+   "check": "source"
   },
   {
    "id": "69db7ce1279f",
@@ -1526,6 +1666,16 @@
    "date": "2026-02-09",
    "title": "MeetingBar A30 133.320.0.140",
    "url": "https://support.yealink.com/products/video-conferencing-product/a30/01985e4c9d3576ed8e923e95813377d7?resourceType=1",
+   "check": "source"
+  },
+  {
+   "id": "37c72d6bcd8f",
+   "type": "firmware",
+   "vendor_id": "yamaha",
+   "product_ids": [],
+   "date": "2026-01-21",
+   "title": "ADECIA firmware V3.0.1",
+   "url": "https://usa.yamaha.com/business/audio/products/processors/rm-cr/resources.html",
    "check": "source"
   },
   {
@@ -1923,6 +2073,16 @@
    "check": "source"
   },
   {
+   "id": "c06d81538d35",
+   "type": "lifecycle",
+   "vendor_id": "norsk-helsenett",
+   "product_ids": [],
+   "date": null,
+   "title": "Virtuella mötesrum (join.nhn.no) för husläkare och avtalsspecialister: eol",
+   "url": "https://www.nhn.no/tjenester/video/for-fastleger/virtuelle-moterom-join.nhn.no-til-fastleger-og-avtalespesialister-utfases",
+   "status": "eol"
+  },
+  {
    "id": "bfc7f1f22084",
    "type": "security",
    "vendor_id": "kramer",
@@ -1990,6 +2150,16 @@
    "date": null,
    "title": "Cisco RoomOS: säkerhetsrelease i juli 2026 med sex CVE, högsta CVSS 8,8",
    "url": "https://www.cisco.com/c/en/us/support/docs/csa/cisco-sa-hardening-roomos-AqNMbEq.html",
+   "check": "source"
+  },
+  {
+   "id": "a7457c589ce7",
+   "type": "security",
+   "vendor_id": "samsung",
+   "product_ids": [],
+   "date": null,
+   "title": "Samsung MagicINFO 9 Server: CVE-2026-25200, versionsgränsen är oklar",
+   "url": "https://security.samsungtv.com/securityUpdates",
    "check": "source"
   },
   {
@@ -2147,16 +2317,6 @@
    "title": "MCore, MTouch II, MSpeaker II, MSpeech: eos",
    "url": "https://support.yealink.com/categories/video-conferencing-product/01985e29c13c770bbc41c9e7fed61696",
    "status": "eos"
-  },
-  {
-   "id": "5d4d7818dc53",
-   "type": "security",
-   "vendor_id": "samsung",
-   "product_ids": [],
-   "date": null,
-   "title": "Samsung MagicINFO 9 Server: versionsgräns 21.1091.1 enligt CVE-information",
-   "url": "https://security.samsungtv.com/securityUpdates",
-   "check": "source"
   },
   {
    "id": "5d2507f69a98",
@@ -2385,6 +2545,16 @@
    "status": "eos"
   },
   {
+   "id": "24e26ea47025",
+   "type": "security",
+   "vendor_id": "smartsign",
+   "product_ids": [],
+   "date": null,
+   "title": "Smartsign: två nya sårbarheter berör inte on-premises",
+   "url": "https://docs.smartsign.se/blog/2026/12/19/security/smartsign-response-to-cve-2026-143945",
+   "check": "source"
+  },
+  {
    "id": "1af763c1dfdd",
    "type": "lifecycle",
    "vendor_id": "poly",
@@ -2433,6 +2603,16 @@
    "title": "VC880, VC800, VC500, VC200, VC200-E: eos",
    "url": "https://support.yealink.com/categories/video-conferencing-product/01985e29c13c770bbc41c9e7fed61696",
    "status": "eos"
+  },
+  {
+   "id": "0ade7f23db7d",
+   "type": "security",
+   "vendor_id": "smartsign",
+   "product_ids": [],
+   "date": null,
+   "title": "Smartsign: on-premises med IIS berörs av CVE-2026-142748",
+   "url": "https://docs.smartsign.se/blog/2026/12/10/security/smartsign-response-to-cve-2026-142748",
+   "check": "source"
   },
   {
    "id": "06ea1f86aca8",
