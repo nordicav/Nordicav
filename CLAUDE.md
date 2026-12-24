@@ -17,7 +17,7 @@ Gäller all data och all text, även det som skrivs av AI och nattliga jobb.
 Vad har hänt, Berör, Vad betyder det, Åtgärd, Källa (fältet `detail` i data.json).
 Mallen gäller alla leverantörssidor. Skriv `detail` först när källorna är lästa.
 Ägaren godkänner innan något nytt publiceras.
-Undantag (ägaren 24 dec 2026): det dagliga nyhetsjobbet får publicera nyhetstexter (fältet `sum`) av värde utan att fråga, när uppgiften är läst på tillverkarens egen sida och har exakt källänk.
+Undantag (ägaren 24 dec 2026): det dagliga jobbet (före kl. 06) får publicera nyheter, nya versioner och varningar utan att fråga, när uppgiften är läst på tillverkarens eller myndighetens egen sida och har exakt källänk. Reglerna ovan gäller fullt ut. Osäkert, nya leverantörer och rättningar av gamla uppgifter föreslås bara.
 
 ## Historikloggen (history/log.jsonl)
 - Bara växande. Ändra eller ta aldrig bort rader. Bara nattkörningen skriver observationer.
