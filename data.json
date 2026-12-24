@@ -334,25 +334,6 @@
    "reviewed": false
   },
   {
-   "id": "cisco-roomos-prev",
-   "g": "hw",
-   "m": "Cisco",
-   "who": "Cisco<small>Förra versionen av RoomOS, inte den senaste</small>",
-   "ver": "RoomOS 27.0.1.3",
-   "verNote": "",
-   "date": "2 nov 2026",
-   "dateNote": "",
-   "st": "auto",
-   "src": "<a href=\"https://help.webex.com/article/6ger7db/What-s-New-in-RoomOS\">Webex release notes</a>",
-   "sum": [
-    [
-     "nytt",
-     "Zero Touch Provisioning för Room Navigators i fristående läge (Teams Panel, Room Booking, Desk Booking, Persistent Web App). Konfigureras i Control Hub innan installationen."
-    ]
-   ],
-   "reviewed": false
-  },
-  {
    "id": "neat-os",
    "g": "hw",
    "m": "Neat",
