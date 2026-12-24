@@ -90,6 +90,7 @@ EN = {
 
 
 EN.update({
+    'Statistik: vi räknar anonymt besök och sidvisningar med Cloudflare Web Analytics. Inga cookies.': 'Statistics: we count visits and page views anonymously with Cloudflare Web Analytics. No cookies.',
     '%s är en molntjänst som uppdateras av leverantören. Det finns ingen version att installera för själva tjänsten.': '%s is a cloud service updated by the vendor. There is no version to install for the service itself.',
     '%s: molntjänst för mötesrum. Uppdateras av leverantören.': '%s: cloud service for meeting rooms. Updated by the vendor.',
     'Molntjänst, uppdateras av leverantören': 'Cloud service, updated by the vendor',
@@ -234,6 +235,10 @@ dl.ev dt small{display:block;font-weight:500;font-size:11px}
 """
 
 
+STATS = ("<!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' "
+         "data-cf-beacon='{\"token\": \"9c023e70b9904fffade505dba3a6375d\"}'></script><!-- End Cloudflare Web Analytics -->")
+
+
 def head(title, desc, path, robots=None, ld=None, depth=2, index=False):
     rel = '../' * depth
     url = BASE + path
@@ -251,6 +256,7 @@ def head(title, desc, path, robots=None, ld=None, depth=2, index=False):
           '<link rel="stylesheet" href="%ssida.css">' % ('../' * (depth - 1))]
     if ld:
         h.append('<script type="application/ld+json">%s</script>' % json.dumps(ld, ensure_ascii=False).replace('<', '\\u003c'))
+    h.append(STATS)
     h.append('</head><body>')
     h.append('<header class="bar"><div class="wrap"><a class="logo" href="%s" aria-label="%s"><span aria-hidden="true">AV</span><span class="rd" aria-hidden="true">radar</span><i aria-hidden="true">.</i><small aria-hidden="true">org</small></a>'
              '<nav aria-label="%s"><a href="%s">%s</a><a href="%s">%s</a><a href="%s#sakerhet">%s</a><a href="%s%s" hreflang="%s">%s</a></nav></div></header><main class="wrap">'
@@ -260,7 +266,7 @@ def head(title, desc, path, robots=None, ld=None, depth=2, index=False):
 
 
 def foot():
-    return ('<p class="fine">%s</p></main></body></html>' % (_('Uppgifterna är hämtade från tillverkarnas publika sidor och sammanfattningarna är AI-skrivna och inte granskade. Läs alltid tillverkarens egen release note innan du uppdaterar. AVradar tar med professionell mötesrumsutrustning, inte konsumentprodukter. Data uppdaterad %s.') % sd(UPD)))
+    return ('<p class="fine">%s</p><p class="fine">%s</p></main></body></html>' % (_('Uppgifterna är hämtade från tillverkarnas publika sidor och sammanfattningarna är AI-skrivna och inte granskade. Läs alltid tillverkarens egen release note innan du uppdaterar. AVradar tar med professionell mötesrumsutrustning, inte konsumentprodukter. Data uppdaterad %s.') % sd(UPD), _('Statistik: vi räknar anonymt besök och sidvisningar med Cloudflare Web Analytics. Inga cookies.')))
 
 
 def conflict_box(c):
