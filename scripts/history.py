@@ -186,7 +186,8 @@ def diff(log, now, stamp, **flags):
             first.setdefault((e['key'], e['value']), e['first_seen'])
     day = stamp.astimezone(TZ).date().isoformat()
     at = stamp.astimezone(datetime.timezone.utc).strftime('%Y-%m-%dT%H:%M:%SZ')
-    same = ('value', 'source_url', 'status', 'affects', 'action', 'published_at', 'published_text', 'product')
+    # Produktkopplingen (product) är intern och ger aldrig en egen rad.
+    same = ('value', 'source_url', 'status', 'affects', 'action', 'published_at', 'published_text')
     new = []
 
     def rec(kind, f):
