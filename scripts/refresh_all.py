@@ -15,7 +15,6 @@ SOURCES = [
  ('yealink-eos', 'Yealink', 'https://support.yealink.com/categories/video-conferencing-product/01985e29c13c770bbc41c9e7fed61696', "(async()=>{await new Promise(r=>setTimeout(r,3000));const e=[...document.querySelectorAll('*')].find(x=>x.children.length==0&&x.innerText&&x.innerText.trim()==='EOS Product');e&&e.click();await new Promise(r=>setTimeout(r,2000));return [...document.querySelectorAll('a')].filter(a=>/\\/products\\//.test(a.href)).map(a=>a.innerText.trim().split('\\n')[0]).join('\\n')})()"),
  ('kramer-latest', 'Kramer', 'https://k.kramerav.com/support/downloads.asp', "document.body.innerText.split('\\n').filter(l=>/^\\d+\\/\\d+\\/\\d{4} /.test(l.trim())).join('\\n')"),
  ('qsys-designer', 'Q-SYS', 'https://help.qsys.com/Content/Q-Sys_Designer/QDS_Release_Notes.htm', "[...new Set(document.body.innerText.match(/\\b10\\.\\d+\\.\\d+\\b/g)||[])].slice(0,8).join('\\n')"),
- ('qsys-lts', 'Q-SYS', 'https://www.qsys.com/resources/software-and-firmware/q-sys-designer-software/', lines(r'/^Q-SYS Designer Software v\d+\.\d+\.\d+ LTS/', 3, 5)),
  ('neat-releases', 'Neat', 'https://support.neat.no/c/software-updates/', "[...document.querySelectorAll('a')].map(a=>a.href).filter(h=>/neat-devices-version|neat-pulse-platform|neat-open/.test(h)).join('\\n')"),
  ('cisco-room-status', 'Cisco', 'https://www.cisco.com/c/en/us/support/collaboration-endpoints/spark-room-kit-series/series.html', "[...document.querySelectorAll('a')].filter(a=>/Room (Bar|Kit|USB|55|70|Pan)/.test(a.innerText)).map(a=>a.innerText.trim()+' '+[...a.parentElement.querySelectorAll('img')].map(i=>i.alt||i.title).join(',')).join('\\n')"),
  ('cisco-desk-board-status', 'Cisco', 'https://www.cisco.com/c/en/us/support/collaboration-endpoints/desktop-collaboration-experience-dx600-series/series.html', "[...document.querySelectorAll('a')].filter(a=>/^(Webex )?(Desk|DX)/.test(a.innerText.trim())).map(a=>a.innerText.trim()+' '+[...a.parentElement.querySelectorAll('img')].map(i=>i.alt||i.title).join(',')).join('\\n')"),
@@ -31,6 +30,7 @@ def lines(rx, n=12, wait=8, sel=None):
 
 OWL = 'https://support.owllabs.com/s/knowledge/'
 SOURCES += [
+ ('qsys-lts', 'Q-SYS', 'https://www.qsys.com/resources/software-and-firmware/q-sys-designer-software/', lines(r'/^Q-SYS Designer Software v\d+\.\d+\.\d+ LTS/', 3, 5)),
  ('owl-meeting-owl-5', 'Owl Labs', OWL + 'meeting-owl-5-software-release-notes', lines(r'/^Version \d+\.\d+/', 4, 10)),
  ('owl-meeting-owl-5-pro', 'Owl Labs', OWL + 'meeting-owl-5-pro-software-release-notes', lines(r'/^Version \d+\.\d+/', 4, 10)),
  ('owl-bar', 'Owl Labs', OWL + 'owl-bar-software-release-notes', lines(r'/^Version \d+\.\d+/', 4, 10)),
