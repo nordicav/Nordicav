@@ -4,6 +4,20 @@
 <id>tag:radar,2026:releases</id>
 <updated>2026-12-25T00:00:00Z</updated>
 <entry>
+<title>Kramer: VIA Connect3, viago3, Campus2 och Campus2 Plus 4.2.1.1490</title>
+<id>tag:radar,2026:Kramer:VIA Connect3, viago3, Campus2 och Campus2 Plus 4.2.1.1490:2026-12-24</id>
+<updated>2026-12-24T00:00:00Z</updated>
+<link href="https://k.kramerav.com/support/downloads.asp"/>
+<summary>24 dec 2026. Automatiskt hämtad.</summary>
+</entry>
+<entry>
+<title>Kramer: VIA VSM Server 4.2.1.405</title>
+<id>tag:radar,2026:Kramer:VIA VSM Server 4.2.1.405:2026-12-24</id>
+<updated>2026-12-24T00:00:00Z</updated>
+<link href="https://k.kramerav.com/support/downloads.asp"/>
+<summary>24 dec 2026. Automatiskt hämtad.</summary>
+</entry>
+<entry>
 <title>Mividas: Core, Rooms och Meeting Portal 2026.2.3</title>
 <id>tag:radar,2026:Mividas:Core, Rooms och Meeting Portal 2026.2.3:2026-12-23</id>
 <updated>2026-12-23T00:00:00Z</updated>
@@ -165,6 +179,13 @@
 <summary>15 dec 2026. Automatiskt hämtad.</summary>
 </entry>
 <entry>
+<title>Neat: Neat OS 26.7.1 (förhandsversion)</title>
+<id>tag:radar,2026:Neat:Neat OS 26.7.1 (förhandsversion):2026-12-15</id>
+<updated>2026-12-15T00:00:00Z</updated>
+<link href="https://support.neat.no/article/neat-preview-channel-firmware/"/>
+<summary>15 dec 2026. Automatiskt hämtad.</summary>
+</entry>
+<entry>
 <title>Huddly: L1 och S1 2.0.7</title>
 <id>tag:radar,2026:Huddly:L1 och S1 2.0.7:2026-12-14</id>
 <updated>2026-12-14T00:00:00Z</updated>
@@ -176,6 +197,13 @@
 <id>tag:radar,2026:Owl Labs:Meeting Owl 5 6.9.42(7):2026-12-14</id>
 <updated>2026-12-14T00:00:00Z</updated>
 <link href="https://support.owllabs.com/s/knowledge/meeting-owl-5-software-release-notes"/>
+<summary>14 dec 2026. Automatiskt hämtad.</summary>
+</entry>
+<entry>
+<title>Neat: Neat Open 1.33</title>
+<id>tag:radar,2026:Neat:Neat Open 1.33:2026-12-14</id>
+<updated>2026-12-14T00:00:00Z</updated>
+<link href="https://support.neat.no/article/neat-open-release-notes/"/>
 <summary>14 dec 2026. Automatiskt hämtad.</summary>
 </entry>
 <entry>
@@ -256,6 +284,13 @@
 <summary>8 dec 2026. Automatiskt hämtad.</summary>
 </entry>
 <entry>
+<title>Teams Rooms: Teams panels, Teams-app 1449/1.0.97.2026382710</title>
+<id>tag:radar,2026:Microsoft:Teams panels, Teams-app 1449/1.0.97.2026382710:2026-12-07</id>
+<updated>2026-12-07T00:00:00Z</updated>
+<link href="https://learn.microsoft.com/en-us/microsoftteams/devices/devices-release-notes?tabs=panels"/>
+<summary>7 dec 2026. Automatiskt hämtad.</summary>
+</entry>
+<entry>
 <title>Neat: Neat OS 26.6.5</title>
 <id>tag:radar,2026:Neat:Neat OS 26.6.5:2026-12-05</id>
 <updated>2026-12-05T00:00:00Z</updated>
@@ -309,6 +344,20 @@
 <id>tag:radar,2026:Microsoft:Teams Rooms Android, Teams-app 1449/1.0.96.2026347503:2026-12-00</id>
 <updated>2026-12-01T00:00:00Z</updated>
 <link href="https://learn.microsoft.com/en-us/microsoftteams/rooms/rooms-release-note?tabs=Android"/>
+<summary>dec 2026. Automatiskt hämtad.</summary>
+</entry>
+<entry>
+<title>Teams Rooms: Teams Admin Agent 1.0.0.202611192311</title>
+<id>tag:radar,2026:Microsoft:Teams Admin Agent 1.0.0.202611192311:2026-12-00</id>
+<updated>2026-12-01T00:00:00Z</updated>
+<link href="https://learn.microsoft.com/en-us/microsoftteams/devices/certified-device-apps?tabs=Agent"/>
+<summary>dec 2026. Automatiskt hämtad.</summary>
+</entry>
+<entry>
+<title>Biamp: Workplace Tools Desktop App 1.4.0</title>
+<id>tag:radar,2026:Biamp:Workplace Tools Desktop App 1.4.0:2026-12-00</id>
+<updated>2026-12-01T00:00:00Z</updated>
+<link href="https://support.biamp.com/Biamp_Workplace/Workplace_Portals_and_Apps_Release_Notes/Biamp_Workplace_Tools_Desktop_App_Release_Notes"/>
 <summary>dec 2026. Automatiskt hämtad.</summary>
 </entry>
 <entry>

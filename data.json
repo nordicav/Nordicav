@@ -1173,20 +1173,20 @@
    "g": "ct",
    "m": "Kramer",
    "who": "Kramer VIA<small>VIA GO, GO2, Connect3, Campus2 (Plus), VSM och klienter</small>",
-   "ver": "Security-Hotfix 4.2.1.1485",
-   "verNote": "Gäller GO2, Connect3, Campus2 och Campus2 Plus. Högsta firmware i listan: Connect3 och Campus2 Plus 4.2.1.1487, GO2 4.2.1.1468, GO 3.3.0723.1242. VSM Server Security-Hotfix 4.2.1.402. Klient 1.0.0.184",
-   "date": "Datum ej läst",
-   "dateNote": "Kramers sökning visar versionsnummer utan datum. VSM-hotfixen är från 2 nov 2026",
-   "st": "warn",
-   "src": "Versionerna kommer från Kramers nedladdningssökning, läst 21 dec 2026. Listan är alfabetisk, så 'högsta' är högsta versionsnumret vi såg, inte bekräftat nyast. VIA GO3 gav inga träffar. <a href=\"https://k.kramerav.com/support/downloads.asp\">Kramer nedladdningar</a>",
+   "ver": "4.2.1.1490",
+   "verNote": "Gäller Connect3, viago3, Campus2 och Campus2 Plus. Security-Hotfix 4.2.1.1485 finns sedan tidigare. GO2 4.2.1.1468, GO 3.3.0723.1242. VSM Server 4.2.1.405, Security-Hotfix 4.2.1.402. Klient 1.0.0.184",
+   "date": "24 dec 2026",
+   "dateNote": "",
+   "st": "auto",
+   "src": "Kramers nedladdningslista, läst 25 dec 2026. Releasenoterna för 4.2.1.1490 är inte lästa. <a href=\"https://k.kramerav.com/support/downloads.asp\">Kramer nedladdningar</a>",
    "sum": [
     [
-     "sak",
-     "Det finns en Security-Hotfix 4.2.1.1485 för flera VIA-enheter. Innehållet och eventuella CVE är inte lästa."
+     "nytt",
+     "Firmware 4.2.1.1490 (24 dec) för Connect3, viago3, Campus2 och Campus2 Plus, samt VSM Server 4.2.1.405. Innehållet är inte läst."
     ],
     [
-     "drift",
-     "VSM Server 4.2.1.401 (25 aug) och hotfix 4.2.1.402 (2 nov). Kameradrivrutiner för VIA är från 2024."
+     "sak",
+     "Security-Hotfix 4.2.1.1485 för flera VIA-enheter finns sedan tidigare. Innehållet och eventuella CVE är inte lästa."
     ]
    ],
    "reviewed": false
@@ -3111,6 +3111,62 @@
    "date": "12 aug 2024",
    "st": "warn",
    "url": "https://sennheiser.com/globalassets/digizuite/48016-en-tcc2-firmware-v1.8.8-release-notes-en.pdf"
+  },
+  {
+   "m": "Kramer",
+   "text": "VIA Connect3, viago3, Campus2 och Campus2 Plus 4.2.1.1490",
+   "sort": "2026-12-24",
+   "date": "24 dec 2026",
+   "st": "auto",
+   "url": "https://k.kramerav.com/support/downloads.asp"
+  },
+  {
+   "m": "Kramer",
+   "text": "VIA VSM Server 4.2.1.405",
+   "sort": "2026-12-24",
+   "date": "24 dec 2026",
+   "st": "auto",
+   "url": "https://k.kramerav.com/support/downloads.asp"
+  },
+  {
+   "m": "Neat",
+   "text": "Neat OS 26.7.1 (förhandsversion)",
+   "sort": "2026-12-15",
+   "date": "15 dec 2026",
+   "st": "auto",
+   "url": "https://support.neat.no/article/neat-preview-channel-firmware/"
+  },
+  {
+   "m": "Neat",
+   "text": "Neat Open 1.33",
+   "sort": "2026-12-14",
+   "date": "14 dec 2026",
+   "st": "auto",
+   "url": "https://support.neat.no/article/neat-open-release-notes/"
+  },
+  {
+   "m": "Microsoft",
+   "text": "Teams panels, Teams-app 1449/1.0.97.2026382710",
+   "sort": "2026-12-07",
+   "date": "7 dec 2026",
+   "st": "auto",
+   "url": "https://learn.microsoft.com/en-us/microsoftteams/devices/devices-release-notes?tabs=panels"
+  },
+  {
+   "m": "Microsoft",
+   "text": "Teams Admin Agent 1.0.0.202611192311",
+   "sort": "2026-12-00",
+   "date": "dec 2026",
+   "st": "auto",
+   "url": "https://learn.microsoft.com/en-us/microsoftteams/devices/certified-device-apps?tabs=Agent"
+  },
+  {
+   "m": "Biamp",
+   "text": "Workplace Tools Desktop App 1.4.0",
+   "sort": "2026-12-00",
+   "date": "dec 2026",
+   "st": "auto",
+   "url": "https://support.biamp.com/Biamp_Workplace/Workplace_Portals_and_Apps_Release_Notes/Biamp_Workplace_Tools_Desktop_App_Release_Notes"
   }
  ],
  "security": [
@@ -4209,6 +4265,22 @@
    "date": "2026-12-16",
    "note": "Skrivbord får nyttjandeanalys och vyn Analytics & Reports är omgjord.",
    "src": "<a href=\"https://learn.microsoft.com/en-us/officeupdates/teams-admin\">Microsoft Learn</a>"
+  },
+  {
+   "m": "Google Meet",
+   "product": "1080p från Logitech-hårdvara med Android",
+   "status": "news",
+   "date": "2026-12-08",
+   "note": "Meet kan nu skicka 1080p från Android-baserad Logitech-hårdvara, bland annat Rally Board 65, Rally Bar 2, Rally Bar och Rally Bar Mini.",
+   "src": "<a href=\"https://workspaceupdates.googleblog.com/2026/12/google-meet-now-supports-sending-1080p-HD-video-from-Android-based-meeting-room-hardware-by-Logitech.html\">Google Workspace Updates</a>"
+  },
+  {
+   "m": "Google Meet",
+   "product": "Fjärrstyrning av rummet från Companion-läget",
+   "status": "news",
+   "date": "2026-12-03",
+   "note": "Deltagare ska kunna styra rummets mikrofon och kamera från Companion-läget. Funktionen är på som standard. Administratörer har till 11 jan 2027 att stänga av den på enheter där den inte ska gälla.",
+   "src": "<a href=\"https://workspaceupdates.googleblog.com/2026/12/pre-launch-admin-controls-to-manage-room-controls-on-Google-Meet-hardware-devices-from-Companion-mode.html\">Google Workspace Updates</a>"
   }
  ],
  "upcomingStatus": {
@@ -6204,8 +6276,8 @@
    "name": "VIA Campus2 och Campus2 Plus",
    "kind": "Trådlös presentation",
    "stream": null,
-   "ver": "4.2.1.1487",
-   "date": "3 dec 2026",
+   "ver": "4.2.1.1490",
+   "date": "24 dec 2026",
    "m": "Kramer",
    "src": "<a href=\"https://k.kramerav.com/support/downloads.asp\">Kramer nedladdningar</a>"
   },
@@ -6231,8 +6303,8 @@
    "name": "VIA VSM Server",
    "kind": "Hanteringsserver",
    "stream": "kramer-via",
-   "ver": "4.2.1.401 (säkerhetshotfix 4.2.1.402)",
-   "date": "25 aug 2026 (hotfix 2 nov 2026)",
+   "ver": "4.2.1.405 (säkerhetshotfix 4.2.1.402)",
+   "date": "24 dec 2026 (hotfix 2 nov 2026)",
    "m": "Kramer",
    "src": "<a href=\"https://k.kramerav.com/support/downloads.asp\">Kramer nedladdningar</a>"
   },
