@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-24",
+ "fetched_at": "2026-12-25",
  "source": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
  "catalog_version": "2026.12.23",
  "catalog_released": "2026-12-23T17:48:01.4745Z",
@@ -94,6 +94,9 @@
   "CVE-2026-137992": {
    "in": false
   },
+  "CVE-2026-138584": {
+   "in": false
+  },
   "CVE-2026-138585": {
    "in": false
   },
@@ -104,6 +107,9 @@
    "ransom": "Known"
   },
   "CVE-2026-143945": {
+   "in": false
+  },
+  "CVE-2026-145753": {
    "in": false
   },
   "CVE-2026-151113": {

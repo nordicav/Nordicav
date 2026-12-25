@@ -1,191 +1,44 @@
 {
- "date": "2026-12-24",
- "checked": 79,
+ "date": "2026-12-25",
+ "checked": 80,
  "changes": [
   {
-   "key": "huddly-releases",
-   "vendor": "Huddly",
-   "url": "https://www.huddly.com/software-releases/",
+   "key": "kramer-latest",
+   "vendor": "Kramer",
+   "url": "https://k.kramerav.com/support/downloads.asp",
+   "added": [
+    "12/24/2026 VIA Campus2 Firmware Version: 4.2.1.1490",
+    "12/24/2026 VIA Campus2 Plus Firmware Version: 4.2.1.1490",
+    "12/24/2026 VIA Connect3 Version: 4.2.1.1490",
+    "12/24/2026 VIA VSM Server Version: 4.2.1.405",
+    "12/24/2026 viago3 Version: 4.2.1.1490"
+   ],
+   "removed": [
+    "12/16/2026 FC-6 Firmware Version: 2.19.63036",
+    "12/20/2026 KDS-17DEC Version: 2.4.15",
+    "12/20/2026 KDS-17EN-SW2 Version: 2.4.15",
+    "12/20/2026 KDS-17EN Version: 2.4.15",
+    "6/4/2026 VIA Setup MAC client (.dmg) Version: 1.0.0.173"
+   ]
+  },
+  {
+   "key": "qsys-lts",
+   "vendor": "Q-SYS",
+   "url": "https://www.qsys.com/resources/software-and-firmware/q-sys-designer-software/",
    "first_run": true
   },
   {
-   "key": "smartsign-blog",
-   "vendor": "Smartsign",
-   "url": "https://docs.smartsign.se/blog",
-   "first_run": true
-  },
-  {
-   "key": "smartsign-releases",
-   "vendor": "Smartsign",
-   "url": "https://docs.smartsign.se/releases",
-   "first_run": true
-  },
-  {
-   "key": "webex-app",
-   "vendor": "Webex",
-   "url": "https://help.webex.com/en-us/article/8dmbcr/Webex-App-|-What%27s-New",
-   "first_run": true
-  },
-  {
-   "key": "crestron-home",
-   "vendor": "Crestron",
-   "url": "https://docs.crestron.com/en-us/9599/Content/Topics/Whats-New/Whats-New.htm",
-   "first_run": true
-  },
-  {
-   "key": "amx-muse",
-   "vendor": "AMX",
-   "url": "https://help.harmanpro.com/mu-series-controller/muse-mu-xxxx-hotfix-firmware",
-   "first_run": true
-  },
-  {
-   "key": "amx-nx",
-   "vendor": "AMX",
-   "url": "https://help.harmanpro.com/nx-series-controllers/nx-master-firmware",
-   "first_run": true
-  },
-  {
-   "key": "gobright",
-   "vendor": "GoBright",
-   "url": "https://gobright.com/help-center/release-notes-updates/",
-   "first_run": true
-  },
-  {
-   "key": "google-meet-hw",
-   "vendor": "Google Meet",
-   "url": "https://knowledge.workspace.google.com/admin/meet-hardware/whats-new-in-google-meet-hardware?hl=en",
-   "first_run": true
-  },
-  {
-   "key": "yamaha-adecia",
-   "vendor": "Yamaha",
-   "url": "https://usa.yamaha.com/business/audio/products/processors/rm-cr/resources.html",
-   "first_run": true
-  },
-  {
-   "key": "joan-changelog",
-   "vendor": "Joan",
-   "url": "https://changelog.getjoan.com/",
-   "first_run": true
-  },
-  {
-   "key": "logitech-sync",
-   "vendor": "Logitech Sync",
-   "url": "https://hub.sync.logitech.com/syncapp",
-   "first_run": true
-  },
-  {
-   "key": "jabra-xpress",
-   "vendor": "Jabra Xpress",
-   "url": "https://www.jabra.com/Support/release-notes/release-note-jabra-xpress",
-   "first_run": true
-  },
-  {
-   "key": "samsung-security",
-   "vendor": "Samsung",
-   "url": "https://security.samsungtv.com/securityUpdates",
-   "first_run": true
-  },
-  {
-   "key": "allsee-news",
-   "vendor": "Allsee",
-   "url": "https://www.allsee-tech.com/digital-signage-blog/category/pr/",
-   "first_run": true
-  },
-  {
-   "key": "inera-nyheter",
-   "vendor": "Inera",
-   "url": "https://www.inera.se/aktuellt/nyheter/",
-   "first_run": true
-  },
-  {
-   "key": "sennheiser-tccm",
-   "vendor": "Sennheiser",
-   "url": "https://www.sennheiser.com/en-us/catalog/products/meeting-and-conference-systems/teamconnect-ceiling-medium/teamconnect-ceiling-medium-ct-w-700517",
-   "first_run": true
-  },
-  {
-   "key": "sennheiser-tcc2",
-   "vendor": "Sennheiser",
-   "url": "https://www.sennheiser.com/en-se/catalog/products/meeting-and-conference-systems/teamconnect-ceiling-2/teamconnect-ceiling-2-white-507488",
-   "first_run": true
-  },
-  {
-   "key": "jabra-panacast50",
-   "vendor": "Jabra",
-   "url": "https://www.jabra.com/support/release-notes/release-note-jabra-panacast-50",
-   "first_run": true
-  },
-  {
-   "key": "nhn-video",
-   "vendor": "Norsk Helsenett",
-   "url": "https://www.nhn.no/tjenester/video",
-   "first_run": true
-  },
-  {
-   "key": "nhn-join",
-   "vendor": "Norsk Helsenett",
-   "url": "https://www.nhn.no/tjenester/video/for-fastleger/virtuelle-moterom-join.nhn.no-til-fastleger-og-avtalespesialister-utfases",
-   "first_run": true
-  },
-  {
-   "key": "vdx",
-   "vendor": "MedCom VDX",
-   "url": "https://medcom.dk/systemforvaltning/videoknudepunktet-vdx/",
-   "first_run": true
-  },
-  {
-   "key": "visio-releases",
-   "vendor": "Visio",
-   "url": "https://github.com/suitenumerique/meet/releases",
-   "first_run": true
-  },
-  {
-   "key": "opentalk",
-   "vendor": "OpenTalk",
-   "url": "https://docs.opentalk.eu/releases/",
-   "first_run": true
-  },
-  {
-   "key": "alfaview",
-   "vendor": "alfaview",
-   "url": "https://support.alfaview.com/en/release-notes/",
-   "first_run": true
-  },
-  {
-   "key": "tixeo",
-   "vendor": "Tixeo",
-   "url": "https://packages.tixeo.com/ChangeLog.html",
-   "first_run": true
-  },
-  {
-   "key": "discover-kbv",
-   "vendor": "Upptäckt: KBV (behöver verifieras)",
-   "url": "https://www.kbv.de/praxis/digitalisierung/anwendungen/videosprechstunde",
-   "first_run": true
-  },
-  {
-   "key": "discover-dscert-it",
-   "vendor": "Upptäckt: Datenschutz Cert (behöver verifieras)",
-   "url": "https://www.datenschutz-cert.de/zertifikatslisten/videosprechstunde-informationstechniksicherheit",
-   "first_run": true
-  },
-  {
-   "key": "discover-dscert-ds",
-   "vendor": "Upptäckt: Datenschutz Cert (behöver verifieras)",
-   "url": "https://www.datenschutz-cert.de/zertifikatslisten/videosprechstunde-datenschutz",
-   "first_run": true
-  },
-  {
-   "key": "discover-ans",
-   "vendor": "Upptäckt: ANS (behöver verifieras)",
-   "url": "https://esante.gouv.fr/actualites/teleconsultation-liste-solutions-certifiees-en-cours-evaluation",
-   "first_run": true
+   "key": "poly-security",
+   "vendor": "Poly",
+   "url": "https://support.hp.com/us-en/security-bulletins",
+   "added": [],
+   "removed": []
   }
  ],
  "unreadable": {
   "poly-4x": "HTTP 403 (bot-kontroll eller blockering)",
   "qsys-security": "HTTP 403 (bot-kontroll eller blockering)",
+  "jabra-vbs40": "tomt svar",
   "jabra-vbs50": "tomt svar",
   "biamp-camera-controller": "HTTP 403 (bot-kontroll eller blockering)",
   "lenovo-thinksmart": "HTTP 403 (bot-kontroll eller blockering)",
@@ -200,7 +53,9 @@
   "extron-software": "tomt svar",
   "extron-security": "tomt svar",
   "eptura-screens": "HTTP 403 (bot-kontroll eller blockering)",
+  "jabra-xpress": "tomt svar",
   "clevertouch": "HTTP 403 (bot-kontroll eller blockering)",
-  "barco-minimum": "HTTP 403 (bot-kontroll eller blockering)"
+  "barco-minimum": "HTTP 403 (bot-kontroll eller blockering)",
+  "jabra-panacast50": "tomt svar"
  }
 }

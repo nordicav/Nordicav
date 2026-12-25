@@ -240,6 +240,10 @@
   "tixeo": {
    "key": "Tixeo",
    "name": "Tixeo"
+  },
+  "yealink-ydmp": {
+   "key": "Yealink YDMP",
+   "name": "Yealink YDMP"
   }
  },
  "products": {
@@ -1522,6 +1526,18 @@
   "extron-ucs-t-503": {
    "vendor": "extron",
    "name": "UCS T 503"
+  },
+  "gobright-interact": {
+   "vendor": "gobright",
+   "name": "Interact"
+  },
+  "gobright-gobright-appen-for-rumsdisplayer": {
+   "vendor": "gobright",
+   "name": "GoBright-appen för rumsdisplayer"
+  },
+  "yealink-ydmp-yealink-ydmp": {
+   "vendor": "yealink-ydmp",
+   "name": "Yealink YDMP"
   }
  }
 }

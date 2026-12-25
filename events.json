@@ -1,7 +1,27 @@
 {
  "vertical": "av",
- "updated": "2026-12-24",
+ "updated": "2026-12-25",
  "events": [
+  {
+   "id": "4e8709635587",
+   "type": "firmware",
+   "vendor_id": "kramer",
+   "product_ids": [],
+   "date": "2026-12-24",
+   "title": "VIA VSM Server 4.2.1.405",
+   "url": "https://k.kramerav.com/support/downloads.asp",
+   "check": "source"
+  },
+  {
+   "id": "167513b36ba6",
+   "type": "firmware",
+   "vendor_id": "kramer",
+   "product_ids": [],
+   "date": "2026-12-24",
+   "title": "VIA Connect3, viago3, Campus2 och Campus2 Plus 4.2.1.1490",
+   "url": "https://k.kramerav.com/support/downloads.asp",
+   "check": "source"
+  },
   {
    "id": "ca7bb5aaf708",
    "type": "firmware",
@@ -289,6 +309,16 @@
    "status": "news"
   },
   {
+   "id": "29bc769589ca",
+   "type": "firmware",
+   "vendor_id": "neat",
+   "product_ids": [],
+   "date": "2026-12-15",
+   "title": "Neat OS 26.7.1 (förhandsversion)",
+   "url": "https://support.neat.no/article/neat-preview-channel-firmware/",
+   "check": "source"
+  },
+  {
    "id": "00e3cd31e5bd",
    "type": "firmware",
    "vendor_id": "crestron",
@@ -296,6 +326,16 @@
    "date": "2026-12-15",
    "title": "Crestron Home 4.13",
    "url": "https://docs.crestron.com/en-us/9599/Content/Topics/Whats-New/Whats-New.htm",
+   "check": "source"
+  },
+  {
+   "id": "e30ebe48dc8d",
+   "type": "firmware",
+   "vendor_id": "neat",
+   "product_ids": [],
+   "date": "2026-12-14",
+   "title": "Neat Open 1.33",
+   "url": "https://support.neat.no/article/neat-open-release-notes/",
    "check": "source"
   },
   {
@@ -429,6 +469,16 @@
    "check": "source"
   },
   {
+   "id": "b81915917d42",
+   "type": "product",
+   "vendor_id": "google-meet",
+   "product_ids": [],
+   "date": "2026-12-08",
+   "title": "1080p från Logitech-hårdvara med Android",
+   "url": "https://workspaceupdates.googleblog.com/2026/12/google-meet-now-supports-sending-1080p-HD-video-from-Android-based-meeting-room-hardware-by-Logitech.html",
+   "status": "news"
+  },
+  {
    "id": "a7f16abbf398",
    "type": "firmware",
    "vendor_id": "cisco",
@@ -457,6 +507,16 @@
    "title": "Device Management System för 4K Elite Outdoor",
    "url": "https://www.allsee-tech.com/digital-signage-blog/smarter-outdoor-digital-signage-new-device-management-system/",
    "status": "launched"
+  },
+  {
+   "id": "239b3740f1b8",
+   "type": "firmware",
+   "vendor_id": "microsoft",
+   "product_ids": [],
+   "date": "2026-12-07",
+   "title": "Teams panels, Teams-app 1449/1.0.97.2026382710",
+   "url": "https://learn.microsoft.com/en-us/microsoftteams/devices/devices-release-notes?tabs=panels",
+   "check": "source"
   },
   {
    "id": "41a40eccebd4",
@@ -489,6 +549,16 @@
    "status": "launched"
   },
   {
+   "id": "17b940925c17",
+   "type": "product",
+   "vendor_id": "google-meet",
+   "product_ids": [],
+   "date": "2026-12-03",
+   "title": "Fjärrstyrning av rummet från Companion-läget",
+   "url": "https://workspaceupdates.googleblog.com/2026/12/pre-launch-admin-controls-to-manage-room-controls-on-Google-Meet-hardware-devices-from-Companion-mode.html",
+   "status": "news"
+  },
+  {
    "id": "da4bcee3ca62",
    "type": "product",
    "vendor_id": "yealink",
@@ -516,6 +586,16 @@
    "date": "2026-12-01",
    "title": "ThinkSmart Management Service 26.10.1.5",
    "url": "https://smartsupport.lenovo.com/se/sv/products/smart/smart-collaboration/thinksmart-bar/downloads/ds542392",
+   "check": "source"
+  },
+  {
+   "id": "82e2cbfa3c5e",
+   "type": "firmware",
+   "vendor_id": "q-sys",
+   "product_ids": [],
+   "date": "2026-12-01",
+   "title": "Q-SYS v9.13.3 LTS",
+   "url": "https://www.qsys.com/resources/software-and-firmware/q-sys-designer-software/",
    "check": "source"
   },
   {
@@ -1219,6 +1299,16 @@
    "check": "source"
   },
   {
+   "id": "85d43e3ec234",
+   "type": "firmware",
+   "vendor_id": "poly-lens",
+   "product_ids": [],
+   "date": "2026-09-28",
+   "title": "HP Poly Studio Desktop 5.2.0",
+   "url": "https://info.lens.poly.com/lens-dt-rn/2026/09/28/version-5.2.0",
+   "check": "source"
+  },
+  {
    "id": "fcf5322e7620",
    "type": "firmware",
    "vendor_id": "shure",
@@ -1699,6 +1789,16 @@
    "check": "source"
   },
   {
+   "id": "2d3e488fffc9",
+   "type": "firmware",
+   "vendor_id": "yealink-ydmp",
+   "product_ids": [],
+   "date": "2025-10-30",
+   "title": "YDMP 41.0.0.3",
+   "url": "https://support.yealink.com/pt-pt/docs/plataforma-de-gestao-de-dispositivos-yealink-ydmp/ydmp-41-0-0-3-nota-de-lancamento/17df35f9707f4a22b3b7658000b0013f",
+   "check": "source"
+  },
+  {
    "id": "3eaee29432dc",
    "type": "firmware",
    "vendor_id": "jabra",
@@ -2153,6 +2253,16 @@
    "check": "source"
   },
   {
+   "id": "a7589b84791e",
+   "type": "firmware",
+   "vendor_id": "microsoft",
+   "product_ids": [],
+   "date": null,
+   "title": "Teams Admin Agent 1.0.0.202611192311",
+   "url": "https://learn.microsoft.com/en-us/microsoftteams/devices/certified-device-apps?tabs=Agent",
+   "check": "source"
+  },
+  {
    "id": "a7457c589ce7",
    "type": "security",
    "vendor_id": "samsung",
@@ -2171,6 +2281,16 @@
    "title": "PolyOS 4.5.1 (440029)",
    "url": "https://h30434.www3.hp.com/t5/Meeting-Room-Solutions/Software-G7500-G62-amp-Studio-X-4-5-1/td-p/9413056",
    "check": "needs_check"
+  },
+  {
+   "id": "9d77f8da8fe9",
+   "type": "firmware",
+   "vendor_id": "biamp",
+   "product_ids": [],
+   "date": null,
+   "title": "Workplace Tools Desktop App 1.4.0",
+   "url": "https://support.biamp.com/Biamp_Workplace/Workplace_Portals_and_Apps_Release_Notes/Biamp_Workplace_Tools_Desktop_App_Release_Notes",
+   "check": "source"
   },
   {
    "id": "9d0519825afe",
@@ -2389,6 +2509,16 @@
    "check": "needs_check"
   },
   {
+   "id": "465558f965e4",
+   "type": "security",
+   "vendor_id": "zoom",
+   "product_ids": [],
+   "date": null,
+   "title": "Zoom Rooms: version 6.1.0 blir minimikrav 6 feb 2027",
+   "url": "https://support.zoom.com/hc/en/article?id=zm_kb&sysparm_article=KB0061130",
+   "check": "source"
+  },
+  {
    "id": "441e12cd4591",
    "type": "lifecycle",
    "vendor_id": "neat",
@@ -2552,6 +2682,26 @@
    "date": null,
    "title": "Smartsign: två nya sårbarheter berör inte on-premises",
    "url": "https://docs.smartsign.se/blog/2026/12/19/security/smartsign-response-to-cve-2026-143945",
+   "check": "source"
+  },
+  {
+   "id": "22c019fc597e",
+   "type": "security",
+   "vendor_id": "pexip",
+   "product_ids": [],
+   "date": null,
+   "title": "Pexip Infinity: två allvarliga sårbarheter, rättade i 42.2 och 42.1",
+   "url": "https://docs.pexip.com/admin/security_bulletins.htm",
+   "check": "source"
+  },
+  {
+   "id": "1e1a2a535d6c",
+   "type": "security",
+   "vendor_id": "webex",
+   "product_ids": [],
+   "date": null,
+   "title": "Webex: nginx-sårbarheter, Meetings och Calling rättade i molnet",
+   "url": "https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-nginx-nov-2026-e8jska2s",
    "check": "source"
   },
   {
