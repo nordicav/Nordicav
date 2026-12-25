@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24",
+ "updated": "2026-12-25",
  "vendors": [
   [
    "Hårdvara",
@@ -3114,6 +3114,66 @@
   }
  ],
  "security": [
+  {
+   "m": "Zoom",
+   "st": "auto",
+   "chip": "Hämtad från källan",
+   "title": "Zoom Rooms: version 6.1.0 blir minimikrav 6 feb 2027",
+   "html": "Den 6 februari 2027 höjs minimiversionen för Zoom Rooms till 6.1.0. Enheter under minimiversionen sätts i underhållsläge tills en administratör uppdaterar dem. <a href=\"https://support.zoom.com/hc/en/article?id=zm_kb&sysparm_article=KB0061130\">Zoom: kvartalsvisa minimiversioner</a>",
+   "detail": {
+    "happened": "Zoom höjer minimiversionen för Zoom Rooms till 6.1.0 den 6 februari 2027. Enheter under minimiversionen sätts i underhållsläge (Maintenance Mode) med en uppmaning om att en administratör måste uppdatera. Zoom anger att planen kan justeras före datumet.",
+    "sources": [
+     {
+      "label": "Zoom: kvartalsvisa minimiversioner",
+      "url": "https://support.zoom.com/hc/en/article?id=zm_kb&sysparm_article=KB0061130"
+     }
+    ],
+    "actionBy": "källa",
+    "date": "6 feb 2027",
+    "affects": "Zoom Rooms på Windows, macOS, iPad och appliances samt kontrollpaneler på iOS och Android, inklusive Scheduling Displays och Zoom Room Whiteboards.",
+    "action": "Uppdatera till 6.1.0 eller senare före 6 februari 2027."
+   }
+  },
+  {
+   "m": "Pexip",
+   "st": "auto",
+   "chip": "Hämtad från källan",
+   "title": "Pexip Infinity: två allvarliga sårbarheter, rättade i 42.2 och 42.1",
+   "html": "CVE-2026-138584 (CVSS 8,6) kan ge överbelastning och rättas i 42.2. CVE-2026-145753 (CVSS 8,3) i gamla Webapp2 kan köra kod i andra mötesdeltagares webbläsare och rättas i 42.1. <a href=\"https://docs.pexip.com/admin/security_bulletins.htm\">Pexip säkerhetsbulletiner</a>",
+   "detail": {
+    "happened": "CVE-2026-138584 (CVSS 8,6): brister i indatakontrollen i signaleringen kan ge överbelastning. CVE-2026-145753 (CVSS 8,3): en illasinnad användare kan köra kod i andra deltagares webbläsare via den äldre klienten Webapp2.",
+    "sources": [
+     {
+      "label": "Pexip säkerhetsbulletiner",
+      "url": "https://docs.pexip.com/admin/security_bulletins.htm"
+     }
+    ],
+    "actionBy": "källa",
+    "date": "Dec 2026",
+    "affects": "CVE-2026-138584: Pexip Infinity före 42.2. CVE-2026-145753: före 42.1, när deltagaren använder Webapp2 och chatten är tillgänglig.",
+    "action": "Uppgradera till 42.2, som ligger över båda versionsgränserna. För Webapp2-bristen kan chatten stängas av eller användarna flyttas till Webapp3."
+   }
+  },
+  {
+   "m": "Webex",
+   "st": "auto",
+   "chip": "Hämtad från källan",
+   "title": "Webex: nginx-sårbarheter, Meetings och Calling rättade i molnet",
+   "html": "Cisco listar Webex-tjänster bland produkterna som berörs av sårbarheter i nginx (CVSS 8,1, uppdaterad 21 dec 2026). Meetings och Calling är rättade i molnet. <a href=\"https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-nginx-nov-2026-e8jska2s\">Cisco: nginx, november 2026</a>",
+   "detail": {
+    "happened": "Sårbarheter i nginx (CVSS upp till 8,1) berör flera Cisco-produkter. Cisco känner till publik exempelkod men inget skadligt utnyttjande. Meddelandet uppdaterades 21 december 2026 och utredningen pågår.",
+    "sources": [
+     {
+      "label": "Cisco: nginx, november 2026",
+      "url": "https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-nginx-nov-2026-e8jska2s"
+     }
+    ],
+    "actionBy": "källa",
+    "date": "21 dec 2026",
+    "affects": "Webex Meetings, Webex Calling, Webex Assistant for Meetings och Webex Engage Administrator Console. RoomOS och Expressway står inte i listan.",
+    "action": "Webex Meetings och Calling: ingen kundåtgärd krävs, rättat i molnet. Rättade versioner för övriga: Webex Assistant for Meetings 1.15.16 och Webex Engage Administrator Console 0.4.828."
+   }
+  },
   {
    "m": "Humly",
    "st": "auto",
