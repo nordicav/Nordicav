@@ -1541,8 +1541,8 @@
    "date": "–",
    "dateNote": "datum ej angivet",
    "st": "auto",
-   "src": "<a href=\"https://boseprofessional.com/products/videobars/vb1/videobar-vb1\">Bose Professional, VB1</a>, <a href=\"https://www.boseprofessional.com/en-us/bose-videobar-vb-s\">VB-S</a>",
-   "sum": null,
+   "src": "<a href=\"https://boseprofessional.com/products/videobars/vb1/videobar-vb1\">Bose Professional, VB1</a>, <a href=\"https://www.boseprofessional.com/en-us/bose-videobar-vb-s\">VB-S</a>, <a href=\"https://assets.boseprofessional.com/m/24f96ea97b112250/original/rn_videobar_vbs_1-2.pdf\">Release note VB-S 1.2</a>",
+   "sum": [["nytt", "VB-S 1.2: Microsoft Teams-certifiering, certifikathantering och Crestron/Extron/AMX-integration. Förbättrad BLE, uppstart, strömhantering, WPA3 och kamerakontroller samt flera felkorrigeringar. Noten listar även kända problem."]],
    "reviewed": false
   },
   {
