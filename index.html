@@ -526,7 +526,7 @@ window.AVI={lang:'sv',m:null,ready:null};
       if(r.sum&&r.sum.length){
         var K={sak:['Säkerhet','crit'],drift:['Påverkar drift','warn'],nytt:['Nytt','auto'],fix:['Rättat','ok']};
         var ul=el('ul');r.sum.forEach(function(it){var li=el('li');li.appendChild(el('span','chip '+K[it[0]][1],K[it[0]][0]));li.appendChild(el('span',null,it[1]));ul.appendChild(li)});d.appendChild(ul);
-      }else d.appendChild(el('p',null,'Ingen sammanfattning inläst än. Läs releasenoten via källänken.'));
+      }else d.appendChild(el('p',null,'Ingen sammanfattning: release notes inte lästa.'));
       c.appendChild(d);tb.appendChild(tr);
     });
     function esc(s){return String(s).replace(/&/g,'&amp;').replace(/</g,'&lt;')}

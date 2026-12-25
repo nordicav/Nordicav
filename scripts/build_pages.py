@@ -56,7 +56,8 @@ EN = {
     'AVradar har inte läst någon version från %s ännu. Produkterna nedan är listade, men utan versionsuppgifter. Använd tillverkarens egen sida för nuvarande firmware.': 'AVradar has not read any version from %s yet. The products below are listed without version information. Use the manufacturer\'s own page for current firmware.',
     'ISE 2027, Barcelona: stand %s.': 'ISE 2027, Barcelona: booth %s.', 'Senaste versioner%s': 'Latest versions%s', ', nyast först': ', newest first',
     'Version': 'Version', 'Datum': 'Date', 'Källa': 'Source', 'Nytt senaste två veckorna': 'New in the last two weeks', 'Officiell källa': 'Official source', 'Ej verifierad av tillverkaren': 'Not verified by the vendor', 'Behöver kontrolleras': 'Needs checking',
-    'Kontrollerad %s': 'Checked %s', 'Sammanfattning (AI-skriven, ej granskad)': 'Summary (AI-written, not reviewed)', 'Produkter och deras firmware': 'Products and their firmware',
+    'Kontrollerad %s': 'Checked %s', 'Ingen sammanfattning: release notes inte lästa.': 'No summary: release notes not read.',
+    'Sammanfattning (AI-skriven, ej granskad)': 'Summary (AI-written, not reviewed)', 'Produkter och deras firmware': 'Products and their firmware',
     'Senast publicerad:': 'Latest published:', 'Enhetsspecifikt stöd för %s är ännu inte verifierat.': 'Device-specific support for %s has not been verified yet.', 'den versionen': 'that version',
     'Version inte läst för just den här produkten': 'Version not read for this particular product', 'Versionshistorik': 'Version history',
     'Listan är inte komplett: äldre versioner och produkter vi inte har läst saknas.': 'The list is not complete: older versions and products we have not read are missing.',
@@ -536,6 +537,8 @@ def vendor_page(k):
         if r.get('sum'):
             o.append('<details><summary>%s</summary><ul>%s</ul></details>' % (_('Sammanfattning (AI-skriven, ej granskad)'), ''.join(
                 '<li><span class="chip %s">%s</span><span>%s</span></li>' % (K[a][1], _(K[a][0]), esc(tr(b))) for a, b in r['sum'])))
+        else:
+            o.append('<p class="small">%s</p>' % _('Ingen sammanfattning: release notes inte lästa.'))
         o.append('</article>')
     o.append('</div></section>')
     # produkter

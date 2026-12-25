@@ -469,8 +469,21 @@
    "date": "9 feb 2026",
    "st": "auto",
    "checked": "2026-12-25",
-   "src": "<a href=\"https://support.yealink.com/products/video-conferencing-product/a30/01985e4c9d3576ed8e923e95813377d7?resourceType=1\">Yealinks firmwaresida för MeetingBar A30</a>",
-   "sum": [],
+   "src": "<a href=\"https://support.yealink.com/products/video-conferencing-product/a30/01985e4c9d3576ed8e923e95813377d7?resourceType=1\">Yealinks firmwaresida för MeetingBar A30</a>, <a href=\"https://support.yealink.com/docs/a30/meetingbar-a30-133-320-0-140-firmware-release-note/8b8dded6388e459e91aec6860232d9d0\">Release note</a>",
+   "sum": [
+    [
+     "fix",
+     "Rättar att MeetingBar A30 inte tar upp ljud tillsammans med CPW90."
+    ],
+    [
+     "drift",
+     "Releasenoten anger även en rättning för svullna batterier i mikrofonen VCM36."
+    ],
+    [
+     "fix",
+     "CTP18: bättre minneshantering så att rutan ”Clean App data” inte visas så ofta."
+    ]
+   ],
    "reviewed": false
   },
   {
@@ -500,8 +513,13 @@
    "date": "15 apr 2026",
    "st": "auto",
    "checked": "2026-12-25",
-   "src": "<a href=\"https://support.yealink.com/products/video-conferencing-product/a10/01985e3e58687013a5ed54b491a27638?resourceType=1\">Yealinks firmwaresida för MeetingBar A10</a>",
-   "sum": [],
+   "src": "<a href=\"https://support.yealink.com/products/video-conferencing-product/a10/01985e3e58687013a5ed54b491a27638?resourceType=1\">Yealinks firmwaresida för MeetingBar A10</a>, <a href=\"https://support.yealink.com/docs/a10/meetingbar-a10-278-320-0-86-firmware-release-note/3c83923087cc4589bc3f14f6e655ecac\">Release note</a>",
+   "sum": [
+    [
+     "nytt",
+     "Uppdaterar Teams-appen (Teams Rooms 1449/1.0.96.2025341701) och CTP18 till 137.320.0.118."
+    ]
+   ],
    "reviewed": false
   },
   {
@@ -548,8 +566,21 @@
    "date": "10 okt 2026",
    "st": "auto",
    "checked": "2026-12-25",
-   "src": "<a href=\"https://support.yealink.com/products/video-conferencing-product/m500/01985e4f62d6777086e03c87624c7a09?resourceType=1\">Yealinks firmwaresida för MeetingEye 500</a>",
-   "sum": [],
+   "src": "<a href=\"https://support.yealink.com/products/video-conferencing-product/m500/01985e4f62d6777086e03c87624c7a09?resourceType=1\">Yealinks firmwaresida för MeetingEye 500</a>, <a href=\"https://support.yealink.com/docs/m500/meetingeye-500-280-320-0-130-firmware-release-note/6a0aab5c481d4c5eaa8a161becaf5ede\">Release note</a>",
+   "sum": [
+    [
+     "nytt",
+     "Stöd för mikrofonen VCM35 Pro, högtalaren Mspeaker Pro, PTZ-kameran SmartVision 80 och trådbunden delning med VCH51 Pro."
+    ],
+    [
+     "drift",
+     "Efter uppgraderingen är nedgradering begränsad för CTP25, UVC85, CP50 och CPE40."
+    ],
+    [
+     "nytt",
+     "Inbyggd Zoom Rooms-version: 7.0.5.9775."
+    ]
+   ],
    "reviewed": false
   },
   {
@@ -603,8 +634,17 @@
    "date": "11 dec 2026",
    "dateNote": "",
    "st": "auto",
-   "src": "<a href=\"https://smartsupport.lenovo.com/se/sv/products/smart/smart-collaboration/thinksmart-core-gen-2-teams/downloads/ds572540\">Lenovo, Core Gen 2</a>, <a href=\"https://smartsupport.lenovo.com/se/sv/products/smart/smart-collaboration/thinksmart-hub-3/downloads/ds583679\">Hub 3</a>, <a href=\"https://smartsupport.lenovo.com/se/sv/products/smart/smart-collaboration/thinksmart-tiny-kit/downloads/ds569839\">Tiny Kit</a>",
-   "sum": null,
+   "src": "<a href=\"https://smartsupport.lenovo.com/se/sv/products/smart/smart-collaboration/thinksmart-core-gen-2-teams/downloads/ds572540\">Lenovo, Core Gen 2</a>, <a href=\"https://smartsupport.lenovo.com/se/sv/products/smart/smart-collaboration/thinksmart-hub-3/downloads/ds583679\">Hub 3</a>, <a href=\"https://smartsupport.lenovo.com/se/sv/products/smart/smart-collaboration/thinksmart-tiny-kit/downloads/ds569839\">Tiny Kit</a>, <a href=\"https://download.lenovo.com/consumer/iot/m5jjy1busa.html\">Readme Core Gen 2</a>, <a href=\"https://download.lenovo.com/consumer/iot/m6vj90fusa.html\">Readme Hub 3</a>",
+   "sum": [
+    [
+     "sak",
+     "Core Gen 2, BIOS 1.27 (M5JKT1BA): säkerhetsförbättring för LEN-221020 och LEN-222322."
+    ],
+    [
+     "fix",
+     "Hub 3, BIOS 1.15: bättre pekrespons i BIOS och rättningar för bland annat SSD-radering och USB-portar. Tiny Kits release note är inte läst."
+    ]
+   ],
    "reviewed": false
   },
   {
@@ -764,7 +804,12 @@
    "dateNote": "",
    "st": "auto",
    "src": "Läst direkt från Microsoft Learn 21 dec. <a href=\"https://learn.microsoft.com/en-us/microsoftteams/rooms/rooms-release-note?tabs=Android\">Microsoft Learn</a>",
-   "sum": null,
+   "sum": [
+    [
+     "sak",
+     "Decemberutgåvan anger bara säkerhets- och tillförlitlighetsrättningar."
+    ]
+   ],
    "reviewed": false
   },
   {
@@ -898,8 +943,17 @@
    "date": "–",
    "dateNote": "releasedatum inte läst",
    "st": "auto",
-   "src": "Uppdateras via Sennheiser Control Cockpit. <a href=\"https://www.sennheiser.com/en-us/catalog/products/meeting-and-conference-systems/teamconnect-ceiling-medium/teamconnect-ceiling-medium-ct-w-700517\">Sennheiser produktsida</a>",
-   "sum": null,
+   "src": "Uppdateras via Sennheiser Control Cockpit. <a href=\"https://www.sennheiser.com/en-us/catalog/products/meeting-and-conference-systems/teamconnect-ceiling-medium/teamconnect-ceiling-medium-ct-w-700517\">Sennheiser produktsida</a>, <a href=\"https://assets.sennheiser.com/download/assets/2026_12_TCC_M_Firmware_Release_Notes__1_8_0_EN.pdf/f36a6476f3df11f1812432ec78483b2b\">Release note 1.8.0</a>",
+   "sum": [
+    [
+     "sak",
+     "Operativsystemet uppdaterat till senaste patchnivå och OpenSSH till 10.4p1 (behövs bara för 802.1X)."
+    ],
+    [
+     "drift",
+     "Sennheiser rekommenderar starkt att uppgradera."
+    ]
+   ],
    "reviewed": false
   },
   {
@@ -912,8 +966,17 @@
    "date": "Datum ej läst",
    "dateNote": "",
    "st": "warn",
-   "src": "Noten är en PDF som vi inte kunde läsa i webbläsaren. Nuvarande Control Cockpit-installer heter 9.2.1. Äldre noten 1.8.8 (aug 2024) rättade CVE-2024-6387. <a href=\"https://www.sennheiser.com/en-se/catalog/products/meeting-and-conference-systems/teamconnect-ceiling-2/teamconnect-ceiling-2-white-507488\">Sennheiser produktsida</a>",
-   "sum": null,
+   "src": "Nuvarande Control Cockpit-installer heter 9.2.1. Äldre noten 1.8.8 (aug 2024) rättade CVE-2024-6387. <a href=\"https://www.sennheiser.com/en-se/catalog/products/meeting-and-conference-systems/teamconnect-ceiling-2/teamconnect-ceiling-2-white-507488\">Sennheiser produktsida</a>, <a href=\"https://assets.sennheiser.com/download/assets/TCC2+Firmware+v1.8.15+Release+Notes+EN.pdf/a37108beee7411f1854dbe2c5410b90b\">Release note 1.8.15</a>",
+   "sum": [
+    [
+     "sak",
+     "Operativsystemet uppdaterat till senaste patchnivå och OpenSSH till 10.4p1 (behövs bara för 802.1X)."
+    ],
+    [
+     "drift",
+     "Sennheiser rekommenderar starkt att uppgradera."
+    ]
+   ],
    "reviewed": false
   },
   {
@@ -945,8 +1008,17 @@
    "date": "23 nov 2026",
    "dateNote": "",
    "st": "auto",
-   "src": "Läst direkt från Shures arkiv 21 dec. Releasenoterna är inte lästa. <a href=\"https://www.shure.com/en-US/support/downloads/software-firmware-archive\">Shure firmware</a>",
-   "sum": null,
+   "src": "Läst direkt från Shures arkiv 21 dec. <a href=\"https://www.shure.com/en-US/support/downloads/software-firmware-archive\">Shure firmware</a>, <a href=\"https://www.shure.com/en-US/support/downloads/software-firmware-archive/mxa920-r\">MXA920</a>, <a href=\"https://www.shure.com/en-US/support/downloads/software-firmware-archive/mxa320\">MXA320</a>",
+   "sum": [
+    [
+     "sak",
+     "MXA920 och MXA320: säkerhetsrättning sedan privata nycklar för åtta mellanliggande certifikatutfärdare (eMudhra) komprometterats."
+    ],
+    [
+     "drift",
+     "MXA920: från firmware 6.5 eller äldre måste du först uppdatera till 6.10."
+    ]
+   ],
    "reviewed": false
   },
   {
@@ -1343,7 +1415,20 @@
    "dateNote": "",
    "st": "auto",
    "src": "<a href=\"https://support.owllabs.com/s/knowledge/meeting-owl-5-software-release-notes\">Owl Labs, Meeting Owl 5</a>, <a href=\"https://support.owllabs.com/s/knowledge/meeting-owl-5-pro-software-release-notes\">5 Pro</a>",
-   "sum": null,
+   "sum": [
+    [
+     "nytt",
+     "Meeting Owl 5: stöd för expansionsmikrofonen och möjlighet att sätta ett administratörslösenord."
+    ],
+    [
+     "fix",
+     "Meeting Owl 5: flera stabilitetsfel rättade."
+    ],
+    [
+     "drift",
+     "Meeting Owl 5 Pro: mjukvaran flyttas till Microsoft Device Ecosystem Platform (MDEP)."
+    ]
+   ],
    "reviewed": false
   },
   {
@@ -1357,7 +1442,16 @@
    "dateNote": "",
    "st": "auto",
    "src": "<a href=\"https://support.owllabs.com/s/knowledge/owl-bar-software-release-notes\">Owl Labs, Owl Bar</a>, <a href=\"https://support.owllabs.com/s/knowledge/meeting-owl-4-plus-software-release-notes\">4+</a>, <a href=\"https://support.owllabs.com/s/knowledge/meeting-owl-3-software-release-notes\">Meeting Owl 3</a>",
-   "sum": null,
+   "sum": [
+    [
+     "fix",
+     "Owl Bar: rättar att enheter kunde sluta svara efter omstart och att parade enheter inte parades om."
+    ],
+    [
+     "fix",
+     "Owl Bar: rättar att den sekundära enheten i ett par kunde kopplas från och att video kunde hacka. Övriga modellers noter är inte lästa."
+    ]
+   ],
    "reviewed": false
   },
   {
@@ -1371,7 +1465,20 @@
    "dateNote": "utrullning till 25 jan 2027",
    "st": "auto",
    "src": "<a href=\"https://help.axis.com/en/axis-os-release-notes\">AXIS OS release notes</a>",
-   "sum": null,
+   "sum": [
+    [
+     "fix",
+     "Aktiva spåret: rättar att anonyma tittare ombads logga in."
+    ],
+    [
+     "sak",
+     "Rättar att lösenordskraven inte tillämpades fullt ut efter en uppgradering."
+    ],
+    [
+     "drift",
+     "Releasedatum anges som 21 dec 2026 – 25 jan 2027. LTS-spårens noter är inte lästa."
+    ]
+   ],
    "reviewed": false
   },
   {
@@ -1476,7 +1583,12 @@
    "dateNote": "",
    "st": "auto",
    "src": "<a href=\"https://support.humly.com/release-notes-2.5\">Humly release notes 2.5</a>",
-   "sum": null,
+   "sum": [
+    [
+     "fix",
+     "Rättar att Google Kalender-bokningar samma dag kunde nå kontrollpanelen och rumsenheter upp till en timme sent på morgonen, när rummen ligger i tidszoner långt isär."
+    ]
+   ],
    "reviewed": false
   },
   {
@@ -1745,7 +1857,16 @@
    "dateNote": "",
    "st": "auto",
    "src": "<a href=\"https://docs.mividas.com/docs/release-notes/mividas-core-and-rooms/\">Mividas, Core och Rooms</a>, <a href=\"https://docs.mividas.com/docs/release-notes/mividas-meeting-portal/\">Meeting Portal</a>, <a href=\"https://docs.mividas.com/?p=114\">om produkterna</a>",
-   "sum": null,
+   "sum": [
+    [
+     "nytt",
+     "Core och Rooms: installationen kan visa en samtyckesruta på inloggningssidorna och avsluta webbsessioner när webbläsaren stängs."
+    ],
+    [
+     "fix",
+     "Core och Rooms: lägre minnesanvändning och rättningar för uppgraderingar och radering av användare med gammal samtalshistorik. Meeting Portals noter är inte lästa."
+    ]
+   ],
    "reviewed": false
   },
   {
@@ -1789,7 +1910,16 @@
    "dateNote": "",
    "st": "auto",
    "src": "<a href=\"https://github.com/suitenumerique/meet/releases/tag/v1.42.0\">LaSuite Meet 1.42.0</a>, <a href=\"https://github.com/suitenumerique/meet\">om Visio</a>",
-   "sum": null,
+   "sum": [
+    [
+     "nytt",
+     "Öppna källkoden: värdar kan göra en deltagare till talare, och det finns ett Thunderbird-tillägg för möteslänkar."
+    ],
+    [
+     "sak",
+     "Nginx uppgraderad till 1.31.11 för att rätta säkerhetsproblem."
+    ]
+   ],
    "reviewed": false,
    "noscope": true
   },
@@ -1804,7 +1934,12 @@
    "dateNote": "",
    "st": "auto",
    "src": "<a href=\"https://docs.opentalk.eu/releases/26.3.3/\">OpenTalk, release 26.3.3</a>",
-   "sum": null,
+   "sum": [
+    [
+     "drift",
+     "Uppdaterade containeravbildningar, bland annat Keycloak 26.8.3. ot-setup är utfasat och tas bort i 27.0.0."
+    ]
+   ],
    "reviewed": false,
    "noscope": true
   },
@@ -1819,7 +1954,16 @@
    "dateNote": "",
    "st": "auto",
    "src": "<a href=\"https://support.alfaview.com/en/release-notes/\">alfaview, release notes</a>",
-   "sum": null,
+   "sum": [
+    [
+     "nytt",
+     "Återkommande möten visas i möteslistan, som kan filtreras på i dag, den här veckan eller månaden."
+    ],
+    [
+     "nytt",
+     "Webbklienten: bättre videoprestanda i Safari och mindre nedladdning och minnesanvändning."
+    ]
+   ],
    "reviewed": false,
    "noscope": true
   },
@@ -1834,7 +1978,20 @@
    "dateNote": "",
    "st": "auto",
    "src": "<a href=\"https://packages.tixeo.com/ChangeLog.html\">Tixeo, ändringslogg</a>, <a href=\"https://www.tixeo.com/en/\">om tjänsten</a>",
-   "sum": null,
+   "sum": [
+    [
+     "fix",
+     "Rättar långsam hantering av återkommande möten i stora databaser och proxyportar som hamnade fel efter uppdatering."
+    ],
+    [
+     "fix",
+     "Rättar att lösenordet ogiltigförklarades när en användares sista enhet utöver webben togs bort."
+    ],
+    [
+     "fix",
+     "Webbklienten: inloggning nekades mot 18.1-servrar, och oskärpa, virtuell bakgrund och brusreducering fungerade inte."
+    ]
+   ],
    "reviewed": false,
    "noscope": true
   }
