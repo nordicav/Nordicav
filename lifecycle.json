@@ -13,7 +13,7 @@
     "label": "Norsk Helsenett",
     "url": "https://www.nhn.no/tjenester/video/for-fastleger/virtuelle-moterom-join.nhn.no-til-fastleger-og-avtalespesialister-utfases"
    },
-   "read": "2026-12-24"
+   "read": "2026-12-25"
   },
   {
    "id": "pexip-s4b-2027",
@@ -28,7 +28,7 @@
     "url": "https://help.pexip.com/service/new.htm"
    },
    "source_updated": "2026-11-05",
-   "read": "2026-12-24"
+   "read": "2026-12-25"
   },
   {
    "id": "humly-ca-2027",
@@ -42,7 +42,7 @@
     "label": "Humly: uppdatera Room Display",
     "url": "https://support.humly.com/please-update-your-humly-room-display-to-version-2.0-or-later"
    },
-   "read": "2026-12-24"
+   "read": "2026-12-25"
   },
   {
    "id": "webex-h323-2027",
@@ -56,7 +56,7 @@
     "label": "Webex, What's New (16 dec 2026)",
     "url": "https://help.webex.com/en-us/article/8dmbcr/Webex-%7C-What's-New"
    },
-   "read": "2026-12-24"
+   "read": "2026-12-25"
   },
   {
    "id": "neat-bar-teams",
@@ -71,7 +71,7 @@
     "url": "https://support.neat.no/article/neat-end-of-sale-and-end-of-support"
    },
    "source_updated": "2026-10-15",
-   "read": "2026-12-24"
+   "read": "2026-12-25"
   },
   {
    "id": "neat-board-teams",
@@ -86,7 +86,7 @@
     "url": "https://support.neat.no/article/neat-end-of-sale-and-end-of-support"
    },
    "source_updated": "2026-10-15",
-   "read": "2026-12-24"
+   "read": "2026-12-25"
   },
   {
    "id": "neat-board-zoom",
@@ -101,7 +101,7 @@
     "url": "https://support.neat.no/article/neat-end-of-sale-and-end-of-support"
    },
    "source_updated": "2026-10-15",
-   "read": "2026-12-24"
+   "read": "2026-12-25"
   },
   {
    "id": "cisco-deskpro-sw",
@@ -115,7 +115,7 @@
     "label": "Cisco: Desk Pro EOL",
     "url": "https://www.cisco.com/c/en/us/products/collateral/collaboration-endpoints/webex-desk-series/desk-pro-eol.html"
    },
-   "read": "2026-12-24"
+   "read": "2026-12-25"
   },
   {
    "id": "cisco-kitpro-sw",
@@ -129,7 +129,7 @@
     "label": "Cisco: Codec Pro och Room Kit Pro EOL",
     "url": "https://www.cisco.com/c/en/us/products/collateral/collaboration-endpoints/spark-room-kit-series/codec-pro-room-kit-pro-eol.html"
    },
-   "read": "2026-12-24"
+   "read": "2026-12-25"
   },
   {
    "id": "neat-bar-zoom",
@@ -144,7 +144,7 @@
     "url": "https://support.neat.no/article/neat-end-of-sale-and-end-of-support"
    },
    "source_updated": "2026-10-15",
-   "read": "2026-12-24"
+   "read": "2026-12-25"
   },
   {
    "id": "cisco-deskpro-sec",
@@ -158,7 +158,7 @@
     "label": "Cisco: Desk Pro EOL",
     "url": "https://www.cisco.com/c/en/us/products/collateral/collaboration-endpoints/webex-desk-series/desk-pro-eol.html"
    },
-   "read": "2026-12-24"
+   "read": "2026-12-25"
   },
   {
    "id": "cisco-kitpro-sec",
@@ -172,7 +172,7 @@
     "label": "Cisco: Codec Pro och Room Kit Pro EOL",
     "url": "https://www.cisco.com/c/en/us/products/collateral/collaboration-endpoints/spark-room-kit-series/codec-pro-room-kit-pro-eol.html"
    },
-   "read": "2026-12-24"
+   "read": "2026-12-25"
   },
   {
    "id": "ms-a10-a11-support",
@@ -187,7 +187,7 @@
     "url": "https://learn.microsoft.com/en-us/microsoftteams/devices/android-version-support"
    },
    "source_updated": "2026-09-28",
-   "read": "2026-12-24"
+   "read": "2026-12-25"
   },
   {
    "id": "ms-a12-a13-cert",
@@ -202,7 +202,7 @@
    },
    "source_updated": "2026-09-28",
    "previous_per_source": "2026-10-06",
-   "read": "2026-12-24"
+   "read": "2026-12-25"
   },
   {
    "id": "ms-a12-a13-support",
@@ -216,7 +216,7 @@
     "url": "https://learn.microsoft.com/en-us/microsoftteams/devices/android-version-support"
    },
    "source_updated": "2026-09-28",
-   "read": "2026-12-24"
+   "read": "2026-12-25"
   }
  ]
 }
