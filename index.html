@@ -264,7 +264,7 @@ h1{font-size:23px;line-height:1.2}
 @media (max-width:640px){.stats{grid-template-columns:repeat(2,minmax(0,1fr))}}
 .since #nyhint{padding-bottom:16px}
 .key{padding:12px 16px 16px;border-top:1px solid var(--line);display:flex;flex-direction:column;gap:8px}
-.key h3{margin:0;font-size:16px}.key .fine{margin:0}.key ul{list-style:none;margin:0;padding:0}
+.key h2{margin:0;font-size:18px}.key .fine{margin:0}.key ul{list-style:none;margin:0;padding:0}
 .key li{border-top:1px solid var(--line)}.key li.over{display:none}
 .key summary{cursor:pointer;padding:10px 0;font-weight:600}
 .key dl{margin:0 0 12px;font-size:14px}.key dt{font-weight:600;margin-top:8px}.key dd{margin:2px 0 0;overflow-wrap:anywhere}
@@ -295,6 +295,7 @@ h1{font-size:23px;line-height:1.2}
   <section class="intro" aria-labelledby="lead-h">
     <h1 id="lead-h">Verifierade förändringar inom professionell AV.</h1>
     <p>Firmware, säkerhet och produktnytt, med källa. Beta.</p>
+    <p>För dig som installerar, driver eller underhåller professionell AV och IT.</p>
   </section>
 
   <section class="card act" id="agera" aria-labelledby="act-h" hidden>
@@ -322,9 +323,11 @@ h1{font-size:23px;line-height:1.2}
   <section class="card since" aria-labelledby="since-h">
     <div class="card-h"><span class="lbl">Sedan sist</span><h2 id="since-h">Vad har hänt sedan du var här?</h2></div>
     <p id="nyhint">Läser in…</p>
-    <div class="key" id="keyw" hidden><span id="viktigast"></span><h3>Viktigast att känna till</h3><p class="fine">Urval av AVradar 24 dec 2026. Uppdateras inte automatiskt.</p><ul id="keyl"></ul>
+  </section>
+
+  <section class="card key" id="keyw" hidden><span id="viktigast"></span><h2>Viktigast att känna till</h2><p class="fine">Urval av AVradar 24 dec 2026. Uppdateras inte automatiskt.</p><ul id="keyl"></ul>
       <p class="fine" id="keynone" hidden>Inget i urvalet gäller dina leverantörer. Det betyder inte att de saknar sårbarheter.</p>
-      <div class="tools"><button type="button" class="tb" id="keymore" hidden></button></div></div>
+      <div class="tools"><button type="button" class="tb" id="keymore" hidden></button></div>
   </section>
 
   <section id="nytt" aria-labelledby="nytt-h" style="display:flex;flex-direction:column;gap:14px">
@@ -740,7 +743,7 @@ window.AVI={lang:'sv',m:null,ready:null};
       R.forEach(function(r){r.el.setAttribute('data-new',r.el.classList.contains('isnew')?'1':'0')});
       if(onlyNew){document.querySelectorAll('#feed li,#nylist li[data-date]').forEach(function(x){if(x.getAttribute('data-new')!=='1')x.hidden=true})}
       if(seenPrev){nh.hidden=false;nh.textContent='';var tot=n+nProd+nSec;
-        nh.appendChild(el('b',null,tot?tot+(tot===1?' ny sak':' nya saker')+' i din radar sedan '+sd(seenPrev):'Inget nytt i din radar sedan '+sd(seenPrev)));
+        nh.appendChild(el('b',null,tot?tot+(tot===1?' ny sak':' nya saker')+(mine.length?' i din radar':'')+' sedan '+sd(seenPrev):'Inget nytt'+(mine.length?' i din radar':'')+' sedan '+sd(seenPrev)));
         var cs=el('span','nsum');
         [[nSec,'Säkerhet','crit','#sakerhet'],[n,'Firmware','warn','#slapp'],[nProd,'Produktnyheter','auto','#kommande']].forEach(function(c){if(!c[0])return;var a=el('a','chip '+c[2],c[1]+' '+c[0]);a.href=c[3];cs.appendChild(a)});
         nh.appendChild(cs);
@@ -804,7 +807,7 @@ window.AVI={lang:'sv',m:null,ready:null};
         if(autoOpen&&nw&&OPN.indexOf(id)<0&&MQ.matches)cfSet(s,true)}
       function cnt(sel){return document.querySelectorAll(sel).length}
       function pl(k,a,b){return k+' '+(k===1?a:b)}
-      put('firmware',pl(cnt('#tb tr[data-m]:not([hidden])'),'rad','rader')+' i din radar',n);
+      put('firmware',pl(cnt('#tb tr[data-m]:not([hidden])'),'rad','rader')+(view==='min'&&mine.length?' i din radar':view==='alla'||view==='min'?' totalt':''),n);
       var ks=KV?KV.items.filter(function(i){return vis(i.m)}).length:0;
       put('sakerhet',pl(cnt('#sec li[data-m]:not([hidden])'),'säkerhetspost','säkerhetsposter')+(KV?' och '+pl(ks,'post','poster')+' i CISA:s lista':''),nSec);
       put('event','ISE 2–5 feb, Enterprise Connect 23–25 mars, InfoComm 16–18 juni',0);
