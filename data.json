@@ -316,7 +316,7 @@
    "m": "Cisco",
    "who": "Cisco<small>Room Bar, Room Bar Pro, Room Kit EQ, EQX, Room Kit Pro G2, Board Pro G3, Desk Pro G2. Äldre modeller under Utgående produkter</small>",
    "ver": "RoomOS 27.1.1.5",
-   "verNote": "Senast publicerad. Stöd per enhet för RoomOS 27 är inte verifierat.",
+   "verNote": "Senast publicerad. Stöd per enhet för RoomOS 27 är inte verifierat. För Teams Rooms-läge anger Cisco att Microsoft senast stöder RoomOS 27.0.1.5.",
    "date": "8 dec 2026",
    "dateNote": "",
    "st": "auto",
@@ -1306,7 +1306,7 @@
    "ver": "Room Screen v2 8.4.8",
    "verNote": "Room Screen v3 3.0.0.10 (utrullning från 18 jun 2026), Room Screen-appen 1.1.5 (12 aug 2026), Device Hub 3.54.0 (19 dec 2026), sensorintegration 1.0.14 (9 dec 2026)",
    "date": "Utrullning från 24 dec 2026",
-   "dateNote": "enligt Epturas sida, ännu inte påbörjad",
+   "dateNote": "enligt Epturas sida",
    "st": "auto",
    "src": "<a href=\"https://knowledge.eptura.com/Engage/Whats_New/Screens_and_devices\">Eptura screens and devices</a>",
    "sum": [
@@ -1708,7 +1708,16 @@
    "dateNote": "",
    "st": "auto",
    "src": "<a href=\"https://help.webex.com/en-us/article/u9dlxd/What%27s-new-in-Control-Hub\">Cisco, nyheter</a>, <a href=\"https://www.cisco.com/c/en/us/products/collateral/conferencing/webex-control-hub/datasheet-c78-740770.html\">Om tjänsten</a>",
-   "sum": null,
+   "sum": [
+    [
+     "nytt",
+     "December 2026: återanvändbara auktoriseringsprofiler för anslutningar till externa tjänster, och möjlighet att koppla godkända språkmodeller från tredje part till Webex."
+    ],
+    [
+     "drift",
+     "En systemgenererad grupp kan dölja användare från sökning utanför gruppen. Slido går att öppna från sidofältet i Webex-appen."
+    ]
+   ],
    "reviewed": false,
    "cloud": true
   },
@@ -3341,6 +3350,22 @@
    "date": "25 dec 2026",
    "st": "auto",
    "url": "https://download.lenovo.com/consumer/iot/m4cj923usa.html"
+  },
+  {
+   "m": "Poly",
+   "text": "Studio V52 och V72: VideoOS Lite 1.7.2 (480045)",
+   "sort": "2026-11-20",
+   "date": "20 nov 2026",
+   "st": "auto",
+   "url": "https://h30434.www3.hp.com/t5/Poly-Video-Conferencing-Knowledge-Base/Software-Poly-Studio-V52-amp-Poly-Studio-V72-1-7-2-480045/ta-p/9742466"
+  },
+  {
+   "m": "Eptura",
+   "text": "Room Screen v2 8.4.8",
+   "sort": "2026-12-24",
+   "date": "24 dec 2026",
+   "st": "auto",
+   "url": "https://knowledge.eptura.com/Engage/Whats_New/Screens_and_devices"
   }
  ],
  "security": [
@@ -4316,6 +4341,14 @@
   }
  ],
  "upcoming": [
+  {
+   "m": "Microsoft",
+   "product": "Teams Rooms: Facilitator och grupprum",
+   "status": "news",
+   "date": "2026-12-10",
+   "note": "Microsofts månadsinlägg tar upp Facilitator som för anteckningar i möten i rummet (public preview, Teams Rooms Pro), närhetsanslutning till Teams-evenemang, grupprum och betyg på möteskvalitet i Android-rum samt fler hälsosignaler för Android-rum i Pro Management Portal. Appversion och utrullningsdatum är inte lästa.",
+   "src": "<a href=\"https://techcommunity.microsoft.com/blog/microsoftteamsblog/whats-new-in-microsoft-teams--october---december-2026/4572650\">Microsoft Teams Blog</a>"
+  },
   {
    "m": "Logitech",
    "product": "Rally AI Camera",
