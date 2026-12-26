@@ -628,13 +628,13 @@
    "id": "lenovo-thinksmart",
    "g": "hw",
    "m": "Lenovo",
-   "who": "Lenovo<small>ThinkSmart Core Gen 2, Hub 3 och Tiny (BIOS)</small>",
+   "who": "Lenovo<small>ThinkSmart Core Gen 2, Core, Hub 3 och Tiny (BIOS)</small>",
    "ver": "Core Gen 2: BIOS M5JKT1BA",
-   "verNote": "Hub 3: M6VKT0FA. Tiny Kit: M5MKT0EA",
+   "verNote": "Hub 3: M6VKT0FA. Tiny Kit: M5MKT0EA. Core (första generationen): M4CKT23A, 25 dec 2026",
    "date": "11 dec 2026",
    "dateNote": "",
    "st": "auto",
-   "src": "<a href=\"https://smartsupport.lenovo.com/se/sv/products/smart/smart-collaboration/thinksmart-core-gen-2-teams/downloads/ds572540\">Lenovo, Core Gen 2</a>, <a href=\"https://smartsupport.lenovo.com/se/sv/products/smart/smart-collaboration/thinksmart-hub-3/downloads/ds583679\">Hub 3</a>, <a href=\"https://smartsupport.lenovo.com/se/sv/products/smart/smart-collaboration/thinksmart-tiny-kit/downloads/ds569839\">Tiny Kit</a>, <a href=\"https://download.lenovo.com/consumer/iot/m5jjy1busa.html\">Readme Core Gen 2</a>, <a href=\"https://download.lenovo.com/consumer/iot/m6vj90fusa.html\">Readme Hub 3</a>",
+   "src": "<a href=\"https://smartsupport.lenovo.com/se/sv/products/smart/smart-collaboration/thinksmart-core-gen-2-teams/downloads/ds572540\">Lenovo, Core Gen 2</a>, <a href=\"https://smartsupport.lenovo.com/se/sv/products/smart/smart-collaboration/thinksmart-hub-3/downloads/ds583679\">Hub 3</a>, <a href=\"https://smartsupport.lenovo.com/se/sv/products/smart/smart-collaboration/thinksmart-tiny-kit/downloads/ds569839\">Tiny Kit</a>, <a href=\"https://download.lenovo.com/consumer/iot/m5jjy1busa.html\">Readme Core Gen 2</a>, <a href=\"https://download.lenovo.com/consumer/iot/m6vj90fusa.html\">Readme Hub 3</a>, <a href=\"https://download.lenovo.com/consumer/iot/m4cj923usa.html\">Readme Core</a>",
    "sum": [
     [
      "sak",
@@ -643,6 +643,10 @@
     [
      "fix",
      "Hub 3, BIOS 1.15: bättre pekrespons i BIOS och rättningar för bland annat SSD-radering och USB-portar. Tiny Kits release note är inte läst."
+    ],
+    [
+     "sak",
+     "Core (första generationen), BIOS 1.35 (M4CKT23A, 25 dec): säkerhetsförbättringar för LEN-213045, LEN-213178, LEN-222322, LEN-221020, LEN-220443, LEN-231054 och LEN-231055."
     ]
    ],
    "reviewed": false
@@ -3329,9 +3333,37 @@
    "date": "dec 2026",
    "st": "auto",
    "url": "https://support.biamp.com/Biamp_Workplace/Workplace_Portals_and_Apps_Release_Notes/Biamp_Workplace_Tools_Desktop_App_Release_Notes"
+  },
+  {
+   "m": "Lenovo",
+   "text": "ThinkSmart Core BIOS M4CKT23A",
+   "sort": "2026-12-25",
+   "date": "25 dec 2026",
+   "st": "auto",
+   "url": "https://download.lenovo.com/consumer/iot/m4cj923usa.html"
   }
  ],
  "security": [
+  {
+   "m": "Lenovo",
+   "st": "auto",
+   "chip": "Hämtad från källan",
+   "title": "Lenovo ThinkSmart Core: BIOS 1.35 med säkerhetsrättningar",
+   "html": "BIOS 1.35 (M4CKT23A), 25 dec 2026, anger en förbättring mot LEN-213045, LEN-213178, LEN-222322, LEN-221020, LEN-220443, LEN-231054 och LEN-231055. <a href=\"https://download.lenovo.com/consumer/iot/m4cj923usa.html\" rel=\"noopener\">Lenovos readme</a>",
+   "detail": {
+    "date": "25 dec 2026",
+    "happened": "Lenovo har släppt BIOS 1.35 (M4CKT23A) för ThinkSmart Core. Readme-filen anger en förbättring mot säkerhetssårbarheterna LEN-213045, LEN-213178, LEN-222322, LEN-221020, LEN-220443, LEN-231054 och LEN-231055.",
+    "affects": "ThinkSmart Core (första generationen). Readme-filen anger inte vilka äldre BIOS-versioner som är sårbara.",
+    "action": "Uppdatera ThinkSmart Core till BIOS 1.35 (M4CKT23A) för att få säkerhetsrättningarna.",
+    "sources": [
+     {
+      "label": "Lenovo: readme för ThinkSmart Core BIOS",
+      "url": "https://download.lenovo.com/consumer/iot/m4cj923usa.html"
+     }
+    ],
+    "actionBy": "avradar"
+   }
+  },
   {
    "m": "Zoom",
    "st": "auto",
@@ -5266,9 +5298,9 @@
    "kind": "Rumsdator",
    "stream": "lenovo-thinksmart",
    "m": "Lenovo",
-   "ver": "BIOS M4CKT22A",
-   "date": "17 jul 2026",
-   "src": "<a href=\"https://smartsupport.lenovo.com/se/sv/products/smart/smart-collaboration/thinksmart-core-device-basic/downloads/ds551423\">Lenovo, BIOS</a>"
+   "ver": "BIOS M4CKT23A",
+   "date": "25 dec 2026",
+   "src": "<a href=\"https://download.lenovo.com/consumer/iot/m4cj923usa.html\">Lenovo, readme</a>"
   },
   {
    "name": "ThinkSmart One och One Pro",
