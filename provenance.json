@@ -1,7 +1,7 @@
 {
  "Barco|PHP CVE-2026-109618|cisa_kev": {
-  "attempted_date": "2026-12-25",
-  "fetched_date": "2026-12-25",
+  "attempted_date": "2026-12-26",
+  "fetched_date": "2026-12-26",
   "manufacturer": "Barco",
   "product": "PHP CVE-2026-109618",
   "release_date": "2026-10-26",
@@ -11,8 +11,8 @@
   "version": ""
  },
  "Barco|PHP CVE-2026-109619|cisa_kev": {
-  "attempted_date": "2026-12-25",
-  "fetched_date": "2026-12-25",
+  "attempted_date": "2026-12-26",
+  "fetched_date": "2026-12-26",
   "manufacturer": "Barco",
   "product": "PHP CVE-2026-109619",
   "release_date": "2026-10-26",
@@ -22,8 +22,8 @@
   "version": ""
  },
  "Cisco|BroadWorks CVE-2026-20320|cisa_kev": {
-  "attempted_date": "2026-12-25",
-  "fetched_date": "2026-12-25",
+  "attempted_date": "2026-12-26",
+  "fetched_date": "2026-12-26",
   "manufacturer": "Cisco",
   "product": "BroadWorks CVE-2026-20320",
   "release_date": "2026-11-10",
@@ -33,8 +33,8 @@
   "version": ""
  },
  "Cisco|Expressway Series CVE-2026-76466|cisa_kev": {
-  "attempted_date": "2026-12-25",
-  "fetched_date": "2026-12-25",
+  "attempted_date": "2026-12-26",
+  "fetched_date": "2026-12-26",
   "manufacturer": "Cisco",
   "product": "Expressway Series CVE-2026-76466",
   "release_date": "2026-11-20",
@@ -44,8 +44,8 @@
   "version": ""
  },
  "Cisco|Unified Communications Manager CVE-2026-20045|cisa_kev": {
-  "attempted_date": "2026-12-25",
-  "fetched_date": "2026-12-25",
+  "attempted_date": "2026-12-26",
+  "fetched_date": "2026-12-26",
   "manufacturer": "Cisco",
   "product": "Unified Communications Manager CVE-2026-20045",
   "release_date": "2026-01-21",
@@ -55,8 +55,8 @@
   "version": ""
  },
  "Cisco|Unified Communications Manager CVE-2026-20230|cisa_kev": {
-  "attempted_date": "2026-12-25",
-  "fetched_date": "2026-12-25",
+  "attempted_date": "2026-12-26",
+  "fetched_date": "2026-12-26",
   "manufacturer": "Cisco",
   "product": "Unified Communications Manager CVE-2026-20230",
   "release_date": "2026-06-25",
@@ -66,8 +66,8 @@
   "version": ""
  },
  "Crestron|Kernel CVE-2026-31431|cisa_kev": {
-  "attempted_date": "2026-12-25",
-  "fetched_date": "2026-12-25",
+  "attempted_date": "2026-12-26",
+  "fetched_date": "2026-12-26",
   "manufacturer": "Crestron",
   "product": "Kernel CVE-2026-31431",
   "release_date": "2026-05-01",
@@ -77,8 +77,8 @@
   "version": ""
  },
  "Crestron|Multiple Products CVE-2019-3929|cisa_kev": {
-  "attempted_date": "2026-12-25",
-  "fetched_date": "2026-12-25",
+  "attempted_date": "2026-12-26",
+  "fetched_date": "2026-12-26",
   "manufacturer": "Crestron",
   "product": "Multiple Products CVE-2019-3929",
   "release_date": "2022-04-15",
@@ -110,8 +110,8 @@
   "version": ""
  },
  "Jabra|Brotli CVE-2026-111497|cisa_kev": {
-  "attempted_date": "2026-12-25",
-  "fetched_date": "2026-12-25",
+  "attempted_date": "2026-12-26",
+  "fetched_date": "2026-12-26",
   "manufacturer": "Jabra",
   "product": "Brotli CVE-2026-111497",
   "release_date": "2026-10-27",
@@ -121,8 +121,8 @@
   "version": ""
  },
  "Neat|.NET Framework CVE-2026-142748|cisa_kev": {
-  "attempted_date": "2026-12-25",
-  "fetched_date": "2026-12-25",
+  "attempted_date": "2026-12-26",
+  "fetched_date": "2026-12-26",
   "manufacturer": "Neat",
   "product": ".NET Framework CVE-2026-142748",
   "release_date": "2026-12-09",
@@ -143,8 +143,8 @@
   "version": ""
  },
  "Newline|AS (23QAS)|tech_notes": {
-  "attempted_date": "2026-12-25",
-  "fetched_date": "2026-12-25",
+  "attempted_date": "2026-12-26",
+  "fetched_date": "2026-12-26",
   "manufacturer": "Newline",
   "product": "AS (23QAS)",
   "release_date": "2026-05-19",
@@ -154,8 +154,8 @@
   "version": "1.0.87"
  },
  "Newline|Atlas (20ER)|tech_notes": {
-  "attempted_date": "2026-12-25",
-  "fetched_date": "2026-12-25",
+  "attempted_date": "2026-12-26",
+  "fetched_date": "2026-12-26",
   "manufacturer": "Newline",
   "product": "Atlas (20ER)",
   "release_date": "2023-05-16",
@@ -165,8 +165,8 @@
   "version": "4.6.4"
  },
  "Newline|C-serien (C23)|tech_notes": {
-  "attempted_date": "2026-12-25",
-  "fetched_date": "2026-12-25",
+  "attempted_date": "2026-12-26",
+  "fetched_date": "2026-12-26",
   "manufacturer": "Newline",
   "product": "C-serien (C23)",
   "release_date": "2025-11-20",
@@ -176,8 +176,8 @@
   "version": "1.3.9"
  },
  "Newline|CA (23QCA)|tech_notes": {
-  "attempted_date": "2026-12-25",
-  "fetched_date": "2026-12-25",
+  "attempted_date": "2026-12-26",
+  "fetched_date": "2026-12-26",
   "manufacturer": "Newline",
   "product": "CA (23QCA)",
   "release_date": "2026-06-30",
@@ -187,8 +187,8 @@
   "version": "3.4.19"
  },
  "Newline|DSX (DSX26)|tech_notes": {
-  "attempted_date": "2026-12-25",
-  "fetched_date": "2026-12-25",
+  "attempted_date": "2026-12-26",
+  "fetched_date": "2026-12-26",
   "manufacturer": "Newline",
   "product": "DSX (DSX26)",
   "release_date": "2026-11-05",
@@ -198,8 +198,8 @@
   "version": "2.0.7"
  },
  "Newline|DV One+ (DV24Plus)|tech_notes": {
-  "attempted_date": "2026-12-25",
-  "fetched_date": "2026-12-25",
+  "attempted_date": "2026-12-26",
+  "fetched_date": "2026-12-26",
   "manufacturer": "Newline",
   "product": "DV One+ (DV24Plus)",
   "release_date": "2026-11-05",
@@ -209,8 +209,8 @@
   "version": "1.0.94"
  },
  "Newline|Elara (22Q)|tech_notes": {
-  "attempted_date": "2026-12-25",
-  "fetched_date": "2026-12-25",
+  "attempted_date": "2026-12-26",
+  "fetched_date": "2026-12-26",
   "manufacturer": "Newline",
   "product": "Elara (22Q)",
   "release_date": "2025-07-10",
@@ -220,8 +220,8 @@
   "version": "1.2.57"
  },
  "Newline|Elara Elite (26Q)|tech_notes": {
-  "attempted_date": "2026-12-25",
-  "fetched_date": "2026-12-25",
+  "attempted_date": "2026-12-26",
+  "fetched_date": "2026-12-26",
   "manufacturer": "Newline",
   "product": "Elara Elite (26Q)",
   "release_date": "2026-10-09",
@@ -231,8 +231,8 @@
   "version": "1.5.19"
  },
  "Newline|Elara Elite (26QELT)|tech_notes": {
-  "attempted_date": "2026-12-25",
-  "fetched_date": "2026-12-25",
+  "attempted_date": "2026-12-26",
+  "fetched_date": "2026-12-26",
   "manufacturer": "Newline",
   "product": "Elara Elite (26QELT)",
   "release_date": "2026-08-17",
@@ -242,8 +242,8 @@
   "version": "1.4.29"
  },
  "Newline|Elara Pro (23QCA+)|tech_notes": {
-  "attempted_date": "2026-12-25",
-  "fetched_date": "2026-12-25",
+  "attempted_date": "2026-12-26",
+  "fetched_date": "2026-12-26",
   "manufacturer": "Newline",
   "product": "Elara Pro (23QCA+)",
   "release_date": "2026-11-03",
@@ -253,8 +253,8 @@
   "version": "3.5.13"
  },
  "Newline|Flex (AIO2721)|tech_notes": {
-  "attempted_date": "2026-12-25",
-  "fetched_date": "2026-12-25",
+  "attempted_date": "2026-12-26",
+  "fetched_date": "2026-12-26",
   "manufacturer": "Newline",
   "product": "Flex (AIO2721)",
   "release_date": "2021-10-05",
@@ -264,8 +264,8 @@
   "version": "M03"
  },
  "Newline|Lyra (21Q 4 GB)|tech_notes": {
-  "attempted_date": "2026-12-25",
-  "fetched_date": "2026-12-25",
+  "attempted_date": "2026-12-26",
+  "fetched_date": "2026-12-26",
   "manufacturer": "Newline",
   "product": "Lyra (21Q 4 GB)",
   "release_date": "2026-10-15",
@@ -275,8 +275,8 @@
   "version": "1.2.77"
  },
  "Newline|Lyra (21Q 8 GB)|tech_notes": {
-  "attempted_date": "2026-12-25",
-  "fetched_date": "2026-12-25",
+  "attempted_date": "2026-12-26",
+  "fetched_date": "2026-12-26",
   "manufacturer": "Newline",
   "product": "Lyra (21Q 8 GB)",
   "release_date": "2025-02-10",
@@ -286,8 +286,8 @@
   "version": "1.2.49"
  },
  "Newline|Lyra Pro (23QA)|tech_notes": {
-  "attempted_date": "2026-12-25",
-  "fetched_date": "2026-12-25",
+  "attempted_date": "2026-12-26",
+  "fetched_date": "2026-12-26",
   "manufacturer": "Newline",
   "product": "Lyra Pro (23QA)",
   "release_date": null,
@@ -297,8 +297,8 @@
   "version": "2.4.37"
  },
  "Newline|Mira (20HO)|tech_notes": {
-  "attempted_date": "2026-12-25",
-  "fetched_date": "2026-12-25",
+  "attempted_date": "2026-12-26",
+  "fetched_date": "2026-12-26",
   "manufacturer": "Newline",
   "product": "Mira (20HO)",
   "release_date": "2023-05-16",
@@ -308,8 +308,8 @@
   "version": "4.6.4"
  },
  "Newline|Naos (20UP)|tech_notes": {
-  "attempted_date": "2026-12-25",
-  "fetched_date": "2026-12-25",
+  "attempted_date": "2026-12-26",
+  "fetched_date": "2026-12-26",
   "manufacturer": "Newline",
   "product": "Naos (20UP)",
   "release_date": "2023-05-16",
@@ -319,8 +319,8 @@
   "version": "4.6.4"
  },
  "Newline|Naos+ (21IP)|tech_notes": {
-  "attempted_date": "2026-12-25",
-  "fetched_date": "2026-12-25",
+  "attempted_date": "2026-12-26",
+  "fetched_date": "2026-12-26",
   "manufacturer": "Newline",
   "product": "Naos+ (21IP)",
   "release_date": "2024-08-14",
@@ -330,8 +330,8 @@
   "version": "4.8"
  },
  "Newline|OPS EDLA (3588)|tech_notes": {
-  "attempted_date": "2026-12-25",
-  "fetched_date": "2026-12-25",
+  "attempted_date": "2026-12-26",
+  "fetched_date": "2026-12-26",
   "manufacturer": "Newline",
   "product": "OPS EDLA (3588)",
   "release_date": "2026-12-21",
@@ -341,8 +341,8 @@
   "version": "1.1.18"
  },
  "Newline|OPS EDLA (WB7611A)|tech_notes": {
-  "attempted_date": "2026-12-25",
-  "fetched_date": "2026-12-25",
+  "attempted_date": "2026-12-26",
+  "fetched_date": "2026-12-26",
   "manufacturer": "Newline",
   "product": "OPS EDLA (WB7611A)",
   "release_date": "2025-12-04",
@@ -352,8 +352,8 @@
   "version": "1.1.8"
  },
  "Newline|RS+ (19RS)|tech_notes": {
-  "attempted_date": "2026-12-25",
-  "fetched_date": "2026-12-25",
+  "attempted_date": "2026-12-26",
+  "fetched_date": "2026-12-26",
   "manufacturer": "Newline",
   "product": "RS+ (19RS)",
   "release_date": "2023-06-29",
@@ -363,8 +363,8 @@
   "version": "1.6.22"
  },
  "Newline|S-serien (S23)|tech_notes": {
-  "attempted_date": "2026-12-25",
-  "fetched_date": "2026-12-25",
+  "attempted_date": "2026-12-26",
+  "fetched_date": "2026-12-26",
   "manufacturer": "Newline",
   "product": "S-serien (S23)",
   "release_date": "2025-08-05",
@@ -374,8 +374,8 @@
   "version": "0.0.33"
  },
  "Newline|S-serien (S26)|tech_notes": {
-  "attempted_date": "2026-12-25",
-  "fetched_date": "2026-12-25",
+  "attempted_date": "2026-12-26",
+  "fetched_date": "2026-12-26",
   "manufacturer": "Newline",
   "product": "S-serien (S26)",
   "release_date": "2026-11-23",
@@ -385,8 +385,8 @@
   "version": "1.2.7"
  },
  "Newline|STV+ (STV24Plus)|tech_notes": {
-  "attempted_date": "2026-12-25",
-  "fetched_date": "2026-12-25",
+  "attempted_date": "2026-12-26",
+  "fetched_date": "2026-12-26",
   "manufacturer": "Newline",
   "product": "STV+ (STV24Plus)",
   "release_date": "2026-10-09",
@@ -396,8 +396,8 @@
   "version": "2.0.16"
  },
  "Newline|Vega (22Z)|tech_notes": {
-  "attempted_date": "2026-12-25",
-  "fetched_date": "2026-12-25",
+  "attempted_date": "2026-12-26",
+  "fetched_date": "2026-12-26",
   "manufacturer": "Newline",
   "product": "Vega (22Z)",
   "release_date": "2024-02-19",
@@ -407,8 +407,8 @@
   "version": "1.2.43"
  },
  "Newline|Vega Pro (Z24)|tech_notes": {
-  "attempted_date": "2026-12-25",
-  "fetched_date": "2026-12-25",
+  "attempted_date": "2026-12-26",
+  "fetched_date": "2026-12-26",
   "manufacturer": "Newline",
   "product": "Vega Pro (Z24)",
   "release_date": "2026-07-23",
@@ -418,8 +418,8 @@
   "version": "1.1.64"
  },
  "Newline|XRT (XRT26)|tech_notes": {
-  "attempted_date": "2026-12-25",
-  "fetched_date": "2026-12-25",
+  "attempted_date": "2026-12-26",
+  "fetched_date": "2026-12-26",
   "manufacturer": "Newline",
   "product": "XRT (XRT26)",
   "release_date": "2026-11-05",
@@ -429,8 +429,8 @@
   "version": "1.0.15"
  },
  "Poly|Multiple Chipsets CVE-2026-21385|cisa_kev": {
-  "attempted_date": "2026-12-25",
-  "fetched_date": "2026-12-25",
+  "attempted_date": "2026-12-26",
+  "fetched_date": "2026-12-26",
   "manufacturer": "Poly",
   "product": "Multiple Chipsets CVE-2026-21385",
   "release_date": "2026-03-03",
@@ -440,8 +440,8 @@
   "version": ""
  },
  "Poly|Runtime CVE-2025-48543|cisa_kev": {
-  "attempted_date": "2026-12-25",
-  "fetched_date": "2026-12-25",
+  "attempted_date": "2026-12-26",
+  "fetched_date": "2026-12-26",
   "manufacturer": "Poly",
   "product": "Runtime CVE-2025-48543",
   "release_date": "2025-09-04",
@@ -451,8 +451,8 @@
   "version": ""
  },
  "Samsung|MagicINFO 9 Server CVE-2024-7399|cisa_kev": {
-  "attempted_date": "2026-12-25",
-  "fetched_date": "2026-12-25",
+  "attempted_date": "2026-12-26",
+  "fetched_date": "2026-12-26",
   "manufacturer": "Samsung",
   "product": "MagicINFO 9 Server CVE-2024-7399",
   "release_date": "2026-04-24",
@@ -462,8 +462,8 @@
   "version": ""
  },
  "Samsung|MagicINFO 9 Server CVE-2025-4632|cisa_kev": {
-  "attempted_date": "2026-12-25",
-  "fetched_date": "2026-12-25",
+  "attempted_date": "2026-12-26",
+  "fetched_date": "2026-12-26",
   "manufacturer": "Samsung",
   "product": "MagicINFO 9 Server CVE-2025-4632",
   "release_date": "2025-05-22",
@@ -473,8 +473,8 @@
   "version": ""
  },
  "Shure|ANIUSB-C|firmware_archive": {
-  "attempted_date": "2026-12-25",
-  "fetched_date": "2026-12-25",
+  "attempted_date": "2026-12-26",
+  "fetched_date": "2026-12-26",
   "manufacturer": "Shure",
   "product": "ANIUSB-C",
   "release_date": "2026-11-23",
@@ -484,8 +484,8 @@
   "version": "6.11.0"
  },
  "Shure|ANIUSB-MATRIX|firmware_archive": {
-  "attempted_date": "2026-12-25",
-  "fetched_date": "2026-12-25",
+  "attempted_date": "2026-12-26",
+  "fetched_date": "2026-12-26",
   "manufacturer": "Shure",
   "product": "ANIUSB-MATRIX",
   "release_date": "2026-09-23",
@@ -495,8 +495,8 @@
   "version": "6.11.0"
  },
  "Shure|Designer|firmware_archive": {
-  "attempted_date": "2026-12-25",
-  "fetched_date": "2026-12-25",
+  "attempted_date": "2026-12-26",
+  "fetched_date": "2026-12-26",
   "manufacturer": "Shure",
   "product": "Designer",
   "release_date": "2026-10-16",
@@ -506,8 +506,8 @@
   "version": "6.11.0"
  },
  "Shure|IntelliMix Bar Pro Kit|firmware_archive": {
-  "attempted_date": "2026-12-25",
-  "fetched_date": "2026-12-25",
+  "attempted_date": "2026-12-26",
+  "fetched_date": "2026-12-26",
   "manufacturer": "Shure",
   "product": "IntelliMix Bar Pro Kit",
   "release_date": "2026-11-09",
@@ -517,8 +517,8 @@
   "version": "1.5.0"
  },
  "Shure|IntelliMix® Room|firmware_archive": {
-  "attempted_date": "2026-12-25",
-  "fetched_date": "2026-12-25",
+  "attempted_date": "2026-12-26",
+  "fetched_date": "2026-12-26",
   "manufacturer": "Shure",
   "product": "IntelliMix® Room",
   "release_date": "2026-10-16",
@@ -528,8 +528,8 @@
   "version": "6.11.0"
  },
  "Shure|MXA320|firmware_archive": {
-  "attempted_date": "2026-12-25",
-  "fetched_date": "2026-12-25",
+  "attempted_date": "2026-12-26",
+  "fetched_date": "2026-12-26",
   "manufacturer": "Shure",
   "product": "MXA320",
   "release_date": "2026-09-23",
@@ -539,8 +539,8 @@
   "version": "6.11.0"
  },
  "Shure|MXA710|firmware_archive": {
-  "attempted_date": "2026-12-25",
-  "fetched_date": "2026-12-25",
+  "attempted_date": "2026-12-26",
+  "fetched_date": "2026-12-26",
   "manufacturer": "Shure",
   "product": "MXA710",
   "release_date": "2026-09-23",
@@ -550,8 +550,8 @@
   "version": "6.11.0"
  },
  "Shure|MXA901|firmware_archive": {
-  "attempted_date": "2026-12-25",
-  "fetched_date": "2026-12-25",
+  "attempted_date": "2026-12-26",
+  "fetched_date": "2026-12-26",
   "manufacturer": "Shure",
   "product": "MXA901",
   "release_date": "2026-09-23",
@@ -561,8 +561,8 @@
   "version": "6.11.0"
  },
  "Shure|MXA902|firmware_archive": {
-  "attempted_date": "2026-12-25",
-  "fetched_date": "2026-12-25",
+  "attempted_date": "2026-12-26",
+  "fetched_date": "2026-12-26",
   "manufacturer": "Shure",
   "product": "MXA902",
   "release_date": "2026-11-23",
@@ -572,8 +572,8 @@
   "version": "6.11.0.97"
  },
  "Shure|MXA920|firmware_archive": {
-  "attempted_date": "2026-12-25",
-  "fetched_date": "2026-12-25",
+  "attempted_date": "2026-12-26",
+  "fetched_date": "2026-12-26",
   "manufacturer": "Shure",
   "product": "MXA920",
   "release_date": "2026-09-23",
@@ -583,8 +583,8 @@
   "version": "6.11.0"
  },
  "Shure|MXA925|firmware_archive": {
-  "attempted_date": "2026-12-25",
-  "fetched_date": "2026-12-25",
+  "attempted_date": "2026-12-26",
+  "fetched_date": "2026-12-26",
   "manufacturer": "Shure",
   "product": "MXA925",
   "release_date": "2026-10-16",
@@ -594,8 +594,8 @@
   "version": "6.11.0"
  },
  "Shure|MXN-5|firmware_archive": {
-  "attempted_date": "2026-12-25",
-  "fetched_date": "2026-12-25",
+  "attempted_date": "2026-12-26",
+  "fetched_date": "2026-12-26",
   "manufacturer": "Shure",
   "product": "MXN-5",
   "release_date": "2026-12-01",
@@ -605,8 +605,8 @@
   "version": "6.11.0"
  },
  "Shure|MXN-6|firmware_archive": {
-  "attempted_date": "2026-12-25",
-  "fetched_date": "2026-12-25",
+  "attempted_date": "2026-12-26",
+  "fetched_date": "2026-12-26",
   "manufacturer": "Shure",
   "product": "MXN-6",
   "release_date": "2026-11-23",
@@ -616,8 +616,8 @@
   "version": "6.11.0.89"
  },
  "Shure|MXN-AMP|firmware_archive": {
-  "attempted_date": "2026-12-25",
-  "fetched_date": "2026-12-25",
+  "attempted_date": "2026-12-26",
+  "fetched_date": "2026-12-26",
   "manufacturer": "Shure",
   "product": "MXN-AMP",
   "release_date": "2026-11-23",
@@ -627,8 +627,8 @@
   "version": "6.11.0.53"
  },
  "Shure|MXN5W-C Networked Loudspeaker|firmware_archive": {
-  "attempted_date": "2026-12-25",
-  "fetched_date": "2026-12-25",
+  "attempted_date": "2026-12-26",
+  "fetched_date": "2026-12-26",
   "manufacturer": "Shure",
   "product": "MXN5W-C Networked Loudspeaker",
   "release_date": "2026-09-23",
@@ -638,8 +638,8 @@
   "version": "6.11.0"
  },
  "Shure|P300-IMX IntelliMix Audio Conferencing Processor|firmware_archive": {
-  "attempted_date": "2026-12-25",
-  "fetched_date": "2026-12-25",
+  "attempted_date": "2026-12-26",
+  "fetched_date": "2026-12-26",
   "manufacturer": "Shure",
   "product": "P300-IMX IntelliMix Audio Conferencing Processor",
   "release_date": "2026-10-16",
@@ -649,8 +649,8 @@
   "version": "6.11.0"
  },
  "Shure|P300-V2-IMX IntelliMix Audio Conferencing Processor|firmware_archive": {
-  "attempted_date": "2026-12-25",
-  "fetched_date": "2026-12-25",
+  "attempted_date": "2026-12-26",
+  "fetched_date": "2026-12-26",
   "manufacturer": "Shure",
   "product": "P300-V2-IMX IntelliMix Audio Conferencing Processor",
   "release_date": "2026-10-16",
@@ -660,8 +660,8 @@
   "version": "6.11.0"
  },
  "Smartsign|Windows CVE-2026-105519|cisa_kev": {
-  "attempted_date": "2026-12-25",
-  "fetched_date": "2026-12-25",
+  "attempted_date": "2026-12-26",
+  "fetched_date": "2026-12-26",
   "manufacturer": "Smartsign",
   "product": "Windows CVE-2026-105519",
   "release_date": "2026-12-10",
@@ -671,8 +671,8 @@
   "version": ""
  },
  "Yealink|CP960 (USB-läge)|firmware_list": {
-  "attempted_date": "2026-12-25",
-  "fetched_date": "2026-12-25",
+  "attempted_date": "2026-12-26",
+  "fetched_date": "2026-12-26",
   "manufacturer": "Yealink",
   "product": "CP960 (USB-läge)",
   "release_date": "2025-10-13",
@@ -682,8 +682,8 @@
   "version": "73.20.0.30"
  },
  "Yealink|CP960 UVC Zoom Rooms Kit|firmware_list": {
-  "attempted_date": "2026-12-25",
-  "fetched_date": "2026-12-25",
+  "attempted_date": "2026-12-26",
+  "fetched_date": "2026-12-26",
   "manufacturer": "Yealink",
   "product": "CP960 UVC Zoom Rooms Kit",
   "release_date": "2025-10-13",
@@ -693,8 +693,8 @@
   "version": "73.30.0.60"
  },
  "Yealink|CTP18|firmware_list": {
-  "attempted_date": "2026-12-25",
-  "fetched_date": "2026-12-25",
+  "attempted_date": "2026-12-26",
+  "fetched_date": "2026-12-26",
   "manufacturer": "Yealink",
   "product": "CTP18",
   "release_date": "2026-10-08",
@@ -704,8 +704,8 @@
   "version": "137.320.0.127"
  },
  "Yealink|CTP20|firmware_list": {
-  "attempted_date": "2026-12-25",
-  "fetched_date": "2026-12-25",
+  "attempted_date": "2026-12-26",
+  "fetched_date": "2026-12-26",
   "manufacturer": "Yealink",
   "product": "CTP20",
   "release_date": "2025-10-13",
@@ -715,8 +715,8 @@
   "version": "85.354.0.10"
  },
  "Yealink|CTP25|firmware_list": {
-  "attempted_date": "2026-12-25",
-  "fetched_date": "2026-12-25",
+  "attempted_date": "2026-12-26",
+  "fetched_date": "2026-12-26",
   "manufacturer": "Yealink",
   "product": "CTP25",
   "release_date": "2026-09-14",
@@ -726,8 +726,8 @@
   "version": "311.320.0.122"
  },
  "Yealink|Device Management CVE-2021-27561|cisa_kev": {
-  "attempted_date": "2026-12-25",
-  "fetched_date": "2026-12-25",
+  "attempted_date": "2026-12-26",
+  "fetched_date": "2026-12-26",
   "manufacturer": "Yealink",
   "product": "Device Management CVE-2021-27561",
   "release_date": "2021-11-03",
@@ -737,8 +737,8 @@
   "version": ""
  },
  "Yealink|ETV|firmware_list": {
-  "attempted_date": "2026-12-25",
-  "fetched_date": "2026-12-25",
+  "attempted_date": "2026-12-26",
+  "fetched_date": "2026-12-26",
   "manufacturer": "Yealink",
   "product": "ETV",
   "release_date": "2025-10-10",
@@ -748,8 +748,8 @@
   "version": "285.310.0.30"
  },
  "Yealink|MSpeaker II|firmware_list": {
-  "attempted_date": "2026-12-25",
-  "fetched_date": "2026-12-25",
+  "attempted_date": "2026-12-26",
+  "fetched_date": "2026-12-26",
   "manufacturer": "Yealink",
   "product": "MSpeaker II",
   "release_date": "2025-10-13",
@@ -759,8 +759,8 @@
   "version": "98.423.0.17"
  },
  "Yealink|MSpeech|firmware_list": {
-  "attempted_date": "2026-12-25",
-  "fetched_date": "2026-12-25",
+  "attempted_date": "2026-12-26",
+  "fetched_date": "2026-12-26",
   "manufacturer": "Yealink",
   "product": "MSpeech",
   "release_date": "2025-10-13",
@@ -770,8 +770,8 @@
   "version": "136.410.0.60"
  },
  "Yealink|MTouch II|firmware_list": {
-  "attempted_date": "2026-12-25",
-  "fetched_date": "2026-12-25",
+  "attempted_date": "2026-12-26",
+  "fetched_date": "2026-12-26",
   "manufacturer": "Yealink",
   "product": "MTouch II",
   "release_date": "2025-12-22",
@@ -781,8 +781,8 @@
   "version": "126.424.0.40"
  },
  "Yealink|MTouch Plus / E2 / MShare E2|firmware_list": {
-  "attempted_date": "2026-12-25",
-  "fetched_date": "2026-12-25",
+  "attempted_date": "2026-12-26",
+  "fetched_date": "2026-12-26",
   "manufacturer": "Yealink",
   "product": "MTouch Plus / E2 / MShare E2",
   "release_date": "2026-09-14",
@@ -792,8 +792,8 @@
   "version": "282.440.0.5"
  },
  "Yealink|MTouch Plus-EXT|firmware_list": {
-  "attempted_date": "2026-12-25",
-  "fetched_date": "2026-12-25",
+  "attempted_date": "2026-12-26",
+  "fetched_date": "2026-12-26",
   "manufacturer": "Yealink",
   "product": "MTouch Plus-EXT",
   "release_date": "2025-12-03",
@@ -803,8 +803,8 @@
   "version": "291.320.0.5"
  },
  "Yealink|MTouch Plus-MB|firmware_list": {
-  "attempted_date": "2026-12-25",
-  "fetched_date": "2026-12-25",
+  "attempted_date": "2026-12-26",
+  "fetched_date": "2026-12-26",
   "manufacturer": "Yealink",
   "product": "MTouch Plus-MB",
   "release_date": "2026-04-08",
@@ -814,8 +814,8 @@
   "version": "282.435.0.40"
  },
  "Yealink|MeetingBar A10|firmware_list": {
-  "attempted_date": "2026-12-25",
-  "fetched_date": "2026-12-25",
+  "attempted_date": "2026-12-26",
+  "fetched_date": "2026-12-26",
   "manufacturer": "Yealink",
   "product": "MeetingBar A10",
   "release_date": "2026-04-15",
@@ -825,8 +825,8 @@
   "version": "278.320.0.86"
  },
  "Yealink|MeetingBar A20|firmware_list": {
-  "attempted_date": "2026-12-25",
-  "fetched_date": "2026-12-25",
+  "attempted_date": "2026-12-26",
+  "fetched_date": "2026-12-26",
   "manufacturer": "Yealink",
   "product": "MeetingBar A20",
   "release_date": "2026-02-09",
@@ -836,8 +836,8 @@
   "version": "133.320.0.140"
  },
  "Yealink|MeetingBar A25|firmware_list": {
-  "attempted_date": "2026-12-25",
-  "fetched_date": "2026-12-25",
+  "attempted_date": "2026-12-26",
+  "fetched_date": "2026-12-26",
   "manufacturer": "Yealink",
   "product": "MeetingBar A25",
   "release_date": "2026-03-06",
@@ -847,8 +847,8 @@
   "version": "346.320.0.32"
  },
  "Yealink|MeetingBar A30|firmware_list": {
-  "attempted_date": "2026-12-25",
-  "fetched_date": "2026-12-25",
+  "attempted_date": "2026-12-26",
+  "fetched_date": "2026-12-26",
   "manufacturer": "Yealink",
   "product": "MeetingBar A30",
   "release_date": "2026-02-09",
@@ -858,8 +858,8 @@
   "version": "133.320.0.140"
  },
  "Yealink|MeetingBar A40|firmware_list": {
-  "attempted_date": "2026-12-25",
-  "fetched_date": "2026-12-25",
+  "attempted_date": "2026-12-26",
+  "fetched_date": "2026-12-26",
   "manufacturer": "Yealink",
   "product": "MeetingBar A40",
   "release_date": "2026-09-11",
@@ -869,8 +869,8 @@
   "version": "289.320.0.94"
  },
  "Yealink|MeetingBar A50|firmware_list": {
-  "attempted_date": "2026-12-25",
-  "fetched_date": "2026-12-25",
+  "attempted_date": "2026-12-26",
+  "fetched_date": "2026-12-26",
   "manufacturer": "Yealink",
   "product": "MeetingBar A50",
   "release_date": "2026-09-14",
@@ -880,8 +880,8 @@
   "version": "323.320.0.71"
  },
  "Yealink|MeetingBoard (Windows)|firmware_list": {
-  "attempted_date": "2026-12-25",
-  "fetched_date": "2026-12-25",
+  "attempted_date": "2026-12-26",
+  "fetched_date": "2026-12-26",
   "manufacturer": "Yealink",
   "product": "MeetingBoard (Windows)",
   "release_date": "2026-03-13",
@@ -891,8 +891,8 @@
   "version": "155.15.1.122"
  },
  "Yealink|MeetingBoard Pro|firmware_list": {
-  "attempted_date": "2026-12-25",
-  "fetched_date": "2026-12-25",
+  "attempted_date": "2026-12-26",
+  "fetched_date": "2026-12-26",
   "manufacturer": "Yealink",
   "product": "MeetingBoard Pro",
   "release_date": "2026-09-18",
@@ -902,8 +902,8 @@
   "version": "331.320.0.64"
  },
  "Yealink|MeetingBoard|firmware_list": {
-  "attempted_date": "2026-12-25",
-  "fetched_date": "2026-12-25",
+  "attempted_date": "2026-12-26",
+  "fetched_date": "2026-12-26",
   "manufacturer": "Yealink",
   "product": "MeetingBoard",
   "release_date": "2026-02-12",
@@ -913,8 +913,8 @@
   "version": "155.15.0.120"
  },
  "Yealink|MeetingDisplay|firmware_list": {
-  "attempted_date": "2026-12-25",
-  "fetched_date": "2026-12-25",
+  "attempted_date": "2026-12-26",
+  "fetched_date": "2026-12-26",
   "manufacturer": "Yealink",
   "product": "MeetingDisplay",
   "release_date": "2026-06-08",
@@ -924,8 +924,8 @@
   "version": "332.320.0.26"
  },
  "Yealink|MeetingEye 400 Pro|firmware_list": {
-  "attempted_date": "2026-12-25",
-  "fetched_date": "2026-12-25",
+  "attempted_date": "2026-12-26",
+  "fetched_date": "2026-12-26",
   "manufacturer": "Yealink",
   "product": "MeetingEye 400 Pro",
   "release_date": "2025-10-13",
@@ -935,8 +935,8 @@
   "version": "133.320.1.55"
  },
  "Yealink|MeetingEye 400|firmware_list": {
-  "attempted_date": "2026-12-25",
-  "fetched_date": "2026-12-25",
+  "attempted_date": "2026-12-26",
+  "fetched_date": "2026-12-26",
   "manufacturer": "Yealink",
   "product": "MeetingEye 400",
   "release_date": "2025-10-13",
@@ -946,8 +946,8 @@
   "version": "120.352.0.35"
  },
  "Yealink|MeetingEye 500 (M500)|firmware_list": {
-  "attempted_date": "2026-12-25",
-  "fetched_date": "2026-12-25",
+  "attempted_date": "2026-12-26",
+  "fetched_date": "2026-12-26",
   "manufacturer": "Yealink",
   "product": "MeetingEye 500 (M500)",
   "release_date": "2026-10-10",
@@ -957,8 +957,8 @@
   "version": "280.320.0.130"
  },
  "Yealink|MeetingEye 600|firmware_list": {
-  "attempted_date": "2026-12-25",
-  "fetched_date": "2026-12-25",
+  "attempted_date": "2026-12-26",
+  "fetched_date": "2026-12-26",
   "manufacturer": "Yealink",
   "product": "MeetingEye 600",
   "release_date": "2025-10-13",
@@ -968,8 +968,8 @@
   "version": "120.352.0.35"
  },
  "Yealink|MeetingEye 800|firmware_list": {
-  "attempted_date": "2026-12-25",
-  "fetched_date": "2026-12-25",
+  "attempted_date": "2026-12-26",
+  "fetched_date": "2026-12-26",
   "manufacturer": "Yealink",
   "product": "MeetingEye 800",
   "release_date": "2025-10-13",
@@ -979,8 +979,8 @@
   "version": "129.320.1.55"
  },
  "Yealink|RoomCast E2|firmware_list": {
-  "attempted_date": "2026-12-25",
-  "fetched_date": "2026-12-25",
+  "attempted_date": "2026-12-26",
+  "fetched_date": "2026-12-26",
   "manufacturer": "Yealink",
   "product": "RoomCast E2",
   "release_date": "2025-11-19",
@@ -990,8 +990,8 @@
   "version": "333.320.0.17"
  },
  "Yealink|RoomCast for Zoom Rooms|firmware_list": {
-  "attempted_date": "2026-12-25",
-  "fetched_date": "2026-12-25",
+  "attempted_date": "2026-12-26",
+  "fetched_date": "2026-12-26",
   "manufacturer": "Yealink",
   "product": "RoomCast for Zoom Rooms",
   "release_date": "2025-10-10",
@@ -1001,8 +1001,8 @@
   "version": "144.30.0.12"
  },
  "Yealink|RoomCast|firmware_list": {
-  "attempted_date": "2026-12-25",
-  "fetched_date": "2026-12-25",
+  "attempted_date": "2026-12-26",
+  "fetched_date": "2026-12-26",
   "manufacturer": "Yealink",
   "product": "RoomCast",
   "release_date": "2025-11-04",
@@ -1012,8 +1012,8 @@
   "version": "144.320.1.5"
  },
  "Yealink|RoomPanel E2|firmware_list": {
-  "attempted_date": "2026-12-25",
-  "fetched_date": "2026-12-25",
+  "attempted_date": "2026-12-26",
+  "fetched_date": "2026-12-26",
   "manufacturer": "Yealink",
   "product": "RoomPanel E2",
   "release_date": "2026-12-21",
@@ -1023,8 +1023,8 @@
   "version": "324.520.0.45"
  },
  "Yealink|RoomPanel Plus E2|firmware_list": {
-  "attempted_date": "2026-12-25",
-  "fetched_date": "2026-12-25",
+  "attempted_date": "2026-12-26",
+  "fetched_date": "2026-12-26",
   "manufacturer": "Yealink",
   "product": "RoomPanel Plus E2",
   "release_date": "2026-07-13",
@@ -1034,8 +1034,8 @@
   "version": "324.520.0.35"
  },
  "Yealink|RoomPanel Plus|firmware_list": {
-  "attempted_date": "2026-12-25",
-  "fetched_date": "2026-12-25",
+  "attempted_date": "2026-12-26",
+  "fetched_date": "2026-12-26",
   "manufacturer": "Yealink",
   "product": "RoomPanel Plus",
   "release_date": "2026-12-21",
@@ -1045,8 +1045,8 @@
   "version": "269.520.0.65"
  },
  "Yealink|RoomPanel|firmware_list": {
-  "attempted_date": "2026-12-25",
-  "fetched_date": "2026-12-25",
+  "attempted_date": "2026-12-26",
+  "fetched_date": "2026-12-26",
   "manufacturer": "Yealink",
   "product": "RoomPanel",
   "release_date": "2026-12-21",
@@ -1056,8 +1056,8 @@
   "version": "147.520.0.70"
  },
  "Yealink|RoomSensor Pro|firmware_list": {
-  "attempted_date": "2026-12-25",
-  "fetched_date": "2026-12-25",
+  "attempted_date": "2026-12-26",
+  "fetched_date": "2026-12-26",
   "manufacturer": "Yealink",
   "product": "RoomSensor Pro",
   "release_date": "2026-11-27",
@@ -1067,8 +1067,8 @@
   "version": "284.510.0.35"
  },
  "Yealink|RoomSensor|firmware_list": {
-  "attempted_date": "2026-12-25",
-  "fetched_date": "2026-12-25",
+  "attempted_date": "2026-12-26",
+  "fetched_date": "2026-12-26",
   "manufacturer": "Yealink",
   "product": "RoomSensor",
   "release_date": "2025-10-10",
@@ -1078,8 +1078,8 @@
   "version": "8.510.0.60"
  },
  "Yealink|UVC40|firmware_list": {
-  "attempted_date": "2026-12-25",
-  "fetched_date": "2026-12-25",
+  "attempted_date": "2026-12-26",
+  "fetched_date": "2026-12-26",
   "manufacturer": "Yealink",
   "product": "UVC40",
   "release_date": "2025-10-13",
@@ -1089,8 +1089,8 @@
   "version": "128.423.0.60"
  },
  "Yealink|UVC50|firmware_list": {
-  "attempted_date": "2026-12-25",
-  "fetched_date": "2026-12-25",
+  "attempted_date": "2026-12-26",
+  "fetched_date": "2026-12-26",
   "manufacturer": "Yealink",
   "product": "UVC50",
   "release_date": "2025-10-13",
@@ -1100,8 +1100,8 @@
   "version": "92.422.0.15"
  },
  "Yealink|UVC80|firmware_list": {
-  "attempted_date": "2026-12-25",
-  "fetched_date": "2026-12-25",
+  "attempted_date": "2026-12-26",
+  "fetched_date": "2026-12-26",
   "manufacturer": "Yealink",
   "product": "UVC80",
   "release_date": "2025-10-13",
@@ -1111,8 +1111,8 @@
   "version": "92.422.0.15"
  },
  "Yealink|UVC84|firmware_list": {
-  "attempted_date": "2026-12-25",
-  "fetched_date": "2026-12-25",
+  "attempted_date": "2026-12-26",
+  "fetched_date": "2026-12-26",
   "manufacturer": "Yealink",
   "product": "UVC84",
   "release_date": "2025-10-13",
@@ -1122,8 +1122,8 @@
   "version": "262.434.0.25"
  },
  "Yealink|VC200-E|firmware_list": {
-  "attempted_date": "2026-12-25",
-  "fetched_date": "2026-12-25",
+  "attempted_date": "2026-12-26",
+  "fetched_date": "2026-12-26",
   "manufacturer": "Yealink",
   "product": "VC200-E",
   "release_date": "2025-10-13",
@@ -1133,8 +1133,8 @@
   "version": "118.320.1.45"
  },
  "Yealink|VC200|firmware_list": {
-  "attempted_date": "2026-12-25",
-  "fetched_date": "2026-12-25",
+  "attempted_date": "2026-12-26",
+  "fetched_date": "2026-12-26",
   "manufacturer": "Yealink",
   "product": "VC200",
   "release_date": "2025-10-13",
@@ -1144,8 +1144,8 @@
   "version": "80.345.0.25"
  },
  "Yealink|VC880/VC800/VC500|firmware_list": {
-  "attempted_date": "2026-12-25",
-  "fetched_date": "2026-12-25",
+  "attempted_date": "2026-12-26",
+  "fetched_date": "2026-12-26",
   "manufacturer": "Yealink",
   "product": "VC880/VC800/VC500",
   "release_date": "2025-10-13",
@@ -1155,8 +1155,8 @@
   "version": "63.345.0.40"
  },
  "Yealink|WPP20|firmware_list": {
-  "attempted_date": "2026-12-25",
-  "fetched_date": "2026-12-25",
+  "attempted_date": "2026-12-26",
+  "fetched_date": "2026-12-26",
   "manufacturer": "Yealink",
   "product": "WPP20",
   "release_date": "2025-10-13",

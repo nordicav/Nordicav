@@ -1,40 +1,7 @@
 {
- "date": "2026-12-25",
+ "date": "2026-12-26",
  "checked": 80,
- "changes": [
-  {
-   "key": "kramer-latest",
-   "vendor": "Kramer",
-   "url": "https://k.kramerav.com/support/downloads.asp",
-   "added": [
-    "12/24/2026 VIA Campus2 Firmware Version: 4.2.1.1490",
-    "12/24/2026 VIA Campus2 Plus Firmware Version: 4.2.1.1490",
-    "12/24/2026 VIA Connect3 Version: 4.2.1.1490",
-    "12/24/2026 VIA VSM Server Version: 4.2.1.405",
-    "12/24/2026 viago3 Version: 4.2.1.1490"
-   ],
-   "removed": [
-    "12/16/2026 FC-6 Firmware Version: 2.19.63036",
-    "12/20/2026 KDS-17DEC Version: 2.4.15",
-    "12/20/2026 KDS-17EN-SW2 Version: 2.4.15",
-    "12/20/2026 KDS-17EN Version: 2.4.15",
-    "6/4/2026 VIA Setup MAC client (.dmg) Version: 1.0.0.173"
-   ]
-  },
-  {
-   "key": "qsys-lts",
-   "vendor": "Q-SYS",
-   "url": "https://www.qsys.com/resources/software-and-firmware/q-sys-designer-software/",
-   "first_run": true
-  },
-  {
-   "key": "poly-security",
-   "vendor": "Poly",
-   "url": "https://support.hp.com/us-en/security-bulletins",
-   "added": [],
-   "removed": []
-  }
- ],
+ "changes": [],
  "unreadable": {
   "poly-4x": "HTTP 403 (bot-kontroll eller blockering)",
   "qsys-security": "HTTP 403 (bot-kontroll eller blockering)",
