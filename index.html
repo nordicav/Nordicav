@@ -275,6 +275,12 @@ h1{font-size:23px;line-height:1.2}
 .key .kc .srcnote{border:1px solid var(--line);border-left:4px solid #b7791f;border-radius:6px;padding:8px 10px;margin:14px 0 10px}
 @media(prefers-color-scheme:dark){.key .kc .sev{color:#ff9a94}}
 .key .kc .sev.calm{color:inherit}
+.intro{padding:4px 0}.intro h1{color:var(--ink);font:600 clamp(20px,3vw,28px)/1.2 var(--font-display);margin:0}.intro p{margin:4px 0 0;color:var(--muted);font-size:14px}
+.act{border-left:4px solid var(--crit)}.act ul{list-style:none;margin:0;padding:0 16px}.act li{border-top:1px solid var(--line);padding:10px 0;display:flex;flex-direction:column;gap:4px;align-items:flex-start}
+.act details{font-size:14px;width:100%}.act summary{cursor:pointer;color:var(--accent-ink)}.act details p{margin:6px 0;overflow-wrap:anywhere}.act .src{margin:0;font-size:13px;overflow-wrap:anywhere}.act .chip{white-space:normal}
+.stats{margin:0}.stats a{background:var(--surface);border:1px solid var(--line);color:var(--ink)}.stats strong{font-size:14px}.stats span{color:var(--muted)}.stats em{font-size:12px;font-style:normal;font-weight:600;color:var(--crit)}
+.stats a.s-crit b{color:var(--crit)}.stats a.s-warn b{color:var(--warn)}.stats a.s-auto b{color:var(--accent-ink)}.stats a.s-ok b{color:var(--ok)}
+@media (max-width:760px){header.bar nav{flex-wrap:wrap!important;overflow:visible!important;white-space:normal!important;gap:6px!important}header.bar nav a{border:1px solid rgba(255,255,255,.22);border-radius:999px;padding:4px 10px;font-size:13px}header.bar{position:static!important}}
 </style>
 </head>
 <body>
@@ -286,23 +292,18 @@ h1{font-size:23px;line-height:1.2}
 </div></header>
 
 <main class="wrap">
-  <section class="lead" aria-labelledby="lead-h">
-    <span class="lbl">Veckans läge</span>
-    <h1 id="lead-h">Verifierade förändringar inom professionell AV, globalt.</h1>
-    <p class="week">Med europeiskt fokus på säkerhet och transparens.</p>
-    <p>AVradar samlar och bevakar förändringar inom professionell AV: firmware, säkerhet, produkter, plattformar och branschnyheter.</p>
-    <p>För dig som installerar, driver, underhåller eller arbetar med professionell AV och IT.</p>
-    <ul class="stats" id="stats" aria-label="Läget i siffror"></ul>
-    <p class="dev">Varje uppgift visar källan. AVradar är under utveckling och byggs ut löpande.</p>
+  <section class="intro" aria-labelledby="lead-h">
+    <h1 id="lead-h">Verifierade förändringar inom professionell AV.</h1>
+    <p>Firmware, säkerhet och produktnytt, med källa. Beta.</p>
   </section>
 
-  <section class="card since" aria-labelledby="since-h">
-    <div class="card-h"><span class="lbl">Sedan sist</span><h2 id="since-h">Vad har hänt sedan du var här?</h2></div>
-    <p id="nyhint">Läser in…</p>
-    <div class="key" id="keyw" hidden><h3>Viktigast att känna till</h3><p class="fine">Urval av AVradar 24 dec 2026. Uppdateras inte automatiskt.</p><ul id="keyl"></ul>
-      <p class="fine" id="keynone" hidden>Inget i urvalet gäller dina leverantörer. Det betyder inte att de saknar sårbarheter.</p>
-      <div class="tools"><button type="button" class="tb" id="keymore" hidden></button></div></div>
+  <section class="card act" id="agera" aria-labelledby="act-h" hidden>
+    <div class="card-h"><span class="lbl">Kända angrepp enligt CISA</span><h2 id="act-h">Sårbarheter att åtgärda</h2></div>
+    <ul id="actl"></ul>
+    <div class="pad"><p class="fine">Redaktionellt urval, inte heltäckande.</p><div id="actchk"></div><p class="fine"><a href="#sakerhet">Hela säkerhetslistan</a></p><p class="fine"><a href="#viktigast">Fler viktiga händelser</a></p></div>
   </section>
+
+  <ul class="stats" id="stats" aria-label="Läget i siffror"></ul>
 
   <section class="card view" id="vy" aria-labelledby="vy-h">
     <div class="card-h">
@@ -316,6 +317,14 @@ h1{font-size:23px;line-height:1.2}
     <div class="vfx"><button type="button" class="tb" id="vfx" aria-expanded="false" aria-controls="vpanel">Välj leverantörer</button></div>
     <div class="vpanel" id="vpanel" hidden><input type="search" id="vsearch" placeholder="Sök leverantör" aria-label="Sök leverantör"><div id="mp" class="pick"></div><button type="button" class="tb vdone" id="vdone">Klar</button></div>
     <div id="dgw" hidden><textarea id="dg" readonly aria-label="Veckosammanfattning"></textarea><div class="tools"><button type="button" class="tb" id="dgc">Kopiera</button></div></div>
+  </section>
+
+  <section class="card since" aria-labelledby="since-h">
+    <div class="card-h"><span class="lbl">Sedan sist</span><h2 id="since-h">Vad har hänt sedan du var här?</h2></div>
+    <p id="nyhint">Läser in…</p>
+    <div class="key" id="keyw" hidden><span id="viktigast"></span><h3>Viktigast att känna till</h3><p class="fine">Urval av AVradar 24 dec 2026. Uppdateras inte automatiskt.</p><ul id="keyl"></ul>
+      <p class="fine" id="keynone" hidden>Inget i urvalet gäller dina leverantörer. Det betyder inte att de saknar sårbarheter.</p>
+      <div class="tools"><button type="button" class="tb" id="keymore" hidden></button></div></div>
   </section>
 
   <section id="nytt" aria-labelledby="nytt-h" style="display:flex;flex-direction:column;gap:14px">
@@ -413,6 +422,8 @@ h1{font-size:23px;line-height:1.2}
 
   <section id="hur" aria-labelledby="hur-h" style="display:flex;flex-direction:column;gap:14px">
     <div style="display:flex;flex-direction:column;gap:4px"><span class="lbl">Så fungerar AVradar</span><h2 id="hur-h">Vad märkningen betyder</h2></div>
+    <p>AVradar samlar och bevakar förändringar inom professionell AV: firmware, säkerhet, produkter, plattformar och branschnyheter, med europeiskt fokus på säkerhet och transparens.</p>
+    <p>För dig som installerar, driver, underhåller eller arbetar med professionell AV och IT. Varje uppgift visar källan. AVradar är under utveckling och byggs ut löpande.</p>
     <div class="how">
       <div class="card pad"><span class="chip auto">Officiell källa</span><p style="margin:10px 0 0">Uppgiften är läst på tillverkarens eller plattformens egen sida. Ingen från tillverkaren har granskat den.</p></div>
       <div class="card pad"><span class="chip auto">Kontrollerad + datum</span><p style="margin:10px 0 0">Källan kontrolleras automatiskt varje natt, och datumet visar senaste kontrollen. Rader utan datum är inlästa manuellt.</p></div>
@@ -583,6 +594,22 @@ window.AVI={lang:'sv',m:null,ready:null};
     function keyPage(){var n=0;keyl.querySelectorAll(':scope>li').forEach(function(li){if(li.hidden){li.classList.remove('over');return}n++;li.classList.toggle('over',!keyAll&&n>5)});keyBtn.hidden=n<=5;keyBtn.textContent=keyAll?'Visa färre':'Visa alla '+n;document.getElementById('keynone').hidden=n>0}
     keyBtn.addEventListener('click',function(){keyAll=!keyAll;keyPage()});
 
+    /* Att agera på: bara poster vars CVE finns i CISA:s katalog (kev.json), senast tillagd först. Inaktuell katalog: visa inget. */
+    var kev=KV,KC=(kev&&kev.checked)||{},kevOk=!!(kev&&kev.fetched_at&&Date.now()-Date.parse(kev.fetched_at)<4*864e5);
+    function kevAdded(o){return (o.cves||[]).reduce(function(m,c){var k=KC[c];return k&&k.in&&k.added>m?k.added:m},'')}
+    var actAll=(kevOk?D.key||[]:[]).filter(function(o){return o.card&&o.action&&o.sources&&o.sources.length&&kevAdded(o)}).sort(function(a,b){return kevAdded(b).localeCompare(kevAdded(a))});
+    function dated(c,label,iso,href){var p=el('p',c),a=el('a',null,label);a.href=href;a.rel='noopener';p.appendChild(a);p.appendChild(document.createTextNode(' '));p.appendChild(el('span',null,sd(iso)));return p}
+    function renderAct(vis){var s=document.getElementById('agera'),l=document.getElementById('actl');l.textContent='';
+      var items=actAll.filter(function(o){return vis(o.m)}).slice(0,3);s.hidden=!items.length;
+      var chk=document.getElementById('actchk');chk.textContent='';if(kevOk)chk.appendChild(dated('fine','CISA:s katalog kontrollerad',kev.fetched_at,kev.source));
+      items.forEach(function(o){var li=el('li');var sv=o.card.severity.split(' · ').filter(function(x){return !/utnyttj|exploit|ausgenutzt/i.test(x)}).join(' · ');if(sv)li.appendChild(el('span','chip crit',sv));li.appendChild(el('b',null,o.title));
+        var dp=dated('src','I CISA:s lista över sårbarheter med kända angrepp sedan',kevAdded(o),kev.source);dp.appendChild(document.createTextNode(' · '+o.cves.filter(function(c){return KC[c]&&KC[c].in}).join(', ')));li.appendChild(dp);
+        var d=el('details');d.appendChild(el('summary',null,'Berör och åtgärd'));
+        [['Berör',o.affects||AVI.t('Okänt')],['Åtgärd',o.action],['Notera',o.card.note]].forEach(function(x){if(!x[1])return;var p=el('p');p.appendChild(el('strong',null,x[0]));p.appendChild(document.createTextNode(': '));p.appendChild(document.createTextNode(x[1]));d.appendChild(p)});
+        li.appendChild(d);var src=el('p','src');src.appendChild(el('span',null,'Källa:'));src.appendChild(document.createTextNode(' '));
+        o.sources.forEach(function(x,n){if(n)src.appendChild(document.createTextNode(' · '));var a=el('a',null,x.label);a.href=x.url;a.rel='noopener';src.appendChild(a)});
+        li.appendChild(src);l.appendChild(li)})}
+
     /* säkerhet */
     var sec=document.getElementById('sec');sec.textContent='';
     var kevLi=el('li');kevLi.id='kevli';sec.appendChild(kevLi);
@@ -702,6 +729,7 @@ window.AVI={lang:'sv',m:null,ready:null};
       renderKev(vis);
       secPage();
       keyPage();
+      renderAct(vis);
       if(window.radarCarUpd)window.radarCarUpd();
       var ne=document.getElementById('nyempty');if(ne){var vc=nl.querySelectorAll('li[data-date]:not([hidden])').length;ne.hidden=vc>0||!nl.querySelector('li[data-date]')}
       var nh=document.getElementById('nyhint'),n=0;
@@ -719,20 +747,20 @@ window.AVI={lang:'sv',m:null,ready:null};
         if(tot){var lb=el('label','onl');var cb=el('input');cb.type='checkbox';cb.id='onlynew';cb.checked=onlyNew;cb.addEventListener('change',function(){onlyNew=cb.checked;if(onlyNew)showFw('sl');apply()});lb.appendChild(cb);lb.appendChild(el('span',null,'Visa endast nytt'));nh.appendChild(lb)}
       }
       else{nh.textContent='Nästa gång du kommer tillbaka ser du här vad som är nytt.'}
-      stats();
+      stats([nSec,n,nProd,0]);
       document.getElementById('t-sl').textContent='Senaste releaser'+(n?' ('+n+' nya)':'');
       paginate();
       csums(nSec,n,nProd);
     }
-    function stats(){
+    function stats(nw){
       var now=new Date().toISOString().slice(0,10),ne=0;[].forEach.call(document.querySelectorAll('#event li[data-end]'),function(li){if(li.getAttribute('data-end')<now)li.hidden=true;else ne++});
       var box=document.getElementById('stats');if(!box)return;box.textContent='';
       var from=ago(D.updated,14);
       var nf=R.filter(function(r){return r.sort>=from&&vis(r.m)}).length;
       var np=(D.upcoming||[]).filter(function(u){return (u.status==='launched'||u.status==='news')&&u.date>=from&&vis(u.m)}).length;
       var ns=D.security.filter(function(x){return !x.m||vis(x.m)}).length;
-      [['crit','#sakerhet',ns,'säkerhetsnotiser i listan'],['warn','#slapp',nf,'firmwarereleaser senaste 14 dagarna'],['auto','#kommande',np,np===1?'produktnyhet senaste 14 dagarna':'produktnyheter senaste 14 dagarna'],['ok','#event',ne,'kommande AV-event']].forEach(function(c){if(c[0]==='ok'&&!c[2])return;
-        var li=el('li'),a=el('a','s-'+c[0]);a.href=c[1];a.appendChild(el('b',null,String(c[2])));a.appendChild(el('span',null,c[3]));li.appendChild(a);box.appendChild(li)});
+      [['crit','#sakerhet','Säkerhet',ns,'notiser i listan'],['warn','#slapp','Firmware',nf,'releaser, 14 dagar'],['auto','#kommande','Produktnytt',np,'nyheter, 14 dagar'],['ok','#event','Event',ne,'kommande']].forEach(function(c,i){
+        var li=el('li'),a=el('a','s-'+c[0]);a.href=c[1];a.appendChild(el('strong',null,c[2]));a.appendChild(el('b',null,String(c[3])));a.appendChild(el('span',null,c[4]));if(nw&&nw[i]){var em=el('em');em.appendChild(document.createTextNode(nw[i]+' '));em.appendChild(el('span',null,'nytt sedan sist'));a.appendChild(em)}li.appendChild(a);box.appendChild(li)});
     }
     /* firmware: två visningar */
     var secAll=false,secBtn=document.getElementById('secmore');

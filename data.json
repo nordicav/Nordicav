@@ -3714,8 +3714,8 @@
    "m": "Jabra",
    "st": "auto",
    "chip": "Hämtad från källan",
-   "title": "Jabra PanaCast 40 VBS och 50 VBS: utnyttjad Brotli-sårbarhet rättad",
-   "html": "CVE-2026-111497 är rättad i 40 VBS 5.14.0-21 och 50 VBS 7.13.0. <a href=\"https://www.jabra.com/en-hk/support/release-notes/release-note-jabra-panacast-40-vbs\">Jabra: 40 VBS</a>, <a href=\"https://www.jabra.com/supportpages/jabra-panacast-50-video-bar-system\">Jabra: 50 VBS</a>, <a href=\"https://www.cisa.gov/known-exploited-vulnerabilities-catalog\">CISA: utnyttjade sårbarheter</a>",
+   "title": "Jabra PanaCast 40 VBS och 50 VBS: Brotli-sårbarhet rättad",
+   "html": "CVE-2026-111497 är rättad i 40 VBS 5.14.0-21 och 50 VBS 7.13.0. <a href=\"https://www.jabra.com/en-hk/support/release-notes/release-note-jabra-panacast-40-vbs\">Jabra: 40 VBS</a>, <a href=\"https://www.jabra.com/supportpages/jabra-panacast-50-video-bar-system\">Jabra: 50 VBS</a>, <a href=\"https://www.cisa.gov/known-exploited-vulnerabilities-catalog\">CISA: kända angrepp</a>",
    "detail": {
     "happened": "CVE-2026-111497 (Brotli) rättas, och ett komprometterat rotcertifikat (emSign ECC Root CA) tas bort. CISA lade sårbarheten i listan över utnyttjade sårbarheter 27 okt 2026.",
     "sources": [
@@ -3728,7 +3728,7 @@
       "url": "https://www.jabra.com/supportpages/jabra-panacast-50-video-bar-system"
      },
      {
-      "label": "CISA: utnyttjade sårbarheter",
+      "label": "CISA: kända angrepp",
       "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog"
      }
     ],
@@ -3742,8 +3742,8 @@
    "m": "Humly",
    "st": "auto",
    "chip": "Hämtad från källan",
-   "title": "Humly 2.5.1: utnyttjad Brotli-sårbarhet rättad",
-   "html": "CVE-2026-111497 rättas genom Node.js 22.23.4 i Control Panel och Print Service. <a href=\"https://support.humly.com/release-notes-2.5\">Humly release notes 2.5</a>, <a href=\"https://www.cisa.gov/known-exploited-vulnerabilities-catalog\">CISA: utnyttjade sårbarheter</a>",
+   "title": "Humly 2.5.1: Brotli-sårbarhet rättad",
+   "html": "CVE-2026-111497 rättas genom Node.js 22.23.4 i Control Panel och Print Service. <a href=\"https://support.humly.com/release-notes-2.5\">Humly release notes 2.5</a>, <a href=\"https://www.cisa.gov/known-exploited-vulnerabilities-catalog\">CISA: kända angrepp</a>",
    "detail": {
     "happened": "CVE-2026-111497 rättas genom Node.js 22.23.4. CISA lade sårbarheten i listan över utnyttjade sårbarheter 27 okt 2026.",
     "sources": [
@@ -3752,7 +3752,7 @@
       "url": "https://support.humly.com/release-notes-2.5"
      },
      {
-      "label": "CISA: utnyttjade sårbarheter",
+      "label": "CISA: kända angrepp",
       "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog"
      }
     ],
@@ -3933,7 +3933,7 @@
       "url": "https://help.webex.com/en-us/article/6ger7db/Release-notes-for-RoomOS-software"
      },
      {
-      "label": "CISA: utnyttjade sårbarheter",
+      "label": "CISA: kända angrepp",
       "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog"
      }
     ]
@@ -7871,7 +7871,7 @@
   },
   {
    "m": "Crestron",
-   "title": "Crestron: .NET-brist som utnyttjas",
+   "title": "Crestron: kritisk .NET-sårbarhet",
    "sources": [
     {
      "label": "Crestron: CVE-2026-142748",
@@ -7905,11 +7905,14 @@
      ]
     ],
     "note": "Crestron skriver att utnyttjande har observerats, men att listan över berörda produkter inte visar att just dessa har utnyttjats."
-   }
+   },
+   "cves": [
+    "CVE-2026-142748"
+   ]
   },
   {
    "m": "Barco",
-   "title": "Barco ClickShare: PHP-sårbarheter som utnyttjas",
+   "title": "Barco ClickShare: PHP-sårbarheter",
    "sources": [
     {
      "label": "Barco KB 16242",
@@ -7920,7 +7923,7 @@
      "url": "https://www.barco.com/en/support/software/R3306680"
     },
     {
-     "label": "CISA: utnyttjade sårbarheter",
+     "label": "CISA: kända angrepp",
      "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog"
     }
    ],
@@ -7943,18 +7946,22 @@
     "affected": "Hub Core och Hub Pro påverkas inte.",
     "action": "Installera hotfixen via XMS Cloud eller från Barcos webbplats. Produkter utan rättning: begränsa åtkomsten till ClickShare Configurator, byt Wi-Fi-standardlösenordet och stäng där det går av det interna Wi-Fi-nätet vid nätverksintegration.",
     "note": "CX-50-firmware 2.27.3.5 (8 dec) har högre versionsnummer än hotfixen, men dess releasenote nämner inte PHP-sårbarheterna."
-   }
+   },
+   "cves": [
+    "CVE-2026-109618",
+    "CVE-2026-109619"
+   ]
   },
   {
    "m": "Cisco",
-   "title": "Cisco RoomOS: utnyttjad Brotli-sårbarhet",
+   "title": "Cisco RoomOS: Brotli-sårbarhet",
    "sources": [
     {
      "label": "Cisco: RoomOS release notes",
      "url": "https://help.webex.com/en-us/article/6ger7db/Release-notes-for-RoomOS-software"
     },
     {
-     "label": "CISA: utnyttjade sårbarheter",
+     "label": "CISA: kända angrepp",
      "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog"
     }
    ],
@@ -7987,16 +7994,20 @@
     ],
     "action": "Uppdatera till rättad version i er serie, eller senare.",
     "note": "CISA bedömer att Brotli-sårbarheten utnyttjas. Vi har inte sett någon uppgift om angrepp mot just Cisco-enheter."
-   }
+   },
+   "cves": [
+    "CVE-2026-111497"
+   ]
   },
   {
    "m": "Neat",
-   "title": "Neat: utnyttjad Brotli-sårbarhet",
+   "title": "Neat: Brotli-sårbarhet",
    "sources": [
     {
      "label": "Neat: säkerhetsbesked",
      "url": "https://support.neat.no/article/security-advisory-november-2026-brotli-decoder-vulnerability-cve-2026-111497-affecting-neat-devices/"
-    }
+    },
+    {"label": "Neat: release notes 26.6.5", "url": "https://support.neat.no/article/neat-devices-version-26-6-5-release-notes/"}
    ],
    "happened": "CVE-2026-111497 kan krascha programvaran, läcka minne eller i vissa fall köra kod. Neat har inte sett att den utnyttjats mot Neat-enheter.",
    "affects": "Neat-enheter med Neat OS före 26.6.3.",
@@ -8017,8 +8028,11 @@
       "kan krascha programvaran, läcka minnesinnehåll eller i vissa fall köra kod. Gäller främst Neat Browser och inloggningssidor i gästnät (captive portal)."
      ]
     ],
-    "note": "Neats besked är daterat 2 nov och beskriver rättningen som kommande, planerad till 21 nov. Neat har inte sett att sårbarheten utnyttjats mot Neat-enheter."
-   }
+    "note": "Neats besked är daterat 2 nov och beskriver rättningen som kommande, planerad till 21 nov. Neat har inte sett att sårbarheten utnyttjats mot Neat-enheter. Neats release notes för 26.6.5 anger att sårbarheten är rättad i 26.6.3."
+   },
+   "cves": [
+    "CVE-2026-111497"
+   ]
   },
   {
    "m": "Yealink",
