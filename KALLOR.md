@@ -110,3 +110,6 @@ P1 = direkt AV/IT (egen version eller säkerhetskälla att bevaka), P2 = vård-I
 | P2 | Accurx | GB | Hitta officiell nyhetssida |
 | P2 | Doctolib, Qare, Medadom, Livi, TeleClinic, RED Medical | FR, DE | Följ via registren KBV och ANS |
 | P3 | Consularia Live, Meedio, WeSeeDo, BeterDichtbij, MyMeeting, Curoflow, Near Real, Psido, Gesundo, CITA.iO | flera | Bedöm relevans innan de läggs till |
+| Netgear | netgear-gsm4212px | https://support.netgear.com/support/product/gsm4212px |
+| Netgear | netgear-gsm4248px | https://support.netgear.com/support/product/gsm4248px |
+| Netgear | netgear-xsm4328fv | https://support.netgear.com/support/product/xsm4328fv |

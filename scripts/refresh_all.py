@@ -154,6 +154,11 @@ SOURCES += [
 ]
 
 
+# NETGEAR AV: produktsidorna märker senaste firmware med LATEST. En sida per firmwarepaket.
+SOURCES += [('netgear-' + m, 'Netgear', 'https://support.netgear.com/support/product/' + m, lines(r'/^Firmware Version \d+\.\d+/', 3, 8))
+            for m in ('gsm4212px', 'gsm4248px', 'xsm4328fv')]
+
+
 def run(script):
     r = subprocess.run([sys.executable, os.path.join(root, 'scripts', script)], capture_output=True, text=True)
     print(script, 'rc=%d' % r.returncode, (r.stdout + r.stderr).strip()[-300:])
