@@ -6501,6 +6501,16 @@
    "src": "<a href=\"https://k.kramerav.com/support/downloads.asp\">Kramer nedladdningar</a>"
   },
   {
+   "name": "K-Agent",
+   "kind": "Mjukvara för pekpaneler",
+   "stream": null,
+   "ver": "1.0.209",
+   "date": "29 jul 2025",
+   "note": "Kramer anger KT-208, KT-205WM och KT-2015. Releasenoten för 1.0.209 är inte läst: länken på Kramers sida går till noten för 1.0.205.",
+   "m": "Kramer",
+   "src": "<a href=\"https://k.kramerav.com/support/download.asp?f=61456\">Kramer K-Agent</a>"
+  },
+  {
    "name": "VIA Campus2 och Campus2 Plus",
    "kind": "Trådlös presentation",
    "stream": null,
