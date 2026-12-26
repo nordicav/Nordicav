@@ -45,7 +45,7 @@ EN = {
     'Inte läst': 'Not read', 'Ingen version är inläst.': 'No version has been read.', 'Delvis kontrollerad': 'Partly checked',
     'CISA:s lista över utnyttjade sårbarheter kontrolleras varje natt, senast %s. Tillverkarens egna besked läses manuellt.': 'CISA\'s list of exploited vulnerabilities is checked every night, last %s. The manufacturer\'s own advisories are read manually.',
     'Inte fullständigt kontrollerad': 'Not fully checked', 'Tillverkarens egna besked är inte inlästa. Att inget visas betyder inte att inget finns.': 'The manufacturer\'s own advisories have not been read. Nothing shown does not mean there is nothing.',
-    'Kontrolleras inte automatiskt.': 'Not checked automatically.', 'Inte inläst': 'Not entered', 'Livscykel': 'Lifecycle', 'Certifiering': 'Certification', 'Produktnyheter': 'Product news', 'Datastatus': 'Data status',
+    'Kontrolleras inte automatiskt.': 'Not checked automatically.', 'Inte inläst': 'Not entered', 'Livscykel': 'Lifecycle', 'Certifiering': 'Certification', 'Produktnyheter': 'Product news', 'Datastatus': 'Data status', 'Vad AVradar har läst': 'What AVradar has read',
     '%s firmware och release notes: senaste versioner | AVradar': '%s firmware and release notes: latest versions | AVradar',
     '%s: produkter och firmware | AVradar': '%s: products and firmware | AVradar',
     '%s: senast publicerade version %s%s. Produkter, firmware, release notes, säkerhetsläge och nyheter samlade för tekniker.': '%s: latest published version %s%s. Products, firmware, release notes, security status and news collected for technicians.',
@@ -327,6 +327,16 @@ def data_status(k, rows, eol, news, sec, kev):
         '<li class="d-%s"><span><i aria-hidden="true"></i><b>%s</b> %s</span><span class="small">%s</span></li>' % (c, a, esc(t), esc(x)) for a, (c, t, x) in out))
 
 
+def coverage(k):
+    """Vad som är läst och inte läst för en leverantör. Visas bara när data.json har uppgiften."""
+    c = D.get('coverage', {}).get(k)
+    if not c:
+        return ''
+    return '<section><h2>%s</h2><div class="card"><ul class="plain">%s</ul></div></section>' % (_('Vad AVradar har läst'), ''.join(
+        '<li><b>%s</b><span class="small">%s</span></li>' % (esc(tr(h)), '<br>'.join(esc(tr(x)) for x in c[key]))
+        for h, key in (('Läst', 'read'), ('Inte läst', 'unread')) if c.get(key)))
+
+
 # leverantörer som testar den nya mallen (händelser med fakta och bedömning åtskilda, sammanslagen historik)
 
 
@@ -503,6 +513,7 @@ def vendor_page(k):
         o.append('<p class="small">%s</p>' % (_('ISE 2027, Barcelona: stand %s.') % esc(tr(EX[k]))))
     o.append('</section>')
     o.append(data_status(k, rows_all, eol, news, sec, kev))
+    o.append(coverage(k))
     notes = [n for n in D.get('notes', []) if n['m'] == k and n.get('detail')]
     if notes:
         o.append('<section><h2>%s</h2><div class="card"><ul class="plain">%s</ul></div></section>' % (_('Viktiga händelser i korthet'), ''.join(event(n['title'], n['detail']) for n in notes)))

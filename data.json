@@ -4221,6 +4221,21 @@
    ]
   ]
  },
+ "coverage": {
+  "Kramer": {
+   "read": [
+    "Posterna på den här sidan, inlästa för hand. Ingen automatisk kontroll.",
+    "AV över IP och styrning senast läst 21 dec 2026, VIA senast läst 25 dec 2026, K-Agent 26 dec 2026."
+   ],
+   "unread": [
+    "Matriser och switchar (VS, VM, VP): inte inlästa modell för modell.",
+    "Brain 3-firmware.",
+    "Releasenoterna för VIA 4.2.1.1490.",
+    "Kramers egna säkerhetsbesked.",
+    "Andra Kramer-produkter än de som står på sidan."
+   ]
+  }
+ },
  "eolStatus": {
   "eosann": "Utfasning aviserad",
   "eos": "Slutsåld",
