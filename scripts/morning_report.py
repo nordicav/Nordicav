@@ -25,7 +25,7 @@ def base_ref():
 def day(d): return '%d %s %d' % (d.day, SV[d.month - 1], d.year)
 def clip(s): return re.sub(r'\s+', ' ', s).strip()[:200]
 
-def build(today, data, kev, changes, old_data, old_kev, old_changes):
+def build(today, data, kev, changes, old_data, old_kev, old_changes, browser=None):
     crit, sec, new, broken, dead, first = [], [], [], [], [], 0
     ran = changes.get('date') == today.isoformat()
     # 1. uppgifter som lagts in på sidan (källan är läst)
@@ -54,9 +54,16 @@ def build(today, data, kev, changes, old_data, old_kev, old_changes):
                     (crit if CRIT.search(line) else sec).append(text + '\n  Inte läst i sin helhet. Berör: Okänt.')
                 else:
                     new.append('%s: sidan har ändrats: %s\n  %s' % (c['vendor'], clip(line), c['url']))
-    # 3. källor som slutat fungera sedan i går
+    # 3. blockerade sidor: det dagliga jobbet läser dem i webbläsaren (browser_check.json)
     bad = changes.get('unreadable', {}) if ran else {}
-    broken = sorted(set(bad) - set(old_changes.get('unreadable', {}))) if old_changes else sorted(bad)
+    seen = {k: v for k, v in (browser or {}).items() if k in bad and v.get('checked') == today.isoformat() and v.get('ok')}
+    for key, v in sorted(seen.items()):
+        for line in v.get('added', []):
+            if key.endswith('-security'):
+                (crit if CRIT.search(line) else sec).append('%s: %s\n  Läst i webbläsaren, inte i sin helhet. Berör: Okänt.' % (key, clip(line)))
+            else: new.append('%s: sidan har ändrats: %s' % (key, clip(line)))
+    manual = sorted(set(bad) - set(seen))
+    broken = sorted(set(manual) - set(old_changes.get('unreadable', {}))) if old_changes else manual
     # 4. sista datum som närmar sig
     for x in data.get('security', []):
         dl = (x.get('detail') or {}).get('deadline')
@@ -64,12 +71,14 @@ def build(today, data, kev, changes, old_data, old_kev, old_changes):
         left = (datetime.date.fromisoformat(dl) - today).days
         if left in REMIND:
             dead.append('%s: %s\n  Sista datum %s (%s)' % (x.get('m', ''), x['title'], day(datetime.date.fromisoformat(dl)), 'i dag' if left == 0 else '1 dag kvar' if left == 1 else '%d dagar kvar' % left))
-    if ran and not (crit or sec or new or broken or dead or first): return ''
+    missed = bool(bad) and not seen   # webbläsarkontrollen uteblev: tystnad skulle se ut som att allt är läst
+    if ran and not (crit or sec or new or broken or dead or first or missed): return ''
     out = ['AVradar – nattens förändringar', day(today), '']
     if not ran:
         out += ['⚠️ Nattkontrollen har inte körts i dag (senast: %s). Källorna är inte kontrollerade.' % (changes.get('date') or 'okänt'), '']
     elif not crit:
         out += ['Inga kritiska förändringar.', '']
+    if missed: out += ['⚠️ Webbläsarkontrollen har inte körts i dag. De blockerade sidorna är inte lästa.', '']
     for head, items, top in (('🔴 Kritiskt', crit, 10), ('🟠 Säkerhet att läsa', sec, 8), ('🟠 Sista datum närmar sig', dead, 5), ('🟡 Nytt', new, 12)):
         if not items: continue
         out.append('%s (%d)' % (head, len(items)))
@@ -78,16 +87,16 @@ def build(today, data, kev, changes, old_data, old_kev, old_changes):
         out.append('')
     if ran:
         total = changes.get('checked')
-        if total: out.append('Bevakade sidor lästa: %d av %d' % (total - len(bad), total))
+        if total: out.append('Bevakade sidor lästa: %d av %d%s' % (total - len(manual), total, ' (varav %d i webbläsaren)' % len(seen) if seen else ''))
         out.append('Nya förändringar: %d' % (len(crit) + len(sec) + len(new)))
         if first: out.append('Nya bevakningar, utgångsläget sparat: %d' % first)
-        if bad: out.append('Kräver manuell kontroll: %d (%s)%s' % (len(bad), ', '.join(sorted(bad)), '. Nytt sedan i går: ' + ', '.join(broken) if broken else ''))
+        if manual: out.append('Inte lästa: %d (%s)%s' % (len(manual), ', '.join(manual), '. Nytt sedan i går: ' + ', '.join(broken) if broken else ''))
     return '\n'.join(out).strip()
 
 def main():
     ref = base_ref()
     old = [before(n, ref) if ref else {} for n in ('data.json', 'kev.json', 'changes.json')]
-    text = build(datetime.date.today(), now('data.json'), now('kev.json'), now('changes.json'), *old)
+    text = build(datetime.date.today(), now('data.json'), now('kev.json'), now('changes.json'), *old, browser=now('browser_check.json'))
     if text: print(text)
 
 if __name__ == '__main__':
