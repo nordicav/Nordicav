@@ -244,6 +244,10 @@
   "yealink-ydmp": {
    "key": "Yealink YDMP",
    "name": "Yealink YDMP"
+  },
+  "netgear": {
+   "key": "Netgear",
+   "name": "NETGEAR AV"
   }
  },
  "products": {
@@ -1538,6 +1542,22 @@
   "yealink-ydmp-yealink-ydmp": {
    "vendor": "yealink-ydmp",
    "name": "Yealink YDMP"
+  },
+  "netgear-gsm4210pd-gsm4210px-gsm4212p-gsm4212px-gsm4212ux-xsm4216f-och-msm4214x": {
+   "vendor": "netgear",
+   "name": "GSM4210PD, GSM4210PX, GSM4212P, GSM4212PX, GSM4212UX, XSM4216F och MSM4214X"
+  },
+  "netgear-gsm4230p-gsm4230px-gsm4230up-gsm4248p-gsm4248px-och-gsm4248ux": {
+   "vendor": "netgear",
+   "name": "GSM4230P, GSM4230PX, GSM4230UP, GSM4248P, GSM4248PX och GSM4248UX"
+  },
+  "netgear-csm4316-gsm4328-gsm4352-msm4310-msm4320-msm4328f-msm4332-msm4352-vsm4320c-xsm4316-xsm4324-xsm4328cv-xsm4328fv-xsm4340cv-xsm4340fv-xsm4340v-xsm4344c-och-xsm4344fc": {
+   "vendor": "netgear",
+   "name": "CSM4316, GSM4328, GSM4352, MSM4310, MSM4320, MSM4328F, MSM4332, MSM4352, VSM4320C, XSM4316, XSM4324, XSM4328CV, XSM4328FV, XSM4340CV, XSM4340FV, XSM4340V, XSM4344C och XSM4344FC"
+  },
+  "kramer-k-agent": {
+   "vendor": "kramer",
+   "name": "K-Agent"
   }
  }
 }

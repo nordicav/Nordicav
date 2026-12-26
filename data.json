@@ -158,6 +158,10 @@
     [
      "Kramer",
      "Kramer"
+    ],
+    [
+     "Netgear",
+     "NETGEAR AV"
     ]
    ]
   ],
@@ -2012,6 +2016,66 @@
    ],
    "reviewed": false,
    "noscope": true
+  },
+  {
+   "id": "netgear-m4250",
+   "g": "ct",
+   "m": "Netgear",
+   "who": "NETGEAR M4250<small>AV-switchar, 13 modeller i två firmwarepaket</small>",
+   "ver": "13.0.7.7",
+   "verNote": "Märkt LATEST på NETGEARs produktsidor för GSM4212PX och GSM4248PX, lästa 26 dec 2026. Noten anger en känd störning med PIM och IGMPv2-snooping.",
+   "date": "15 dec 2026",
+   "dateNote": "",
+   "st": "auto",
+   "src": "<a href=\"https://kb.netgear.com/000071693/M4250-Firmware-Version-13-0-7-7\">Upp till 16 portar</a> · <a href=\"https://kb.netgear.com/000071694/M4250H-Firmware-Version-13-0-7-7\">24 portar eller fler</a>",
+   "sum": [
+    [
+     "drift",
+     "Känd störning: med PIM och IGMPv2-snooping kan multicast mellan switchar ge tillfälligt svart bild eller förlorad bild och ljud."
+    ],
+    [
+     "nytt",
+     "AV-mallarna är omgjorda, Dark Mode släcker lysdioder utan omstart och REST API har fått stöd för fjärrspegling av portar (RSPAN)."
+    ],
+    [
+     "fix",
+     "En minnesläcka i AV UI, loggar som fylldes av CloudAgent-varningar, en inloggningssida som inte laddade via NAT och kvarlämnade DHCP-undantag är rättade."
+    ]
+   ],
+   "reviewed": false,
+   "checked": "2026-12-26"
+  },
+  {
+   "id": "netgear-m4350",
+   "g": "ct",
+   "m": "Netgear",
+   "who": "NETGEAR M4350<small>AV-switchar, 18 modeller</small>",
+   "ver": "14.0.9.14",
+   "verNote": "Märkt LATEST på NETGEARs produktsida för XSM4328FV, läst 26 dec 2026. Noten anger kända störningar med PIM och IGMPv2-snooping för 11 modeller.",
+   "date": "16 dec 2026",
+   "dateNote": "",
+   "st": "auto",
+   "src": "<a href=\"https://kb.netgear.com/000071696/M4350-Firmware-Version-14-0-9-14\">NETGEARs release note</a>",
+   "sum": [
+    [
+     "drift",
+     "Känd störning på 11 modeller: med PIM och IGMPv2-snooping kan multicast ge tillfälligt svart bild eller förlorad bild och ljud."
+    ],
+    [
+     "drift",
+     "PTP-kommandona har nytt format. NETGEAR avråder från nedgradering till 14.0.6.x eller äldre och anger att konfigurationen ska säkerhetskopieras före uppgraderingen."
+    ],
+    [
+     "nytt",
+     "Stöd för upp till 4 PTP Boundary Clock-domäner per switch, nya profiler för Riedel MuoN A (M4350-16V4C) och Disguise RenderStream (M4350-16C)."
+    ],
+    [
+     "fix",
+     "En minnesläcka i AV UI, loggar som fylldes av CloudAgent-varningar, en inloggningssida som inte laddade via NAT och kvarlämnade DHCP-undantag är rättade."
+    ]
+   ],
+   "reviewed": false,
+   "checked": "2026-12-26"
   }
  ],
  "releases": [
@@ -3366,6 +3430,30 @@
    "date": "24 dec 2026",
    "st": "auto",
    "url": "https://knowledge.eptura.com/Engage/Whats_New/Screens_and_devices"
+  },
+  {
+   "m": "Netgear",
+   "text": "M4350 14.0.9.14",
+   "sort": "2026-12-16",
+   "date": "16 dec 2026",
+   "st": "auto",
+   "url": "https://kb.netgear.com/000071696/M4350-Firmware-Version-14-0-9-14"
+  },
+  {
+   "m": "Netgear",
+   "text": "M4250 13.0.7.7, upp till 16 portar",
+   "sort": "2026-12-15",
+   "date": "15 dec 2026",
+   "st": "auto",
+   "url": "https://kb.netgear.com/000071693/M4250-Firmware-Version-13-0-7-7"
+  },
+  {
+   "m": "Netgear",
+   "text": "M4250 13.0.7.7, 24 portar eller fler",
+   "sort": "2026-12-15",
+   "date": "15 dec 2026",
+   "st": "auto",
+   "url": "https://kb.netgear.com/000071694/M4250H-Firmware-Version-13-0-7-7"
   }
  ],
  "security": [
@@ -4234,6 +4322,17 @@
     "Kramers egna säkerhetsbesked.",
     "Andra Kramer-produkter än de som står på sidan."
    ]
+  },
+  "Netgear": {
+   "read": [
+    "Releasenoterna för M4250 13.0.7.7 och M4350 14.0.9.14, lästa 26 dec 2026. Ingen automatisk kontroll."
+   ],
+   "unread": [
+    "Andra NETGEAR-switchar och produkter än M4250 och M4350.",
+    "Äldre firmwareversioner.",
+    "NETGEARs säkerhetsbesked som helhet. Beskedet för december 2026 nämner inte M4250 eller M4350, vilket inte betyder att de är opåverkade.",
+    "NETGEAR Engage Controller."
+   ]
   }
  },
  "eolStatus": {
@@ -4583,6 +4682,40 @@
      {
       "label": "Cisco: Release notes for RoomOS",
       "url": "https://help.webex.com/en-us/article/6ger7db/Release-notes-for-RoomOS-software"
+     }
+    ]
+   }
+  },
+  {
+   "m": "Netgear",
+   "title": "NETGEAR M4250 och M4350: svart bild kan uppstå med PIM",
+   "source_fact": "NETGEAR anger som känt fel att multicasttrafik kan skickas till switchens processor, vilket kan ge tillfälligt svart bild eller förlorad bild och ljud för multicast som dirigeras med PIM mellan switchar.",
+   "source": {
+    "url": "https://kb.netgear.com/000071696/M4350-Firmware-Version-14-0-9-14",
+    "label": "NETGEAR"
+   },
+   "meaning": "AV över IP som går mellan switchar med PIM kan störas efter uppgraderingen. Kontrollera om ni använder PIM innan ni uppgraderar.",
+   "action": "Kör ni PIM: läs de kända felen i releasenoten före uppgraderingen.",
+   "meaning_status": "ai_generated",
+   "detail": {
+    "date": "16 dec 2026",
+    "happened": "NETGEAR anger som känt fel att multicasttrafik kan skickas till switchens processor, vilket kan ge tillfälligt svart bild eller förlorad bild och ljud för multicast som dirigeras med PIM mellan switchar.",
+    "affects": "M4250 med firmware 13.0.7.7, och M4350 med 14.0.9.14 på modellerna XSM4316, XSM4324, GSM4328, GSM4352, MSM4352, XSM4328CV, XSM4328FV, MSM4310, MSM4320, MSM4332 och MSM4328F. Gäller när PIM och IGMPv2-snooping är konfigurerade.",
+    "meaning": "AV över IP som går mellan switchar med PIM kan störas efter uppgraderingen. Kontrollera om ni använder PIM innan ni uppgraderar.",
+    "action": "NETGEAR anger som tillfällig lösning att nedgradera till 13.0.5.26 (M4250) eller 14.0.6.19 (M4350), eller att kontakta NETGEARs support. Enligt NETGEAR rättas felet i nästa firmware. För M4350 avråder samma release note samtidigt från nedgradering till 14.0.6.x eller äldre på grund av nytt PTP-format, så säkerhetskopiera konfigurationen före uppgraderingen till 14.0.9.x.",
+    "actionBy": "källa",
+    "sources": [
+     {
+      "label": "NETGEAR: M4350 14.0.9.14",
+      "url": "https://kb.netgear.com/000071696/M4350-Firmware-Version-14-0-9-14"
+     },
+     {
+      "label": "NETGEAR: M4250 13.0.7.7, upp till 16 portar",
+      "url": "https://kb.netgear.com/000071693/M4250-Firmware-Version-13-0-7-7"
+     },
+     {
+      "label": "NETGEAR: M4250 13.0.7.7, 24 portar eller fler",
+      "url": "https://kb.netgear.com/000071694/M4250H-Firmware-Version-13-0-7-7"
      }
     ]
    }
@@ -7473,6 +7606,33 @@
    "ver": "1.00.0003-b000",
    "date": "22 dec 2026",
    "src": "<a href=\"https://www.extron.com/rss/whatsnew.aspx?section=Firmware&lang=1&region=1\">Extron firmware (RSS)</a>"
+  },
+  {
+   "name": "GSM4210PD, GSM4210PX, GSM4212P, GSM4212PX, GSM4212UX, XSM4216F och MSM4214X",
+   "kind": "AV-switch",
+   "stream": "netgear-m4250",
+   "ver": "13.0.7.7",
+   "date": "15 dec 2026",
+   "m": "Netgear",
+   "src": "<a href=\"https://kb.netgear.com/000071693/M4250-Firmware-Version-13-0-7-7\">NETGEARs release note</a>"
+  },
+  {
+   "name": "GSM4230P, GSM4230PX, GSM4230UP, GSM4248P, GSM4248PX och GSM4248UX",
+   "kind": "AV-switch",
+   "stream": "netgear-m4250",
+   "ver": "13.0.7.7",
+   "date": "15 dec 2026",
+   "m": "Netgear",
+   "src": "<a href=\"https://kb.netgear.com/000071694/M4250H-Firmware-Version-13-0-7-7\">NETGEARs release note</a>"
+  },
+  {
+   "name": "CSM4316, GSM4328, GSM4352, MSM4310, MSM4320, MSM4328F, MSM4332, MSM4352, VSM4320C, XSM4316, XSM4324, XSM4328CV, XSM4328FV, XSM4340CV, XSM4340FV, XSM4340V, XSM4344C och XSM4344FC",
+   "kind": "AV-switch",
+   "stream": "netgear-m4350",
+   "ver": "14.0.9.14",
+   "date": "16 dec 2026",
+   "m": "Netgear",
+   "src": "<a href=\"https://kb.netgear.com/000071696/M4350-Firmware-Version-14-0-9-14\">NETGEARs release note</a>"
   }
  ],
  "advisories": [
@@ -8032,7 +8192,10 @@
      "label": "Neat: säkerhetsbesked",
      "url": "https://support.neat.no/article/security-advisory-november-2026-brotli-decoder-vulnerability-cve-2026-111497-affecting-neat-devices/"
     },
-    {"label": "Neat: release notes 26.6.5", "url": "https://support.neat.no/article/neat-devices-version-26-6-5-release-notes/"}
+    {
+     "label": "Neat: release notes 26.6.5",
+     "url": "https://support.neat.no/article/neat-devices-version-26-6-5-release-notes/"
+    }
    ],
    "happened": "CVE-2026-111497 kan krascha programvaran, läcka minne eller i vissa fall köra kod. Neat har inte sett att den utnyttjats mot Neat-enheter.",
    "affects": "Neat-enheter med Neat OS före 26.6.3.",
