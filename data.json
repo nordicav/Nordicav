@@ -3386,7 +3386,8 @@
       "url": "https://download.lenovo.com/consumer/iot/m4cj923usa.html"
      }
     ],
-    "actionBy": "avradar"
+    "actionBy": "avradar",
+    "meaning": "BIOS 1.35 innehåller säkerhetsrättningar för ThinkSmart Core. Allvarlighetsgraden har vi inte kontrollerat."
    }
   },
   {
