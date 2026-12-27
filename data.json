@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26",
+ "updated": "2026-12-27",
  "vendors": [
   [
    "Hårdvara",
@@ -3457,6 +3457,64 @@
   }
  ],
  "security": [
+  {
+   "m": "Cisco",
+   "st": "auto",
+   "chip": "Hämtad från källan",
+   "title": "Cisco Expressway: kritisk sårbarhet som utnyttjas enligt CISA (CVE-2026-76466, CVSS 9,8)",
+   "html": "En angripare utan inloggning kan köra kommandon som root på Expressway i kluster. X15.5.3 och tidigare rättas i X15.5.20, X14 och tidigare måste migreras. <a href=\"https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-vcs-static-cred-hr7EWZ8t\">Cisco</a>",
+   "meaning": "CISA bedömer att sårbarheten utnyttjas, så uppdateringen bör prioriteras för Expressway i kluster.",
+   "action": "X15.5.3 och tidigare: uppdatera till X15.5.20. X14 och tidigare: migrera till en rättad version. Cisco anger ingen annan lösning.",
+   "meaning_status": "ai_generated",
+   "cves": [
+    "CVE-2026-76466"
+   ],
+   "detail": {
+    "date": "Uppdaterad 23 nov 2026",
+    "happened": "CVE-2026-76466 (CVSS 9,8): en angripare utan inloggning, med nätverksåtkomst till enheten, kan köra kommandon som root via databastjänsten. CISA lade sårbarheten i katalogen över aktivt utnyttjade sårbarheter 20 nov 2026. Cisco skriver att de inte har direkta belägg för angrepp.",
+    "affects": "Cisco Expressway-C och Expressway-E, virtuella och fysiska, med en sårbar version och konfigurerade i kluster.",
+    "sources": [
+     {
+      "label": "Cisco: säkerhetsbulletin",
+      "url": "https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-vcs-static-cred-hr7EWZ8t"
+     },
+     {
+      "label": "CISA: kända angrepp",
+      "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog"
+     }
+    ],
+    "meaning": "CISA bedömer att sårbarheten utnyttjas, så uppdateringen bör prioriteras för Expressway i kluster.",
+    "action": "X15.5.3 och tidigare: uppdatera till X15.5.20. X14 och tidigare: migrera till en rättad version. Cisco anger ingen annan lösning.",
+    "actionBy": "källa"
+   }
+  },
+  {
+   "m": "Cisco",
+   "st": "auto",
+   "chip": "Hämtad från källan",
+   "title": "Cisco Expressway: kritisk PHP-sårbarhet (CVE-2026-126714), rättad i X15.5.23",
+   "html": "Cisco listar Expressway Series och Expressway Select Series som berörda av en kritisk PHP-sårbarhet. Rättad version: X15.5.23. <a href=\"https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-phpaftershell-nov-2026-kT9pL4Xe\">Cisco</a>",
+   "meaning": "Har ni Expressway, kontrollera versionen både mot den här bulletinen och mot bulletinen om CVE-2026-76466.",
+   "action": "Uppdatera Expressway till X15.5.23 (Cisco anger december 2026). Cisco anger ingen annan lösning.",
+   "meaning_status": "ai_generated",
+   "cves": [
+    "CVE-2026-126714"
+   ],
+   "detail": {
+    "date": "Uppdaterad 1 dec 2026",
+    "happened": "En kritisk sårbarhet i PHP (CVE-2026-126714, kallad phpAfterShell) kan ge fjärrkörning av kod. Cisco skriver att de inte känner till något utnyttjande.",
+    "affects": "Cisco Expressway Series och Expressway Select Series. Bulletinen listar även Duo Access Gateway och Unified Industrial Wireless Software.",
+    "sources": [
+     {
+      "label": "Cisco: säkerhetsbulletin",
+      "url": "https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-phpaftershell-nov-2026-kT9pL4Xe"
+     }
+    ],
+    "meaning": "Har ni Expressway, kontrollera versionen både mot den här bulletinen och mot bulletinen om CVE-2026-76466.",
+    "action": "Uppdatera Expressway till X15.5.23 (Cisco anger december 2026). Cisco anger ingen annan lösning.",
+    "actionBy": "källa"
+   }
+  },
   {
    "m": "Lenovo",
    "st": "auto",
