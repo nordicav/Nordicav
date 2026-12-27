@@ -66,6 +66,10 @@ def newest(links):
         if m: found.append((num(m.group(1)), m.group(1), m.group(2), href))
     return max(found)[1:] if found else None
 
+def note_link(url):
+    """Produktens källa: release noten för just den versionen."""
+    return '<a href="%s">Yealink release note</a>' % url.replace('"', '%22')
+
 def apply(d, rid, pname, label, ver, iso, url, today):
     row = next((r for r in d['rows'] if r['id'] == rid), None)
     if not row: return False
@@ -75,7 +79,7 @@ def apply(d, rid, pname, label, ver, iso, url, today):
     row.update(ver=ver, date=date, st='auto', sum=[], reviewed=False, src='<a href="%s">Yealink release note</a>' % url.replace('"', '%22'))
     row.pop('verNote', None); row.pop('dateNote', None)
     for p in d['products']:
-        if p['m'] == 'Yealink' and p['name'] == pname: p.update(ver=ver, date=date)
+        if p['m'] == 'Yealink' and p['name'] == pname: p.update(ver=ver, date=date, src=note_link(url))
     text = '%s %s' % (label, ver)
     if not any(r['m'] == 'Yealink' and r['text'] == text for r in d['releases']):
         d['releases'].append(dict(m='Yealink', text=text, sort=iso, date=date, st='auto', url=url))
@@ -94,7 +98,7 @@ def apply_eos(d, hits, today):
             d['releases'].append(dict(m='Yealink', text=text, sort=iso, date=sv_date(iso), st='auto', url=url)); new += 1
     for p in d['products']:
         h = hits.get(p['name'])
-        if p['m'] == 'Yealink' and h and 'slutsåld' in p.get('kind', ''): p.update(ver=h[0], date=sv_date(h[1]))
+        if p['m'] == 'Yealink' and h and 'slutsåld' in p.get('kind', ''): p.update(ver=h[0], date=sv_date(h[1]), src=note_link(h[2]))
     e = next((e for e in d['eol'] if e['m'] == 'Yealink' and e['status'] == 'eos'), None)
     if e:
         base = 'Listan är Yealinks flik EOS Product (End of Sale). Slutsåld betyder inte att firmwaren slutat komma.'
@@ -128,7 +132,7 @@ def apply_periph(d, hits, today):
             p = dict(name=name, kind='Tillbehör', stream=None, m='Yealink', note='Firmware enligt Yealinks produktsida.',
                      src='<a href="https://support.yealink.com/categories/video-conferencing-product/01985e29c13c770bbc41c9e7fed61696">Yealink Support</a>')
             d['products'].append(p)
-        p.update(ver=ver, date=sv_date(iso))
+        p.update(ver=ver, date=sv_date(iso), src=note_link(url))
     return new
 
 def read_eos(b, d, today):

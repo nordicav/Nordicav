@@ -87,6 +87,7 @@ EN = {
     'Översikt': 'Overview', 'Leverantörer och deras firmware': 'Vendors and their firmware',
     'Välj en tillverkare för att se produkter, senaste versioner, release notes och säkerhetsläge. Sidor där vi ännu inte har läst någon version är markerade.': 'Choose a manufacturer to see products, latest versions, release notes and security status. Pages where we have not yet read any version are marked.',
     'Senast uppdaterade': 'Recently updated', 'inte läst': 'not read',
+    'Grupperade efter typ, nyast datum först i varje grupp. Slutsålda sist.': 'Grouped by type, newest date first in each group. Discontinued last.',
 }
 
 
@@ -188,6 +189,7 @@ h1,h2,h3{font-family:var(--font-display);font-weight:600;margin:0;text-wrap:bala
 h1{font-size:clamp(28px,5vw,40px);line-height:1.12}
 h2{font-size:clamp(21px,3vw,26px);line-height:1.2}
 h3{font-size:19px;line-height:1.25}
+h3.grp{margin:18px 0 6px;padding-top:12px;border-top:2px solid var(--line)}
 .lead{margin:0;color:var(--muted);max-width:68ch}
 .lbl{font-size:12px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--accent-ink)}
 .chip{display:inline-block;padding:2px 10px;border-radius:999px;font-size:12px;font-weight:600;white-space:nowrap}
@@ -592,8 +594,27 @@ def vendor_page(k):
     # produkter
     if prods:
         byid = {r['id']: r for r in rows_all}
-        o.append('<section><h2>%s</h2><div class="card"><ul class="plain">' % _('Produkter och deras firmware'))
-        for p in sorted(prods, key=lambda p: (p.get('stream') is None and not p.get('ver'), p['name'])):
+        base = lambda p: re.sub(r'\s*\(slutsåld.*?\)', '', p.get('kind') or '')
+        kinds = list(dict.fromkeys(base(p) for p in prods))
+        # gruppera bara när typerna samlar flera produkter, annars blir rubrikerna fler än nyttan
+        grouped = len(prods) > 8 and 1 < len(kinds) <= len(prods) / 2
+        o.append('<section><h2>%s</h2><div class="card">' % _('Produkter och deras firmware'))
+        if grouped:
+            first = ['Videobar', 'Rumssystem']
+            kinds.sort(key=lambda k: (first.index(k) if k in first else 9 if k == 'Tillbehör' else 5, -sum(base(p) == k for p in prods)))
+            o.append('<p class="small">%s</p>' % _('Grupperade efter typ, nyast datum först i varje grupp. Slutsålda sist.'))
+            items = sorted(prods, key=lambda p: (kinds.index(base(p)), 'slutsåld' in p.get('kind', ''),
+                                                 -(pdate(p['date']).toordinal() if pdate(p.get('date')) else 0), p['name']))
+        else:
+            o.append('<ul class="plain">')
+            items = sorted(prods, key=lambda p: (p.get('stream') is None and not p.get('ver'), p['name']))
+        group = None
+        for p in items:
+            if grouped and base(p) != group:
+                if group is not None:
+                    o.append('</ul>')
+                group = base(p)
+                o.append('<h3 class="grp">%s</h3><ul class="plain">' % esc(tr(group)))
             st = byid.get(p.get('stream')) if p.get('stream') else None
             if p.get('ver'):
                 ver = '<b>%s</b>%s%s%s' % (esc(tr(p['ver'])), (', ' + esc(tr(p['date']))) if p.get('date') else '',
@@ -615,7 +636,8 @@ def vendor_page(k):
                 ver += affected_box(p['ver'], hit[0][2][1]['fixed'])
             elif p.get('conflict'):
                 ver += conflict_box(p['conflict'])
-            o.append('<li><div class="row2"><div><b>%s</b><div class="small">%s</div></div><div>%s</div></div></li>' % (esc(tr(p['name'])), esc(tr(p['kind'])), ver))
+            kind = '' if grouped and p.get('kind') == group else '<div class="small">%s</div>' % esc(tr(p['kind']))
+            o.append('<li><div class="row2"><div><b>%s</b>%s</div><div>%s</div></div></li>' % (esc(tr(p['name'])), kind, ver))
         o.append('</ul></div></section>')
     # historik
     if rels or prev:

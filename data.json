@@ -5365,7 +5365,7 @@
    "ver": "331.320.0.64",
    "date": "18 sep 2026",
    "note": "Firmware för Android-lösningen.",
-   "src": "<a href=\"https://support.yealink.com/categories/video-conferencing-product/01985e29c13c770bbc41c9e7fed61696\">Yealink Support</a>"
+   "src": "<a href=\"https://support.yealink.com/docs/meetingboard-pro/meetingboard-pro-331-320-0-64-firmware-release-note/ccad99a50eb24584b43b5cac9eb5ba03\">Yealink release note</a>"
   },
   {
    "name": "MeetingBar A50",
@@ -5375,7 +5375,7 @@
    "ver": "323.320.0.71",
    "date": "14 sep 2026",
    "note": "Firmware för Android-lösningen.",
-   "src": "<a href=\"https://support.yealink.com/categories/video-conferencing-product/01985e29c13c770bbc41c9e7fed61696\">Yealink Support</a>"
+   "src": "<a href=\"https://support.yealink.com/docs/a50/meetingbara50-323-320-0-71-firmware-release-note/78dca7c879d84516ad4bfdde900bb6ba\">Yealink release note</a>"
   },
   {
    "name": "MeetingBar A40",
@@ -5385,7 +5385,7 @@
    "ver": "289.320.0.94",
    "date": "11 sep 2026",
    "note": "Firmware för Android-lösningen.",
-   "src": "<a href=\"https://support.yealink.com/categories/video-conferencing-product/01985e29c13c770bbc41c9e7fed61696\">Yealink Support</a>",
+   "src": "<a href=\"https://support.yealink.com/docs/a40/meetingbara40-289-320-0-94-firmware-release-note/866eaa2c25194649ac9c9cc4d5083973\">Yealink release note</a>",
    "conflict": {
     "text": "Security advisory anger 289.320.0.106 som rättad version. Den versionen kunde inte verifieras i Yealinks aktuella firmwarelista.",
     "listed": "289.320.0.94",
@@ -5402,7 +5402,7 @@
    "ver": "133.320.0.140",
    "date": "9 feb 2026",
    "note": "Firmware för Android-lösningen.",
-   "src": "<a href=\"https://support.yealink.com/categories/video-conferencing-product/01985e29c13c770bbc41c9e7fed61696\">Yealink Support</a>"
+   "src": "<a href=\"https://support.yealink.com/docs/a30/meetingbar-a30-133-320-0-140-firmware-release-note/8b8dded6388e459e91aec6860232d9d0\">Yealink release note</a>"
   },
   {
    "name": "MeetingBar A25",
@@ -5412,7 +5412,7 @@
    "ver": "346.320.0.32",
    "date": "6 mar 2026",
    "note": "Firmware för Android-lösningen.",
-   "src": "<a href=\"https://support.yealink.com/categories/video-conferencing-product/01985e29c13c770bbc41c9e7fed61696\">Yealink Support</a>"
+   "src": "<a href=\"https://support.yealink.com/docs/a25/meetingbar-a25-346-320-0-32-firmware-release-note/cf56f64f87dc43c9867e163e5817f7cc\">Yealink release note</a>"
   },
   {
    "name": "MeetingBar A20",
@@ -5420,7 +5420,7 @@
    "stream": null,
    "m": "Yealink",
    "note": "Slutsåld 31 jan 2025. Första året efter försäljningsstopp ingår teknisk support och säkerhetsfixar. Ersättare enligt Yealink: MeetingBar A40.",
-   "src": "<a href=\"https://support.yealink.com/categories/video-conferencing-product/01985e29c13c770bbc41c9e7fed61696\">Yealink Support</a>",
+   "src": "<a href=\"https://support.yealink.com/docs/a20/meetingbar-a20-133-320-0-140-firmware-release-note/8667307544a74f45816090ee48227a6a\">Yealink release note</a>",
    "ver": "133.320.0.140",
    "date": "9 feb 2026"
   },
@@ -5432,7 +5432,7 @@
    "ver": "278.320.0.86",
    "date": "15 apr 2026",
    "note": "Firmware för Android-lösningen.",
-   "src": "<a href=\"https://support.yealink.com/categories/video-conferencing-product/01985e29c13c770bbc41c9e7fed61696\">Yealink Support</a>"
+   "src": "<a href=\"https://support.yealink.com/docs/a10/meetingbar-a10-278-320-0-86-firmware-release-note/3c83923087cc4589bc3f14f6e655ecac\">Yealink release note</a>"
   },
   {
    "name": "MeetingEye 500 (M500)",
@@ -5442,7 +5442,7 @@
    "ver": "280.320.0.130",
    "date": "10 okt 2026",
    "note": "Firmware för Android-lösningen.",
-   "src": "<a href=\"https://support.yealink.com/categories/video-conferencing-product/01985e29c13c770bbc41c9e7fed61696\">Yealink Support</a>"
+   "src": "<a href=\"https://support.yealink.com/docs/m500/meetingeye-500-280-320-0-130-firmware-release-note/6a0aab5c481d4c5eaa8a161becaf5ede\">Yealink release note</a>"
   },
   {
    "name": "MeetingBoard C EDLA",
@@ -5451,7 +5451,7 @@
    "m": "Yealink",
    "ver": "328.320.3.60",
    "date": "18 jun 2026",
-   "src": "<a href=\"https://support.yealink.com/categories/video-conferencing-product/01985e29c13c770bbc41c9e7fed61696\">Yealink Support</a>"
+   "src": "<a href=\"https://support.yealink.com/docs/meetingboard-c-edla/meetingboard-c-edla-328-320-3-60-firmware-release-note/ddf0288c7a144becafe1ec7459930a56\">Yealink release note</a>"
   },
   {
    "name": "DeskVision A24",
@@ -5460,7 +5460,7 @@
    "m": "Yealink",
    "ver": "156.15.0.55",
    "date": "26 dec 2025",
-   "src": "<a href=\"https://support.yealink.com/categories/video-conferencing-product/01985e29c13c770bbc41c9e7fed61696\">Yealink Support</a>"
+   "src": "<a href=\"https://support.yealink.com/docs/a24/deskvision-a24-156-15-0-55-firmware-release-note/4ec8949b6c84413f92886fa2063a0f44\">Yealink release note</a>"
   },
   {
    "name": "MCore 4",
@@ -5470,7 +5470,7 @@
    "ver": "344.440.0.10",
    "date": "14 sep 2026",
    "note": "Firmware för Windows-lösningen (Teams Rooms och Zoom Rooms).",
-   "src": "<a href=\"https://support.yealink.com/categories/video-conferencing-product/01985e29c13c770bbc41c9e7fed61696\">Yealink Support</a>"
+   "src": "<a href=\"https://support.yealink.com/docs/mcore-4/mcore-4-344-440-0-10-firmware-release-note/002ea0882e5849439fa0cb169bad29cd\">Yealink release note</a>"
   },
   {
    "name": "MCore, MCore Pro och MCore Lite",
@@ -5480,7 +5480,7 @@
    "ver": "Image MVC/ZVC V35 SP2 (24H2)",
    "date": "15 dec 2026",
    "note": "Windows-image. Även V13 (24H2) från 8 dec 2026.",
-   "src": "<a href=\"https://support.yealink.com/categories/video-conferencing-product/01985e29c13c770bbc41c9e7fed61696\">Yealink Support</a>"
+   "src": "<a href=\"https://support.yealink.com/products/video-conferencing-product/mcore-pro/01985e9d95c676c184616b1ff5fed0e5?resourceType=1\">Yealink: MCore Pro</a>"
   },
   {
    "name": "MCore-OPS G2 och G2T",
@@ -5490,7 +5490,7 @@
    "ver": "Image-fil",
    "date": "29 apr 2026",
    "note": "Windows-image. Versionsnummer inte läst.",
-   "src": "<a href=\"https://support.yealink.com/categories/video-conferencing-product/01985e29c13c770bbc41c9e7fed61696\">Yealink Support</a>"
+   "src": "<a href=\"https://support.yealink.com/products/video-conferencing-product/mcore-ops-g2-mcore-ops-g2t/019b4de565c7790fa562cdad90e998f4?resourceType=1\">Yealink: MCore-OPS G2</a>"
   },
   {
    "name": "MCore-OPS och OPS-T",
@@ -5500,7 +5500,7 @@
    "ver": "Image-fil",
    "date": "27 jan 2026",
    "note": "Windows-image. Versionsnummer inte läst.",
-   "src": "<a href=\"https://support.yealink.com/categories/video-conferencing-product/01985e29c13c770bbc41c9e7fed61696\">Yealink Support</a>"
+   "src": "<a href=\"https://support.yealink.com/products/video-conferencing-product/mcore-ops-mcore-ops-t/0198a66d2c95766ba2d5ac4e7de01f7b?resourceType=1\">Yealink: MCore-OPS</a>"
   },
   {
    "name": "MTower",
@@ -5510,7 +5510,7 @@
    "ver": "322.412.0.10",
    "date": "20 aug 2026",
    "note": "Version för SmartVision 40. Version för MeetingBar A50: 322.340.0.5 (20 aug 2026).",
-   "src": "<a href=\"https://support.yealink.com/categories/video-conferencing-product/01985e29c13c770bbc41c9e7fed61696\">Yealink Support</a>"
+   "src": "<a href=\"https://support.yealink.com/docs/mtower/mtower-322-412-0-10-firmware-release-note-for-smartvision-40/dea0b22ad6de40e29e0e2e4d4a4897af\">Yealink release note</a>"
   },
   {
    "name": "AVHub",
@@ -5520,7 +5520,7 @@
    "ver": "153.440.0.60",
    "date": "30 okt 2026",
    "note": "Firmware för Windows-lösningen (Teams Rooms och Zoom Rooms).",
-   "src": "<a href=\"https://support.yealink.com/categories/video-conferencing-product/01985e29c13c770bbc41c9e7fed61696\">Yealink Support</a>"
+   "src": "<a href=\"https://support.yealink.com/docs/avhub/avhub-153-440-0-60-firmware-release-note/19eff0177a9f432ebc3c47a6e72f99ec\">Yealink release note</a>"
   },
   {
    "name": "SmartVision 80",
@@ -5530,7 +5530,7 @@
    "ver": "321.440.0.50",
    "date": "14 sep 2026",
    "note": "Firmware för Windows-lösningen (Teams Rooms och Zoom Rooms).",
-   "src": "<a href=\"https://support.yealink.com/categories/video-conferencing-product/01985e29c13c770bbc41c9e7fed61696\">Yealink Support</a>"
+   "src": "<a href=\"https://support.yealink.com/docs/smartvision-80/smartvision-80-321-440-0-50-firmware-release-note/c0b8c277a19244a1ba3a0b3ad01ef3a6\">Yealink release note</a>"
   },
   {
    "name": "SmartVision 60",
@@ -5540,7 +5540,7 @@
    "ver": "279.411.0.25",
    "date": "3 dec 2025",
    "note": "Firmware för Windows-lösningen (Teams Rooms och Zoom Rooms).",
-   "src": "<a href=\"https://support.yealink.com/categories/video-conferencing-product/01985e29c13c770bbc41c9e7fed61696\">Yealink Support</a>"
+   "src": "<a href=\"https://support.yealink.com/docs/smartvision-60/smartvision-60-279-411-0-25-firmware-release-note/696f933d01724c8da3f4086c77d997aa\">Yealink release note</a>"
   },
   {
    "name": "SmartVision 40",
@@ -5550,7 +5550,7 @@
    "ver": "286.414.0.45",
    "date": "20 aug 2026",
    "note": "Firmware för Windows-lösningen (Teams Rooms och Zoom Rooms).",
-   "src": "<a href=\"https://support.yealink.com/categories/video-conferencing-product/01985e29c13c770bbc41c9e7fed61696\">Yealink Support</a>"
+   "src": "<a href=\"https://support.yealink.com/docs/smartvision-40/smartvision-40-286-414-0-45-firmware-release-note/07138068eb604c87a72dbb3432928121\">Yealink release note</a>"
   },
   {
    "name": "UVC86",
@@ -5560,7 +5560,7 @@
    "ver": "151.440.0.35",
    "date": "14 sep 2026",
    "note": "Firmware för Windows-lösningen (Teams Rooms och Zoom Rooms).",
-   "src": "<a href=\"https://support.yealink.com/categories/video-conferencing-product/01985e29c13c770bbc41c9e7fed61696\">Yealink Support</a>"
+   "src": "<a href=\"https://support.yealink.com/docs/uvc86/uvc86-151-440-0-35-firmware-release-note/8f55a8efcd094f2d8263d6b6cab0362c\">Yealink release note</a>"
   },
   {
    "name": "UVC86 E2",
@@ -5570,7 +5570,7 @@
    "ver": "353.410.0.85",
    "date": "13 nov 2026",
    "note": "Firmware för Windows-lösningen (Teams Rooms och Zoom Rooms).",
-   "src": "<a href=\"https://support.yealink.com/categories/video-conferencing-product/01985e29c13c770bbc41c9e7fed61696\">Yealink Support</a>"
+   "src": "<a href=\"https://support.yealink.com/docs/uvc86-e2/uvc86-e2-353-410-0-85-mix-rom/35a2709c8cad4f57bd870553f29e0ecc\">Yealink release note</a>"
   },
   {
    "name": "UVC85-BYOD",
@@ -5580,7 +5580,7 @@
    "ver": "299.410.0.150",
    "date": "20 jul 2026",
    "note": "Endast för PC. Fungerar inte med Android-baserade värdar, inklusive MeetingEye 500.",
-   "src": "<a href=\"https://support.yealink.com/categories/video-conferencing-product/01985e29c13c770bbc41c9e7fed61696\">Yealink Support</a>"
+   "src": "<a href=\"https://support.yealink.com/docs/uvc85-byod/uvc85-byod-299-410-0-150-firmware-release-note/35f8686c0e2043c4a6850adb5c651448\">Yealink release note</a>"
   },
   {
    "name": "UVC40 E2",
@@ -5589,7 +5589,7 @@
    "m": "Yealink",
    "ver": "319.410.0.65",
    "date": "17 mar 2026",
-   "src": "<a href=\"https://support.yealink.com/categories/video-conferencing-product/01985e29c13c770bbc41c9e7fed61696\">Yealink Support</a>"
+   "src": "<a href=\"https://support.yealink.com/docs/uvc40-e2/uvc40-e2-319-410-0-65-firmware-release-note/cf62dced657c4e9d876b9a63032a03a9\">Yealink release note</a>"
   },
   {
    "name": "UVC34",
@@ -5598,7 +5598,7 @@
    "m": "Yealink",
    "ver": "265.410.0.55",
    "date": "3 dec 2025",
-   "src": "<a href=\"https://support.yealink.com/categories/video-conferencing-product/01985e29c13c770bbc41c9e7fed61696\">Yealink Support</a>"
+   "src": "<a href=\"https://support.yealink.com/docs/uvc34/uvc34-265-410-0-55-firmware-release-note/53602efed86749528dbc0154757142c2\">Yealink release note</a>"
   },
   {
    "name": "UVC30 Room",
@@ -5607,7 +5607,7 @@
    "m": "Yealink",
    "ver": "105.422.0.20",
    "date": "27 jan 2026",
-   "src": "<a href=\"https://support.yealink.com/categories/video-conferencing-product/01985e29c13c770bbc41c9e7fed61696\">Yealink Support</a>"
+   "src": "<a href=\"https://support.yealink.com/docs/uvc30-room/uvc30-105-422-0-20-firmware-release-note/bb9d9fd191494275be88612b74d3688c\">Yealink release note</a>"
   },
   {
    "name": "CP965 (BYOD-läge)",
@@ -5616,7 +5616,7 @@
    "m": "Yealink",
    "ver": "143.20.0.25",
    "date": "3 dec 2025",
-   "src": "<a href=\"https://support.yealink.com/categories/video-conferencing-product/01985e29c13c770bbc41c9e7fed61696\">Yealink Support</a>"
+   "src": "<a href=\"https://support.yealink.com/docs/cp965-byod-mode/cp965-143-20-0-25-firmware-release-note/88037eb2cb104dc49239c7dfc8489c04\">Yealink release note</a>"
   },
   {
    "name": "MSpeaker Pro",
@@ -5625,7 +5625,7 @@
    "m": "Yealink",
    "ver": "341.520.0.10",
    "date": "20 okt 2026",
-   "src": "<a href=\"https://support.yealink.com/categories/video-conferencing-product/01985e29c13c770bbc41c9e7fed61696\">Yealink Support</a>"
+   "src": "<a href=\"https://support.yealink.com/docs/mspeaker-pro/mspeaker-pro-341-520-0-10-firmware-release-note/64f18a2af46048298bdff989b13239a2\">Yealink release note</a>"
   },
   {
    "name": "CP50",
@@ -5635,7 +5635,7 @@
    "ver": "305.410.0.25",
    "date": "20 mar 2026",
    "note": "För UVC85 och PC. Fungerar inte med Android-baserade värdar.",
-   "src": "<a href=\"https://support.yealink.com/categories/video-conferencing-product/01985e29c13c770bbc41c9e7fed61696\">Yealink Support</a>"
+   "src": "<a href=\"https://support.yealink.com/docs/cp50/cp50-305-410-0-25-firmware/73f66cc39c6a429e987a254d824a6616\">Yealink release note</a>"
   },
   {
    "name": "Pro:Centric hotell-tv och kommersiella skärmar",
@@ -7666,7 +7666,7 @@
    "stream": null,
    "m": "Yealink",
    "note": "Firmware enligt Yealinks produktsida.",
-   "src": "<a href=\"https://support.yealink.com/categories/video-conferencing-product/01985e29c13c770bbc41c9e7fed61696\">Yealink Support</a>",
+   "src": "<a href=\"https://support.yealink.com/docs/mtouch-plus/mtouch-plus-mtouch-e2-mshare-e2-282-440-0-5-firmware-release-note/c9524108cf5e46ec861a3621116791e6\">Yealink release note</a>",
    "ver": "282.440.0.5",
    "date": "14 sep 2026"
   },
@@ -7676,7 +7676,7 @@
    "stream": null,
    "m": "Yealink",
    "note": "Firmware enligt Yealinks produktsida.",
-   "src": "<a href=\"https://support.yealink.com/categories/video-conferencing-product/01985e29c13c770bbc41c9e7fed61696\">Yealink Support</a>",
+   "src": "<a href=\"https://support.yealink.com/docs/mtouch-plus-mb/mtouch-plus-mtouch-e2-mshare-e2-282-435-0-40-firmware-release-note/b9c86dec084448cca5b0f140a7f9b136\">Yealink release note</a>",
    "ver": "282.435.0.40",
    "date": "8 apr 2026"
   },
@@ -7686,7 +7686,7 @@
    "stream": null,
    "m": "Yealink",
    "note": "Firmware enligt Yealinks produktsida.",
-   "src": "<a href=\"https://support.yealink.com/categories/video-conferencing-product/01985e29c13c770bbc41c9e7fed61696\">Yealink Support</a>",
+   "src": "<a href=\"https://support.yealink.com/docs/mtouch-plus-ext/mtouch-plus-ext-291-320-0-5-firmware-release-note/c0394cdde69149299303abf93fcbfc2f\">Yealink release note</a>",
    "ver": "291.320.0.5",
    "date": "3 dec 2025"
   },
@@ -7696,7 +7696,7 @@
    "stream": null,
    "m": "Yealink",
    "note": "Firmware enligt Yealinks produktsida.",
-   "src": "<a href=\"https://support.yealink.com/categories/video-conferencing-product/01985e29c13c770bbc41c9e7fed61696\">Yealink Support</a>",
+   "src": "<a href=\"https://support.yealink.com/docs/ctp25/ctp25-311-320-0-122-firmware-release-note-for-meetingbar-a40-a50-meetingboard-pro/9088b26773954faf8fafdee9b550289d\">Yealink release note</a>",
    "ver": "311.320.0.122",
    "date": "14 sep 2026",
    "conflict": {
@@ -7713,7 +7713,7 @@
    "stream": null,
    "m": "Yealink",
    "note": "Firmware enligt Yealinks produktsida.",
-   "src": "<a href=\"https://support.yealink.com/categories/video-conferencing-product/01985e29c13c770bbc41c9e7fed61696\">Yealink Support</a>",
+   "src": "<a href=\"https://support.yealink.com/docs/ctp18/ctp18-137-320-0-127-firmware-release-note-for-meetingeye-500/760f574979814933b7a8085160d69235\">Yealink release note</a>",
    "ver": "137.320.0.127",
    "date": "8 okt 2026"
   },
@@ -7723,7 +7723,7 @@
    "stream": null,
    "m": "Yealink",
    "note": "Firmware enligt Yealinks produktsida.",
-   "src": "<a href=\"https://support.yealink.com/categories/video-conferencing-product/01985e29c13c770bbc41c9e7fed61696\">Yealink Support</a>",
+   "src": "<a href=\"https://support.yealink.com/docs/roompanel-plus-e2/roompanel-e2-roompanelplus-e2-324-520-0-35-rom-firmware-release-note/8bd6bc2ed7b64a3496e4cc3c364a7d60\">Yealink release note</a>",
    "ver": "324.520.0.35",
    "date": "13 jul 2026"
   },
@@ -7733,7 +7733,7 @@
    "stream": null,
    "m": "Yealink",
    "note": "Firmware enligt Yealinks produktsida.",
-   "src": "<a href=\"https://support.yealink.com/categories/video-conferencing-product/01985e29c13c770bbc41c9e7fed61696\">Yealink Support</a>",
+   "src": "<a href=\"https://support.yealink.com/docs/roompanel-e2/roompanel-e2-324-520-0-45-firmware-release-note/236c343cd9324f1b8bd4e59299e9c199\">Yealink release note</a>",
    "ver": "324.520.0.45",
    "date": "21 dec 2026"
   },
@@ -7743,7 +7743,7 @@
    "stream": null,
    "m": "Yealink",
    "note": "Firmware enligt Yealinks produktsida.",
-   "src": "<a href=\"https://support.yealink.com/categories/video-conferencing-product/01985e29c13c770bbc41c9e7fed61696\">Yealink Support</a>",
+   "src": "<a href=\"https://support.yealink.com/docs/meetingdisplay/meetingdisplay-332-320-0-26-firmware-release-note/4fb04fa1d342425a872cdfc24a963bdb\">Yealink release note</a>",
    "ver": "332.320.0.26",
    "date": "8 jun 2026"
   },
@@ -7753,7 +7753,7 @@
    "stream": null,
    "m": "Yealink",
    "note": "Firmware enligt Yealinks produktsida.",
-   "src": "<a href=\"https://support.yealink.com/categories/video-conferencing-product/01985e29c13c770bbc41c9e7fed61696\">Yealink Support</a>",
+   "src": "<a href=\"https://support.yealink.com/docs/roomcast-e2/roomcast-e2-333-320-0-17-firmware-release-note/32cc0b9560a24208837beadf86a997d8\">Yealink release note</a>",
    "ver": "333.320.0.17",
    "date": "19 nov 2025"
   },
@@ -7763,7 +7763,7 @@
    "stream": null,
    "m": "Yealink",
    "note": "Firmware enligt Yealinks produktsida.",
-   "src": "<a href=\"https://support.yealink.com/categories/video-conferencing-product/01985e29c13c770bbc41c9e7fed61696\">Yealink Support</a>",
+   "src": "<a href=\"https://support.yealink.com/docs/roomsensor-pro/roomsensor-pro-284-510-0-35-firmware-release-note/d03e1b6133c949069fe6201e261320fa\">Yealink release note</a>",
    "ver": "284.510.0.35",
    "date": "27 nov 2026"
   },
@@ -7773,7 +7773,7 @@
    "stream": null,
    "m": "Yealink",
    "note": "Firmware enligt Yealinks produktsida.",
-   "src": "<a href=\"https://support.yealink.com/categories/video-conferencing-product/01985e29c13c770bbc41c9e7fed61696\">Yealink Support</a>",
+   "src": "<a href=\"https://support.yealink.com/docs/roomsensor/roomsensor-8-510-0-60-firmware-release-note/e942ec5d4542452cb754979396c109e5\">Yealink release note</a>",
    "ver": "8.510.0.60",
    "date": "10 okt 2025"
   },
