@@ -669,7 +669,7 @@ def build():
     build_lang('en')
     LANG = 'sv'
     # sitemap och robots
-    urls = [(BASE, UPD)] + [(BASE + b + x, UPD) for b in ('leverantor/', 'leverantor/en/') for x in [''] + [slug(k) + '/' for k, v in info.items() if v[0]]]
+    urls = [(BASE, UPD), (BASE + 'utbildning/', UPD)] + [(BASE + b + x, UPD) for b in ('leverantor/', 'leverantor/en/') for x in [''] + [slug(k) + '/' for k, v in info.items() if v[0]]]
     sm = '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' + ''.join(
         '<url><loc>%s</loc><lastmod>%s</lastmod></url>\n' % (esc(u), m) for u, m in urls) + '</urlset>\n'
     open(os.path.join(root, 'sitemap.xml'), 'w', encoding='utf-8').write(sm)
