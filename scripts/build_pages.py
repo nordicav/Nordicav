@@ -305,6 +305,13 @@ def jump_links(page):
         return m.group(0)
 
     page = re.sub(r'<section(?: id="[^"]*")?><h2>(.*?)</h2>', mark, page)
+    # datastatus sist på sidan: viktig, men inte det första besökaren söker
+    status = re.search(r'<section id="status">.*?</section>', page, re.S)
+    if status:
+        page = page[:status.start()] + page[status.end():]
+        foot_at = page.rindex('</main>')
+        foot_at = page.rindex('</section>', 0, foot_at) + len('</section>')
+        page = page[:foot_at] + status.group(0) + page[foot_at:]
     if len(found) < 3:
         return page
     # datastatus sist i raden: besökaren söker oftast innehållet
@@ -515,7 +522,7 @@ def vendor_page(k):
         {'@type': 'ListItem', 'position': 3, 'name': name, 'item': BASE + path}]}
     o = [head(title, desc, path, None if read or cloud else 'noindex,follow', ld, depth=3 if LANG == 'en' else 2)]
     o.append('<p class="crumbs"><a href="%s">AVradar</a> / <a href="../">%s</a> / %s</p>' % ('../' * (3 if LANG == 'en' else 2), _('Leverantörer'), esc(name)))
-    o.append('<section><span class="lbl">%s</span><h1>%s</h1>' % (esc(tr(GROUP[k])), _('%s: versioner och produkter' if soft else '%s firmware och produkter') % esc(name)))
+    o.append('<section><h1>%s</h1>' % (_('%s: versioner och produkter' if soft else '%s firmware och produkter') % esc(name)))
     if read:
         lead = _('Senast publicerade version: <b>%s</b>%s. AVradar har läst %d av %d spår för %s. %s')
         # kort produktnamn: första meningen, utan förbehållen om vad som inte är läst
@@ -676,8 +683,8 @@ def build_lang(lang):
     o = [head(_('Leverantörer av mötesrumsutrustning: firmware och release notes | AVradar'),
               _('Alla leverantörer i AVradar: videobars, kameror, ljud, styrsystem, plattformar, rumsbokning och hanteringsverktyg, med senaste kända firmware.'), base, None,
               {'@context': 'https://schema.org', '@type': 'CollectionPage', 'name': _('Leverantörer'), 'url': BASE + base}, depth=depth, index=True)]
-    o.append('<p class="crumbs"><a href="%s">AVradar</a> / %s</p><section><span class="lbl">%s</span><h1>%s</h1><p class="lead">%s</p></section>' % (
-        '../' * depth, _('Leverantörer'), _('Översikt'), _('Leverantörer och deras firmware'), _('Välj en tillverkare för att se produkter, senaste versioner, release notes och säkerhetsläge. Sidor där vi ännu inte har läst någon version är markerade.')))
+    o.append('<p class="crumbs"><a href="%s">AVradar</a> / %s</p><section><h1>%s</h1><p class="lead">%s</p></section>' % (
+        '../' * depth, _('Leverantörer'), _('Leverantörer och deras firmware'), _('Välj en tillverkare för att se produkter, senaste versioner, release notes och säkerhetsläge. Sidor där vi ännu inte har läst någon version är markerade.')))
     newest = sorted([(v[1], k) for k, v in info.items() if v[1]], reverse=True)[:8]
     if newest:
         o.append('<section><h2>%s</h2><div class="card"><ul class="plain">' % _('Senast uppdaterade'))
