@@ -1580,7 +1580,7 @@
    "m": "Yamaha",
    "who": "Yamaha Unified Communications<small>Högtalartelefoner och ljudlösningar för mötesrum</small>",
    "ver": "ADECIA firmware V3.0.1",
-   "verNote": "Högtalartelefoner (YVC) är inte lästa",
+   "verNote": "",
    "date": "21 jan 2026",
    "dateNote": "",
    "st": "auto",
@@ -2193,6 +2193,14 @@
   }
  ],
  "releases": [
+  {
+   "m": "Yamaha",
+   "text": "Nätverksswitchar: SWP2 V2.03.27, SWR2310 V2.04.23, SWR2311P-10G och SWX2310P V2.02.36, SWX2320 V2.05.23, SWX2322P V2.06.23, SWX3220 V4.02.23",
+   "sort": "2026-12-24",
+   "date": "24 dec 2026",
+   "st": "auto",
+   "url": "https://usa.yamaha.com/business/audio/resources/downloads/?initTabIndex=0&type=2062403:2062773"
+  },
   {
    "m": "Mividas",
    "text": "Core, Rooms och Meeting Portal 2026.2.3",
@@ -7330,6 +7338,213 @@
   {
    "name": "MRX7-D, MTX5-D och MTX3",
    "kind": "Ljudprocessor",
+   "stream": null,
+   "m": "Yamaha",
+   "ver": "4.21",
+   "src": "<a href=\"https://usa.yamaha.com/support/updates/provisionaire-design.html\">Yamaha, ProVisionaire Design V3.2.0</a>",
+   "note": "Versionen anges i Yamahas paket ProVisionaire Design V3.2.0. Paketet är daterat 10 sep 2026."
+  },
+  {
+   "name": "SWP1",
+   "kind": "Switch",
+   "stream": null,
+   "m": "Yamaha",
+   "ver": "2.01.11",
+   "src": "<a href=\"https://usa.yamaha.com/business/audio/resources/downloads/?initTabIndex=0&type=2062403:2062773\">Yamaha Network Switches</a>",
+   "date": "17 jan 2024"
+  },
+  {
+   "name": "SWP2",
+   "kind": "Switch",
+   "stream": null,
+   "m": "Yamaha",
+   "ver": "2.03.27",
+   "src": "<a href=\"https://usa.yamaha.com/business/audio/resources/downloads/?initTabIndex=0&type=2062403:2062773\">Yamaha Network Switches</a>",
+   "date": "24 dec 2026"
+  },
+  {
+   "name": "SWR2100P-5G",
+   "kind": "Switch",
+   "stream": null,
+   "m": "Yamaha",
+   "ver": "3.05.02",
+   "src": "<a href=\"https://usa.yamaha.com/business/audio/resources/downloads/?initTabIndex=0&type=2062403:2062773\">Yamaha Network Switches</a>",
+   "date": "31 okt 2018"
+  },
+  {
+   "name": "SWR2100P-10G",
+   "kind": "Switch",
+   "stream": null,
+   "m": "Yamaha",
+   "ver": "3.06.02",
+   "src": "<a href=\"https://usa.yamaha.com/business/audio/resources/downloads/?initTabIndex=0&type=2062403:2062773\">Yamaha Network Switches</a>",
+   "date": "31 okt 2018"
+  },
+  {
+   "name": "SWR2310",
+   "kind": "Switch",
+   "stream": null,
+   "m": "Yamaha",
+   "ver": "2.04.23",
+   "src": "<a href=\"https://usa.yamaha.com/business/audio/resources/downloads/?initTabIndex=0&type=2062403:2062773\">Yamaha Network Switches</a>",
+   "date": "24 dec 2026"
+  },
+  {
+   "name": "SWR2311P-10G",
+   "kind": "Switch",
+   "stream": null,
+   "m": "Yamaha",
+   "ver": "2.02.36",
+   "src": "<a href=\"https://usa.yamaha.com/business/audio/resources/downloads/?initTabIndex=0&type=2062403:2062773\">Yamaha Network Switches</a>",
+   "date": "24 dec 2026"
+  },
+  {
+   "name": "SWX2210P",
+   "kind": "Switch",
+   "stream": null,
+   "m": "Yamaha",
+   "ver": "1.03.14",
+   "src": "<a href=\"https://usa.yamaha.com/business/audio/resources/downloads/?initTabIndex=0&type=2062403:2062773\">Yamaha Network Switches</a>",
+   "date": "19 mar 2025"
+  },
+  {
+   "name": "SWX2310P",
+   "kind": "Switch",
+   "stream": null,
+   "m": "Yamaha",
+   "ver": "2.02.36",
+   "src": "<a href=\"https://usa.yamaha.com/business/audio/resources/downloads/?initTabIndex=0&type=2062403:2062773\">Yamaha Network Switches</a>",
+   "date": "24 dec 2026"
+  },
+  {
+   "name": "SWX2320",
+   "kind": "Switch",
+   "stream": null,
+   "m": "Yamaha",
+   "ver": "2.05.23",
+   "src": "<a href=\"https://usa.yamaha.com/business/audio/resources/downloads/?initTabIndex=0&type=2062403:2062773\">Yamaha Network Switches</a>",
+   "date": "24 dec 2026"
+  },
+  {
+   "name": "SWX2322P",
+   "kind": "Switch",
+   "stream": null,
+   "m": "Yamaha",
+   "ver": "2.06.23",
+   "src": "<a href=\"https://usa.yamaha.com/business/audio/resources/downloads/?initTabIndex=0&type=2062403:2062773\">Yamaha Network Switches</a>",
+   "date": "24 dec 2026"
+  },
+  {
+   "name": "SWX3220",
+   "kind": "Switch",
+   "stream": null,
+   "m": "Yamaha",
+   "ver": "4.02.23",
+   "src": "<a href=\"https://usa.yamaha.com/business/audio/resources/downloads/?initTabIndex=0&type=2062403:2062773\">Yamaha Network Switches</a>",
+   "date": "24 dec 2026"
+  },
+  {
+   "name": "YVC-1000",
+   "kind": "Konferenstelefon",
+   "stream": null,
+   "m": "Yamaha",
+   "ver": "3.15",
+   "src": "<a href=\"https://usa.yamaha.com/business/audio/products/speakerphones/yvc-1000/resources.html\">Yamaha YVC-1000</a>",
+   "date": "21 maj 2025"
+  },
+  {
+   "name": "YVC-330",
+   "kind": "Konferenstelefon",
+   "stream": null,
+   "m": "Yamaha",
+   "ver": "1.21",
+   "src": "<a href=\"https://usa.yamaha.com/business/audio/products/speakerphones/yvc-330/resources.html\">Yamaha YVC-330</a>",
+   "date": "30 maj 2023"
+  },
+  {
+   "name": "YVC-300",
+   "kind": "Konferenstelefon",
+   "stream": null,
+   "m": "Yamaha",
+   "ver": "2.00",
+   "src": "<a href=\"https://usa.yamaha.com/business/audio/products/speakerphones/yvc-300/resources.html\">Yamaha YVC-300</a>",
+   "date": "30 maj 2023"
+  },
+  {
+   "name": "YVC-200",
+   "kind": "Konferenstelefon",
+   "stream": null,
+   "m": "Yamaha",
+   "ver": "1.07",
+   "src": "<a href=\"https://usa.yamaha.com/business/audio/products/speakerphones/yvc-200/resources.html\">Yamaha YVC-200</a>",
+   "date": "30 maj 2023"
+  },
+  {
+   "name": "CS-700",
+   "kind": "Videobar",
+   "stream": null,
+   "m": "Yamaha",
+   "ver": "1.4.1.11",
+   "src": "<a href=\"https://europe.yamaha.com/en/support/updates/cs-700-firm.html\">Yamaha CS-700</a>",
+   "date": "1 jun 2021"
+  },
+  {
+   "name": "PC-D-serien",
+   "kind": "Nätverksförstärkare",
+   "stream": null,
+   "m": "Yamaha",
+   "ver": "1.1.2",
+   "src": "<a href=\"https://usa.yamaha.com/support/updates/provisionaire-design.html\">Yamaha, ProVisionaire Design V3.2.0</a>",
+   "note": "Versionen anges i Yamahas paket ProVisionaire Design V3.2.0. Paketet är daterat 10 sep 2026."
+  },
+  {
+   "name": "XMS-serien",
+   "kind": "Nätverksförstärkare",
+   "stream": null,
+   "m": "Yamaha",
+   "ver": "1.1.0",
+   "src": "<a href=\"https://usa.yamaha.com/support/updates/provisionaire-design.html\">Yamaha, ProVisionaire Design V3.2.0</a>",
+   "note": "Versionen anges i Yamahas paket ProVisionaire Design V3.2.0. Paketet är daterat 10 sep 2026."
+  },
+  {
+   "name": "XMV-serien",
+   "kind": "Nätverksförstärkare",
+   "stream": null,
+   "m": "Yamaha",
+   "ver": "4.21",
+   "src": "<a href=\"https://usa.yamaha.com/support/updates/provisionaire-design.html\">Yamaha, ProVisionaire Design V3.2.0</a>",
+   "note": "Versionen anges i Yamahas paket ProVisionaire Design V3.2.0. Paketet är daterat 10 sep 2026."
+  },
+  {
+   "name": "MCP1",
+   "kind": "Kontrollenhet",
+   "stream": null,
+   "m": "Yamaha",
+   "ver": "5.01",
+   "src": "<a href=\"https://usa.yamaha.com/support/updates/provisionaire-design.html\">Yamaha, ProVisionaire Design V3.2.0</a>",
+   "note": "Versionen anges i Yamahas paket ProVisionaire Design V3.2.0. Paketet är daterat 10 sep 2026."
+  },
+  {
+   "name": "MCP2",
+   "kind": "Kontrollenhet",
+   "stream": null,
+   "m": "Yamaha",
+   "ver": "1.0.0",
+   "src": "<a href=\"https://usa.yamaha.com/support/updates/provisionaire-design.html\">Yamaha, ProVisionaire Design V3.2.0</a>",
+   "note": "Versionen anges i Yamahas paket ProVisionaire Design V3.2.0. Paketet är daterat 10 sep 2026."
+  },
+  {
+   "name": "PGM1",
+   "kind": "Sökmikrofon",
+   "stream": null,
+   "m": "Yamaha",
+   "ver": "4.20",
+   "src": "<a href=\"https://usa.yamaha.com/support/updates/provisionaire-design.html\">Yamaha, ProVisionaire Design V3.2.0</a>",
+   "note": "Versionen anges i Yamahas paket ProVisionaire Design V3.2.0. Paketet är daterat 10 sep 2026."
+  },
+  {
+   "name": "EXi8 och EXo8",
+   "kind": "Ljudgränssnitt",
    "stream": null,
    "m": "Yamaha",
    "ver": "4.21",
