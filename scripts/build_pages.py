@@ -236,8 +236,7 @@ dl.ev dt small{display:block;font-weight:500;font-size:11px}
 """
 
 
-STATS = ("<!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' "
-         "data-cf-beacon='{\"token\": \"9c023e70b9904fffade505dba3a6375d\"}'></script><!-- End Cloudflare Web Analytics -->")
+STATS = '<!-- Cloudflare Web Analytics, se /stat.js --><script src="/stat.js" defer></script><!-- End Cloudflare Web Analytics -->'
 
 
 # Språkvalet följer med: en svensk sida skickar vidare till den engelska om annat språk än svenska är valt,
