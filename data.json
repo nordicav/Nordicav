@@ -7249,7 +7249,92 @@
    "name": "ADECIA",
    "kind": "Takmikrofon och ljud",
    "stream": "yamaha-adecia",
-   "m": "Yamaha"
+   "m": "Yamaha",
+   "note": "Byte från 2.x till 3.x: inställningarna följer inte med, SIP-funktionen försvinner och det går inte att gå tillbaka."
+  },
+  {
+   "name": "RM-CG",
+   "kind": "Takmikrofon",
+   "stream": null,
+   "m": "Yamaha",
+   "ver": "3.0.1",
+   "src": "<a href=\"https://usa.yamaha.com/business/audio/products/microphones/rm-cg/resources.html\">Yamaha RM-CG</a>",
+   "note": "Byte från 2.x till 3.x: inställningarna följer inte med, SIP-funktionen försvinner och det går inte att gå tillbaka.",
+   "date": "21 jan 2026"
+  },
+  {
+   "name": "RM-TT",
+   "kind": "Bordsmikrofon",
+   "stream": null,
+   "m": "Yamaha",
+   "ver": "3.0.1",
+   "src": "<a href=\"https://usa.yamaha.com/business/audio/products/microphones/rm-tt/resources.html\">Yamaha RM-TT</a>",
+   "note": "Byte från 2.x till 3.x: inställningarna följer inte med, SIP-funktionen försvinner och det går inte att gå tillbaka.",
+   "date": "21 jan 2026"
+  },
+  {
+   "name": "RM-WAP (basstation för RM-W)",
+   "kind": "Trådlös basstation",
+   "stream": null,
+   "m": "Yamaha",
+   "ver": "3.0.12",
+   "src": "<a href=\"https://usa.yamaha.com/support/updates/adecia-firmware.html\">Yamaha, ADECIA Firmware V3.0.1</a>",
+   "note": "Versionen ingår i ADECIA Firmware V3.0.1."
+  },
+  {
+   "name": "RM-CR",
+   "kind": "Ljudprocessor",
+   "stream": null,
+   "m": "Yamaha",
+   "ver": "3.0.1",
+   "src": "<a href=\"https://usa.yamaha.com/support/updates/adecia-firmware.html\">Yamaha, ADECIA Firmware V3.0.1</a>",
+   "note": "Byte från 2.x till 3.x: inställningarna följer inte med, SIP-funktionen försvinner och det går inte att gå tillbaka."
+  },
+  {
+   "name": "VXC2P",
+   "kind": "Takhögtalare",
+   "stream": null,
+   "m": "Yamaha",
+   "ver": "3.0.1",
+   "src": "<a href=\"https://usa.yamaha.com/support/updates/provisionaire-design.html\">Yamaha, ProVisionaire Design V3.2.0</a>",
+   "note": "Versionen anges i Yamahas paket ProVisionaire Design V3.2.0. Paketet är daterat 10 sep 2026. VXC2P:s egen nedladdningssida visar 3.0.0."
+  },
+  {
+   "name": "VXL1-16P (linjehögtalare, Dante/PoE)",
+   "kind": "Högtalare",
+   "stream": null,
+   "m": "Yamaha",
+   "ver": "3.0.0",
+   "src": "<a href=\"https://usa.yamaha.com/business/audio/products/speakers/vxl-pmodel/resources.html\">Yamaha VXL1-16P</a>",
+   "note": "Gäller P-modellen. För VXL1-8, -16 och -24 har vi inte hittat någon firmware.",
+   "date": "21 jan 2026"
+  },
+  {
+   "name": "CS-800 och CS-500",
+   "kind": "Videobar",
+   "stream": null,
+   "m": "Yamaha",
+   "ver": "1.5.0",
+   "src": "<a href=\"https://usa.yamaha.com/business/audio/products/video-collaboration-systems/cs-800/resources.html\">Yamaha CS-800 / CS-500</a>",
+   "date": "25 mar 2026"
+  },
+  {
+   "name": "DME7, DME5 och DME3",
+   "kind": "Ljudprocessor",
+   "stream": null,
+   "m": "Yamaha",
+   "ver": "3.10",
+   "src": "<a href=\"https://usa.yamaha.com/support/updates/provisionaire-design.html\">Yamaha, ProVisionaire Design V3.2.0</a>",
+   "note": "Versionen anges i Yamahas paket ProVisionaire Design V3.2.0. Paketet är daterat 10 sep 2026."
+  },
+  {
+   "name": "MRX7-D, MTX5-D och MTX3",
+   "kind": "Ljudprocessor",
+   "stream": null,
+   "m": "Yamaha",
+   "ver": "4.21",
+   "src": "<a href=\"https://usa.yamaha.com/support/updates/provisionaire-design.html\">Yamaha, ProVisionaire Design V3.2.0</a>",
+   "note": "Versionen anges i Yamahas paket ProVisionaire Design V3.2.0. Paketet är daterat 10 sep 2026."
   },
   {
    "name": "Neat Pulse",
