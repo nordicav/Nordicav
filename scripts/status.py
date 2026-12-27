@@ -95,7 +95,7 @@ def health(d, watch_bad, watch_sources):
             elif read or key == 'Allsee':
                 color, why = 'yellow', 'bara manuellt inläst, ingen automatisk firmwarekontroll'
                 if watched:
-                    why = 'bara manuellt inläst; bevakade sidor: %d (ändringar flaggas, versionen uppdateras inte automatiskt)' % len(watched)
+                    why = 'bara manuellt inläst; bevakade sidor: %d (ändringar bevakas, firmwareversionen uppdateras inte automatiskt)' % len(watched)
             else:
                 color, why = 'red', 'ingen version läst'
             out[key] = dict(status=color, reason=why, checked=TODAY)
