@@ -3516,6 +3516,38 @@
    }
   },
   {
+   "m": "Barco",
+   "st": "auto",
+   "chip": "Hämtad från källan",
+   "title": "Barco ClickShare CX-50: 2.27.3.5 åtgärdar Brotli-sårbarhet som utnyttjas enligt CISA",
+   "html": "Releasenoten för CX-50 2.27.3.5 (8 dec 2026) anger säkerhetsförbättringar för CVE-2026-111497 och CVE-2026-106070. <a href=\"https://www.barco.com/en/support/software/R3306680\">Barco</a>",
+   "meaning": "CISA bedömer att Brotli-sårbarheten utnyttjas, så uppdateringen bör prioriteras. Vi har inte sett någon uppgift om angrepp mot just ClickShare.",
+   "action": "Uppdatera CX-50 till 2.27.3.5 eller senare. Efter uppgradering förbi 02.27.03 går det inte att backa till äldre versioner.",
+   "meaning_status": "ai_generated",
+   "cves": [
+    "CVE-2026-111497",
+    "CVE-2026-106070"
+   ],
+   "detail": {
+    "date": "8 dec 2026",
+    "happened": "Barcos releasenote för CX-50 basenhet 2.27.3.5 anger säkerhetsförbättringar för CVE-2026-111497 och CVE-2026-106070. CISA lade CVE-2026-111497 (Google Brotli) i katalogen över aktivt utnyttjade sårbarheter 27 okt 2026.",
+    "affects": "ClickShare CX-50 basenhet. Releasenoten anger inte vilka äldre versioner som är sårbara. Övriga ClickShare-modeller: Okänt.",
+    "meaning": "CISA bedömer att Brotli-sårbarheten utnyttjas, så uppdateringen bör prioriteras. Vi har inte sett någon uppgift om angrepp mot just ClickShare.",
+    "action": "Uppdatera CX-50 till 2.27.3.5 eller senare. Efter uppgradering förbi 02.27.03 går det inte att backa till äldre versioner.",
+    "actionBy": "källa",
+    "sources": [
+     {
+      "label": "Barco: CX-50 firmware",
+      "url": "https://www.barco.com/en/support/software/R3306680"
+     },
+     {
+      "label": "CISA: kända angrepp",
+      "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog"
+     }
+    ]
+   }
+  },
+  {
    "m": "Lenovo",
    "st": "auto",
    "chip": "Hämtad från källan",
