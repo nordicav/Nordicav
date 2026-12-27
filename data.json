@@ -964,8 +964,8 @@
    "who": "Sennheiser<small>TeamConnect Ceiling Medium (TCC M)</small>",
    "ver": "1.8.0",
    "verNote": "Dante-firmware 1.1.1",
-   "date": "–",
-   "dateNote": "releasedatum inte läst",
+   "date": "9 dec 2026",
+   "dateNote": "",
    "st": "auto",
    "src": "Uppdateras via Sennheiser Control Cockpit. <a href=\"https://www.sennheiser.com/en-us/catalog/products/meeting-and-conference-systems/teamconnect-ceiling-medium/teamconnect-ceiling-medium-ct-w-700517\">Sennheiser produktsida</a>, <a href=\"https://assets.sennheiser.com/download/assets/2026_12_TCC_M_Firmware_Release_Notes__1_8_0_EN.pdf/f36a6476f3df11f1812432ec78483b2b\">Release note 1.8.0</a>",
    "sum": [
@@ -986,10 +986,10 @@
    "m": "Sennheiser",
    "who": "Sennheiser<small>TeamConnect Ceiling 2 (TCC2)</small>",
    "ver": "1.8.15",
-   "verNote": "enligt filnamnet på releasenoten",
-   "date": "Datum ej läst",
+   "verNote": "",
+   "date": "1 dec 2026",
    "dateNote": "",
-   "st": "warn",
+   "st": "auto",
    "src": "Nuvarande Control Cockpit-installer heter 9.2.1. Äldre noten 1.8.8 (aug 2024) rättade CVE-2024-6387. <a href=\"https://www.sennheiser.com/en-se/catalog/products/meeting-and-conference-systems/teamconnect-ceiling-2/teamconnect-ceiling-2-white-507488\">Sennheiser produktsida</a>, <a href=\"https://assets.sennheiser.com/download/assets/TCC2+Firmware+v1.8.15+Release+Notes+EN.pdf/a37108beee7411f1854dbe2c5410b90b\">Release note 1.8.15</a>",
    "sum": [
     [
@@ -2450,6 +2450,14 @@
    "url": "https://knowledge.eptura.com/Engage/Whats_New/Screens_and_devices"
   },
   {
+   "m": "Sennheiser",
+   "text": "TeamConnect Ceiling Medium 1.8.0",
+   "sort": "2026-12-09",
+   "date": "9 dec 2026",
+   "st": "auto",
+   "url": "https://assets.sennheiser.com/download/assets/2026_12_TCC_M_Firmware_Release_Notes__1_8_0_EN.pdf/f36a6476f3df11f1812432ec78483b2b"
+  },
+  {
    "m": "Yealink",
    "text": "Windows-lösningen V40.0.0 (MCore 4, SmartVision 80, AVHub m.fl.)",
    "sort": "2026-12-08",
@@ -2528,6 +2536,14 @@
    "date": "1 dec 2026",
    "st": "auto",
    "url": "https://www.qsys.com/resources/software-and-firmware/q-sys-designer-software/"
+  },
+  {
+   "m": "Sennheiser",
+   "text": "TeamConnect Ceiling 2 1.8.15",
+   "sort": "2026-12-01",
+   "date": "1 dec 2026",
+   "st": "auto",
+   "url": "https://assets.sennheiser.com/download/assets/TCC2+Firmware+v1.8.15+Release+Notes+EN.pdf/a37108beee7411f1854dbe2c5410b90b"
   },
   {
    "m": "Biamp",
@@ -6044,18 +6060,18 @@
    "kind": "Videobar",
    "stream": null,
    "m": "Sennheiser",
-   "ver": "1.3.8",
-   "src": "<a href=\"https://www.sennheiser.com/globalassets/digizuite/52645-en-release-notes-teamconnect-bar-v1.3.8.pdf\">Sennheiser release notes</a>",
-   "note": "Datum inte angivet i release notes. Senaste jag hittat. Gäller även TeamConnect Bar M."
+   "ver": "2.1.1",
+   "src": "<a href=\"https://assets.sennheiser.com/download/assets/TC_Bar_Firmware_Release_Notes_2.1.1_EN.pdf/29a0a3a4795411f1b5704646c6cc55e8\">Sennheiser release notes</a>",
+   "note": "Version 2.1.1 ger bland annat stöd för IEEE 802.1X. Releasedatum anges inte i release notes."
   },
   {
    "name": "TeamConnect Bar M",
    "kind": "Videobar",
    "stream": null,
    "m": "Sennheiser",
-   "ver": "1.3.8",
-   "src": "<a href=\"https://www.sennheiser.com/globalassets/digizuite/52645-en-release-notes-teamconnect-bar-v1.3.8.pdf\">Sennheiser release notes</a>",
-   "note": "Datum inte angivet i release notes. Senaste jag hittat."
+   "ver": "2.1.1",
+   "src": "<a href=\"https://assets.sennheiser.com/download/assets/TC_Bar_Firmware_Release_Notes_2.1.1_EN.pdf/29a0a3a4795411f1b5704646c6cc55e8\">Sennheiser release notes</a>",
+   "note": "Version 2.1.1 ger bland annat stöd för IEEE 802.1X. Releasedatum anges inte i release notes."
   },
   {
    "name": "MXA901",
@@ -7860,6 +7876,56 @@
    "kind": "Hanteringsverktyg",
    "stream": "biamp-workplace",
    "m": "Biamp Workplace"
+  },
+  {
+   "name": "EW-DX EM 2, EM 2 Dante och EM 4 Dante",
+   "kind": "Trådlös mottagare",
+   "m": "Sennheiser",
+   "ver": "4.1.1",
+   "src": "<a href=\"https://assets.sennheiser.com/download/assets/EW-DX_Firmware_Release_Notes_v4.1.1_EN.pdf/1574f6a03e5d11f1a7d87e636f799bfe\">Sennheiser release notes</a>",
+   "note": "Från firmware 4.0.0 är styrningen över nätet krypterad. Enheten måste registreras i styrprogrammet och kan inte nedgraderas."
+  },
+  {
+   "name": "EW-DX SKM, SKM-S, SK och TS",
+   "kind": "Trådlös sändare",
+   "m": "Sennheiser",
+   "ver": "4.1.0",
+   "src": "<a href=\"https://assets.sennheiser.com/download/assets/EW-DX_Firmware_Release_Notes_v4.1.1_EN.pdf/1574f6a03e5d11f1a7d87e636f799bfe\">Sennheiser release notes</a>",
+   "note": "Handsändare, fickesändare (för myggor) och bordsfot. Release notes 4.1.1 gäller bara mottagarna."
+  },
+  {
+   "name": "CHG 70N-C och CHG 70N",
+   "kind": "Laddare",
+   "m": "Sennheiser",
+   "ver": "4.0.1",
+   "src": "<a href=\"https://assets.sennheiser.com/download/assets/CHG+70N-C+Firmware+4.0.1+Release+Notes+EN.pdf/702722c8488d11f1a38beee536a65792\">Sennheiser release notes</a>",
+   "note": "Nätverksladdare. Efter uppdateringen måste enheten registreras i styrprogrammet."
+  },
+  {
+   "name": "SpeechLine DW: Multi-Channel Receiver och Rack Receiver",
+   "kind": "Trådlös mottagare",
+   "m": "Sennheiser",
+   "ver": "4.2",
+   "src": "<a href=\"https://assets.sennheiser.com/download/assets/SL_DW_Firmware_Release_Notes_v4.2.1.pdf/c0c93724e7b811f0804fbeb43c66122a\">Sennheiser release notes</a>",
+   "note": "Sennheisers nedladdningssida listar även en fil märkt 4.2.9.1 för flerkanalsmottagaren. Release notes för den har vi inte hittat.",
+   "date": "19 apr 2023"
+  },
+  {
+   "name": "SpeechLine DW: Bodypack, Handheld, Tablestand och Boundary",
+   "kind": "Trådlös sändare",
+   "m": "Sennheiser",
+   "ver": "4.2",
+   "src": "<a href=\"https://assets.sennheiser.com/download/assets/SL_DW_Firmware_Release_Notes_v4.2.1.pdf/c0c93724e7b811f0804fbeb43c66122a\">Sennheiser release notes</a>",
+   "note": "Fickesändare, handsändare, bordsfot och boundarymikrofon.",
+   "date": "19 apr 2023"
+  },
+  {
+   "name": "Digital 6000: EM 6000",
+   "kind": "Trådlös mottagare",
+   "m": "Sennheiser",
+   "ver": "3.2.1",
+   "src": "<a href=\"https://assets.sennheiser.com/download/assets/RN_1110_v3.2.1_Digital_6000_Firmware_Update_EN.pdf/629a19cae7b811f0a354ea55b5d2fb86\">Sennheiser release notes</a>",
+   "note": "Uppdateras med Sennheiser Wireless Systems Manager. Releasedatum anges inte i release notes."
   }
  ],
  "advisories": [
