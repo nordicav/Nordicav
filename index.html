@@ -11,7 +11,7 @@
 <title>AVradar: firmware, säkerhet och nyheter för mötesrum</title>
 <meta name="claude:search" content="Svensk nyhets- och verktygssida för tekniker som underhåller videokonferensutrustning och mötesrum. Visar firmware per tillverkare och i datumordning, sårbarheter som utnyttjas enligt CISA, jämförelse av videobars, ISE-förberedelser och en egen vy som sparas i webbläsaren. Liknar en branschtidning kombinerad med en patchradar.">
 <meta name="claude:viewport-fit-sides" content="cover">
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Newsreader:opsz,wght@6..72,500;6..72,600&display=swap">
+<link rel="stylesheet" href="/fonts.css">
 <style>
 /* Layout: mörk topplist, smal huvudkolumn med firmwaretabell, sidokolumn för säkerhet och event. */
 :root{
@@ -214,15 +214,6 @@ header.bar{position:sticky;top:env(safe-area-inset-top,0px);z-index:20}
 section[id]{scroll-margin-top:84px}
 .lead{background:linear-gradient(135deg,var(--bar) 45%,#10433B)}
 .card>.card-h{border-radius:13px 13px 0 0;margin-bottom:14px}
-#firmware>.card-h{background:var(--accent-soft)}
-#sakerhet>.card-h{background:var(--crit-soft)}
-#sakerhet>.card-h .lbl{color:var(--crit)}
-#event>.card-h{background:var(--warn-soft)}
-#event>.card-h .lbl{color:var(--warn)}
-#kommande>.card-h{background:var(--info-soft)}
-#kommande>.card-h .lbl{color:var(--info)}
-#partner>.card-h{background:var(--ok-soft)}
-#partner>.card-h .lbl{color:var(--ok)}
 tr.grp button{all:unset;display:flex;justify-content:space-between;gap:12px;width:100%;cursor:pointer;min-height:28px;align-items:center}
 tr.grp button:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
 tr.grp button i{font-style:normal;letter-spacing:0;text-transform:none;white-space:nowrap;color:var(--muted)}
@@ -259,7 +250,6 @@ h1{font-size:23px;line-height:1.2}
 .stats a{display:flex;flex-direction:column;gap:2px;height:100%;padding:10px 12px;border-radius:10px;border:1px solid rgba(255,255,255,.18);color:#fff;text-decoration:none}
 .stats b{font:600 26px/1.1 var(--font-display)}
 .stats span{font-size:12px;color:#C9D1D9;overflow-wrap:anywhere}
-.stats a.s-crit b{color:#FF8A80}.stats a.s-warn b{color:#F5B35C}.stats a.s-auto b{color:#5EEAD4}.stats a.s-ok b{color:#5AD08A}
 .lead .week{font-size:18px;font-weight:600;color:#fff}.lead .dev{font-size:13px}
 @media (max-width:640px){.stats{grid-template-columns:repeat(2,minmax(0,1fr))}}
 .since #nyhint{padding-bottom:16px}
@@ -279,14 +269,14 @@ h1{font-size:23px;line-height:1.2}
 .act{border-left:4px solid var(--crit)}.act ul{list-style:none;margin:0;padding:0 16px}.act li{border-top:1px solid var(--line);padding:10px 0;display:flex;flex-direction:column;gap:4px;align-items:flex-start}
 .act details{font-size:14px;width:100%}.act summary{cursor:pointer;color:var(--accent-ink)}.act details p{margin:6px 0;overflow-wrap:anywhere}.act .src{margin:0;font-size:13px;overflow-wrap:anywhere}.act .chip{white-space:normal}
 .stats{margin:0}.stats a{background:var(--surface);border:1px solid var(--line);color:var(--ink)}.stats strong{font-size:14px}.stats span{color:var(--muted)}.stats em{font-size:12px;font-style:normal;font-weight:600;color:var(--crit)}
-.stats a.s-crit b{color:var(--crit)}.stats a.s-warn b{color:var(--warn)}.stats a.s-auto b{color:var(--accent-ink)}.stats a.s-ok b{color:var(--ok)}
+.stats a b{color:var(--ink)}
 @media (max-width:760px){header.bar nav{flex-wrap:wrap!important;overflow:visible!important;white-space:normal!important;gap:6px!important}header.bar nav a{border:1px solid rgba(255,255,255,.22);border-radius:999px;padding:4px 10px;font-size:13px}header.bar{position:static!important}}
 </style>
 </head>
 <body>
 <header class="bar"><div class="wrap">
   <div class="logo" aria-label="AVradar.org"><span aria-hidden="true">AV</span><span class="rd" aria-hidden="true">radar</span><i aria-hidden="true">.</i><small aria-hidden="true">org</small></div>
-  <nav aria-label="Huvudmeny"><a href="#vy">Min Radar</a><a href="#nytt">Analys</a><a href="#firmware">Firmware</a><a href="#kommande">Produktnytt</a><a href="#sakerhet">Säkerhet</a><a href="#ise">ISE</a><a href="#event">Event</a><a href="#hur">Hur data hämtas</a></nav>
+  <nav aria-label="Huvudmeny"><a href="#vy">Min Radar</a><a href="#sakerhet">Säkerhet</a><a href="#firmware">Firmware</a><a href="#kommande">Nyheter</a><a href="#event">Event</a><a href="#leverantorer">Leverantörer</a><a href="om/">Om AVradar</a></nav>
   <div class="stamp" id="stamp">Beta</div>
   <div class="lang" role="group" aria-label="Language"><button type="button" data-lang="sv">SV</button><button type="button" data-lang="en">EN</button><button type="button" data-lang="de">DE</button><button type="button" data-lang="fr">FR</button></div>
 </div></header>
@@ -294,7 +284,7 @@ h1{font-size:23px;line-height:1.2}
 <main class="wrap">
   <section class="intro" aria-labelledby="lead-h">
     <h1 id="lead-h">Verifierad information och uppdateringar inom professionell AV.</h1>
-    <p>Firmware, säkerhet och produktnytt, med källa. Beta.</p>
+    <p>Firmware, säkerhet och produktnytt, med källa.</p>
     <p>För dig som installerar, driver eller underhåller professionell AV och IT.</p>
   </section>
 
@@ -423,21 +413,10 @@ h1{font-size:23px;line-height:1.2}
     </div>
   </section>
 
-  <section id="hur" aria-labelledby="hur-h" style="display:flex;flex-direction:column;gap:14px">
-    <div style="display:flex;flex-direction:column;gap:4px"><span class="lbl">Så fungerar AVradar</span><h2 id="hur-h">Vad märkningen betyder</h2></div>
-    <p style="font-size:1.1em;margin:0"><b>AVradar samlar och bevakar förändringar inom professionell AV.</b></p>
-    <div style="display:flex;flex-wrap:wrap;gap:8px"><span class="chip auto">Firmware</span><span class="chip auto">Säkerhet</span><span class="chip auto">Produkter</span><span class="chip auto">Plattformar</span><span class="chip auto">Branschnyheter</span></div>
-    <ul style="margin:0;padding-left:20px;display:flex;flex-direction:column;gap:8px"><li><b>För dig</b> som installerar, driver, underhåller eller arbetar med professionell AV och IT.</li><li><b>Varje uppgift visar källan.</b></li><li><b>Europeiskt fokus</b> på säkerhet och transparens.</li><li><b>Under utveckling:</b> sidan byggs ut löpande.</li></ul>
-    <h3 style="margin:10px 0 0">Märkningarna</h3>
-    <div class="how">
-      <div class="card pad"><span class="chip auto">Officiell källa</span><p style="margin:10px 0 0">Uppgiften är läst på tillverkarens eller plattformens egen sida. Det betyder inte att tillverkaren har granskat AVradars uppgift.</p></div>
-      <div class="card pad"><span class="chip auto">Kontrollerad + datum</span><p style="margin:10px 0 0">Källan kontrolleras automatiskt varje natt, och datumet visar senaste kontrollen. Rader utan datum är inlästa manuellt.</p></div>
-      <div class="card pad"><span class="chip warn">Ej verifierad av tillverkaren</span><p style="margin:10px 0 0">Uppgiften kommer från ett forum eller en tredje part. Vi har inte sett den bekräftad på tillverkarens egna sidor.</p></div>
-      <div class="card pad"><span class="chip warn">Behöver kontrolleras</span><p style="margin:10px 0 0">Vi hittade uppgiften men är osäkra på om den är den senaste eller om datumet stämmer.</p></div>
-      <div class="card pad"><span class="chip ok">Verifierad av leverantör</span><p style="margin:10px 0 0">Kommer när leverantörer kan bekräfta sina uppgifter. Ingen rad har den här märkningen ännu.</p></div>
-    </div>
-    <h3 style="margin:10px 0 0">Bra att veta</h3>
-    <div style="display:flex;flex-direction:column;gap:10px"><p class="fine" style="margin:0"><b style="display:block">Sammanfattningar</b>AI-skrivna ur releasenoterna och visar bara det vi har läst. Läs alltid noten via källänken.</p><p class="fine" style="margin:0"><b style="display:block">Säkerhet</b>AVradar ersätter inte tillverkarnas säkerhetsmeddelanden. Inget i den här versionen är testat av oss.</p><p class="fine" style="margin:0"><b style="display:block">Urval</b>Professionell mötesrums- och skyltutrustning samt plattformar, inte konsumentprodukter. Valet av Crestron, Extron, AMX, Q-SYS och Kramer som styrsystem och av Sennheiser, Shure och Biamp som ljudleverantörer är vårt eget och bygger inte på uppmätta marknadsandelar.</p><p class="fine" style="margin:0"><b style="display:block">Din data</b>Vyn och veckosammanfattningen sparas bara i din webbläsare.</p></div>
+  <section id="hur" aria-label="Om AVradar" style="display:flex;flex-direction:column;gap:6px">
+    <p style="margin:0"><b>AVradar samlar och bevakar förändringar inom professionell AV.</b></p>
+    <p style="margin:0">Varje uppgift visar källan.</p>
+    <p style="margin:0"><a href="om/">Om AVradar och märkningarna</a></p>
   </section>
   <section id="utbildning" aria-labelledby="edu-h" style="margin:28px 0"><h2 id="edu-h">Utbildning och certifiering</h2><p class="sub">Officiella kurser och certifikat inom professionell AV, direkt från utfärdaren.</p><div style="display:flex;flex-wrap:wrap;gap:8px;margin:10px 0"><a href="utbildning/" style="border:1px solid rgba(128,128,128,.35);border-radius:999px;padding:6px 14px;text-decoration:none">AVIXA</a><a href="utbildning/" style="border:1px solid rgba(128,128,128,.35);border-radius:999px;padding:6px 14px;text-decoration:none">Biamp</a><a href="utbildning/" style="border:1px solid rgba(128,128,128,.35);border-radius:999px;padding:6px 14px;text-decoration:none">Crestron</a><a href="utbildning/" style="border:1px solid rgba(128,128,128,.35);border-radius:999px;padding:6px 14px;text-decoration:none">Dante</a><a href="utbildning/" style="border:1px solid rgba(128,128,128,.35);border-radius:999px;padding:6px 14px;text-decoration:none">Extron</a><a href="utbildning/" style="border:1px solid rgba(128,128,128,.35);border-radius:999px;padding:6px 14px;text-decoration:none">NETGEAR</a><a href="utbildning/" style="border:1px solid rgba(128,128,128,.35);border-radius:999px;padding:6px 14px;text-decoration:none">Q-SYS</a><a href="utbildning/" style="border:1px solid rgba(128,128,128,.35);border-radius:999px;padding:6px 14px;text-decoration:none">Shure</a></div><p><a href="utbildning/">Alla utbildningar och certifikat</a></p></section>
   <section class="vlinks" id="leverantorer" aria-labelledby="vl-h"><!--VLINKS--><h2 id="vl-h">Leverantörer och firmware</h2><p class="sub">En sida per tillverkare med produkter, senaste versioner och release notes. Välj kategori.</p><details class="vg"><summary>Hårdvara <span class="muted">(18)</span></summary><ul class="vlist"><li><a href="https://avradar.org/leverantor/cisco/">Cisco</a></li><li><a href="https://avradar.org/leverantor/neat/">Neat</a></li><li><a href="https://avradar.org/leverantor/logitech/">Logitech</a></li><li><a href="https://avradar.org/leverantor/poly/">Poly (HP)</a></li><li><a href="https://avradar.org/leverantor/yealink/">Yealink</a></li><li><a href="https://avradar.org/leverantor/lg/">LG</a></li><li><a href="https://avradar.org/leverantor/lenovo/">Lenovo</a></li><li><a href="https://avradar.org/leverantor/jabra/">Jabra</a></li><li><a href="https://avradar.org/leverantor/huddly/">Huddly</a></li><li><a href="https://avradar.org/leverantor/epos/">EPOS</a></li><li><a href="https://avradar.org/leverantor/barco/">Barco ClickShare</a></li><li><a href="https://avradar.org/leverantor/aver/">AVer</a></li><li><a href="https://avradar.org/leverantor/owl-labs/">Owl Labs</a></li><li><a href="https://avradar.org/leverantor/axis/">Axis</a></li><li><a href="https://avradar.org/leverantor/philips/">Philips (kommersiella skärmar)</a></li><li><a href="https://avradar.org/leverantor/clevertouch/">Clevertouch</a></li><li><a href="https://avradar.org/leverantor/newline/">Newline</a></li><li><a href="https://avradar.org/leverantor/allsee/">Allsee</a></li></ul></details><details class="vg"><summary>Plattformar <span class="muted">(7)</span></summary><ul class="vlist"><li><a href="https://avradar.org/leverantor/microsoft/">Teams Rooms</a></li><li><a href="https://avradar.org/leverantor/pexip/">Pexip</a></li><li><a href="https://avradar.org/leverantor/smartsign/">Smartsign</a></li><li><a href="https://avradar.org/leverantor/samsung/">Samsung</a></li><li><a href="https://avradar.org/leverantor/webex/">Webex</a></li><li><a href="https://avradar.org/leverantor/zoom/">Zoom Rooms</a></li><li><a href="https://avradar.org/leverantor/google-meet/">Google Meet</a></li></ul></details><details class="vg"><summary>Ljud och mikrofoner <span class="muted">(5)</span></summary><ul class="vlist"><li><a href="https://avradar.org/leverantor/sennheiser/">Sennheiser</a></li><li><a href="https://avradar.org/leverantor/shure/">Shure</a></li><li><a href="https://avradar.org/leverantor/biamp/">Biamp</a></li><li><a href="https://avradar.org/leverantor/bose-professional/">Bose Professional</a></li><li><a href="https://avradar.org/leverantor/yamaha/">Yamaha</a></li></ul></details><details class="vg"><summary>Styrsystem <span class="muted">(6)</span></summary><ul class="vlist"><li><a href="https://avradar.org/leverantor/crestron/">Crestron</a></li><li><a href="https://avradar.org/leverantor/extron/">Extron</a></li><li><a href="https://avradar.org/leverantor/amx/">AMX</a></li><li><a href="https://avradar.org/leverantor/q-sys/">Q-SYS</a></li><li><a href="https://avradar.org/leverantor/kramer/">Kramer</a></li><li><a href="https://avradar.org/leverantor/netgear/">NETGEAR AV</a></li></ul></details><details class="vg"><summary>Rumsbokning <span class="muted">(5)</span></summary><ul class="vlist"><li><a href="https://avradar.org/leverantor/gobright/">GoBright</a></li><li><a href="https://avradar.org/leverantor/eptura/">Eptura (Condeco)</a></li><li><a href="https://avradar.org/leverantor/evoko/">Evoko (Biamp)</a></li><li><a href="https://avradar.org/leverantor/humly/">Humly</a></li><li><a href="https://avradar.org/leverantor/joan/">Joan</a></li></ul></details><details class="vg"><summary>Hanteringsverktyg <span class="muted">(17)</span></summary><ul class="vlist"><li><a href="https://avradar.org/leverantor/neat-pulse/">Neat Pulse</a></li><li><a href="https://avradar.org/leverantor/poly-lens/">Poly Lens</a></li><li><a href="https://avradar.org/leverantor/logitech-sync/">Logitech Sync</a></li><li><a href="https://avradar.org/leverantor/cisco-control-hub/">Cisco Control Hub</a></li><li><a href="https://avradar.org/leverantor/crestron-xio-cloud/">Crestron XiO Cloud</a></li><li><a href="https://avradar.org/leverantor/yealink-ymcs/">Yealink YMCS</a></li><li><a href="https://avradar.org/leverantor/yealink-ydmp/">Yealink YDMP</a></li><li><a href="https://avradar.org/leverantor/pexip-control-center/">Pexip Control Center</a></li><li><a href="https://avradar.org/leverantor/jabra-xpress/">Jabra Xpress</a></li><li><a href="https://avradar.org/leverantor/q-sys-reflect/">Q-SYS Reflect</a></li><li><a href="https://avradar.org/leverantor/teams-pro-management/">Teams Rooms Pro Management</a></li><li><a href="https://avradar.org/leverantor/mividas/">Mividas</a></li><li><a href="https://avradar.org/leverantor/sennheiser-devicehub/">Sennheiser DeviceHub</a></li><li><a href="https://avradar.org/leverantor/biamp-sagevue/">Biamp SageVue</a></li><li><a href="https://avradar.org/leverantor/shurecloud/">ShureCloud</a></li><li><a href="https://avradar.org/leverantor/biamp-workplace/">Biamp Workplace</a></li><li><a href="https://avradar.org/leverantor/sennheiser/">Sennheiser Control Cockpit</a></li></ul></details><details class="vg"><summary>Säker video, offentlig sektor och vård <span class="muted">(9)</span></summary><ul class="vlist"><li><a href="https://avradar.org/leverantor/sefos/">SEFOS</a></li><li><a href="https://avradar.org/leverantor/inera/">Inera</a></li><li><a href="https://avradar.org/leverantor/visualised/">Visualised</a></li><li><a href="https://avradar.org/leverantor/norsk-helsenett/">Norsk Helsenett</a></li><li><a href="https://avradar.org/leverantor/medcom-vdx/">MedCom VDX</a></li><li><a href="https://avradar.org/leverantor/visio/">Visio</a></li><li><a href="https://avradar.org/leverantor/opentalk/">OpenTalk</a></li><li><a href="https://avradar.org/leverantor/alfaview/">alfaview</a></li><li><a href="https://avradar.org/leverantor/tixeo/">Tixeo</a></li></ul></details><!--/VLINKS--></section>
@@ -756,7 +735,7 @@ window.AVI={lang:'sv',m:null,ready:null};
       if(seenPrev){nh.hidden=false;nh.textContent='';var tot=n+nProd+nSec;
         nh.appendChild(el('b',null,tot?tot+(tot===1?' ny sak':' nya saker')+(mine.length?' i din radar':'')+' sedan '+sd(seenPrev):'Inget nytt'+(mine.length?' i din radar':'')+' sedan '+sd(seenPrev)));
         var cs=el('span','nsum');
-        [[nSec,'Säkerhet','crit','#sakerhet'],[n,'Firmware','warn','#slapp'],[nProd,'Produktnyheter','auto','#kommande']].forEach(function(c){if(!c[0])return;var a=el('a','chip '+c[2],c[1]+' '+c[0]);a.href=c[3];cs.appendChild(a)});
+        [[nSec,'Säkerhet','crit','#sakerhet'],[n,'Firmware','warn','#slapp'],[nProd,'Produktnyheter','auto','#kommande']].forEach(function(c){if(!c[0])return;var a=el('a','chip auto',c[1]+' '+c[0]);a.href=c[3];cs.appendChild(a)});
         nh.appendChild(cs);
         if(tot){var lb=el('label','onl');var cb=el('input');cb.type='checkbox';cb.id='onlynew';cb.checked=onlyNew;cb.addEventListener('change',function(){onlyNew=cb.checked;if(onlyNew)showFw('sl');apply()});lb.appendChild(cb);lb.appendChild(el('span',null,'Visa endast nytt'));nh.appendChild(lb)}
       }
@@ -798,7 +777,7 @@ window.AVI={lang:'sv',m:null,ready:null};
     document.getElementById('q').addEventListener('input',function(e){qv=e.target.value;apply()});
     /* hopfällbara avsnitt på mobil */
     var MQ=window.matchMedia?window.matchMedia('(max-width:760px)'):{matches:false,addEventListener:function(){}};
-    var CFI=['firmware','sakerhet','event','kommande','partner','ise','nytt','hur'];
+    var CFI=['firmware','sakerhet','event','kommande','partner','ise','nytt'];
     var OPN=ld('radar.open'),autoOpen=!Array.isArray(OPN);if(autoOpen)OPN=[];
     function cfSet(sec,open){sec.classList.toggle('open',open);var h=sec.querySelector(':scope>.card-h,:scope>.ch2');if(h)h.setAttribute('aria-expanded',open?'true':'false')}
     CFI.forEach(function(id){var sec=document.getElementById(id);if(!sec)return;sec.classList.add('cf');
@@ -813,20 +792,18 @@ window.AVI={lang:'sv',m:null,ready:null};
     function cfOpenFor(hash){if(!MQ.matches||!hash||hash.charAt(0)!=='#')return;var s=document.getElementById(hash.slice(1));if(s&&!s.classList.contains('cf'))s=s.closest('.cf');if(s&&s.classList.contains('cf')&&!s.classList.contains('open'))cfSet(s,true)}
     document.addEventListener('click',function(e){var a=e.target.closest&&e.target.closest('a[href^="#"]');if(a)cfOpenFor(a.getAttribute('href'))});
     window.addEventListener('hashchange',function(){cfOpenFor(location.hash)});
+    if(location.hash)setTimeout(function(){cfOpenFor(location.hash);var t=document.getElementById(location.hash.slice(1));if(t)t.scrollIntoView()},300);
     function csums(nSec,n,nProd){
-      function put(id,txt,nw){var s=document.getElementById(id);if(!s)return;var c=s.querySelector('.csum');if(!c)return;c.textContent=txt;if(nw){var b=el('span','chip crit k',nw+' nytt');b.style.marginLeft='8px';c.appendChild(b)}
+      function put(id,txt,nw){var s=document.getElementById(id);if(!s)return;var c=s.querySelector('.csum');if(!c)return;c.textContent=txt;if(nw){var b=el('span','chip auto k',nw+' nytt');b.style.marginLeft='8px';c.appendChild(b)}
         if(autoOpen&&nw&&OPN.indexOf(id)<0&&MQ.matches)cfSet(s,true)}
       function cnt(sel){return document.querySelectorAll(sel).length}
       function pl(k,a,b){return k+' '+(k===1?a:b)}
-      put('firmware',pl(cnt('#tb tr[data-m]:not([hidden])'),'rad','rader')+(view==='min'&&mine.length?' i din radar':view==='alla'||view==='min'?' totalt':'')+', '+R.filter(function(r){return r.sort>=ago(D.updated,14)&&vis(r.m)}).length+' releaser senaste 14 dagarna',n);
-      var ks=KV?KV.items.filter(function(i){return vis(i.m)}).length:0;
-      put('sakerhet',pl(cnt('#sec li[data-m]:not([hidden])'),'säkerhetspost','säkerhetsposter')+(KV?' och '+pl(ks,'post','poster')+' i CISA:s lista':''),nSec);
+      put('firmware','',n);put('sakerhet','',nSec);
       put('event','ISE 2–5 feb, Enterprise Connect 23–25 mars, InfoComm 16–18 juni',0);
-      put('kommande',pl(cnt('#nylist li[data-date]:not([hidden])'),'nyhet','nyheter')+' från tillverkarna, '+(D.upcoming||[]).filter(function(u){return (u.status==='launched'||u.status==='news')&&u.date>=ago(D.updated,14)&&vis(u.m)}).length+' senaste 14 dagarna',nProd);
+      put('kommande','',nProd);
       var pn=cnt('#plist>li:not(.muted)');put('partner',pn?pl(pn,'företag','företag')+' har anmält sig':'Inga företag anmälda ännu',0);
       put('ise','2–5 feb · '+pl(ise.length,'vald leverantör','valda leverantörer'),0);
-      put('nytt',pl(cnt('#notes>*'),'utvald händelse','utvalda händelser')+' med AVradars bedömning',0);
-      put('hur','Så läser du märkningarna och datakällorna',0);
+      put('nytt','',0);
       autoOpen=false;
     }
     (function(){var x=document.getElementById('vfx'),pn=document.getElementById('vpanel'),se=document.getElementById('vsearch');

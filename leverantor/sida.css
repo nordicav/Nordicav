@@ -13,6 +13,9 @@ header.bar .wrap{display:flex;align-items:center;gap:20px;min-height:60px;flex-w
 .logo small{font-size:.7em;font-weight:400;opacity:.65}
 header.bar nav{display:flex;gap:18px;flex-wrap:wrap;font-size:14px;font-weight:500}
 header.bar nav a{color:var(--bar-ink);text-decoration:none}
+@media (max-width:760px){header.bar nav{gap:6px}header.bar nav a{border:1px solid rgba(255,255,255,.22);border-radius:999px;padding:4px 10px}}
+.jump{display:flex;flex-wrap:wrap;gap:8px}.jump a{border:1px solid var(--line);background:var(--surface);border-radius:999px;padding:6px 12px;text-decoration:none;font-size:14px;font-weight:600}
+section{scroll-margin-top:12px}
 main{display:flex;flex-direction:column;gap:26px;padding-block:24px 56px}
 .crumbs{font-size:13px;color:var(--muted)}
 h1,h2,h3{font-family:var(--font-display);font-weight:600;margin:0;text-wrap:balance}

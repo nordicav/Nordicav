@@ -179,6 +179,9 @@ header.bar .wrap{display:flex;align-items:center;gap:20px;min-height:60px;flex-w
 .logo small{font-size:.7em;font-weight:400;opacity:.65}
 header.bar nav{display:flex;gap:18px;flex-wrap:wrap;font-size:14px;font-weight:500}
 header.bar nav a{color:var(--bar-ink);text-decoration:none}
+@media (max-width:760px){header.bar nav{gap:6px}header.bar nav a{border:1px solid rgba(255,255,255,.22);border-radius:999px;padding:4px 10px}}
+.jump{display:flex;flex-wrap:wrap;gap:8px}.jump a{border:1px solid var(--line);background:var(--surface);border-radius:999px;padding:6px 12px;text-decoration:none;font-size:14px;font-weight:600}
+section{scroll-margin-top:12px}
 main{display:flex;flex-direction:column;gap:26px;padding-block:24px 56px}
 .crumbs{font-size:13px;color:var(--muted)}
 h1,h2,h3{font-family:var(--font-display);font-weight:600;margin:0;text-wrap:balance}
@@ -262,16 +265,18 @@ def head(title, desc, path, robots=None, ld=None, depth=2, index=False):
     h += ['<meta property="og:type" content="website"><meta property="og:locale" content="%s"><meta property="og:site_name" content="AVradar">' % ('en_GB' if LANG == 'en' else 'sv_SE'),
           '<meta property="og:title" content="%s"><meta property="og:description" content="%s"><meta property="og:url" content="%s">' % (esc(title), esc(desc), esc(url)),
           '<link rel="alternate" type="application/atom+xml" title="%s" href="%sfeed.xml">' % (_('AVradar, nya releaser'), rel),
-          '<link rel="stylesheet" href="%ssida.css">' % ('../' * (depth - 1))]
+          '<link rel="stylesheet" href="/fonts.css"><link rel="stylesheet" href="%ssida.css">' % ('../' * (depth - 1))]
     if ld:
         h.append('<script type="application/ld+json">%s</script>' % json.dumps(ld, ensure_ascii=False).replace('<', '\\u003c'))
     h.append(STATS)
     h.append(LANGJS)
     h.append('</head><body>')
+    menu = [(rel + '#vy', 'My Radar' if LANG == 'en' else 'Min Radar'), (rel + '#sakerhet', _('Säkerhet')), (rel + '#firmware', 'Firmware'),
+            (rel + '#kommande', 'News' if LANG == 'en' else 'Nyheter'), (rel + '#event', 'Events' if LANG == 'en' else 'Event'),
+            ('' if index else '../', _('Leverantörer')), (rel + 'om/' + ('?lang=en' if LANG == 'en' else ''), 'About AVradar' if LANG == 'en' else 'Om AVradar')]
     h.append('<header class="bar"><div class="wrap"><a class="logo" href="%s" aria-label="%s"><span aria-hidden="true">AV</span><span class="rd" aria-hidden="true">radar</span><i aria-hidden="true">.</i><small aria-hidden="true">org</small></a>'
-             '<nav aria-label="%s"><a href="%s">%s</a><a href="%s">%s</a><a href="%s#sakerhet">%s</a><a href="%s%s" hreflang="%s">%s</a></nav></div></header><main class="wrap">'
-             % (rel, _('AVradar, startsidan'), _('Huvudmeny'), rel, _('Startsidan'), '' if index else '../', _('Alla leverantörer'), rel, _('Säkerhet'),
-                rel, other, 'sv' if LANG == 'en' else 'en', 'Svenska' if LANG == 'en' else 'English'))
+             '<nav aria-label="%s">%s<a href="%s%s" hreflang="%s">%s</a></nav></div></header><main class="wrap">'
+             % (rel, _('AVradar, startsidan'), _('Huvudmeny'), ''.join('<a href="%s">%s</a>' % m for m in menu), rel, other, 'sv' if LANG == 'en' else 'en', 'Svenska' if LANG == 'en' else 'English'))
     return ''.join(h)
 
 
@@ -281,6 +286,32 @@ def foot():
 
 def conflict_box(c):
     return '<div class="cfl"><b>%s</b>%s %s <a href="%s" rel="noopener">Bulletin</a></div>' % (_('Att se upp med'), esc(tr(c['text'])), esc(tr(c.get('extra', ''))), esc(c['url']))
+
+
+def jump_links(page):
+    """Genvägar inom en lång leverantörssida: en länk per avsnitt, i sidans ordning."""
+    ids = [('Datastatus', 'status', 'Datastatus', 'Data status'), ('Viktiga händelser i korthet', 'handelser', 'Händelser', 'Events'),
+           ('Senaste versioner%s', 'versioner', 'Versioner', 'Versions'), ('Produkter och deras firmware', 'produkter', 'Produkter', 'Products'),
+           ('Versionshistorik', 'historik', 'Historik', 'History'), ('Säkerhet', 'sakerhet', 'Säkerhet', 'Security'),
+           ('Nyheter från tillverkaren', 'nyheter', 'Nyheter', 'News'), ('Utgående produkter', 'utgaende', 'Utgående', 'End of life')]
+    found = []
+
+    def mark(m):
+        title = m.group(1)
+        for sv, anchor, short_sv, short_en in ids:
+            if title.startswith(EN.get(sv, sv).split('%')[0] if LANG == 'en' else sv.split('%')[0]) and anchor not in [f[0] for f in found]:
+                found.append((anchor, short_en if LANG == 'en' else short_sv))
+                return '<section id="%s"><h2>%s</h2>' % (anchor, title)
+        return m.group(0)
+
+    page = re.sub(r'<section(?: id="[^"]*")?><h2>(.*?)</h2>', mark, page)
+    if len(found) < 3:
+        return page
+    # datastatus sist i raden: besökaren söker oftast innehållet
+    found.sort(key=lambda x: x[0] == 'status')
+    nav = '<nav class="jump" aria-label="%s">%s</nav>' % ('On this page' if LANG == 'en' else 'På sidan', ''.join('<a href="#%s">%s</a>' % f for f in found))
+    end = page.index('</section>', page.index('<h1')) + len('</section>')
+    return page[:end] + nav + page[end:]
 
 
 def software(k, rows):
@@ -636,6 +667,7 @@ def build_lang(lang):
     for g, lst in D['vendors']:
         for k, _lab in lst:
             page, idx, dt, nw, ver = vendor_page(k)
+            page = jump_links(page)
             d = os.path.join(out, slug(k))
             os.makedirs(d, exist_ok=True)
             open(os.path.join(d, 'index.html'), 'w', encoding='utf-8').write(page)
@@ -668,7 +700,7 @@ def build():
     build_lang('en')
     LANG = 'sv'
     # sitemap och robots
-    urls = [(BASE, UPD), (BASE + 'utbildning/', UPD)] + [(BASE + b + x, UPD) for b in ('leverantor/', 'leverantor/en/') for x in [''] + [slug(k) + '/' for k, v in info.items() if v[0]]]
+    urls = [(BASE, UPD), (BASE + 'om/', UPD), (BASE + 'utbildning/', UPD)] + [(BASE + b + x, UPD) for b in ('leverantor/', 'leverantor/en/') for x in [''] + [slug(k) + '/' for k, v in info.items() if v[0]]]
     sm = '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' + ''.join(
         '<url><loc>%s</loc><lastmod>%s</lastmod></url>\n' % (esc(u), m) for u, m in urls) + '</urlset>\n'
     open(os.path.join(root, 'sitemap.xml'), 'w', encoding='utf-8').write(sm)
