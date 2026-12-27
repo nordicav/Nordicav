@@ -7359,8 +7359,9 @@
    "stream": null,
    "m": "Yamaha",
    "ver": "2.03.27",
-   "src": "<a href=\"https://usa.yamaha.com/business/audio/resources/downloads/?initTabIndex=0&type=2062403:2062773\">Yamaha Network Switches</a>",
-   "date": "24 dec 2026"
+   "src": "<a href=\"https://usa.yamaha.com/support/updates/swp2-firm.html\">Yamaha SWP2 V2.03.27</a>, <a href=\"https://usa.yamaha.com/business/audio/resources/downloads/?initTabIndex=0&type=2062403:2062773\">Yamaha Network Switches</a>",
+   "date": "24 dec 2026",
+   "note": "Rättar ett fel i portsäkerheten på trunkport utan native VLAN: en obehörig enhet kunde missas efter omstart. Yamaha anger ingen CVE för rättningen."
   },
   {
    "name": "SWR2100P-5G",
@@ -7386,8 +7387,9 @@
    "stream": null,
    "m": "Yamaha",
    "ver": "2.04.23",
-   "src": "<a href=\"https://usa.yamaha.com/business/audio/resources/downloads/?initTabIndex=0&type=2062403:2062773\">Yamaha Network Switches</a>",
-   "date": "24 dec 2026"
+   "src": "<a href=\"https://usa.yamaha.com/support/updates/swr2310-firm.html\">Yamaha SWR2310 V2.04.23</a>, <a href=\"https://usa.yamaha.com/business/audio/resources/downloads/?initTabIndex=0&type=2062403:2062773\">Yamaha Network Switches</a>",
+   "date": "24 dec 2026",
+   "note": "Rättar ett fel i portsäkerheten på trunkport utan native VLAN: en obehörig enhet kunde missas efter omstart. Yamaha anger ingen CVE för rättningen."
   },
   {
    "name": "SWR2311P-10G",
@@ -7395,8 +7397,9 @@
    "stream": null,
    "m": "Yamaha",
    "ver": "2.02.36",
-   "src": "<a href=\"https://usa.yamaha.com/business/audio/resources/downloads/?initTabIndex=0&type=2062403:2062773\">Yamaha Network Switches</a>",
-   "date": "24 dec 2026"
+   "src": "<a href=\"https://usa.yamaha.com/support/updates/swr2311p-firm.html\">Yamaha SWR2311P-10G V2.02.36</a>, <a href=\"https://usa.yamaha.com/business/audio/resources/downloads/?initTabIndex=0&type=2062403:2062773\">Yamaha Network Switches</a>",
+   "date": "24 dec 2026",
+   "note": "Rättar ett fel i portsäkerheten på trunkport utan native VLAN: en obehörig enhet kunde missas efter omstart. Yamaha anger ingen CVE för rättningen."
   },
   {
    "name": "SWX2210P",
@@ -7413,8 +7416,9 @@
    "stream": null,
    "m": "Yamaha",
    "ver": "2.02.36",
-   "src": "<a href=\"https://usa.yamaha.com/business/audio/resources/downloads/?initTabIndex=0&type=2062403:2062773\">Yamaha Network Switches</a>",
-   "date": "24 dec 2026"
+   "src": "<a href=\"https://usa.yamaha.com/support/updates/swx2310p-firm.html\">Yamaha SWX2310P V2.02.36</a>, <a href=\"https://usa.yamaha.com/business/audio/resources/downloads/?initTabIndex=0&type=2062403:2062773\">Yamaha Network Switches</a>",
+   "date": "24 dec 2026",
+   "note": "Rättar ett fel i portsäkerheten på trunkport utan native VLAN: en obehörig enhet kunde missas efter omstart. Yamaha anger ingen CVE för rättningen."
   },
   {
    "name": "SWX2320",
@@ -7422,8 +7426,9 @@
    "stream": null,
    "m": "Yamaha",
    "ver": "2.05.23",
-   "src": "<a href=\"https://usa.yamaha.com/business/audio/resources/downloads/?initTabIndex=0&type=2062403:2062773\">Yamaha Network Switches</a>",
-   "date": "24 dec 2026"
+   "src": "<a href=\"https://usa.yamaha.com/support/updates/swx2320-firm.html\">Yamaha SWX2320 V2.05.23</a>, <a href=\"https://usa.yamaha.com/business/audio/resources/downloads/?initTabIndex=0&type=2062403:2062773\">Yamaha Network Switches</a>",
+   "date": "24 dec 2026",
+   "note": "Rättar ett fel i portsäkerheten på trunkport utan native VLAN: en obehörig enhet kunde missas efter omstart. Yamaha anger ingen CVE för rättningen."
   },
   {
    "name": "SWX2322P",
@@ -7431,8 +7436,9 @@
    "stream": null,
    "m": "Yamaha",
    "ver": "2.06.23",
-   "src": "<a href=\"https://usa.yamaha.com/business/audio/resources/downloads/?initTabIndex=0&type=2062403:2062773\">Yamaha Network Switches</a>",
-   "date": "24 dec 2026"
+   "src": "<a href=\"https://usa.yamaha.com/support/updates/swx2322p-firm.html\">Yamaha SWX2322P V2.06.23</a>, <a href=\"https://usa.yamaha.com/business/audio/resources/downloads/?initTabIndex=0&type=2062403:2062773\">Yamaha Network Switches</a>",
+   "date": "24 dec 2026",
+   "note": "Rättar ett fel i portsäkerheten på trunkport utan native VLAN: en obehörig enhet kunde missas efter omstart. Yamaha anger ingen CVE för rättningen."
   },
   {
    "name": "SWX3220",
@@ -7440,8 +7446,9 @@
    "stream": null,
    "m": "Yamaha",
    "ver": "4.02.23",
-   "src": "<a href=\"https://usa.yamaha.com/business/audio/resources/downloads/?initTabIndex=0&type=2062403:2062773\">Yamaha Network Switches</a>",
-   "date": "24 dec 2026"
+   "src": "<a href=\"https://usa.yamaha.com/support/updates/swx3220-firm.html\">Yamaha SWX3220 V4.02.23</a>, <a href=\"https://usa.yamaha.com/business/audio/resources/downloads/?initTabIndex=0&type=2062403:2062773\">Yamaha Network Switches</a>",
+   "date": "24 dec 2026",
+   "note": "Rättar ett fel i portsäkerheten på trunkport utan native VLAN: en obehörig enhet kunde missas efter omstart. Yamaha anger ingen CVE för rättningen."
   },
   {
    "name": "YVC-1000",
