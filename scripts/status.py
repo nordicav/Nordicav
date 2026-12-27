@@ -98,6 +98,8 @@ def health(d, watch_bad, watch_sources):
                     why = 'bara manuellt inläst; bevakade sidor: %d (ändringar bevakas, firmwareversionen uppdateras inte automatiskt)' % len(watched)
             else:
                 color, why = 'red', 'ingen version läst'
+                if watched:
+                    why = 'ingen version läst; bevakade sidor: %d (ändringar bevakas, firmwareversionen uppdateras inte automatiskt)' % len(watched)
             out[key] = dict(status=color, reason=why, checked=TODAY)
     save(HEALTH, out)
     return out
