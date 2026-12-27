@@ -2,9 +2,14 @@ name: Uppdatera AVradar
 on:
   schedule:
     - cron: '23 2 * * *'     # varje natt 02.23 UTC
-  workflow_dispatch: {}      # knapp för att köra direkt
+  workflow_dispatch:         # knapp för att köra direkt
+    inputs:
+      forsok:
+        description: Försök nummer (lämna 1)
+        default: '1'
 permissions:
   contents: write
+  actions: write    # för att kunna starta om körningen
 concurrency: radar-refresh
 jobs:
   refresh:
@@ -35,9 +40,22 @@ jobs:
             git checkout -- history/log.jsonl; echo "Historiken minskade, sparas inte"; exit 1
           fi
       - name: Spara ändringar
+        env:
+          GH_TOKEN: ${{ github.token }}
+          FORSOK: ${{ inputs.forsok || '1' }}
         run: |
           git config user.name "radar-bot"
           git config user.email "radar-bot@users.noreply.github.com"
           git add data.json kev.json feed.xml watch.json changes.json index.html sitemap.xml robots.txt leverantor provenance.json source_health.json
           for f in ids.json events.json history/log.jsonl; do if [ -f $f ]; then git add $f; fi; done
-          if git diff --cached --quiet; then echo "Inget nytt"; else git commit -m "Automatisk uppdatering $(date -u +%F)"; git push; fi
+          if git diff --cached --quiet; then echo "Inget nytt"; else git commit -m "Automatisk uppdatering $(date -u +%F)"
+            if ! git push; then
+              # Har main flyttats under körningen? Gör då om allt från det nya läget, högst 3 försök.
+              git fetch origin main
+              if [ "$(git rev-list --count HEAD..origin/main)" -gt 0 ] && [ "$FORSOK" -lt 3 ]; then
+                gh workflow run refresh.yml --ref main -f forsok=$((FORSOK+1))
+                echo "Någon annan hann pusha. Ny körning startad."
+              fi
+              exit 1
+            fi
+          fi
