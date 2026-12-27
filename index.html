@@ -301,7 +301,8 @@ h1{font-size:23px;line-height:1.2}
   <section class="card act" id="agera" aria-labelledby="act-h" hidden>
     <div class="card-h"><span class="lbl">Kända angrepp enligt CISA</span><h2 id="act-h">Sårbarheter att åtgärda</h2></div>
     <ul id="actl"></ul>
-    <div class="pad"><p class="fine">Redaktionellt urval, inte heltäckande.</p><div id="actchk"></div><p class="fine"><a href="#sakerhet">Hela säkerhetslistan</a></p><p class="fine"><a href="#viktigast">Fler viktiga händelser</a></p></div>
+    <div class="tools pad"><button type="button" class="tb" id="actmore" hidden></button></div>
+    <div class="pad"><p class="fine">Listan är inte heltäckande.</p><div id="actchk"></div><p class="fine"><a href="#sakerhet">Hela säkerhetslistan</a></p><p class="fine"><a href="#viktigast">Fler viktiga händelser</a></p></div>
   </section>
 
   <ul class="stats" id="stats" aria-label="Läget i siffror"></ul>
@@ -325,14 +326,13 @@ h1{font-size:23px;line-height:1.2}
     <p id="nyhint">Läser in…</p>
   </section>
 
-  <section class="card key" id="keyw" hidden><span id="viktigast"></span><h2>Viktigast att känna till</h2><p class="fine">Urval av AVradar 24 dec 2026. Uppdateras inte automatiskt.</p><ul id="keyl"></ul>
-      <p class="fine" id="keynone" hidden>Inget i urvalet gäller dina leverantörer. Det betyder inte att de saknar sårbarheter.</p>
-      <div class="tools"><button type="button" class="tb" id="keymore" hidden></button></div>
-  </section>
-
   <section id="nytt" aria-labelledby="nytt-h" style="display:flex;flex-direction:column;gap:14px">
     <div style="display:flex;flex-direction:column;gap:4px"><span class="lbl">Analys</span><h2 id="nytt-h">Viktiga händelser i korthet</h2><p class="sub">Utvalda händelser där AVradar förklarar vad som har hänt, vad det betyder och vad du kan göra. Faktan kommer från källan. Bedömningen är AVradars.</p></div>
     <div class="notes" id="notes"></div>
+  <section class="card key" id="keyw" hidden><span id="viktigast"></span><h2>Fler att känna till</h2><p class="fine">Handplockat urval. Uppdateras inte automatiskt.</p><ul id="keyl"></ul>
+      <p class="fine" id="keynone" hidden>Inget i urvalet gäller dina leverantörer. Det betyder inte att de saknar sårbarheter.</p>
+      <div class="tools"><button type="button" class="tb" id="keymore" hidden></button></div>
+  </section>
   </section>
 
   <div class="cols">
@@ -577,7 +577,7 @@ window.AVI={lang:'sv',m:null,ready:null};
     /* viktigast att känna till: handplockat urval, varje post har egen källa */
     var keyAll=false,keyw=document.getElementById('keyw'),keyl=document.getElementById('keyl'),keyBtn=document.getElementById('keymore');
     (D.key||[]).forEach(function(o){
-      var li=el('li');li.setAttribute('data-m',o.m);var dt=el('details');dt.appendChild(el('summary',null,o.title));var dl=el('dl');
+      var li=el('li');li.setAttribute('data-m',o.m);li.setAttribute('data-t',o.title);var dt=el('details');dt.appendChild(el('summary',null,o.title));var dl=el('dl');
       if(o.card){var c=o.card,bx=el('div','kc');bx.appendChild(el('p',c.calm?'sev calm':'sev',c.severity));
         var tb=el('table'),hr=el('tr');(c.cols||['Produkt','Rättad i']).forEach(function(t){hr.appendChild(el('th',null,t))});tb.appendChild(hr);
         c.fixed.forEach(function(r){var tr=el('tr');r.forEach(function(t){tr.appendChild(el('td',null,t))});tb.appendChild(tr)});bx.appendChild(tb);
@@ -600,10 +600,16 @@ window.AVI={lang:'sv',m:null,ready:null};
     /* Att agera på: bara poster vars CVE finns i CISA:s katalog (kev.json), senast tillagd först. Inaktuell katalog: visa inget. */
     var kev=KV,KC=(kev&&kev.checked)||{},kevOk=!!(kev&&kev.fetched_at&&Date.now()-Date.parse(kev.fetched_at)<4*864e5);
     function kevAdded(o){return (o.cves||[]).reduce(function(m,c){var k=KC[c];return k&&k.in&&k.added>m?k.added:m},'')}
-    var actAll=(kevOk?D.key||[]:[]).filter(function(o){return o.card&&o.action&&o.sources&&o.sources.length&&kevAdded(o)}).sort(function(a,b){return kevAdded(b).localeCompare(kevAdded(a))});
+    var picked=(D.key||[]).filter(function(o){return o.card&&o.action&&o.sources&&o.sources.length});
+    /* angripna sårbarheter i säkerhetslistan tas med av sig själva, om urvalet inte redan har CVE:n för samma tillverkare */
+    var auto=(D.security||[]).filter(function(s){var d=s.detail;return s.m&&s.cves&&d&&d.sources&&d.sources.length&&s.kevTone!=='neutral'&&!picked.some(function(o){return o.m===s.m&&(o.cves||[]).some(function(c){return s.cves.indexOf(c)>-1})})}).map(function(s){var d=s.detail;return{m:s.m,title:s.title,cves:s.cves,sources:d.sources,affects:d.affects,action:d.actionBy==='källa'&&d.action?d.action:AVI.t('Ingen verifierad åtgärd'),card:{severity:''}}});
+    var actAll=(kevOk?picked.concat(auto):[]).filter(kevAdded).sort(function(a,b){return kevAdded(b).localeCompare(kevAdded(a))});
     function dated(c,label,iso,href){var p=el('p',c),a=el('a',null,label);a.href=href;a.rel='noopener';p.appendChild(a);p.appendChild(document.createTextNode(' '));p.appendChild(el('span',null,sd(iso)));return p}
+    var actMore=false;document.getElementById('actmore').addEventListener('click',function(){actMore=!actMore;renderAct(vis)});
     function renderAct(vis){var s=document.getElementById('agera'),l=document.getElementById('actl');l.textContent='';
-      var items=actAll.filter(function(o){return vis(o.m)}).slice(0,4);s.hidden=!items.length;
+      var all=actAll.filter(function(o){return vis(o.m)}),items=actMore?all:all.slice(0,4);s.hidden=!all.length;
+      var mb=document.getElementById('actmore');mb.hidden=all.length<=4;mb.textContent=actMore?'Visa färre':'Visa alla '+all.length;
+      var shown={};all.forEach(function(o){shown[o.title]=1});document.querySelectorAll('#keyl>li').forEach(function(li){if(shown[li.querySelector('summary').textContent]||shown[li.getAttribute('data-t')])li.hidden=true});keyPage();
       var chk=document.getElementById('actchk');chk.textContent='';if(kevOk)chk.appendChild(dated('fine','CISA:s katalog kontrollerad',kev.fetched_at,kev.source));
       items.forEach(function(o){var li=el('li');var sv=o.card.severity.split(' · ').filter(function(x){return !/utnyttj|exploit|ausgenutzt/i.test(x)}).join(' · ');if(sv)li.appendChild(el('span','chip crit',sv));li.appendChild(el('b',null,o.title));
         var dp=dated('src','I CISA:s lista över sårbarheter med kända angrepp sedan',kevAdded(o),kev.source);dp.appendChild(document.createTextNode(' · '+o.cves.filter(function(c){return KC[c]&&KC[c].in}).join(', ')));li.appendChild(dp);
@@ -742,6 +748,7 @@ window.AVI={lang:'sv',m:null,ready:null};
       if(KV&&seenPrev)KV.items.forEach(function(i){if(i.added>seenPrev&&vis(i.m))nSec++});
       R.forEach(function(r){r.el.setAttribute('data-new',r.el.classList.contains('isnew')?'1':'0')});
       if(onlyNew){document.querySelectorAll('#feed li,#nylist li[data-date]').forEach(function(x){if(x.getAttribute('data-new')!=='1')x.hidden=true})}
+      document.querySelector('section.since').hidden=!seenPrev;
       if(seenPrev){nh.hidden=false;nh.textContent='';var tot=n+nProd+nSec;
         nh.appendChild(el('b',null,tot?tot+(tot===1?' ny sak':' nya saker')+(mine.length?' i din radar':'')+' sedan '+sd(seenPrev):'Inget nytt'+(mine.length?' i din radar':'')+' sedan '+sd(seenPrev)));
         var cs=el('span','nsum');
@@ -799,7 +806,7 @@ window.AVI={lang:'sv',m:null,ready:null};
       function tg(e){if(!MQ.matches)return;if(e&&e.target&&e.target.closest&&e.target.closest('a,input,select,button,textarea,p:not(.csum)'))return;var o=!sec.classList.contains('open');cfSet(sec,o);var s=OPN.filter(function(x){return x!==id});if(o)s.push(id);OPN=s;sv('radar.open',OPN);autoOpen=false}
       h.addEventListener('click',tg);h.addEventListener('keydown',function(e){if((e.key==='Enter'||e.key===' ')&&e.target===h){e.preventDefault();tg(e)}});
       cfSet(sec,OPN.indexOf(id)>-1)});
-    function cfOpenFor(hash){if(!MQ.matches||!hash||hash.charAt(0)!=='#')return;var s=document.getElementById(hash.slice(1));if(s&&s.classList.contains('cf')&&!s.classList.contains('open'))cfSet(s,true)}
+    function cfOpenFor(hash){if(!MQ.matches||!hash||hash.charAt(0)!=='#')return;var s=document.getElementById(hash.slice(1));if(s&&!s.classList.contains('cf'))s=s.closest('.cf');if(s&&s.classList.contains('cf')&&!s.classList.contains('open'))cfSet(s,true)}
     document.addEventListener('click',function(e){var a=e.target.closest&&e.target.closest('a[href^="#"]');if(a)cfOpenFor(a.getAttribute('href'))});
     window.addEventListener('hashchange',function(){cfOpenFor(location.hash)});
     function csums(nSec,n,nProd){
@@ -807,11 +814,11 @@ window.AVI={lang:'sv',m:null,ready:null};
         if(autoOpen&&nw&&OPN.indexOf(id)<0&&MQ.matches)cfSet(s,true)}
       function cnt(sel){return document.querySelectorAll(sel).length}
       function pl(k,a,b){return k+' '+(k===1?a:b)}
-      put('firmware',pl(cnt('#tb tr[data-m]:not([hidden])'),'rad','rader')+(view==='min'&&mine.length?' i din radar':view==='alla'||view==='min'?' totalt':''),n);
+      put('firmware',pl(cnt('#tb tr[data-m]:not([hidden])'),'rad','rader')+(view==='min'&&mine.length?' i din radar':view==='alla'||view==='min'?' totalt':'')+', '+R.filter(function(r){return r.sort>=ago(D.updated,14)&&vis(r.m)}).length+' releaser senaste 14 dagarna',n);
       var ks=KV?KV.items.filter(function(i){return vis(i.m)}).length:0;
       put('sakerhet',pl(cnt('#sec li[data-m]:not([hidden])'),'säkerhetspost','säkerhetsposter')+(KV?' och '+pl(ks,'post','poster')+' i CISA:s lista':''),nSec);
       put('event','ISE 2–5 feb, Enterprise Connect 23–25 mars, InfoComm 16–18 juni',0);
-      put('kommande',pl(cnt('#nylist li[data-date]:not([hidden])'),'nyhet','nyheter')+' från tillverkarna',nProd);
+      put('kommande',pl(cnt('#nylist li[data-date]:not([hidden])'),'nyhet','nyheter')+' från tillverkarna, '+(D.upcoming||[]).filter(function(u){return (u.status==='launched'||u.status==='news')&&u.date>=ago(D.updated,14)&&vis(u.m)}).length+' senaste 14 dagarna',nProd);
       var pn=cnt('#plist>li:not(.muted)');put('partner',pn?pl(pn,'företag','företag')+' har anmält sig':'Inga företag anmälda ännu',0);
       put('ise','2–5 feb · '+pl(ise.length,'vald leverantör','valda leverantörer'),0);
       put('nytt',pl(cnt('#notes>*'),'utvald händelse','utvalda händelser')+' med AVradars bedömning',0);
