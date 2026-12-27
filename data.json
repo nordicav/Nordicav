@@ -4140,6 +4140,31 @@
    }
   },
   {
+   "m": "Neat",
+   "st": "auto",
+   "chip": "Hämtad från källan",
+   "title": "Neat: uppdatera mot komprometterade eMudhra-certifikat",
+   "html": "Neats besked 22 okt 2026: enheter med Neat OS 26.5.3 eller äldre, samt 26.6.0 (förhandsversion), är berörda. Stable: 26.5.4 eller senare. Preview: 26.6.1 eller senare. <a href=\"https://support.neat.no/article/security-advisory-october-2026-compromised-emudhra-intermediate-ca-certificates-affecting-neat-devices-and-cloud-services/\">Neat, säkerhetsbesked</a>",
+   "detail": {
+    "date": "22 okt 2026",
+    "happened": "Privata nycklar till åtta mellanliggande certifikatutfärdare hos eMudhra har komprometterats. Rotcertifikaten fanns i Neat OS förtroendelista.",
+    "affects": "Alla Neat-enheter med Neat OS 26.5.3 eller äldre, samt 26.6.0 (förhandsversion).",
+    "meaning": "En angripare med en av nycklarna och tillgång till nätverket kan avlyssna eller ändra krypterad trafik från enheten. Neat uppger att de inte sett något utnyttjande.",
+    "action": "Stable: 26.5.4 eller senare. Preview: 26.6.1 eller senare. Efter uppdateringen kan enheten inte ansluta till tjänster med emSign-certifikat, till exempel en egen proxy eller SIP-server. Kontrollera det först.",
+    "sources": [
+     {
+      "label": "Neat: säkerhetsbesked om eMudhra",
+      "url": "https://support.neat.no/article/security-advisory-october-2026-compromised-emudhra-intermediate-ca-certificates-affecting-neat-devices-and-cloud-services/"
+     },
+     {
+      "label": "Neat: release notes 26.5.4",
+      "url": "https://support.neat.no/article/neat-devices-version-26-5-4/"
+     }
+    ],
+    "actionBy": "källa"
+   }
+  },
+  {
    "m": "Barco",
    "st": "auto",
    "chip": "Hämtad från källan",
@@ -5235,6 +5260,15 @@
    "ver": "Neat OS 26.6.3",
    "src": "<a href=\"https://support.neat.no/article/neat-devices-version-26-6-5-release-notes/\">Neat release notes</a>",
    "note": "Byggnummer NFA2.20261012.1320, enligt Neats release notes för 26.6.5."
+  },
+  {
+   "name": "Neat Pad Generation 2",
+   "kind": "Bokningspanel och kontroll",
+   "stream": "neat-os",
+   "m": "Neat",
+   "ver": "Neat OS 26.6.3",
+   "src": "<a href=\"https://support.neat.no/article/neat-devices-version-26-6-5-release-notes/\">Neat release notes</a>",
+   "note": "Byggnummer NFA5.20261012.1524, enligt Neats release notes för 26.6.5."
   },
   {
    "name": "Neat Pad Pro",
