@@ -94,6 +94,7 @@ SOURCES += [
  ('smartsign-blog', 'Smartsign', 'https://docs.smartsign.se/blog', rss('/blog/rss.xml', 14)),
  ('smartsign-releases', 'Smartsign', 'https://docs.smartsign.se/releases', lines(r'/^(Release Notes|Android Player|Windows Player) \d/i', 6, 4, 'a[href^="/releases/Release"]')),
  ('webex-app', 'Webex', 'https://help.webex.com/en-us/article/8dmbcr/Webex-App-|-What%27s-New', lines(r'/^Windows—\d+\.\d+/', 3, 8)),
+ ('biamp-sagevue', 'Biamp SageVue', BIAMP + 'SageVue/SageVue_release_notes', lines(r'/^\d+\.\d+\.\d+(\.\d+)?$/', 4, 5)),
  ('biamp-tesira', 'Biamp', BIAMP + 'Tesira/Miscellaneous/Tesira_release_notes', lines(r'/^Tesira \d+\.\d+/', 4, 5)),
  ('biamp-parle', 'Biamp', BIAMP + 'Parl%C3%A9/Miscellaneous/Parl%C3%A9_Conferencing_Bars_Firmware_release_notes', lines(r'/^\d+\.\d+\.\d+/', 4, 5)),
  ('evoko-naso', 'Evoko', BIAMP + 'Evoko/Naso/Naso_Firmware_Release_Notes', lines(r'/^\d+\.\d+\.\d+/', 3, 5)),

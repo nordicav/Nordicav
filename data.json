@@ -244,6 +244,14 @@
     [
      "Sennheiser DeviceHub",
      "Sennheiser DeviceHub"
+    ],
+    [
+     "Biamp SageVue",
+     "Biamp SageVue"
+    ],
+    [
+     "ShureCloud",
+     "ShureCloud"
     ]
    ]
   ],
@@ -1920,6 +1928,48 @@
      "Listan över platser minns vad som är utfällt."
     ]
    ],
+   "reviewed": false,
+   "cloud": true
+  },
+  {
+   "id": "biamp-sagevue",
+   "g": "mg",
+   "m": "Biamp SageVue",
+   "who": "Biamp SageVue<small>Webbläsarbaserad programvara för att hantera och övervaka Biamp-enheter</small>",
+   "ver": "2.4.2",
+   "verNote": "",
+   "date": "Nov 2026",
+   "dateNote": "dag ej angiven",
+   "st": "auto",
+   "src": "<a href=\"https://support.biamp.com/SageVue/SageVue_release_notes\">SageVue release notes</a>, <a href=\"https://www.biamp.com/sagevue\">Om SageVue</a>",
+   "sum": [
+    [
+     "fix",
+     "Rättar att nya installationer inte gick att aktivera, och schemalagda förinställningar och firmwareuppdateringar på TesiraFORTE X."
+    ],
+    [
+     "drift",
+     "Aktiveringen stöder nu MFA: SageVue Launcher ger en bekräftelsekod och frågar inte längre efter Biamp-lösenordet."
+    ],
+    [
+     "drift",
+     "Underhållsrelease utan nya funktioner. Problemen med att uppdatera Tesira-layouter är inte lösta."
+    ]
+   ],
+   "reviewed": false
+  },
+  {
+   "id": "shurecloud",
+   "g": "mg",
+   "m": "ShureCloud",
+   "who": "ShureCloud<small>Molnplattform för att övervaka och uppdatera Shure-enheter och hantera licenser</small>",
+   "ver": "Molntjänst",
+   "verNote": "Uppdateras av leverantören. Ingen lista med nyheter för tjänsten är hittad.",
+   "date": "–",
+   "dateNote": "",
+   "st": "auto",
+   "src": "<a href=\"https://www.shure.com/en-US/docs/guide/shurecloud\">ShureCloud användarguide</a>, <a href=\"https://status.shure.com/shurecloud\">Driftstatus</a>",
+   "sum": [],
    "reviewed": false,
    "cloud": true
   },
@@ -7761,6 +7811,18 @@
    "kind": "Hanteringsverktyg",
    "stream": "sennheiser-devicehub",
    "m": "Sennheiser DeviceHub"
+  },
+  {
+   "name": "Biamp SageVue",
+   "kind": "Hanteringsverktyg",
+   "stream": "biamp-sagevue",
+   "m": "Biamp SageVue"
+  },
+  {
+   "name": "ShureCloud",
+   "kind": "Hanteringsverktyg",
+   "stream": "shurecloud",
+   "m": "ShureCloud"
   }
  ],
  "advisories": [
