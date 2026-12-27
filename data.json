@@ -8229,6 +8229,49 @@
   },
   {
    "m": "Cisco",
+   "title": "Cisco Expressway: kritisk sårbarhet i videoservern mot internet",
+   "sources": [
+    {
+     "label": "Cisco: säkerhetsbulletin",
+     "url": "https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-vcs-static-cred-hr7EWZ8t"
+    },
+    {
+     "label": "Cisco: om Expressway",
+     "url": "https://www.cisco.com/c/en/us/products/collateral/unified-communications/expressway-series/datasheet-c78-737605.html"
+    },
+    {
+     "label": "CISA: kända angrepp",
+     "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog"
+    }
+   ],
+   "happened": "En angripare utan inloggning, med nätverksåtkomst till enheten, kan köra kommandon som root (CVE-2026-76466). CISA listar sårbarheten som utnyttjad.",
+   "affects": "Expressway är Ciscos server som släpper in video och telefoni utifrån utan VPN. Berörd: Expressway-C och Expressway-E, virtuella och fysiska, med sårbar version och konfigurerade i kluster.",
+   "action": "X15.5.3 och tidigare: uppdatera till X15.5.20. X14 och tidigare: migrera till en rättad version. Cisco anger ingen annan lösning.",
+   "card": {
+    "severity": "Kritisk · CVSS 9,8 · utnyttjas · uppdaterad 23 nov",
+    "cols": [
+     "Version",
+     "Rättad i"
+    ],
+    "fixed": [
+     [
+      "X15.5.3 och tidigare",
+      "X15.5.20"
+     ],
+     [
+      "X14 och tidigare",
+      "Migrera till en rättad version"
+     ]
+    ],
+    "action": "Uppdatera eller migrera enligt tabellen. Cisco anger ingen annan lösning.",
+    "note": "Cisco skriver att de inte har direkta belägg för angrepp."
+   },
+   "cves": [
+    "CVE-2026-76466"
+   ]
+  },
+  {
+   "m": "Cisco",
    "title": "Cisco RoomOS: Brotli-sårbarhet",
    "sources": [
     {

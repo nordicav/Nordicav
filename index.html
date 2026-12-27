@@ -603,7 +603,7 @@ window.AVI={lang:'sv',m:null,ready:null};
     var actAll=(kevOk?D.key||[]:[]).filter(function(o){return o.card&&o.action&&o.sources&&o.sources.length&&kevAdded(o)}).sort(function(a,b){return kevAdded(b).localeCompare(kevAdded(a))});
     function dated(c,label,iso,href){var p=el('p',c),a=el('a',null,label);a.href=href;a.rel='noopener';p.appendChild(a);p.appendChild(document.createTextNode(' '));p.appendChild(el('span',null,sd(iso)));return p}
     function renderAct(vis){var s=document.getElementById('agera'),l=document.getElementById('actl');l.textContent='';
-      var items=actAll.filter(function(o){return vis(o.m)}).slice(0,3);s.hidden=!items.length;
+      var items=actAll.filter(function(o){return vis(o.m)}).slice(0,4);s.hidden=!items.length;
       var chk=document.getElementById('actchk');chk.textContent='';if(kevOk)chk.appendChild(dated('fine','CISA:s katalog kontrollerad',kev.fetched_at,kev.source));
       items.forEach(function(o){var li=el('li');var sv=o.card.severity.split(' · ').filter(function(x){return !/utnyttj|exploit|ausgenutzt/i.test(x)}).join(' · ');if(sv)li.appendChild(el('span','chip crit',sv));li.appendChild(el('b',null,o.title));
         var dp=dated('src','I CISA:s lista över sårbarheter med kända angrepp sedan',kevAdded(o),kev.source);dp.appendChild(document.createTextNode(' · '+o.cves.filter(function(c){return KC[c]&&KC[c].in}).join(', ')));li.appendChild(dp);
