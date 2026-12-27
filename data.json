@@ -361,7 +361,7 @@
    "id": "neat-os",
    "g": "hw",
    "m": "Neat",
-   "who": "Neat<small>Neat Bar, Bar Pro, Bar Gen 2, Board 50, Board Pro, Pad</small>",
+   "who": "Neat<small>Neat Bar, Bar Pro, Bar Gen 2, Board, Board 32, Board 50, Board Pro, Center, Frame</small>",
    "ver": "Neat OS 26.6.5",
    "verNote": "Neat Pad, Pad Gen 2 och Pad Pro ligger kvar på 26.6.3. Bar NFB1.20261012.1024",
    "date": "5 dec 2026",
@@ -5126,7 +5126,7 @@
    "ver": "Neat OS 26.6.5",
    "date": "2 dec 2026",
    "src": "<a href=\"https://support.neat.no/article/neat-devices-version-26-6-5-release-notes/\">Neat release notes</a>",
-   "note": "Byggnummer läst ur Neat OS 26.3.0:s release notes (NFB1.20260511.1036, Android 10). Att 26.6.5 gäller just denna modell är inte läst per enhet."
+   "note": "Byggnummer NFB1.20261012.1024, enligt Neats release notes för 26.6.5."
   },
   {
    "name": "Neat Bar Gen 2",
@@ -5136,7 +5136,7 @@
    "ver": "Neat OS 26.6.5",
    "date": "2 dec 2026",
    "src": "<a href=\"https://support.neat.no/article/neat-devices-version-26-6-5-release-notes/\">Neat release notes</a>",
-   "note": "Byggnummer läst ur Neat OS 26.3.0:s release notes (NFE2.20260511.1338, Android 13). Att 26.6.5 gäller just denna modell är inte läst per enhet."
+   "note": "Byggnummer NFE2.20261012.1332, enligt Neats release notes för 26.6.5."
   },
   {
    "name": "Neat Bar Pro",
@@ -5146,7 +5146,7 @@
    "ver": "Neat OS 26.6.5",
    "date": "2 dec 2026",
    "src": "<a href=\"https://support.neat.no/article/neat-devices-version-26-6-5-release-notes/\">Neat release notes</a>",
-   "note": "Byggnummer läst ur Neat OS 26.3.0:s release notes (NFD2.20260511.1338, Android 13). Att 26.6.5 gäller just denna modell är inte läst per enhet."
+   "note": "Byggnummer NFD2.20261012.1332, enligt Neats release notes för 26.6.5."
   },
   {
    "name": "Neat Board",
@@ -5156,7 +5156,7 @@
    "ver": "Neat OS 26.6.5",
    "date": "2 dec 2026",
    "src": "<a href=\"https://support.neat.no/article/neat-devices-version-26-6-5-release-notes/\">Neat release notes</a>",
-   "note": "Byggnummer läst ur Neat OS 26.3.0:s release notes (NFC1.20260511.1036, Android 10). Att 26.6.5 gäller just denna modell är inte läst per enhet."
+   "note": "Byggnummer NFC1.20261012.1024, enligt Neats release notes för 26.6.5."
   },
   {
    "name": "Neat Board 32",
@@ -5166,7 +5166,7 @@
    "ver": "Neat OS 26.6.5",
    "date": "2 dec 2026",
    "src": "<a href=\"https://support.neat.no/article/neat-devices-version-26-6-5-release-notes/\">Neat release notes</a>",
-   "note": "Byggnummer läst ur Neat OS 26.3.0:s release notes (NFM2.20260511.1538, Android 15). Att 26.6.5 gäller just denna modell är inte läst per enhet."
+   "note": "Byggnummer NFM2.20261012.1534, enligt Neats release notes för 26.6.5."
   },
   {
    "name": "Neat Board 50",
@@ -5176,7 +5176,7 @@
    "ver": "Neat OS 26.6.5",
    "date": "2 dec 2026",
    "src": "<a href=\"https://support.neat.no/article/neat-devices-version-26-6-5-release-notes/\">Neat release notes</a>",
-   "note": "Byggnummer läst ur Neat OS 26.3.0:s release notes (NFH2.20260511.1338, Android 13). Att 26.6.5 gäller just denna modell är inte läst per enhet."
+   "note": "Byggnummer NFH2.20261012.1332, enligt Neats release notes för 26.6.5."
   },
   {
    "name": "Neat Board Pro",
@@ -5186,7 +5186,7 @@
    "ver": "Neat OS 26.6.5",
    "date": "2 dec 2026",
    "src": "<a href=\"https://support.neat.no/article/neat-devices-version-26-6-5-release-notes/\">Neat release notes</a>",
-   "note": "Byggnummer läst ur Neat OS 26.3.0:s release notes (NFK2.20260511.1338, Android 13). Att 26.6.5 gäller just denna modell är inte läst per enhet."
+   "note": "Byggnummer NFK2.20261012.1332, enligt Neats release notes för 26.6.5."
   },
   {
    "name": "Neat Center",
@@ -5196,36 +5196,35 @@
    "ver": "Neat OS 26.6.5",
    "date": "2 dec 2026",
    "src": "<a href=\"https://support.neat.no/article/neat-devices-version-26-6-5-release-notes/\">Neat release notes</a>",
-   "note": "Byggnummer läst ur Neat OS 26.3.0:s release notes (NFL2.20260511.1538, Android 15). Att 26.6.5 gäller just denna modell är inte läst per enhet."
+   "note": "Byggnummer NFL2.20261012.1534, enligt Neats release notes för 26.6.5."
   },
   {
    "name": "Neat Pad",
    "kind": "Bokningspanel och kontroll",
    "stream": "neat-os",
    "m": "Neat",
-   "ver": "Neat OS 26.6.5",
-   "date": "2 dec 2026",
+   "ver": "Neat OS 26.6.3",
    "src": "<a href=\"https://support.neat.no/article/neat-devices-version-26-6-5-release-notes/\">Neat release notes</a>",
-   "note": "Byggnummer läst ur Neat OS 26.3.0:s release notes (NFA2.20260511.1336, Android 13). Att 26.6.5 gäller just denna modell är inte läst per enhet."
+   "note": "Byggnummer NFA2.20261012.1320, enligt Neats release notes för 26.6.5."
   },
   {
    "name": "Neat Pad Pro",
    "kind": "Bokningspanel och kontroll",
    "stream": "neat-os",
    "m": "Neat",
-   "ver": "Neat OS 26.6.5",
-   "date": "2 dec 2026",
+   "ver": "Neat OS 26.6.3",
    "src": "<a href=\"https://support.neat.no/article/neat-devices-version-26-6-5-release-notes/\">Neat release notes</a>",
-   "note": "Byggnummer läst ur Neat OS 26.3.0:s release notes (NFJ2.20260511.1538, Android 15). Att 26.6.5 gäller just denna modell är inte läst per enhet."
+   "note": "Byggnummer NFJ2.20261012.1530, enligt Neats release notes för 26.6.5."
   },
   {
    "name": "Neat Frame",
    "kind": "Skrivbordsenhet",
    "stream": "neat-os",
    "m": "Neat",
-   "ver": "Zoom-uppdateringar separat",
-   "src": "<a href=\"https://support.neat.no/c/software-updates/\">Neat Software Updates</a>",
-   "note": "Ingår inte i Neat OS 26.3.0 enligt Neats release notes. Frame får Zoom-uppdateringar separat. Egen version inte läst."
+   "ver": "Neat OS 26.6.5",
+   "src": "<a href=\"https://support.neat.no/article/neat-devices-version-26-6-5-release-notes/\">Neat release notes</a>",
+   "note": "Byggnummer NFF2.20261012.1332, enligt Neats release notes för 26.6.5.",
+   "date": "2 dec 2026"
   },
   {
    "name": "Rally Bar",
