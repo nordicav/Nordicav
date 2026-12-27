@@ -743,7 +743,7 @@ def build():
     if os.path.exists(ip):
         s = open(ip, encoding='utf-8').read()
         s = re.sub(r'<title>[^<]*</title>', '<title>AVradar: firmware, säkerhet och nyheter för mötesrum</title>', s, count=1)
-        links = '<!--VLINKS--><h2 id="vl-h">Leverantörer och firmware</h2><p class="sub">En sida per tillverkare med produkter, senaste versioner och release notes. Välj kategori.</p>' + ''.join(
+        links = '<!--VLINKS--><h2 id="vl-h">Leverantörer</h2><p class="sub">Hitta firmware, säkerhet och nyheter per tillverkare. Välj kategori.</p>' + ''.join(
             '<details class="vg"><summary>%s <span class="muted">(%d)</span></summary><ul class="vlist">' % (esc(g), len(lst) + (g == 'Hanteringsverktyg')) + ''.join(
                 '<li><a href="%sleverantor/%s/">%s</a></li>' % (BASE, slug(k), esc(lab)) for k, lab in lst) + ('<li><a href="%sleverantor/sennheiser/">Sennheiser Control Cockpit</a></li>' % BASE if g == 'Hanteringsverktyg' else '') + '</ul></details>'
             for g, lst in D['vendors']) + '<!--/VLINKS-->'
