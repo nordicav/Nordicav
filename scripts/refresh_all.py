@@ -45,6 +45,7 @@ SOURCES += [
  ('humly-release', 'Humly', 'https://support.humly.com/release-notes-2.5', lines(r'/\b2\.\d+\.\d+\b/', 12, 4)),
  ('axis-os', 'Axis', 'https://help.axis.com/en-us/axis-os-release-notes', lines(r'/^Release date/i', 4, 6)),
  ('sennheiser-cc', 'Sennheiser', 'https://docs.cloud.sennheiser.com/en-us/control-cockpit/release-notes.html', lines(r'/^Sennheiser Control Cockpit \d/', 3, 5)),
+ ('sennheiser-devicehub', 'Sennheiser DeviceHub', 'https://docs.cloud.sennheiser.com/en-us/devicehub/release-notes.html', lines(r'/^Release 20\d\d-\d\d-\d\d/', 3, 5)),
  ('bose-vb1', 'Bose Professional', 'https://boseprofessional.com/products/videobars/vb1/videobar-vb1', lines(r'/VB1 Firmware \d/', 3, 5)),
  ('bose-vbs', 'Bose Professional', 'https://www.boseprofessional.com/en-us/bose-videobar-vb-s', lines(r'/VB-S Firmware \d/', 3, 5)),
  ('qsys-security', 'Q-SYS', 'https://insights.acuitybrands.com/psirt', "(async()=>{await new Promise(r=>setTimeout(r,5000));return [...new Set([...document.querySelectorAll('a')].filter(a=>/\\/psirt\\//.test(a.href)&&/q-?sys|hardcoded-authorization/i.test(a.href+a.innerText)).map(a=>a.href.split('#')[0]))].sort().join('\\n')})()"),

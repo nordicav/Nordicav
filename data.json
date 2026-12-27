@@ -240,6 +240,10 @@
     [
      "Mividas",
      "Mividas"
+    ],
+    [
+     "Sennheiser DeviceHub",
+     "Sennheiser DeviceHub"
     ]
    ]
   ],
@@ -1890,6 +1894,34 @@
     ]
    ],
    "reviewed": false
+  },
+  {
+   "id": "sennheiser-devicehub",
+   "g": "mg",
+   "m": "Sennheiser DeviceHub",
+   "who": "Sennheiser DeviceHub<small>Molnplattform för att hantera och övervaka Sennheiser-enheter</small>",
+   "ver": "Molntjänst",
+   "verNote": "Uppdateras av leverantören. Senaste release 25 nov 2026. Kompatibla: TeamConnect Bar S och M, Ceiling M Plus, Ceiling 2 och Ceiling Medium. Gratis enligt Sennheiser.",
+   "date": "25 nov 2026",
+   "dateNote": "",
+   "st": "auto",
+   "src": "<a href=\"https://docs.cloud.sennheiser.com/en-us/devicehub/release-notes.html\">DeviceHub, nyheter</a>, <a href=\"https://docs.cloud.sennheiser.com/en-us/devicehub/product-info.html\">Kompatibla enheter</a>, <a href=\"https://docs.cloud.sennheiser.com/en-us/devicehub/faq.html\">Frågor och svar</a>",
+   "sum": [
+    [
+     "fix",
+     "Raderingsmejl för organisationer utan medlemmar försenas inte längre, och en enhetssynk kan inte återskapa en borttagen organisation."
+    ],
+    [
+     "sak",
+     "Flera säkerhetsuppdateringar. Inga detaljer anges."
+    ],
+    [
+     "nytt",
+     "Listan över platser minns vad som är utfällt."
+    ]
+   ],
+   "reviewed": false,
+   "cloud": true
   },
   {
    "id": "nhn",
@@ -7723,6 +7755,12 @@
    "date": "16 dec 2026",
    "m": "Netgear",
    "src": "<a href=\"https://kb.netgear.com/000071696/M4350-Firmware-Version-14-0-9-14\">NETGEARs release note</a>"
+  },
+  {
+   "name": "Sennheiser DeviceHub",
+   "kind": "Hanteringsverktyg",
+   "stream": "sennheiser-devicehub",
+   "m": "Sennheiser DeviceHub"
   }
  ],
  "advisories": [
