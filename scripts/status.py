@@ -83,7 +83,8 @@ def health(d, watch_bad, watch_sources):
             auto = [e for e in prov.values() if e['manufacturer'] == key and e['source_type'] != 'cisa_kev' and e.get('attempted_date') == TODAY]
             ok = [e for e in auto if e['verification_status'] != 'read_failed']
             bad = [e for e in auto if e['verification_status'] == 'read_failed']
-            wbad = [k for k, v, _u, _j in watch_sources if v == key and k in watch_bad]
+            watched = [k for k, v, _u, _j in watch_sources if v == key]
+            wbad = [k for k in watched if k in watch_bad]
             read = any(r['m'] == key and not r['ver'].startswith('Ingen version') for r in d['rows']) or any(p['m'] == key and p.get('ver') for p in d['products'])
             if auto and not ok:
                 color, why = 'red', 'alla automatiska läsningar misslyckades'
@@ -93,6 +94,8 @@ def health(d, watch_bad, watch_sources):
                 color, why = 'yellow', '%d lästa, %d misslyckade, bevakade sidor som inte gick att läsa: %s' % (len(ok), len(bad), ', '.join(wbad) or 'inga')
             elif read or key == 'Allsee':
                 color, why = 'yellow', 'bara manuellt inläst, ingen automatisk firmwarekontroll'
+                if watched:
+                    why = 'bara manuellt inläst; bevakade sidor: %d (ändringar flaggas, versionen uppdateras inte automatiskt)' % len(watched)
             else:
                 color, why = 'red', 'ingen version läst'
             out[key] = dict(status=color, reason=why, checked=TODAY)
