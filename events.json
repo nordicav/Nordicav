@@ -1,7 +1,27 @@
 {
  "vertical": "av",
- "updated": "2026-12-26",
+ "updated": "2026-12-27",
  "events": [
+  {
+   "id": "8ae3340920a0",
+   "type": "firmware",
+   "vendor_id": "lenovo",
+   "product_ids": [],
+   "date": "2026-12-25",
+   "title": "ThinkSmart Core BIOS M4CKT23A",
+   "url": "https://download.lenovo.com/consumer/iot/m4cj923usa.html",
+   "check": "source"
+  },
+  {
+   "id": "9ec73c821f71",
+   "type": "firmware",
+   "vendor_id": "eptura",
+   "product_ids": [],
+   "date": "2026-12-24",
+   "title": "Room Screen v2 8.4.8",
+   "url": "https://knowledge.eptura.com/Engage/Whats_New/Screens_and_devices",
+   "check": "source"
+  },
   {
    "id": "4e8709635587",
    "type": "firmware",
@@ -253,6 +273,16 @@
    "check": "source"
   },
   {
+   "id": "41f6b9bc7458",
+   "type": "firmware",
+   "vendor_id": "netgear",
+   "product_ids": [],
+   "date": "2026-12-16",
+   "title": "M4350 14.0.9.14",
+   "url": "https://kb.netgear.com/000071696/M4350-Firmware-Version-14-0-9-14",
+   "check": "source"
+  },
+  {
    "id": "246265f5c6b5",
    "type": "firmware",
    "vendor_id": "kramer",
@@ -309,6 +339,16 @@
    "status": "news"
   },
   {
+   "id": "6ecf2099d631",
+   "type": "firmware",
+   "vendor_id": "netgear",
+   "product_ids": [],
+   "date": "2026-12-15",
+   "title": "M4250 13.0.7.7, 24 portar eller fler",
+   "url": "https://kb.netgear.com/000071694/M4250H-Firmware-Version-13-0-7-7",
+   "check": "source"
+  },
+  {
    "id": "29bc769589ca",
    "type": "firmware",
    "vendor_id": "neat",
@@ -316,6 +356,16 @@
    "date": "2026-12-15",
    "title": "Neat OS 26.7.1 (förhandsversion)",
    "url": "https://support.neat.no/article/neat-preview-channel-firmware/",
+   "check": "source"
+  },
+  {
+   "id": "022b2d77f087",
+   "type": "firmware",
+   "vendor_id": "netgear",
+   "product_ids": [],
+   "date": "2026-12-15",
+   "title": "M4250 13.0.7.7, upp till 16 portar",
+   "url": "https://kb.netgear.com/000071693/M4250-Firmware-Version-13-0-7-7",
    "check": "source"
   },
   {
@@ -427,6 +477,16 @@
    "title": "Teams Rooms Windows 5.7.208.0",
    "url": "https://learn.microsoft.com/en-us/microsoftteams/rooms/rooms-release-note?tabs=Windows",
    "check": "source"
+  },
+  {
+   "id": "3454c1553a9c",
+   "type": "product",
+   "vendor_id": "microsoft",
+   "product_ids": [],
+   "date": "2026-12-10",
+   "title": "Teams Rooms: Facilitator och grupprum",
+   "url": "https://techcommunity.microsoft.com/blog/microsoftteamsblog/whats-new-in-microsoft-teams--october---december-2026/4572650",
+   "status": "news"
   },
   {
    "id": "e329ff8f5132",
@@ -759,6 +819,16 @@
    "check": "source"
   },
   {
+   "id": "ab8c08b51332",
+   "type": "firmware",
+   "vendor_id": "poly",
+   "product_ids": [],
+   "date": "2026-11-20",
+   "title": "Studio V52 och V72: VideoOS Lite 1.7.2 (480045)",
+   "url": "https://h30434.www3.hp.com/t5/Poly-Video-Conferencing-Knowledge-Base/Software-Poly-Studio-V52-amp-Poly-Studio-V72-1-7-2-480045/ta-p/9742466",
+   "check": "source"
+  },
+  {
    "id": "6010100f20b1",
    "type": "firmware",
    "vendor_id": "poly",
@@ -1029,16 +1099,6 @@
    "check": "source"
   },
   {
-   "id": "ae9d63bc1a87",
-   "type": "security",
-   "vendor_id": "jabra",
-   "product_ids": [],
-   "date": "2026-10-27",
-   "title": "CVE-2026-111497 Brotli: aktivt utnyttjad",
-   "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
-   "cve": "CVE-2026-111497"
-  },
-  {
    "id": "a8bcb6c27617",
    "type": "firmware",
    "vendor_id": "q-sys",
@@ -1057,6 +1117,16 @@
    "title": "C1 2.0.6",
    "url": "https://www.huddly.com/software-releases/",
    "check": "source"
+  },
+  {
+   "id": "5107c84eaf50",
+   "type": "security",
+   "vendor_id": "barco",
+   "product_ids": [],
+   "date": "2026-10-27",
+   "title": "CVE-2026-111497 Brotli: aktivt utnyttjad",
+   "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
+   "cve": "CVE-2026-111497"
   },
   {
    "id": "2b6b8191acac",
@@ -1999,13 +2069,13 @@
    "status": "eos"
   },
   {
-   "id": "e46f079746b7",
+   "id": "e797065e1e53",
    "type": "security",
-   "vendor_id": "humly",
+   "vendor_id": "barco",
    "product_ids": [],
    "date": null,
-   "title": "Humly 2.5.1: utnyttjad Brotli-sårbarhet rättad",
-   "url": "https://support.humly.com/release-notes-2.5",
+   "title": "Barco ClickShare CX-50: 2.27.3.5 åtgärdar Brotli-sårbarhet som utnyttjas enligt CISA",
+   "url": "https://www.barco.com/en/support/software/R3306680",
    "check": "source"
   },
   {
@@ -2111,6 +2181,16 @@
    "title": "Room 70: eol",
    "url": "https://www.cisco.com/c/en/us/support/collaboration-endpoints/spark-board/series.html",
    "status": "eol"
+  },
+  {
+   "id": "d7508ea04cf8",
+   "type": "security",
+   "vendor_id": "jabra",
+   "product_ids": [],
+   "date": null,
+   "title": "Jabra PanaCast 40 VBS och 50 VBS: Brotli-sårbarhet rättad",
+   "url": "https://www.jabra.com/en-hk/support/release-notes/release-note-jabra-panacast-40-vbs",
+   "check": "source"
   },
   {
    "id": "d230e5a28cbc",
@@ -2469,16 +2549,6 @@
    "status": "eos"
   },
   {
-   "id": "544f9288fc13",
-   "type": "security",
-   "vendor_id": "jabra",
-   "product_ids": [],
-   "date": null,
-   "title": "Jabra PanaCast 40 VBS och 50 VBS: utnyttjad Brotli-sårbarhet rättad",
-   "url": "https://www.jabra.com/en-hk/support/release-notes/release-note-jabra-panacast-40-vbs",
-   "check": "source"
-  },
-  {
    "id": "53ec9e44aefa",
    "type": "firmware",
    "vendor_id": "biamp",
@@ -2486,6 +2556,16 @@
    "date": null,
    "title": "Tesira 5.7.1, OpenSSH-uppdatering",
    "url": "https://support.biamp.com/Tesira/Miscellaneous/Tesira_release_notes",
+   "check": "source"
+  },
+  {
+   "id": "52772253edac",
+   "type": "security",
+   "vendor_id": "lenovo",
+   "product_ids": [],
+   "date": null,
+   "title": "Lenovo ThinkSmart Core: BIOS 1.35 med säkerhetsrättningar",
+   "url": "https://download.lenovo.com/consumer/iot/m4cj923usa.html",
    "check": "source"
   },
   {
@@ -2547,6 +2627,16 @@
    "title": "CP960 UVC Zoom Rooms Kit, CP960 USB Mode: eos",
    "url": "https://support.yealink.com/categories/video-conferencing-product/01985e29c13c770bbc41c9e7fed61696",
    "status": "eos"
+  },
+  {
+   "id": "41c64e03ff4e",
+   "type": "security",
+   "vendor_id": "humly",
+   "product_ids": [],
+   "date": null,
+   "title": "Humly 2.5.1: Brotli-sårbarhet rättad",
+   "url": "https://support.humly.com/release-notes-2.5",
+   "check": "source"
   },
   {
    "id": "4177c8971f87",
@@ -2645,6 +2735,16 @@
    "status": "eos"
   },
   {
+   "id": "2e7697409c71",
+   "type": "security",
+   "vendor_id": "cisco",
+   "product_ids": [],
+   "date": null,
+   "title": "Cisco Expressway: kritisk sårbarhet som utnyttjas enligt CISA (CVE-2026-76466, CVSS 9,8)",
+   "url": "https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-vcs-static-cred-hr7EWZ8t",
+   "check": "source"
+  },
+  {
    "id": "2ca52e699e2c",
    "type": "security",
    "vendor_id": "barco",
@@ -2692,6 +2792,16 @@
    "date": null,
    "title": "Pexip Infinity: två allvarliga sårbarheter, rättade i 42.2 och 42.1",
    "url": "https://docs.pexip.com/admin/security_bulletins.htm",
+   "check": "source"
+  },
+  {
+   "id": "222a1dff6bf6",
+   "type": "security",
+   "vendor_id": "cisco",
+   "product_ids": [],
+   "date": null,
+   "title": "Cisco Expressway: kritisk PHP-sårbarhet (CVE-2026-126714), rättad i X15.5.23",
+   "url": "https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-phpaftershell-nov-2026-kT9pL4Xe",
    "check": "source"
   },
   {

@@ -1,7 +1,33 @@
 {
- "date": "2026-12-26",
- "checked": 80,
- "changes": [],
+ "date": "2026-12-27",
+ "checked": 83,
+ "changes": [
+  {
+   "key": "poly-security",
+   "vendor": "Poly",
+   "url": "https://support.hp.com/us-en/security-bulletins",
+   "added": [],
+   "removed": []
+  },
+  {
+   "key": "netgear-gsm4212px",
+   "vendor": "Netgear",
+   "url": "https://support.netgear.com/support/product/gsm4212px",
+   "first_run": true
+  },
+  {
+   "key": "netgear-gsm4248px",
+   "vendor": "Netgear",
+   "url": "https://support.netgear.com/support/product/gsm4248px",
+   "first_run": true
+  },
+  {
+   "key": "netgear-xsm4328fv",
+   "vendor": "Netgear",
+   "url": "https://support.netgear.com/support/product/xsm4328fv",
+   "first_run": true
+  }
+ ],
  "unreadable": {
   "poly-4x": "HTTP 403 (bot-kontroll eller blockering)",
   "qsys-security": "HTTP 403 (bot-kontroll eller blockering)",

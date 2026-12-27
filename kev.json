@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-26",
+ "fetched_at": "2026-12-27",
  "source": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
  "catalog_version": "2026.12.23",
  "catalog_released": "2026-12-23T17:48:01.4745Z",
@@ -89,6 +89,9 @@
    "in": false
   },
   "CVE-2026-124953": {
+   "in": false
+  },
+  "CVE-2026-126714": {
    "in": false
   },
   "CVE-2026-137992": {
@@ -182,6 +185,11 @@
   "CVE-2026-53409": {
    "in": false
   },
+  "CVE-2026-76466": {
+   "in": true,
+   "added": "2026-11-20",
+   "product": "Cisco Expressway Series"
+  },
   "CVE-2026-7865": {
    "in": false
   }
@@ -228,7 +236,7 @@
    "ransom": "Unknown"
   },
   {
-   "m": "Jabra",
+   "m": "Barco",
    "vendor": "Google",
    "product": "Brotli",
    "cve": "CVE-2026-111497",
