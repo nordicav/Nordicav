@@ -189,7 +189,9 @@ h1,h2,h3{font-family:var(--font-display);font-weight:600;margin:0;text-wrap:bala
 h1{font-size:clamp(28px,5vw,40px);line-height:1.12}
 h2{font-size:clamp(21px,3vw,26px);line-height:1.2}
 h3{font-size:19px;line-height:1.25}
-h3.grp{margin:18px 0 6px;padding-top:12px;border-top:2px solid var(--line)}
+h3.grp{margin:26px 0 6px;padding:9px 12px;border-radius:8px;background:var(--bar);color:#fff;font:700 17px/1.3 var(--font-body);display:flex;justify-content:space-between;gap:10px;scroll-margin-top:12px}
+h3.grp span,.types a span{font-weight:400;opacity:.65}
+.types{margin:12px 0 0}
 .lead{margin:0;color:var(--muted);max-width:68ch}
 .lbl{font-size:12px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--accent-ink)}
 .chip{display:inline-block;padding:2px 10px;border-radius:999px;font-size:12px;font-weight:600;white-space:nowrap}
@@ -603,6 +605,8 @@ def vendor_page(k):
             first = ['Videobar', 'Rumssystem']
             kinds.sort(key=lambda k: (first.index(k) if k in first else 9 if k == 'Tillbehör' else 5, -sum(base(p) == k for p in prods)))
             o.append('<p class="small">%s</p>' % _('Grupperade efter typ, nyast datum först i varje grupp. Slutsålda sist.'))
+            o.append('<nav class="jump types" aria-label="%s">%s</nav>' % ('Product type' if LANG == 'en' else 'Produkttyp', ''.join(
+                '<a href="#typ-%s">%s <span>%d</span></a>' % (slug(x), esc(tr(x)), sum(base(q) == x for q in prods)) for x in kinds)))
             items = sorted(prods, key=lambda p: (kinds.index(base(p)), 'slutsåld' in p.get('kind', ''),
                                                  -(pdate(p['date']).toordinal() if pdate(p.get('date')) else 0), p['name']))
         else:
@@ -614,7 +618,7 @@ def vendor_page(k):
                 if group is not None:
                     o.append('</ul>')
                 group = base(p)
-                o.append('<h3 class="grp">%s</h3><ul class="plain">' % esc(tr(group)))
+                o.append('<h3 class="grp" id="typ-%s">%s <span>%d</span></h3><ul class="plain">' % (slug(group), esc(tr(group)), sum(base(q) == group for q in prods)))
             st = byid.get(p.get('stream')) if p.get('stream') else None
             if p.get('ver'):
                 ver = '<b>%s</b>%s%s%s' % (esc(tr(p['ver'])), (', ' + esc(tr(p['date']))) if p.get('date') else '',
