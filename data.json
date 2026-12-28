@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27",
+ "updated": "2026-12-28",
  "vendors": [
   [
    "Hårdvara",
@@ -705,7 +705,16 @@
    "dateNote": "",
    "st": "auto",
    "src": "<a href=\"https://www.jabra.com/en-hk/support/release-notes/release-note-jabra-panacast-40-vbs\">Jabra release notes</a>",
-   "sum": null,
+   "sum": [
+    [
+     "sak",
+     "Rättar Brotli-bristen CVE-2026-111497 och tar bort det komprometterade rotcertifikatet emSign ECC."
+    ],
+    [
+     "fix",
+     "Rättar att kameran inte upptäcktes när man gick med i ett Zoom-möte."
+    ]
+   ],
    "reviewed": false
   },
   {
@@ -718,8 +727,21 @@
    "date": "17 nov 2026",
    "dateNote": "",
    "st": "auto",
-   "src": "<a href=\"https://www.jabra.com/supportpages/jabra-panacast-50-video-bar-system\">Jabra support</a>",
-   "sum": null,
+   "src": "<a href=\"https://www.jabra.com/support/release-notes/release-note-jabra-panacast-50-video-bar-system\">Jabra release notes</a>",
+   "sum": [
+    [
+     "sak",
+     "Rättar Brotli-bristen CVE-2026-111497 och tar bort det komprometterade rotcertifikatet emSign ECC."
+    ],
+    [
+     "fix",
+     "Rättar bland annat volym och ljud av/på i Teams-möten, 802.1X efter uppgradering, parningen mellan videobar och pekpanel efter viloläge och att enheter visades som offline i Teams Rooms Pro Management Portal."
+    ],
+    [
+     "nytt",
+     "Stöd för tillbehöret PanaCast Reach, en förlängning med en USB-C-kabel."
+    ]
+   ],
    "reviewed": false
   },
   {
@@ -2330,6 +2352,14 @@
    "url": "https://docs.opentalk.eu/releases/26.3.3/"
   },
   {
+   "m": "Shure",
+   "text": "Wireless Workbench 7.9.1",
+   "sort": "2026-12-17",
+   "date": "17 dec 2026",
+   "st": "auto",
+   "url": "https://www.shure.com/en-US/support/downloads/software-firmware-archive"
+  },
+  {
    "m": "Axis",
    "text": "AXIS OS LTS 12.11.187",
    "sort": "2026-12-17",
@@ -2352,6 +2382,14 @@
    "date": "17 dec 2026",
    "st": "auto",
    "url": "https://docs.smartsign.se/releases/Release_Notes_11.26.12"
+  },
+  {
+   "m": "Shure",
+   "text": "Axient Digital: AD4D, AD4Q, ADX5D, AD610, SBC840, SBC840M, SBC220/240 1.6.23, AD600 1.3.6",
+   "sort": "2026-12-16",
+   "date": "16 dec 2026",
+   "st": "auto",
+   "url": "https://www.shure.com/en-US/support/downloads/software-firmware-archive"
   },
   {
    "m": "Kramer",
@@ -4815,6 +4853,14 @@
   }
  ],
  "upcoming": [
+  {
+   "m": "Zoom",
+   "product": "Zoom Rooms: nyheter i release noten 28 dec",
+   "status": "news",
+   "date": "2026-12-28",
+   "note": "Listar bland annat en översikt över hur rummen används, fast inramning för Intelligent Director och daglig automatisk omstart. Zoom Rooms Controller på iPhone kan efter inloggning inte längre användas för möten, bara inställningar. iPad och Android påverkas inte. Versionsnummer var inte angivna när AVradar läste sidan.",
+   "src": "<a href=\"https://support.zoom.com/hc/en/article?id=zm_kb&sysparm_article=KB0063542\">Zoom Rooms release notes</a>"
+  },
   {
    "m": "Microsoft",
    "product": "Teams Rooms: Facilitator och grupprum",
