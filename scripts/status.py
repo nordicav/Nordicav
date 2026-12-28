@@ -7,7 +7,7 @@ source_health.json: intern översikt per leverantör. Länkas inte från sidan.
 Tre uppgifter hålls alltid isär:
   firmwarelista      = senaste firmware som faktiskt hittats hos tillverkaren (rows/products 'ver')
   säkerhetsbulletin  = versionen tillverkaren anger som rättad (data 'advisories')
-  produktstatus      = aktiv, slutsåld, EOL (data 'eol' och produktens 'kind')
+  produktstatus      = aktiv, End of sale, EOL (data 'eol' och produktens 'kind')
 En bulletin får aldrig ändra firmwareversionen. Skiljer de sig flaggas en konflikt."""
 import json, os, re, datetime
 root = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))

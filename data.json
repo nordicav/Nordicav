@@ -2265,7 +2265,7 @@
   },
   {
    "m": "Yealink",
-   "text": "RoomPanel Plus 269.520.0.65 (slutsåld)",
+   "text": "RoomPanel Plus 269.520.0.65 (End of sale)",
    "sort": "2026-12-21",
    "date": "21 dec 2026",
    "st": "auto",
@@ -2273,7 +2273,7 @@
   },
   {
    "m": "Yealink",
-   "text": "RoomPanel 147.520.0.70 (slutsåld)",
+   "text": "RoomPanel 147.520.0.70 (End of sale)",
    "sort": "2026-12-21",
    "date": "21 dec 2026",
    "st": "auto",
@@ -3401,7 +3401,7 @@
   },
   {
    "m": "Yealink",
-   "text": "MeetingBoard (Windows) 155.15.1.122 (slutsåld)",
+   "text": "MeetingBoard (Windows) 155.15.1.122 (End of sale)",
    "sort": "2026-03-13",
    "date": "13 mar 2026",
    "st": "auto",
@@ -3433,7 +3433,7 @@
   },
   {
    "m": "Yealink",
-   "text": "MeetingBoard 155.15.0.120 (slutsåld)",
+   "text": "MeetingBoard 155.15.0.120 (End of sale)",
    "sort": "2026-02-12",
    "date": "12 feb 2026",
    "st": "auto",
@@ -3449,7 +3449,7 @@
   },
   {
    "m": "Yealink",
-   "text": "MeetingBar A20 133.320.0.140 (slutsåld)",
+   "text": "MeetingBar A20 133.320.0.140 (End of sale)",
    "sort": "2026-02-09",
    "date": "9 feb 2026",
    "st": "auto",
@@ -4758,7 +4758,7 @@
  },
  "eolStatus": {
   "eosann": "Utfasning aviserad",
-  "eos": "Slutsåld",
+  "eos": "End of sale",
   "eol": "Support upphör eller har upphört",
   "cert": "Plattformscertifiering löper ut"
  },
@@ -4781,7 +4781,7 @@
     "Desk Pro",
     "Webex Desk Limited Edition"
    ],
-   "note": "Status enligt Ciscos supportsidor för Room- och Desk-serien, läst 21 dec 2026. Slutdatum för support är inte lästa. Kontrollera Ciscos End-of-Life-meddelande per produkt. Datum läst 22 dec 2026: Room Kit Pro (Codec Pro) slutsåld 19 maj 2026, programunderhåll till 18 maj 2028, säkerhetsstöd till 31 maj 2031, ersättare Room Kit Pro G2. Desk Pro slutsåld 16 mar 2026, programunderhåll till 16 mar 2028, säkerhetsstöd till 31 mar 2031, ersättare Desk Pro G2.",
+   "note": "Status enligt Ciscos supportsidor för Room- och Desk-serien, läst 21 dec 2026. Slutdatum för support är inte lästa. Kontrollera Ciscos End-of-Life-meddelande per produkt. Datum läst 22 dec 2026: Room Kit Pro (Codec Pro) End of sale 19 maj 2026, programunderhåll till 18 maj 2028, säkerhetsstöd till 31 maj 2031, ersättare Room Kit Pro G2. Desk Pro End of sale 16 mar 2026, programunderhåll till 16 mar 2028, säkerhetsstöd till 31 mar 2031, ersättare Desk Pro G2.",
    "src": "<a href=\"https://www.cisco.com/c/en/us/support/collaboration-endpoints/category.html\">Cisco supportsida</a>, <a href=\"https://www.cisco.com/c/en/us/products/collateral/collaboration-endpoints/spark-room-kit-series/codec-pro-room-kit-pro-eol.html\">Codec Pro och Room Kit Pro, EOL</a>, <a href=\"https://www.cisco.com/c/en/us/products/collateral/collaboration-endpoints/webex-desk-series/desk-pro-eol.html\">Desk Pro, EOL</a>"
   },
   {
@@ -4825,7 +4825,7 @@
     "CP960 UVC Zoom Rooms Kit, CP960 USB Mode",
     "RoomPanel, RoomPanel Plus, RoomCast, RoomCast for Zoom Rooms, RCH40, VCH51, CTP20"
    ],
-   "note": "Listan är Yealinks flik EOS Product (End of Sale). Slutsåld betyder inte att firmwaren slutat komma. Ny firmware under 2026 enligt produktsidorna: RoomPanel Plus 269.520.0.65 (21 dec 2026); RoomPanel 147.520.0.70 (21 dec 2026); MeetingBoard (Windows) 155.15.1.122 (13 mar 2026); MeetingBoard 155.15.0.120 (12 feb 2026); MeetingBar A20 133.320.0.140 (9 feb 2026). Kontrollerad 28 dec 2026.",
+   "note": "Listan är Yealinks flik EOS Product (End of Sale). End of sale betyder inte att firmwaren slutat komma. Ny firmware under 2026 enligt produktsidorna: RoomPanel Plus 269.520.0.65 (21 dec 2026); RoomPanel 147.520.0.70 (21 dec 2026); MeetingBoard (Windows) 155.15.1.122 (13 mar 2026); MeetingBoard 155.15.0.120 (12 feb 2026); MeetingBar A20 133.320.0.140 (9 feb 2026). Kontrollerad 28 dec 2026.",
    "src": "<a href=\"https://support.yealink.com/categories/video-conferencing-product/01985e29c13c770bbc41c9e7fed61696\">Yealink support</a>"
   },
   {
@@ -4834,15 +4834,15 @@
    "items": [
     "Neat Frame (Microsoft Teams)"
    ],
-   "note": "Support för Teams upphörde 3 sep 2026. Slutsåld sedan 24 feb 2025.",
+   "note": "Support för Teams upphörde 3 sep 2026. End of sale sedan 24 feb 2025.",
    "src": "<a href=\"https://support.neat.no/article/neat-end-of-sale-and-end-of-support\">Neat End of Sale</a>"
   },
   {
    "m": "Neat",
    "status": "eos",
    "items": [
-    "Neat Bar (Teams: slutsåld 31 mar 2025, support till 3 sep 2027. Zoom: support till sep 2028)",
-    "Neat Board (Teams: slutsåld 24 feb 2025, support till 3 sep 2027. Zoom och Neat Open: support till 24 feb 2028)"
+    "Neat Bar (Teams: End of sale 31 mar 2025, support till 3 sep 2027. Zoom: support till sep 2028)",
+    "Neat Board (Teams: End of sale 24 feb 2025, support till 3 sep 2027. Zoom och Neat Open: support till 24 feb 2028)"
    ],
    "note": "Efter supportdatumet kan enheterna köras i Neat Open-läge. Neat rekommenderar Neat Bar Gen 2 som ersättare för Neat Bar. Sidan uppdaterad 15 okt 2026.",
    "src": "<a href=\"https://support.neat.no/article/neat-end-of-sale-and-end-of-support\">Neat End of Sale</a>"
@@ -4851,7 +4851,7 @@
    "m": "Logitech",
    "status": "eos",
    "items": [
-    "Logi Dock (UC- och Teams-modeller), slutsåld 31 dec 2025",
+    "Logi Dock (UC- och Teams-modeller), End of sale 31 dec 2025",
     "Teams on Windows-paketen small/medium/large, utfasade 31 mar 2026 (enskilda enheter säljs kvar)"
    ],
    "note": "Ingen direkt ersättare för Logi Dock. Logitech föreslår MeetUp 2. Logitechs policy för CollabOS-enheter (Rally Bar, Rally Bar Mini och Huddle, Rally Board 65, RoomMate, MeetUp 2, Tap IP, Tap Scheduler, Logi Dock Flex, Sight): support räknas från slutförsäljningsnotisen, med kritiska fel och säkerhetspatchar under år 3 och för Select-kunder upp till år 5. Fler slutförsäljningsnotiser finns, till exempel ConferenceCam Connect i Europa och Logi Dock Focus Room Kit, men är inte lästa.",
@@ -5181,10 +5181,10 @@
   },
   {
    "name": "Room Kit Pro",
-   "kind": "Rumssystem (slutsåld 19 maj 2026)",
+   "kind": "Rumssystem (End of sale 19 maj 2026)",
    "stream": "cisco-roomos",
    "m": "Cisco",
-   "note": "RoomOS 26 stöds, men stannar på RoomOS 11 om en Touch 10 är ansluten. Slutsåld 19 maj 2026."
+   "note": "RoomOS 26 stöds, men stannar på RoomOS 11 om en Touch 10 är ansluten. End of sale 19 maj 2026."
   },
   {
    "name": "Room Kit Pro G2",
@@ -5226,14 +5226,14 @@
    "kind": "Skrivbordsenhet",
    "stream": "cisco-roomos",
    "m": "Cisco",
-   "note": "Slutsåld. Stödmatrisen läst för RoomOS 26 (Ciscos sida om programuppgraderingar)."
+   "note": "End of sale. Stödmatrisen läst för RoomOS 26 (Ciscos sida om programuppgraderingar)."
   },
   {
    "name": "Desk Pro",
    "kind": "Skrivbordsenhet",
    "stream": "cisco-roomos",
    "m": "Cisco",
-   "note": "Slutsåld 16 mar 2026. Stödmatrisen läst för RoomOS 26 (Ciscos sida om programuppgraderingar)."
+   "note": "End of sale 16 mar 2026. Stödmatrisen läst för RoomOS 26 (Ciscos sida om programuppgraderingar)."
   },
   {
    "name": "Desk Pro G2",
@@ -5291,7 +5291,7 @@
    "ver": "RoomOS 11.42.1.1",
    "date": "30 nov 2026",
    "src": "<a href=\"https://help.webex.com/article/6ger7db/What-s-New-in-RoomOS\">RoomOS release notes</a>",
-   "note": "Stannar på RoomOS 11. Slutsåld."
+   "note": "Stannar på RoomOS 11. End of sale."
   },
   {
    "name": "Room Kit Plus",
@@ -5301,7 +5301,7 @@
    "ver": "RoomOS 11.42.1.1",
    "date": "30 nov 2026",
    "src": "<a href=\"https://help.webex.com/article/6ger7db/What-s-New-in-RoomOS\">RoomOS release notes</a>",
-   "note": "Stannar på RoomOS 11. Slutsåld."
+   "note": "Stannar på RoomOS 11. End of sale."
   },
   {
    "name": "Room Kit Mini",
@@ -5311,7 +5311,7 @@
    "ver": "RoomOS 11.42.1.1",
    "date": "30 nov 2026",
    "src": "<a href=\"https://help.webex.com/article/6ger7db/What-s-New-in-RoomOS\">RoomOS release notes</a>",
-   "note": "Stannar på RoomOS 11. Slutsåld."
+   "note": "Stannar på RoomOS 11. End of sale."
   },
   {
    "name": "Room 55 och Room 55 Dual",
@@ -5321,7 +5321,7 @@
    "ver": "RoomOS 11.42.1.1",
    "date": "30 nov 2026",
    "src": "<a href=\"https://help.webex.com/article/6ger7db/What-s-New-in-RoomOS\">RoomOS release notes</a>",
-   "note": "Stannar på RoomOS 11. Slutsåld."
+   "note": "Stannar på RoomOS 11. End of sale."
   },
   {
    "name": "Room 70 (enkel och dubbel)",
@@ -5341,7 +5341,7 @@
    "ver": "RoomOS 11.42.1.1",
    "date": "30 nov 2026",
    "src": "<a href=\"https://help.webex.com/article/6ger7db/What-s-New-in-RoomOS\">RoomOS release notes</a>",
-   "note": "Stannar på RoomOS 11. Slutsåld."
+   "note": "Stannar på RoomOS 11. End of sale."
   },
   {
    "name": "Neat Bar",
@@ -5649,10 +5649,10 @@
   },
   {
    "name": "MeetingBar A20",
-   "kind": "Videobar (slutsåld)",
+   "kind": "Videobar (End of sale)",
    "stream": null,
    "m": "Yealink",
-   "note": "Slutsåld 31 jan 2025. Första året efter försäljningsstopp ingår teknisk support och säkerhetsfixar. Ersättare enligt Yealink: MeetingBar A40.",
+   "note": "End of sale 31 jan 2025. Första året efter försäljningsstopp ingår teknisk support och säkerhetsfixar. Ersättare enligt Yealink: MeetingBar A40.",
    "src": "<a href=\"https://support.yealink.com/docs/a20/meetingbar-a20-133-320-0-140-firmware-release-note/8667307544a74f45816090ee48227a6a\">Yealink release note</a>",
    "ver": "133.320.0.140",
    "date": "9 feb 2026"

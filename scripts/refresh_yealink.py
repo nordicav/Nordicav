@@ -16,7 +16,7 @@ PRODUCTS = [
     ('yealink-mbpro', 'MeetingBoard Pro', 'MeetingBoard Pro', 'meetingboard-pro/01985e57ea677397922509f606759822'),
     ('yealink-m500', 'MeetingEye 500 (M500)', 'MeetingEye 500', 'm500/01985e4f62d6777086e03c87624c7a09'),
 ]
-# Slutsålda (EOS) produkter som har firmwarelista. De kan fortfarande få rättningar.
+# End of sale (EOS) produkter som har firmwarelista. De kan fortfarande få rättningar.
 EOS = [
     ('MeetingBoard (Windows)', 'meetingboard-windows/019cdcbcd7dc7e4ebf7e0506a60165dc'),
     ('MeetingBoard', 'meetingboard/0198e55ded6f771da0732a5dab787307'),
@@ -93,15 +93,15 @@ def apply_eos(d, hits, today):
     year = today[:4]; new = 0
     recent = sorted(((h[1], n, h[0], h[2]) for n, h in hits.items() if h[1][:4] >= str(int(year))), reverse=True)
     for iso, name, ver, url in recent:
-        text = '%s %s (slutsåld)' % (name, ver)
+        text = '%s %s (End of sale)' % (name, ver)
         if not any(r['m'] == 'Yealink' and r['text'] == text for r in d['releases']):
             d['releases'].append(dict(m='Yealink', text=text, sort=iso, date=sv_date(iso), st='auto', url=url)); new += 1
     for p in d['products']:
         h = hits.get(p['name'])
-        if p['m'] == 'Yealink' and h and 'slutsåld' in p.get('kind', ''): p.update(ver=h[0], date=sv_date(h[1]), src=note_link(h[2]))
+        if p['m'] == 'Yealink' and h and 'End of sale' in p.get('kind', ''): p.update(ver=h[0], date=sv_date(h[1]), src=note_link(h[2]))
     e = next((e for e in d['eol'] if e['m'] == 'Yealink' and e['status'] == 'eos'), None)
     if e:
-        base = 'Listan är Yealinks flik EOS Product (End of Sale). Slutsåld betyder inte att firmwaren slutat komma.'
+        base = 'Listan är Yealinks flik EOS Product (End of Sale). End of sale betyder inte att firmwaren slutat komma.'
         got = '; '.join('%s %s (%s)' % (n, v, sv_date(i)) for i, n, v, u in recent)
         e['note'] = base + (' Ny firmware under %s enligt produktsidorna: %s.' % (year, got) if got else '') + ' Kontrollerad %s.' % sv_date(today)
     return new

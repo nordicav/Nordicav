@@ -95,7 +95,7 @@ def main():
     def add(kind, m, title, date=None, url=None, product=None, **extra):
         v = vid.get(m, slug(m))
         p = pid.get((v, norm(product))) if product else None
-        base = '|'.join([kind, v, title, date or ''])
+        base = '|'.join([kind, v, title.replace('End of sale', 'slutsåld'), date or ''])
         e = {'id': hashlib.sha1(base.encode()).hexdigest()[:12], 'type': kind, 'vendor_id': v,
              'product_ids': [p] if p else [], 'date': date, 'title': title, 'url': url}
         e.update({k: x for k, x in extra.items() if x})

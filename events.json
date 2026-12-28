@@ -118,7 +118,7 @@
    "vendor_id": "yealink",
    "product_ids": [],
    "date": "2026-12-21",
-   "title": "RoomPanel Plus 269.520.0.65 (slutsåld)",
+   "title": "RoomPanel Plus 269.520.0.65 (End of sale)",
    "url": "https://support.yealink.com/docs/roompanel-plus/roompanel-plus-269-520-0-65-firmware-release-note/05b249e82f144a59a0c6a6a2b3754b06",
    "check": "source"
   },
@@ -158,7 +158,7 @@
    "vendor_id": "yealink",
    "product_ids": [],
    "date": "2026-12-21",
-   "title": "RoomPanel 147.520.0.70 (slutsåld)",
+   "title": "RoomPanel 147.520.0.70 (End of sale)",
    "url": "https://support.yealink.com/docs/roompanel/roompanel-147-520-0-70-firmware-release-note/16b2d30cb45e413ca0648a60f20ad24d",
    "check": "source"
   },
@@ -1834,7 +1834,7 @@
    "vendor_id": "yealink",
    "product_ids": [],
    "date": "2026-03-13",
-   "title": "MeetingBoard (Windows) 155.15.1.122 (slutsåld)",
+   "title": "MeetingBoard (Windows) 155.15.1.122 (End of sale)",
    "url": "https://support.yealink.com/docs/meetingboard-windows/meetingboard-155-15-1-122-firmware-release-note/ff2b1cf6baba40c78d8cffd0fb4d2aa6",
    "check": "source"
   },
@@ -1864,7 +1864,7 @@
    "vendor_id": "yealink",
    "product_ids": [],
    "date": "2026-02-12",
-   "title": "MeetingBoard 155.15.0.120 (slutsåld)",
+   "title": "MeetingBoard 155.15.0.120 (End of sale)",
    "url": "https://support.yealink.com/docs/meetingboard/meetingboard-155-15-0-120-firmware-release-note/84e935ff81fc4fec81960aa24a2798fa",
    "check": "source"
   },
@@ -1874,7 +1874,7 @@
    "vendor_id": "yealink",
    "product_ids": [],
    "date": "2026-02-09",
-   "title": "MeetingBar A20 133.320.0.140 (slutsåld)",
+   "title": "MeetingBar A20 133.320.0.140 (End of sale)",
    "url": "https://support.yealink.com/docs/a20/meetingbar-a20-133-320-0-140-firmware-release-note/8667307544a74f45816090ee48227a6a",
    "check": "source"
   },
@@ -2044,7 +2044,7 @@
    "vendor_id": "neat",
    "product_ids": [],
    "date": null,
-   "title": "Neat Board (Teams: slutsåld 24 feb 2025, support till 3 sep 2027. Zoom och Neat Open: support till 24 feb 2028): eos",
+   "title": "Neat Board (Teams: End of sale 24 feb 2025, support till 3 sep 2027. Zoom och Neat Open: support till 24 feb 2028): eos",
    "url": "https://support.neat.no/article/neat-end-of-sale-and-end-of-support",
    "status": "eos"
   },
@@ -2303,6 +2303,16 @@
    "check": "source"
   },
   {
+   "id": "d1071cd89e6e",
+   "type": "security",
+   "vendor_id": "logitech",
+   "product_ids": [],
+   "date": null,
+   "title": "Logitech CollabOS: fyra sårbarheter rättade i 2.2.C",
+   "url": "https://hub.sync.logitech.com/rallybar/post/collabos-2-2-c-2-2-189-cJGIulZEPufuOA8",
+   "check": "source"
+  },
+  {
    "id": "ccbef458debe",
    "type": "security",
    "vendor_id": "neat",
@@ -2340,16 +2350,6 @@
    "date": null,
    "title": "Parlé-bars 1.10.1",
    "url": "https://support.biamp.com/Parl%C3%A9/Miscellaneous/Parl%C3%A9_Conferencing_Bars_Firmware_release_notes",
-   "check": "source"
-  },
-  {
-   "id": "c56584533ebe",
-   "type": "security",
-   "vendor_id": "logitech",
-   "product_ids": [],
-   "date": null,
-   "title": "Logitech Rally Bar och Mini: fyra sårbarheter rättade i CollabOS 2.2.C",
-   "url": "https://hub.sync.logitech.com/rallybar/post/collabos-2-2-c-2-2-189-cJGIulZEPufuOA8",
    "check": "source"
   },
   {
@@ -2714,7 +2714,7 @@
    "vendor_id": "neat",
    "product_ids": [],
    "date": null,
-   "title": "Neat Bar (Teams: slutsåld 31 mar 2025, support till 3 sep 2027. Zoom: support till sep 2028): eos",
+   "title": "Neat Bar (Teams: End of sale 31 mar 2025, support till 3 sep 2027. Zoom: support till sep 2028): eos",
    "url": "https://support.neat.no/article/neat-end-of-sale-and-end-of-support",
    "status": "eos"
   },
@@ -2890,7 +2890,7 @@
    "vendor_id": "logitech",
    "product_ids": [],
    "date": null,
-   "title": "Logi Dock (UC- och Teams-modeller), slutsåld 31 dec 2025: eos",
+   "title": "Logi Dock (UC- och Teams-modeller), End of sale 31 dec 2025: eos",
    "url": "https://hub.sync.logitech.com/collabosguides/post/logitech-s-end-of-support-policy-for-collabos-devices-Zq1wFaeI79KBd7y",
    "status": "eos"
   },

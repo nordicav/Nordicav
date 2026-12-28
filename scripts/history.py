@@ -131,6 +131,8 @@ def facts(d, kev, ids):
     def add(kind, m, subject, field, value, product=None, **extra):
         if value in EMPTY or value is None:
             return
+        # Ordet byttes 28 dec 2026. Loggens nycklar behåller det gamla, så att inget ser ut att ha ändrats.
+        subject, value, product = (x.replace('End of sale', 'slutsåld') if isinstance(x, str) else x for x in (subject, value, product))
         v = vids.get(m, slug(m))
         key = '%s|%s|%s|%s' % (kind, v, subject, field)
         if key in out:

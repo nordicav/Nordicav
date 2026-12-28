@@ -87,7 +87,7 @@ EN = {
     'Översikt': 'Overview', 'Leverantörer och deras firmware': 'Vendors and their firmware',
     'Välj en tillverkare för att se produkter, senaste versioner, release notes och säkerhetsläge. Sidor där vi ännu inte har läst någon version är markerade.': 'Choose a manufacturer to see products, latest versions, release notes and security status. Pages where we have not yet read any version are marked.',
     'Senast uppdaterade': 'Recently updated', 'inte läst': 'not read',
-    'Grupperade efter typ, nyast datum först i varje grupp. Slutsålda sist.': 'Grouped by type, newest date first in each group. Discontinued last.',
+    'Grupperade efter typ, nyast datum först i varje grupp. End of sale sist.': 'Grouped by type, newest date first in each group. Discontinued last.',
 }
 
 
@@ -596,7 +596,7 @@ def vendor_page(k):
     # produkter
     if prods:
         byid = {r['id']: r for r in rows_all}
-        base = lambda p: re.sub(r'\s*\(slutsåld.*?\)', '', p.get('kind') or '')
+        base = lambda p: re.sub(r'\s*\(End of sale.*?\)', '', p.get('kind') or '')
         kinds = list(dict.fromkeys(base(p) for p in prods))
         # gruppera bara när typerna samlar flera produkter, annars blir rubrikerna fler än nyttan
         grouped = len(prods) > 8 and 1 < len(kinds) <= len(prods) / 2
@@ -604,10 +604,10 @@ def vendor_page(k):
         if grouped:
             first = ['Videobar', 'Rumssystem']
             kinds.sort(key=lambda k: (first.index(k) if k in first else 9 if k == 'Tillbehör' else 5, -sum(base(p) == k for p in prods)))
-            o.append('<p class="small">%s</p>' % _('Grupperade efter typ, nyast datum först i varje grupp. Slutsålda sist.'))
+            o.append('<p class="small">%s</p>' % _('Grupperade efter typ, nyast datum först i varje grupp. End of sale sist.'))
             o.append('<nav class="jump types" aria-label="%s">%s</nav>' % ('Product type' if LANG == 'en' else 'Produkttyp', ''.join(
                 '<a href="#typ-%s">%s <span>%d</span></a>' % (slug(x), esc(tr(x)), sum(base(q) == x for q in prods)) for x in kinds)))
-            items = sorted(prods, key=lambda p: (kinds.index(base(p)), 'slutsåld' in p.get('kind', ''),
+            items = sorted(prods, key=lambda p: (kinds.index(base(p)), 'End of sale' in p.get('kind', ''),
                                                  -(pdate(p['date']).toordinal() if pdate(p.get('date')) else 0), p['name']))
         else:
             o.append('<ul class="plain">')

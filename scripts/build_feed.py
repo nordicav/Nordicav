@@ -14,7 +14,7 @@ out = ['<?xml version="1.0" encoding="utf-8"?>', '<feed xmlns="http://www.w3.org
        f"<updated>{d['updated']}T00:00:00Z</updated>"]
 for r in rel:
     t = f"{names.get(r['m'], r['m'])}: {r['text']}"
-    out += ['<entry>', f"<title>{html.escape(t)}</title>", f"<id>tag:radar,2026:{html.escape(r['m'])}:{html.escape(r['text'])}:{r['sort']}</id>",
+    out += ['<entry>', f"<title>{html.escape(t)}</title>", f"<id>tag:radar,2026:{html.escape(r['m'])}:{html.escape(r['text'].replace('End of sale', 'slutsåld'))}:{r['sort']}</id>",
             f"<updated>{iso(r['sort'])}</updated>", f"<link href=\"{html.escape(r['url'])}\"/>",
             f"<summary>{html.escape(r['date'] + ('. Behöver kontrolleras.' if r['st'] != 'auto' else '. Automatiskt hämtad.'))}</summary>", '</entry>']
 out.append('</feed>')
