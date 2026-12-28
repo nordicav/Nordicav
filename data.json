@@ -4221,17 +4221,41 @@
    "m": "Logitech",
    "st": "auto",
    "chip": "Hämtad från källan",
-   "title": "Logitech Rally Bar och Mini: fyra sårbarheter rättade i CollabOS 2.2.C",
-   "html": "CVE-2026-124953 till 124956, medelhög allvarlighet. Kräver att angriparen är fysiskt nära under installationen och har åtkomst till företagsnätet. Rättade i 2.2.C (2.2.189), 1 dec 2026. <a href=\"https://hub.sync.logitech.com/rallybar/post/collabos-2-2-c-2-2-189-cJGIulZEPufuOA8\">Logitech Hub</a>",
+   "title": "Logitech CollabOS: fyra sårbarheter rättade i 2.2.C",
+   "html": "CVE-2026-124953 till 124956, medelhög allvarlighet. Logitech anger att utnyttjande kräver fysisk närhet till enheten under installationen samt åtkomst till företagsnätet. Rättade i CollabOS 2.2.C, 1 dec 2026. <a href=\"https://hub.sync.logitech.com/rallybar/post/collabos-2-2-c-2-2-189-cJGIulZEPufuOA8\">Logitech Hub</a>",
    "detail": {
     "date": "1 dec 2026",
     "happened": "Fyra sårbarheter av medelhög allvarlighet (CVE-2026-124953 till 124956). Uppdateringen stärker Bluetooth-parkopplingen vid CollabOS Relay-onboarding.",
-    "affects": "Rally Bar och Rally Bar Mini. Kräver fysisk närhet under installationen och åtkomst till företagsnätet.",
-    "meaning": "Versionen AVradar har registrerad (CollabOS 2.3) är senare än 2.2.C, där rättningen finns. Det säger inget om vilken version era enheter kör.",
+    "affects": "Enligt Logitechs CVE-poster: Rally Bar, Rally Bar Mini, Rally Bar Huddle, RoomMate och Tap IP med CollabOS före 2.2.C. Releasenoterna för Rally Board 65 och Rally Bar 2 nämner samma CVE-nummer, men CVE-posterna listar inte de modellerna. Villkor: Logitech anger att utnyttjande kräver fysisk närhet till enheten under installationen samt åtkomst till företagsnätet. CVE-beskrivningarna anger egna villkor för varje sårbarhet, och de skiljer sig åt.",
+    "meaning": "Versionen AVradar har registrerad för Rally Bar, Rally Bar Mini och Rally Bar Huddle (CollabOS 2.3) är senare än 2.2.C, där rättningen finns. Det säger inget om vilken version era enheter kör.",
     "sources": [
      {
       "label": "Logitech Hub: CollabOS 2.2.C",
       "url": "https://hub.sync.logitech.com/rallybar/post/collabos-2-2-c-2-2-189-cJGIulZEPufuOA8"
+     },
+     {
+      "label": "Logitech Hub: Rally Board 65, CollabOS 2.2.C",
+      "url": "https://hub.sync.logitech.com/rallyboard65/post/collabos-2-2-c-2-2-155-Vukl6hOnb6c39VN"
+     },
+     {
+      "label": "Logitech Hub: Rally Bar 2, CollabOS 2.2.C",
+      "url": "https://hub.sync.logitech.com/rally-bar-2/post/collabos-2-2-c-2-2-97-lYHAO66AnmIueqW"
+     },
+     {
+      "label": "Logitechs CVE-post: CVE-2026-124953",
+      "url": "https://www.cve.org/CVERecord?id=CVE-2026-124953"
+     },
+     {
+      "label": "Logitechs CVE-post: CVE-2026-124954",
+      "url": "https://www.cve.org/CVERecord?id=CVE-2026-124954"
+     },
+     {
+      "label": "Logitechs CVE-post: CVE-2026-124955",
+      "url": "https://www.cve.org/CVERecord?id=CVE-2026-124955"
+     },
+     {
+      "label": "Logitechs CVE-post: CVE-2026-124956",
+      "url": "https://www.cve.org/CVERecord?id=CVE-2026-124956"
      }
     ],
     "actionBy": "källa"
