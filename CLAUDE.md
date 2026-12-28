@@ -15,6 +15,7 @@ Gäller all data och all text, även det som skrivs av AI och nattliga jobb.
 - Varje påstående och rekommendation ska gå att spåra till en exakt källänk. Öppna länken och se att uppgiften står där.
 - Fakta från källan och AVradars bedömning hålls isär.
 - Gäller en rättning flera versionsserier anges alla, inte bara en.
+- En release note kan visa att en produkt fått en säkerhetsfix, men den bevisar inte att produkten är listad som berörd i CVE-posten. Håll isär de två. Nämner bara release noten produkten skriver vi det, och om en äldre version är berörd är ”Kan inte avgöras” tills CVE-posten eller en annan tydlig uppgift från tillverkaren kopplar dem.
 
 ## Leverantörsmallen (Cisco är referens)
 Vad har hänt, Berör, Vad betyder det, Åtgärd, Källa (fältet `detail` i data.json).
