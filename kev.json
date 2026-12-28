@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-27",
+ "fetched_at": "2026-12-28",
  "source": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
  "catalog_version": "2026.12.23",
  "catalog_released": "2026-12-23T17:48:01.4745Z",
@@ -33,6 +33,20 @@
    "in": true,
    "added": "2026-04-24",
    "product": "Samsung MagicINFO 9 Server"
+  },
+  "CVE-2024-9579": {
+   "in": false
+  },
+  "CVE-2025-14432": {
+   "in": false
+  },
+  "CVE-2025-27363": {
+   "in": true,
+   "added": "2025-05-06",
+   "product": "FreeType FreeType"
+  },
+  "CVE-2025-43491": {
+   "in": false
   },
   "CVE-2025-4632": {
    "in": true,
@@ -333,6 +347,16 @@
    "name": "Samsung MagicINFO 9 Server Path Traversal Vulnerability",
    "added": "2025-05-22",
    "due": "2025-06-12",
+   "ransom": "Unknown"
+  },
+  {
+   "m": "Poly",
+   "vendor": "FreeType",
+   "product": "FreeType",
+   "cve": "CVE-2025-27363",
+   "name": "FreeType Out-of-Bounds Write Vulnerability",
+   "added": "2025-05-06",
+   "due": "2025-05-27",
    "ransom": "Unknown"
   },
   {

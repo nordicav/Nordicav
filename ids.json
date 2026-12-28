@@ -248,6 +248,22 @@
   "netgear": {
    "key": "Netgear",
    "name": "NETGEAR AV"
+  },
+  "sennheiser-devicehub": {
+   "key": "Sennheiser DeviceHub",
+   "name": "Sennheiser DeviceHub"
+  },
+  "biamp-sagevue": {
+   "key": "Biamp SageVue",
+   "name": "Biamp SageVue"
+  },
+  "shurecloud": {
+   "key": "ShureCloud",
+   "name": "ShureCloud"
+  },
+  "biamp-workplace": {
+   "key": "Biamp Workplace",
+   "name": "Biamp Workplace"
   }
  },
  "products": {
@@ -1558,6 +1574,178 @@
   "kramer-k-agent": {
    "vendor": "kramer",
    "name": "K-Agent"
+  },
+  "neat-neat-pad-generation-2": {
+   "vendor": "neat",
+   "name": "Neat Pad Generation 2"
+  },
+  "yamaha-rm-cg": {
+   "vendor": "yamaha",
+   "name": "RM-CG"
+  },
+  "yamaha-rm-tt": {
+   "vendor": "yamaha",
+   "name": "RM-TT"
+  },
+  "yamaha-rm-wap-basstation-for-rm-w": {
+   "vendor": "yamaha",
+   "name": "RM-WAP (basstation för RM-W)"
+  },
+  "yamaha-rm-cr": {
+   "vendor": "yamaha",
+   "name": "RM-CR"
+  },
+  "yamaha-vxc2p": {
+   "vendor": "yamaha",
+   "name": "VXC2P"
+  },
+  "yamaha-vxl1-16p-linjehogtalare-dante-poe": {
+   "vendor": "yamaha",
+   "name": "VXL1-16P (linjehögtalare, Dante/PoE)"
+  },
+  "yamaha-cs-800-och-cs-500": {
+   "vendor": "yamaha",
+   "name": "CS-800 och CS-500"
+  },
+  "yamaha-dme7-dme5-och-dme3": {
+   "vendor": "yamaha",
+   "name": "DME7, DME5 och DME3"
+  },
+  "yamaha-mrx7-d-mtx5-d-och-mtx3": {
+   "vendor": "yamaha",
+   "name": "MRX7-D, MTX5-D och MTX3"
+  },
+  "yamaha-swp1": {
+   "vendor": "yamaha",
+   "name": "SWP1"
+  },
+  "yamaha-swp2": {
+   "vendor": "yamaha",
+   "name": "SWP2"
+  },
+  "yamaha-swr2100p-5g": {
+   "vendor": "yamaha",
+   "name": "SWR2100P-5G"
+  },
+  "yamaha-swr2100p-10g": {
+   "vendor": "yamaha",
+   "name": "SWR2100P-10G"
+  },
+  "yamaha-swr2310": {
+   "vendor": "yamaha",
+   "name": "SWR2310"
+  },
+  "yamaha-swr2311p-10g": {
+   "vendor": "yamaha",
+   "name": "SWR2311P-10G"
+  },
+  "yamaha-swx2210p": {
+   "vendor": "yamaha",
+   "name": "SWX2210P"
+  },
+  "yamaha-swx2310p": {
+   "vendor": "yamaha",
+   "name": "SWX2310P"
+  },
+  "yamaha-swx2320": {
+   "vendor": "yamaha",
+   "name": "SWX2320"
+  },
+  "yamaha-swx2322p": {
+   "vendor": "yamaha",
+   "name": "SWX2322P"
+  },
+  "yamaha-swx3220": {
+   "vendor": "yamaha",
+   "name": "SWX3220"
+  },
+  "yamaha-yvc-1000": {
+   "vendor": "yamaha",
+   "name": "YVC-1000"
+  },
+  "yamaha-yvc-330": {
+   "vendor": "yamaha",
+   "name": "YVC-330"
+  },
+  "yamaha-yvc-300": {
+   "vendor": "yamaha",
+   "name": "YVC-300"
+  },
+  "yamaha-yvc-200": {
+   "vendor": "yamaha",
+   "name": "YVC-200"
+  },
+  "yamaha-cs-700": {
+   "vendor": "yamaha",
+   "name": "CS-700"
+  },
+  "yamaha-pc-d-serien": {
+   "vendor": "yamaha",
+   "name": "PC-D-serien"
+  },
+  "yamaha-xms-serien": {
+   "vendor": "yamaha",
+   "name": "XMS-serien"
+  },
+  "yamaha-xmv-serien": {
+   "vendor": "yamaha",
+   "name": "XMV-serien"
+  },
+  "yamaha-mcp1": {
+   "vendor": "yamaha",
+   "name": "MCP1"
+  },
+  "yamaha-mcp2": {
+   "vendor": "yamaha",
+   "name": "MCP2"
+  },
+  "yamaha-pgm1": {
+   "vendor": "yamaha",
+   "name": "PGM1"
+  },
+  "yamaha-exi8-och-exo8": {
+   "vendor": "yamaha",
+   "name": "EXi8 och EXo8"
+  },
+  "sennheiser-devicehub-sennheiser-devicehub": {
+   "vendor": "sennheiser-devicehub",
+   "name": "Sennheiser DeviceHub"
+  },
+  "biamp-sagevue-biamp-sagevue": {
+   "vendor": "biamp-sagevue",
+   "name": "Biamp SageVue"
+  },
+  "shurecloud-shurecloud": {
+   "vendor": "shurecloud",
+   "name": "ShureCloud"
+  },
+  "biamp-workplace-biamp-workplace": {
+   "vendor": "biamp-workplace",
+   "name": "Biamp Workplace"
+  },
+  "sennheiser-ew-dx-em-2-em-2-dante-och-em-4-dante": {
+   "vendor": "sennheiser",
+   "name": "EW-DX EM 2, EM 2 Dante och EM 4 Dante"
+  },
+  "sennheiser-ew-dx-skm-skm-s-sk-och-ts": {
+   "vendor": "sennheiser",
+   "name": "EW-DX SKM, SKM-S, SK och TS"
+  },
+  "sennheiser-chg-70n-c-och-chg-70n": {
+   "vendor": "sennheiser",
+   "name": "CHG 70N-C och CHG 70N"
+  },
+  "sennheiser-speechline-dw-multi-channel-receiver-och-rack-receiver": {
+   "vendor": "sennheiser",
+   "name": "SpeechLine DW: Multi-Channel Receiver och Rack Receiver"
+  },
+  "sennheiser-speechline-dw-bodypack-handheld-tablestand-och-boundary": {
+   "vendor": "sennheiser",
+   "name": "SpeechLine DW: Bodypack, Handheld, Tablestand och Boundary"
+  },
+  "sennheiser-digital-6000-em-6000": {
+   "vendor": "sennheiser",
+   "name": "Digital 6000: EM 6000"
   }
  }
 }

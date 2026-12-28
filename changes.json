@@ -1,43 +1,34 @@
 {
- "date": "2026-12-27",
- "checked": 83,
+ "date": "2026-12-28",
+ "checked": 86,
  "changes": [
   {
-   "key": "poly-security",
-   "vendor": "Poly",
-   "url": "https://support.hp.com/us-en/security-bulletins",
-   "added": [],
+   "key": "sennheiser-devicehub",
+   "vendor": "Sennheiser DeviceHub",
+   "url": "https://docs.cloud.sennheiser.com/en-us/devicehub/release-notes.html",
+   "first_run": true
+  },
+  {
+   "key": "vdx",
+   "vendor": "MedCom VDX",
+   "url": "https://medcom.dk/systemforvaltning/videoknudepunktet-vdx/",
+   "added": [
+    "Kontakt"
+   ],
    "removed": []
-  },
-  {
-   "key": "netgear-gsm4212px",
-   "vendor": "Netgear",
-   "url": "https://support.netgear.com/support/product/gsm4212px",
-   "first_run": true
-  },
-  {
-   "key": "netgear-gsm4248px",
-   "vendor": "Netgear",
-   "url": "https://support.netgear.com/support/product/gsm4248px",
-   "first_run": true
-  },
-  {
-   "key": "netgear-xsm4328fv",
-   "vendor": "Netgear",
-   "url": "https://support.netgear.com/support/product/xsm4328fv",
-   "first_run": true
   }
  ],
  "unreadable": {
   "poly-4x": "HTTP 403 (bot-kontroll eller blockering)",
   "qsys-security": "HTTP 403 (bot-kontroll eller blockering)",
-  "jabra-vbs40": "tomt svar",
   "jabra-vbs50": "tomt svar",
   "biamp-camera-controller": "HTTP 403 (bot-kontroll eller blockering)",
   "lenovo-thinksmart": "HTTP 403 (bot-kontroll eller blockering)",
   "barco-clickshare": "HTTP 403 (bot-kontroll eller blockering)",
   "barco-security": "HTTP 403 (bot-kontroll eller blockering)",
   "aver-vb350": "HTTP 403 (bot-kontroll eller blockering)",
+  "biamp-sagevue": "HTTP 403 (bot-kontroll eller blockering)",
+  "biamp-workplace": "HTTP 403 (bot-kontroll eller blockering)",
   "biamp-tesira": "HTTP 403 (bot-kontroll eller blockering)",
   "biamp-parle": "HTTP 403 (bot-kontroll eller blockering)",
   "evoko-naso": "HTTP 403 (bot-kontroll eller blockering)",
@@ -46,9 +37,7 @@
   "extron-software": "tomt svar",
   "extron-security": "tomt svar",
   "eptura-screens": "HTTP 403 (bot-kontroll eller blockering)",
-  "jabra-xpress": "tomt svar",
   "clevertouch": "HTTP 403 (bot-kontroll eller blockering)",
-  "barco-minimum": "HTTP 403 (bot-kontroll eller blockering)",
-  "jabra-panacast50": "tomt svar"
+  "barco-minimum": "HTTP 403 (bot-kontroll eller blockering)"
  }
 }

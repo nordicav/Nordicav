@@ -1,7 +1,17 @@
 {
  "vertical": "av",
- "updated": "2026-12-27",
+ "updated": "2026-12-28",
  "events": [
+  {
+   "id": "bd711555ddda",
+   "type": "product",
+   "vendor_id": "zoom",
+   "product_ids": [],
+   "date": "2026-12-28",
+   "title": "Zoom Rooms: nyheter i release noten 28 dec",
+   "url": "https://support.zoom.com/hc/en/article?id=zm_kb&sysparm_article=KB0063542",
+   "status": "news"
+  },
   {
    "id": "8ae3340920a0",
    "type": "firmware",
@@ -10,6 +20,16 @@
    "date": "2026-12-25",
    "title": "ThinkSmart Core BIOS M4CKT23A",
    "url": "https://download.lenovo.com/consumer/iot/m4cj923usa.html",
+   "check": "source"
+  },
+  {
+   "id": "b0219b5835dd",
+   "type": "firmware",
+   "vendor_id": "yamaha",
+   "product_ids": [],
+   "date": "2026-12-24",
+   "title": "Nätverksswitchar: SWP2 V2.03.27, SWR2310 V2.04.23, SWR2311P-10G och SWX2310P V2.02.36, SWX2320 V2.05.23, SWX2322P V2.06.23, SWX3220 V4.02.23",
+   "url": "https://usa.yamaha.com/business/audio/resources/downloads/?initTabIndex=0&type=2062403:2062773",
    "check": "source"
   },
   {
@@ -223,6 +243,16 @@
    "check": "source"
   },
   {
+   "id": "7cd7abb06e14",
+   "type": "firmware",
+   "vendor_id": "shure",
+   "product_ids": [],
+   "date": "2026-12-17",
+   "title": "Wireless Workbench 7.9.1",
+   "url": "https://www.shure.com/en-US/support/downloads/software-firmware-archive",
+   "check": "source"
+  },
+  {
    "id": "612784221bf1",
    "type": "firmware",
    "vendor_id": "smartsign",
@@ -240,6 +270,16 @@
    "date": "2026-12-17",
    "title": "LaSuite Meet 1.41.0",
    "url": "https://github.com/suitenumerique/meet/releases/tag/v1.41.0",
+   "check": "source"
+  },
+  {
+   "id": "face1b4f4a43",
+   "type": "firmware",
+   "vendor_id": "shure",
+   "product_ids": [],
+   "date": "2026-12-16",
+   "title": "Axient Digital: AD4D, AD4Q, ADX5D, AD610, SBC840, SBC840M, SBC220/240 1.6.23, AD600 1.3.6",
+   "url": "https://www.shure.com/en-US/support/downloads/software-firmware-archive",
    "check": "source"
   },
   {
@@ -509,6 +549,16 @@
    "cve": "CVE-2026-142748"
   },
   {
+   "id": "626e9fa69213",
+   "type": "firmware",
+   "vendor_id": "sennheiser",
+   "product_ids": [],
+   "date": "2026-12-09",
+   "title": "TeamConnect Ceiling Medium 1.8.0",
+   "url": "https://assets.sennheiser.com/download/assets/2026_12_TCC_M_Firmware_Release_Notes__1_8_0_EN.pdf/f36a6476f3df11f1812432ec78483b2b",
+   "check": "source"
+  },
+  {
    "id": "e3e2e8bbd266",
    "type": "firmware",
    "vendor_id": "barco",
@@ -676,6 +726,16 @@
    "date": "2026-12-01",
    "title": "MXN-5 takhögtalare 6.11.0",
    "url": "https://www.shure.com/en-US/support/downloads/software-firmware-archive",
+   "check": "source"
+  },
+  {
+   "id": "55cfd1e0cd31",
+   "type": "firmware",
+   "vendor_id": "sennheiser",
+   "product_ids": [],
+   "date": "2026-12-01",
+   "title": "TeamConnect Ceiling 2 1.8.15",
+   "url": "https://assets.sennheiser.com/download/assets/TCC2+Firmware+v1.8.15+Release+Notes+EN.pdf/a37108beee7411f1854dbe2c5410b90b",
    "check": "source"
   },
   {
@@ -1909,6 +1969,16 @@
    "cve": "CVE-2025-4632"
   },
   {
+   "id": "efe9aca904d9",
+   "type": "security",
+   "vendor_id": "poly",
+   "product_ids": [],
+   "date": "2025-05-06",
+   "title": "CVE-2025-27363 FreeType: aktivt utnyttjad",
+   "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
+   "cve": "CVE-2025-27363"
+  },
+  {
    "id": "514c09668adf",
    "type": "firmware",
    "vendor_id": "sennheiser",
@@ -2101,6 +2171,16 @@
    "status": "eos"
   },
   {
+   "id": "e1d28df7601e",
+   "type": "security",
+   "vendor_id": "poly",
+   "product_ids": [],
+   "date": null,
+   "title": "Poly video och telefoner: brist i typsnittsbiblioteket FreeType (CVSS 8,1)",
+   "url": "https://support.hp.com/us-en/document/ish_12946700-12946704-16/HPSBPY04038",
+   "check": "source"
+  },
+  {
    "id": "e0e70986aa98",
    "type": "lifecycle",
    "vendor_id": "cisco",
@@ -2129,7 +2209,7 @@
    "product_ids": [],
    "date": null,
    "title": "Cisco RoomOS: Brotli-sårbarheten i fixlistan är aktivt utnyttjad",
-   "url": "https://help.webex.com/en-us/article/6ger7db/Release-notes-for-RoomOS-software",
+   "url": "https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-oct2026-node-js-Jj3SQ19u",
    "check": "source"
   },
   {
@@ -2190,6 +2270,26 @@
    "date": null,
    "title": "Jabra PanaCast 40 VBS och 50 VBS: Brotli-sårbarhet rättad",
    "url": "https://www.jabra.com/en-hk/support/release-notes/release-note-jabra-panacast-40-vbs",
+   "check": "source"
+  },
+  {
+   "id": "d4c0708226c6",
+   "type": "security",
+   "vendor_id": "neat",
+   "product_ids": [],
+   "date": null,
+   "title": "Neat: uppdatera mot komprometterade eMudhra-certifikat",
+   "url": "https://support.neat.no/article/security-advisory-october-2026-compromised-emudhra-intermediate-ca-certificates-affecting-neat-devices-and-cloud-services/",
+   "check": "source"
+  },
+  {
+   "id": "d39bd0144eae",
+   "type": "security",
+   "vendor_id": "poly",
+   "product_ids": [],
+   "date": null,
+   "title": "Poly video: känsliga uppgifter kan hamna i loggfil (CVSS 8,1)",
+   "url": "https://support.hp.com/us-en/document/ish_13612310-13612332-16/HPSBPY04080",
    "check": "source"
   },
   {
@@ -2303,12 +2403,12 @@
    "status": "eos"
   },
   {
-   "id": "ae1c9d76b41a",
+   "id": "ae9e1c60f78b",
    "type": "security",
    "vendor_id": "poly",
    "product_ids": [],
    "date": null,
-   "title": "Poly Studio X32, X52, X72 och G62: brist i Qualcomms grafikdrivrutin (CVSS 7,8)",
+   "title": "Poly Studio X32, X52, X72 och G62: brist i grafikdrivrutinen (CVSS 7,8), rättad version inte verifierad",
    "url": "https://support.hp.com/us-en/document/ish_15192934-15193000-16/HPSBPY04106",
    "check": "source"
   },
@@ -2497,6 +2597,16 @@
    "status": "eol"
   },
   {
+   "id": "663b01432ae7",
+   "type": "security",
+   "vendor_id": "poly",
+   "product_ids": [],
+   "date": null,
+   "title": "Poly videokonferens: möjlig fjärrkörning av kod (CVSS 7,5)",
+   "url": "https://support.hp.com/us-en/document/ish_11536495-11536533-16/HPSBPY03900",
+   "check": "source"
+  },
+  {
    "id": "64fa73619a7b",
    "type": "lifecycle",
    "vendor_id": "cisco",
@@ -2678,6 +2788,16 @@
    "date": null,
    "title": "Yealink MeetingBar A40 och CTP25: tre bulletiner, en med CVSS 8,8",
    "url": "https://www.yealink.com/en/trust-center/security-bulletins/command-injection-vulnerability-caused-by-insufficient-input-validation-on-yealink-meetingbar-a40",
+   "check": "source"
+  },
+  {
+   "id": "39a2448c16a7",
+   "type": "security",
+   "vendor_id": "poly-lens",
+   "product_ids": [],
+   "date": null,
+   "title": "Poly Lens Desktop (programvara för Windows): rättighetshöjning (CVSS 7,3)",
+   "url": "https://support.hp.com/us-en/document/ish_12979589-12979615-16/HPSBPY04048",
    "check": "source"
   },
   {
