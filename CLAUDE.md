@@ -8,6 +8,9 @@ Gäller all data och all text, även det som skrivs av AI och nattliga jobb.
 - Räcker underlaget inte för en bedömning skriver vi "Ingen bedömning".
 - Ingen AI-gissning. Ingen utfyllnad för att alla poster ska se lika ut.
 
+## Ordval
+- Skriv "End of sale", inte "Slutsåld" eller "Slutsålda", även i svenska texter (ägaren 28 dec 2026). Gamla rader i historikloggen ändras inte.
+
 ## Källkedjan: rådata, källa, tolkning, åtgärd
 - Varje påstående och rekommendation ska gå att spåra till en exakt källänk. Öppna länken och se att uppgiften står där.
 - Fakta från källan och AVradars bedömning hålls isär.
