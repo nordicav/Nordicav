@@ -32,3 +32,11 @@ Undantag (ägaren 24 dec 2026): det dagliga jobbet (före kl. 06) får publicera
 - Ändras ett datum: uppdatera eller ta bort `previous_per_source` efter vad källan säger nu, så att en gammal uppgift inte hänger kvar.
 - Går källan inte att läsa: rör varken värde, status eller `read`. Ta aldrig bort en post.
 - "Tillverkaren ändrade datumet" får vi skriva bara om källan säger det (`previous_per_source`). "AVradar upptäckte ändringen" bara om en tidigare AVradar-observation finns i loggen (`previous_value`).
+
+## Min utrustning (testversion, /min-utrustning/)
+Regler från ägaren 28 dec 2026. Sidan byggs av `scripts/build_pages.py` (via `scripts/build_utrustning.py`).
+- Efter build_pages.py ska `min-utrustning/index.html` alltid med i committen. Redigera den aldrig för hand.
+- Versionerna följer data.json med samma verifieringsregler som övriga AVradar. Kan en källa inte verifieras ändras inget.
+- Användarens sparade utrustning och registrerade version ändras aldrig. En nyare firmware visas som ny information bredvid.
+- Säkerhetsbedömning visas bara där produktkopplingen är verifierad och godkänd av ägaren. I testversionen: ingen.
+- "Källan senast läst" visas bara när läsningen faktiskt är loggad (provenance.json). Annars "Inget datum registrerat".

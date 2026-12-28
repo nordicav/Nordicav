@@ -1,0 +1,112 @@
+[
+ {
+  "name": "RoomMate",
+  "kind": "Rumsdator",
+  "stream": null,
+  "m": "Logitech",
+  "ver": "CollabOS 2.3 (2.3.67)",
+  "date": "18 dec 2026",
+  "src": "<a href=\"https://hub.sync.logitech.com/roommate/post/collabos-2-3-2-3-67-W9lCKOnXx14fICI\">Logitech Hub</a>",
+  "note": "",
+  "read": "2026-12-28"
+ },
+ {
+  "name": "Tap IP",
+  "kind": "Pekskärm",
+  "stream": null,
+  "m": "Logitech",
+  "ver": "CollabOS 2.3 (2.3.63)",
+  "date": "18 dec 2026",
+  "src": "<a href=\"https://hub.sync.logitech.com/tapip/post/collabos-2-3-2-3-63-uOZolvXi2uTh6aA\">Logitech Hub</a>",
+  "note": "",
+  "read": "2026-12-28"
+ },
+ {
+  "name": "Tap IP 2",
+  "kind": "Pekskärm",
+  "stream": null,
+  "m": "Logitech",
+  "ver": "CollabOS 2.3 (2.3.66)",
+  "date": "18 dec 2026",
+  "src": "<a href=\"https://hub.sync.logitech.com/tap-ip-2/post/collabos-2-3-2-3-66-ZTD02I4mOhul0mn\">Logitech Hub</a>",
+  "note": "",
+  "read": "2026-12-28"
+ },
+ {
+  "name": "MeetUp 2",
+  "kind": "Videobar",
+  "stream": null,
+  "m": "Logitech",
+  "ver": "CollabOS 2.3 (2.3.54)",
+  "date": "18 dec 2026",
+  "src": "<a href=\"https://hub.sync.logitech.com/meetup2/post/collabos-2-3-2-3-54-IElwuBPNIW2LN0g\">Logitech Hub</a>",
+  "note": "",
+  "read": "2026-12-28"
+ },
+ {
+  "name": "Tap Scheduler",
+  "kind": "Rumsbokning",
+  "stream": null,
+  "m": "Logitech",
+  "ver": "CollabOS 2.3 (2.3.63)",
+  "date": "18 dec 2026",
+  "src": "<a href=\"https://hub.sync.logitech.com/tapscheduler/post/collabos-2-3-2-3-63-hckGDVyOAfEKToo\">Logitech Hub</a>",
+  "note": "",
+  "read": "2026-12-28"
+ },
+ {
+  "name": "Tap Scheduler 2",
+  "kind": "Rumsbokning",
+  "stream": null,
+  "m": "Logitech",
+  "ver": "CollabOS 2.3 (2.3.66)",
+  "date": "18 dec 2026",
+  "src": "<a href=\"https://hub.sync.logitech.com/tap-scheduler-2/post/collabos-2-3-2-3-66-cNjovZBv8UOMjjL\">Logitech Hub</a>",
+  "note": "",
+  "read": "2026-12-28"
+ },
+ {
+  "name": "Sight",
+  "kind": "Kamera",
+  "stream": null,
+  "m": "Logitech",
+  "ver": "CollabOS 2.3 (2.3.52)",
+  "date": "18 dec 2026",
+  "src": "<a href=\"https://hub.sync.logitech.com/sight/post/collabos-2-3-2-3-52-Wu07Beccf0GUCit\">Logitech Hub</a>",
+  "note": "",
+  "read": "2026-12-28"
+ },
+ {
+  "name": "Logi Dock Flex",
+  "kind": "Skrivbordsenhet",
+  "stream": null,
+  "m": "Logitech",
+  "ver": "CollabOS 2.3 (2.3.58)",
+  "date": "18 dec 2026",
+  "src": "<a href=\"https://hub.sync.logitech.com/dockflex/post/collabos-2-3-2-3-58-3wWld20j2za97Z9\">Logitech Hub</a>",
+  "note": "",
+  "read": "2026-12-28"
+ },
+ {
+  "name": "Rally Bar No-Radio",
+  "kind": "Videobar",
+  "stream": null,
+  "m": "Logitech",
+  "ver": "CollabOS 2.3 (2.3.82)",
+  "date": "19 dec 2026",
+  "src": "<a href=\"https://hub.sync.logitech.com/rally-bar-no-radio/post/collabos-2-3-2-3-82-0MOhc7BJeeVlGUr\">Logitech Hub</a>",
+  "note": "",
+  "read": "2026-12-28"
+ },
+ {
+  "name": "Rally AI Camera",
+  "kind": "Kamera",
+  "stream": null,
+  "m": "Logitech",
+  "ver": "CollabOS 2.2.194",
+  "date": "14 okt 2026",
+  "src": "<a href=\"https://hub.sync.logitech.com/rally-ai-camera/post/collabos-2-2-194-PCnQjassXeQts2z\">Logitech Hub</a>",
+  "note": "",
+  "read": "2026-12-28"
+ }
+]

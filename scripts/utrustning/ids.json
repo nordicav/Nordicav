@@ -1,0 +1,1892 @@
+[
+[
+"Cisco",
+"Room Bar",
+"cisco-room-bar"
+],
+[
+"Cisco",
+"Room Bar Pro",
+"cisco-room-bar-pro"
+],
+[
+"Cisco",
+"Room Kit EQ",
+"cisco-room-kit-eq"
+],
+[
+"Cisco",
+"Room Kit EQX",
+"cisco-room-kit-eqx"
+],
+[
+"Cisco",
+"Room Kit Pro",
+"cisco-room-kit-pro"
+],
+[
+"Cisco",
+"Room Kit Pro G2",
+"cisco-room-kit-pro-g2"
+],
+[
+"Cisco",
+"Board Pro 55 och 75 (G1)",
+"cisco-board-pro-55-och-75-g1"
+],
+[
+"Cisco",
+"Board Pro G2 (55 och 75)",
+"cisco-board-pro-g2-55-och-75"
+],
+[
+"Cisco",
+"Board Pro G3 (55 och 75)",
+"cisco-board-pro-g3-55-och-75"
+],
+[
+"Cisco",
+"Desk",
+"cisco-desk"
+],
+[
+"Cisco",
+"Desk Mini",
+"cisco-desk-mini"
+],
+[
+"Cisco",
+"Desk Pro",
+"cisco-desk-pro"
+],
+[
+"Cisco",
+"Desk Pro G2",
+"cisco-desk-pro-g2"
+],
+[
+"Cisco",
+"Room 70 G2",
+"cisco-room-70-g2"
+],
+[
+"Cisco",
+"Room Panorama och Room 70 Panorama",
+"cisco-room-panorama-och-room-70-panorama"
+],
+[
+"Cisco",
+"Room Navigator",
+"cisco-room-navigator"
+],
+[
+"Cisco",
+"Board 55 och 70",
+"cisco-board-55-och-70"
+],
+[
+"Cisco",
+"Board S 55S, 70S och 85S",
+"cisco-board-s-55s-70s-och-85s"
+],
+[
+"Cisco",
+"Room Kit",
+"cisco-room-kit"
+],
+[
+"Cisco",
+"Room Kit Plus",
+"cisco-room-kit-plus"
+],
+[
+"Cisco",
+"Room Kit Mini",
+"cisco-room-kit-mini"
+],
+[
+"Cisco",
+"Room 55 och Room 55 Dual",
+"cisco-room-55-och-room-55-dual"
+],
+[
+"Cisco",
+"Room 70 (enkel och dubbel)",
+"cisco-room-70-enkel-och-dubbel"
+],
+[
+"Cisco",
+"Room USB",
+"cisco-room-usb"
+],
+[
+"Neat",
+"Neat Bar",
+"neat-bar"
+],
+[
+"Neat",
+"Neat Bar Gen 2",
+"neat-bar-gen-2"
+],
+[
+"Neat",
+"Neat Bar Pro",
+"neat-bar-pro"
+],
+[
+"Neat",
+"Neat Board",
+"neat-board"
+],
+[
+"Neat",
+"Neat Board 32",
+"neat-board-32"
+],
+[
+"Neat",
+"Neat Board 50",
+"neat-board-50"
+],
+[
+"Neat",
+"Neat Board Pro",
+"neat-board-pro"
+],
+[
+"Neat",
+"Neat Center",
+"neat-center"
+],
+[
+"Neat",
+"Neat Pad",
+"neat-pad"
+],
+[
+"Neat",
+"Neat Pad Generation 2",
+"neat-pad-generation-2"
+],
+[
+"Neat",
+"Neat Pad Pro",
+"neat-pad-pro"
+],
+[
+"Neat",
+"Neat Frame",
+"neat-frame"
+],
+[
+"Logitech",
+"Rally Bar",
+"logitech-rally-bar"
+],
+[
+"Logitech",
+"Rally Bar Mini",
+"logitech-rally-bar-mini"
+],
+[
+"Logitech",
+"Rally Bar 2",
+"logitech-rally-bar-2"
+],
+[
+"Logitech",
+"Rally Bar Huddle",
+"logitech-rally-bar-huddle"
+],
+[
+"Logitech",
+"Rally Board 65",
+"logitech-rally-board-65"
+],
+[
+"Poly",
+"Poly Studio X30",
+"poly-studio-x30"
+],
+[
+"Poly",
+"Poly Studio X32",
+"poly-studio-x32"
+],
+[
+"Poly",
+"Poly Studio X50",
+"poly-studio-x50"
+],
+[
+"Poly",
+"Poly Studio X52",
+"poly-studio-x52"
+],
+[
+"Poly",
+"Poly Studio X70",
+"poly-studio-x70"
+],
+[
+"Poly",
+"Poly Studio X72",
+"poly-studio-x72"
+],
+[
+"Poly",
+"Poly G7500",
+"poly-g7500"
+],
+[
+"Poly",
+"Poly Studio G62",
+"poly-studio-g62"
+],
+[
+"Yealink",
+"MeetingBoard Pro",
+"yealink-meetingboard-pro"
+],
+[
+"Yealink",
+"MeetingBar A50",
+"yealink-meetingbar-a50"
+],
+[
+"Yealink",
+"MeetingBar A40",
+"yealink-meetingbar-a40"
+],
+[
+"Yealink",
+"MeetingBar A30",
+"yealink-meetingbar-a30"
+],
+[
+"Yealink",
+"MeetingBar A25",
+"yealink-meetingbar-a25"
+],
+[
+"Yealink",
+"MeetingBar A20",
+"yealink-meetingbar-a20"
+],
+[
+"Yealink",
+"MeetingBar A10",
+"yealink-meetingbar-a10"
+],
+[
+"Yealink",
+"MeetingEye 500 (M500)",
+"yealink-meetingeye-500-m500"
+],
+[
+"Yealink",
+"MeetingBoard C EDLA",
+"yealink-meetingboard-c-edla"
+],
+[
+"Yealink",
+"DeskVision A24",
+"yealink-deskvision-a24"
+],
+[
+"Yealink",
+"MCore 4",
+"yealink-mcore-4"
+],
+[
+"Yealink",
+"MCore, MCore Pro och MCore Lite",
+"yealink-mcore-mcore-pro-och-mcore-lite"
+],
+[
+"Yealink",
+"MCore-OPS G2 och G2T",
+"yealink-mcore-ops-g2-och-g2t"
+],
+[
+"Yealink",
+"MCore-OPS och OPS-T",
+"yealink-mcore-ops-och-ops-t"
+],
+[
+"Yealink",
+"MTower",
+"yealink-mtower"
+],
+[
+"Yealink",
+"AVHub",
+"yealink-avhub"
+],
+[
+"Yealink",
+"SmartVision 80",
+"yealink-smartvision-80"
+],
+[
+"Yealink",
+"SmartVision 60",
+"yealink-smartvision-60"
+],
+[
+"Yealink",
+"SmartVision 40",
+"yealink-smartvision-40"
+],
+[
+"Yealink",
+"UVC86",
+"yealink-uvc86"
+],
+[
+"Yealink",
+"UVC86 E2",
+"yealink-uvc86-e2"
+],
+[
+"Yealink",
+"UVC85-BYOD",
+"yealink-uvc85-byod"
+],
+[
+"Yealink",
+"UVC40 E2",
+"yealink-uvc40-e2"
+],
+[
+"Yealink",
+"UVC34",
+"yealink-uvc34"
+],
+[
+"Yealink",
+"UVC30 Room",
+"yealink-uvc30-room"
+],
+[
+"Yealink",
+"CP965 (BYOD-läge)",
+"yealink-cp965-byod-lage"
+],
+[
+"Yealink",
+"MSpeaker Pro",
+"yealink-mspeaker-pro"
+],
+[
+"Yealink",
+"CP50",
+"yealink-cp50"
+],
+[
+"LG",
+"Pro:Centric hotell-tv och kommersiella skärmar",
+"lg-pro-centric-hotell-tv-och-kommersiella-skarmar"
+],
+[
+"Lenovo",
+"ThinkSmart Manager",
+"lenovo-thinksmart-manager"
+],
+[
+"Lenovo",
+"ThinkSmart Bar",
+"lenovo-thinksmart-bar"
+],
+[
+"Lenovo",
+"ThinkSmart Bar 180",
+"lenovo-thinksmart-bar-180"
+],
+[
+"Lenovo",
+"ThinkSmart Core Gen 2",
+"lenovo-thinksmart-core-gen-2"
+],
+[
+"Lenovo",
+"ThinkSmart Core",
+"lenovo-thinksmart-core"
+],
+[
+"Lenovo",
+"ThinkSmart One och One Pro",
+"lenovo-thinksmart-one-och-one-pro"
+],
+[
+"Lenovo",
+"ThinkSmart Hub 3",
+"lenovo-thinksmart-hub-3"
+],
+[
+"Lenovo",
+"ThinkSmart Hub (Teams och Zoom)",
+"lenovo-thinksmart-hub-teams-och-zoom"
+],
+[
+"Lenovo",
+"ThinkSmart Tiny Kit",
+"lenovo-thinksmart-tiny-kit"
+],
+[
+"Jabra",
+"PanaCast 50",
+"jabra-panacast-50"
+],
+[
+"Jabra",
+"PanaCast 50 Video Bar System",
+"jabra-panacast-50-video-bar-system"
+],
+[
+"Jabra",
+"PanaCast 40 VBS",
+"jabra-panacast-40-vbs"
+],
+[
+"Jabra",
+"PanaCast 20",
+"jabra-panacast-20"
+],
+[
+"Huddly",
+"Huddly L1",
+"huddly-l1"
+],
+[
+"Huddly",
+"Huddly S1",
+"huddly-s1"
+],
+[
+"Huddly",
+"Huddly Crew",
+"huddly-crew"
+],
+[
+"Huddly",
+"Huddly C1",
+"huddly-c1"
+],
+[
+"Huddly",
+"Huddly Canvas",
+"huddly-canvas"
+],
+[
+"Huddly",
+"Huddly IQ",
+"huddly-iq"
+],
+[
+"Huddly",
+"Huddly Go",
+"huddly-go"
+],
+[
+"EPOS",
+"EXPAND Vision 5",
+"epos-expand-vision-5"
+],
+[
+"EPOS",
+"EXPAND Vision 3T",
+"epos-expand-vision-3t"
+],
+[
+"Barco",
+"ClickShare CX-20 och CX-30",
+"barco-clickshare-cx-20-och-cx-30"
+],
+[
+"Barco",
+"ClickShare CX-50",
+"barco-clickshare-cx-50"
+],
+[
+"Barco",
+"ClickShare CX-50 Gen2",
+"barco-clickshare-cx-50-gen2"
+],
+[
+"Barco",
+"ClickShare Bar Core och Bar Pro",
+"barco-clickshare-bar-core-och-bar-pro"
+],
+[
+"Microsoft",
+"Teams Rooms på Windows (Pro och Standard)",
+"microsoft-teams-rooms-pa-windows-pro-och-standard"
+],
+[
+"Microsoft",
+"Teams Rooms på Android",
+"microsoft-teams-rooms-pa-android"
+],
+[
+"Pexip",
+"Pexip Infinity",
+"pexip-infinity"
+],
+[
+"Pexip",
+"Pexip-appen för Android",
+"pexip-appen-for-android"
+],
+[
+"Pexip",
+"Pexip-appen för iOS",
+"pexip-appen-for-ios"
+],
+[
+"Pexip",
+"Pexip-appen för Windows",
+"pexip-appen-for-windows"
+],
+[
+"Pexip",
+"Connect-skrivbordsappen (äldre)",
+"pexip-connect-skrivbordsappen-aldre"
+],
+[
+"Pexip",
+"AIMS",
+"pexip-aims"
+],
+[
+"Pexip",
+"Enhanced Room Management (ERM)",
+"pexip-enhanced-room-management-erm"
+],
+[
+"Pexip",
+"Ad Hoc Join för Teams",
+"pexip-ad-hoc-join-for-teams"
+],
+[
+"Pexip",
+"Poly Meeting Control App",
+"pexip-poly-meeting-control-app"
+],
+[
+"Pexip",
+"Microsoft Teams Connector",
+"pexip-microsoft-teams-connector"
+],
+[
+"Pexip",
+"VMR Portal",
+"pexip-vmr-portal"
+],
+[
+"Pexip",
+"Reverse Proxy och TURN-server",
+"pexip-reverse-proxy-och-turn-server"
+],
+[
+"Smartsign",
+"Smartsign on-premises",
+"smartsign-on-premises"
+],
+[
+"Samsung",
+"MagicINFO 9 Server",
+"samsung-magicinfo-9-server"
+],
+[
+"Webex",
+"Webex-appen och molntjänsten",
+"webex-appen-och-molntjansten"
+],
+[
+"Zoom",
+"Zoom Rooms Controller",
+"zoom-rooms-controller"
+],
+[
+"Google Meet",
+"Google Meet-rum (programvara på ChromeOS-enheter)",
+"google-meet-rum-programvara-pa-chromeos-enheter"
+],
+[
+"Sennheiser",
+"TeamConnect Ceiling Medium (TCC M)",
+"sennheiser-teamconnect-ceiling-medium-tcc-m"
+],
+[
+"Sennheiser",
+"TeamConnect Ceiling 2 (TCC2)",
+"sennheiser-teamconnect-ceiling-2-tcc2"
+],
+[
+"Sennheiser",
+"TeamConnect Bar S",
+"sennheiser-teamconnect-bar-s"
+],
+[
+"Sennheiser",
+"TeamConnect Bar M",
+"sennheiser-teamconnect-bar-m"
+],
+[
+"Shure",
+"MXA901",
+"shure-mxa901"
+],
+[
+"Shure",
+"MXA902",
+"shure-mxa902"
+],
+[
+"Shure",
+"MXA920",
+"shure-mxa920"
+],
+[
+"Shure",
+"MXA925",
+"shure-mxa925"
+],
+[
+"Shure",
+"MXA710",
+"shure-mxa710"
+],
+[
+"Shure",
+"MXA320",
+"shure-mxa320"
+],
+[
+"Shure",
+"P300-IMX",
+"shure-p300-imx"
+],
+[
+"Shure",
+"P300-V2-IMX",
+"shure-p300-v2-imx"
+],
+[
+"Shure",
+"MXN5W-C",
+"shure-mxn5w-c"
+],
+[
+"Shure",
+"MXN-5",
+"shure-mxn-5"
+],
+[
+"Shure",
+"MXN-6",
+"shure-mxn-6"
+],
+[
+"Shure",
+"MXN-AMP",
+"shure-mxn-amp"
+],
+[
+"Shure",
+"ANIUSB-MATRIX",
+"shure-aniusb-matrix"
+],
+[
+"Shure",
+"ANIUSB-C",
+"shure-aniusb-c"
+],
+[
+"Shure",
+"IntelliMix Bar Pro Kit",
+"shure-intellimix-bar-pro-kit"
+],
+[
+"Shure",
+"MXW (MXWAPX, MXWAPXD2, MXWNDX, MXW1X/2X/6X/8X)",
+"shure-mxw-mxwapx-mxwapxd2-mxwndx-mxw1x-2x-6x-8x"
+],
+[
+"Shure",
+"Designer",
+"shure-designer"
+],
+[
+"Shure",
+"IntelliMix Room",
+"shure-intellimix-room"
+],
+[
+"Shure",
+"SystemAPI",
+"shure-systemapi"
+],
+[
+"Biamp",
+"Tesira (DSP, TesiraFORTÉ X)",
+"biamp-tesira-dsp-tesiraforte-x"
+],
+[
+"Biamp",
+"BMA 360D",
+"biamp-bma-360d"
+],
+[
+"Biamp",
+"Devio UCX",
+"biamp-devio-ucx"
+],
+[
+"Biamp",
+"Parlé ABC 2500",
+"biamp-parle-abc-2500"
+],
+[
+"Biamp",
+"Parlé VBC 2500",
+"biamp-parle-vbc-2500"
+],
+[
+"Biamp",
+"Parlé VBC 2800",
+"biamp-parle-vbc-2800"
+],
+[
+"Biamp",
+"Impera Connect-X MP6",
+"biamp-impera-connect-x-mp6"
+],
+[
+"Biamp",
+"Apprimo Touch 4, 7, 10",
+"biamp-apprimo-touch-4-7-10"
+],
+[
+"Biamp",
+"Biamp Project Designer",
+"biamp-project-designer"
+],
+[
+"Biamp",
+"Biamp Workplace Tools",
+"biamp-workplace-tools"
+],
+[
+"Biamp",
+"Biamp Workplace Command",
+"biamp-workplace-command"
+],
+[
+"Biamp",
+"Evoko Naso",
+"biamp-evoko-naso"
+],
+[
+"Biamp",
+"SageVue",
+"biamp-sagevue"
+],
+[
+"Crestron",
+"TSW-570, TSW-770 och TSW-1070 (samt TS-770, TS-1070, TSS-770, TSS-1070)",
+"crestron-tsw-570-tsw-770-och-tsw-1070-samt-ts-770-ts-1070-tss-770-tss-1070"
+],
+[
+"Crestron",
+"Crestron Home (CP4-R)",
+"crestron-home-cp4-r"
+],
+[
+"Extron",
+"IPCP Pro xi-serien",
+"extron-ipcp-pro-xi-serien"
+],
+[
+"Extron",
+"IPCP Pro Q xi-serien",
+"extron-ipcp-pro-q-xi-serien"
+],
+[
+"Extron",
+"IPL EXP I/O-serien",
+"extron-ipl-exp-i-o-serien"
+],
+[
+"Extron",
+"IPL EXP Power-serien",
+"extron-ipl-exp-power-serien"
+],
+[
+"Extron",
+"TLP Pro 1225/1525/1725",
+"extron-tlp-pro-1225-1525-1725"
+],
+[
+"Extron",
+"TLP Pro 1535T/1535M",
+"extron-tlp-pro-1535t-1535m"
+],
+[
+"Extron",
+"TLP Pro 1230WTG",
+"extron-tlp-pro-1230wtg"
+],
+[
+"Extron",
+"TLP Pro 535/835/1035",
+"extron-tlp-pro-535-835-1035"
+],
+[
+"Extron",
+"TLP Pro x25 och TLC Pro x26",
+"extron-tlp-pro-x25-och-tlc-pro-x26"
+],
+[
+"Extron",
+"TLI Pro 201",
+"extron-tli-pro-201"
+],
+[
+"Extron",
+"TLS 525M/725M/1025M",
+"extron-tls-525m-725m-1025m"
+],
+[
+"Extron",
+"TLS 835M/1035M",
+"extron-tls-835m-1035m"
+],
+[
+"Extron",
+"ShareLink Pro 2000-serien",
+"extron-sharelink-pro-2000-serien"
+],
+[
+"Extron",
+"DTP3 CrossPoint 42",
+"extron-dtp3-crosspoint-42"
+],
+[
+"Extron",
+"DTP3 CrossPoint 600",
+"extron-dtp3-crosspoint-600"
+],
+[
+"Extron",
+"DTP3 CrossPoint 884",
+"extron-dtp3-crosspoint-884"
+],
+[
+"Extron",
+"DTP3 T/R 301 och 311",
+"extron-dtp3-t-r-301-och-311"
+],
+[
+"Extron",
+"DTP3 T 203",
+"extron-dtp3-t-203"
+],
+[
+"Extron",
+"DXP HD 4K Plus-matriser",
+"extron-dxp-hd-4k-plus-matriser"
+],
+[
+"Extron",
+"DXP 42 HD 4K Plus",
+"extron-dxp-42-hd-4k-plus"
+],
+[
+"Extron",
+"SW HD 4K Plus-serien",
+"extron-sw-hd-4k-plus-serien"
+],
+[
+"Extron",
+"FOX3 SR 201",
+"extron-fox3-sr-201"
+],
+[
+"Extron",
+"FOX3 SR 301/311",
+"extron-fox3-sr-301-311"
+],
+[
+"Extron",
+"FOX3 T 201",
+"extron-fox3-t-201"
+],
+[
+"Extron",
+"NAV-serien (NAV System, 1G, 10G)",
+"extron-nav-serien-nav-system-1g-10g"
+],
+[
+"Extron",
+"SMP 300-serien",
+"extron-smp-300-serien"
+],
+[
+"Extron",
+"SMP 400-serien",
+"extron-smp-400-serien"
+],
+[
+"Extron",
+"SME 211",
+"extron-sme-211"
+],
+[
+"Extron",
+"Quantum Ultra",
+"extron-quantum-ultra"
+],
+[
+"Extron",
+"DMP Plus-serien",
+"extron-dmp-plus-serien"
+],
+[
+"Extron",
+"DMP 44 xi",
+"extron-dmp-44-xi"
+],
+[
+"Extron",
+"NetPA U 2008 FX och 2004 FX",
+"extron-netpa-u-2008-fx-och-2004-fx"
+],
+[
+"Extron",
+"NetPA U 4004 FX",
+"extron-netpa-u-4004-fx"
+],
+[
+"Extron",
+"MediaPort 300",
+"extron-mediaport-300"
+],
+[
+"Extron",
+"SSP 200",
+"extron-ssp-200"
+],
+[
+"Extron",
+"XMP 240",
+"extron-xmp-240"
+],
+[
+"Extron",
+"IN1606/IN1608/IN1608 xi",
+"extron-in1606-in1608-in1608-xi"
+],
+[
+"Extron",
+"IN1806/IN1808/DTP2 CrossPoint 82",
+"extron-in1806-in1808-dtp2-crosspoint-82"
+],
+[
+"Extron",
+"IN1804",
+"extron-in1804"
+],
+[
+"Extron",
+"XTP-systemets firmwarepaket B",
+"extron-xtp-systemets-firmwarepaket-b"
+],
+[
+"Extron",
+"SW USB Pro-serien",
+"extron-sw-usb-pro-serien"
+],
+[
+"Extron",
+"WC Pro 160 / WC Pro 150 OCS",
+"extron-wc-pro-160-wc-pro-150-ocs"
+],
+[
+"Extron",
+"VLR 302",
+"extron-vlr-302"
+],
+[
+"AMX",
+"NX-serien och NX Master",
+"amx-nx-serien-och-nx-master"
+],
+[
+"Q-SYS",
+"Q-SYS Designer och Core-processorer",
+"q-sys-designer-och-core-processorer"
+],
+[
+"Q-SYS",
+"Core 24f",
+"q-sys-core-24f"
+],
+[
+"Q-SYS",
+"Core X50r",
+"q-sys-core-x50r"
+],
+[
+"Q-SYS",
+"NV-1-W-H",
+"q-sys-nv-1-w-h"
+],
+[
+"Q-SYS",
+"NVM-302E och NVM-302D",
+"q-sys-nvm-302e-och-nvm-302d"
+],
+[
+"Q-SYS",
+"NC-Pro15x",
+"q-sys-nc-pro15x"
+],
+[
+"Q-SYS",
+"NV-32",
+"q-sys-nv-32"
+],
+[
+"Q-SYS",
+"Core 110f, Core 510i, Core 610, Core 5200 och vCore Control",
+"q-sys-core-110f-core-510i-core-610-core-5200-och-vcore-control"
+],
+[
+"Kramer",
+"KDS-17EN, KDS-17EN-SW2, KDS-17DEC och KDS-17-LITE",
+"kramer-kds-17en-kds-17en-sw2-kds-17dec-och-kds-17-lite"
+],
+[
+"Kramer",
+"FC-6",
+"kramer-fc-6"
+],
+[
+"Kramer",
+"K-Agent",
+"kramer-k-agent"
+],
+[
+"Kramer",
+"VIA Campus2 och Campus2 Plus",
+"kramer-via-campus2-och-campus2-plus"
+],
+[
+"Kramer",
+"VIA GO2",
+"kramer-via-go2"
+],
+[
+"Kramer",
+"VIA Connect2",
+"kramer-via-connect2"
+],
+[
+"Kramer",
+"VIA VSM Server",
+"kramer-via-vsm-server"
+],
+[
+"Kramer",
+"VIA GO, Connect Pro och Connect Plus",
+"kramer-via-go-connect-pro-och-connect-plus"
+],
+[
+"Kramer",
+"VIA Campus och Campus Plus",
+"kramer-via-campus-och-campus-plus"
+],
+[
+"Kramer",
+"VIA Collage",
+"kramer-via-collage"
+],
+[
+"Kramer",
+"KDS-8",
+"kramer-kds-8"
+],
+[
+"Kramer",
+"KDS-DEC6 och KDS-EN6",
+"kramer-kds-dec6-och-kds-en6"
+],
+[
+"Kramer",
+"KDS-DEC5 och KDS-EN5",
+"kramer-kds-dec5-och-kds-en5"
+],
+[
+"Kramer",
+"KDS-DEC4 och KDS-EN4",
+"kramer-kds-dec4-och-kds-en4"
+],
+[
+"Kramer",
+"KDS-MP4",
+"kramer-kds-mp4"
+],
+[
+"Kramer",
+"FC-132ETH",
+"kramer-fc-132eth"
+],
+[
+"Kramer",
+"FC-46H2",
+"kramer-fc-46h2"
+],
+[
+"GoBright",
+"GoBright-plattformen",
+"gobright-plattformen"
+],
+[
+"GoBright",
+"Interact",
+"gobright-interact"
+],
+[
+"GoBright",
+"GoBright-appen för rumsdisplayer",
+"gobright-appen-for-rumsdisplayer"
+],
+[
+"Eptura",
+"Room Screen v2",
+"eptura-room-screen-v2"
+],
+[
+"Eptura",
+"Room Screen v3",
+"eptura-room-screen-v3"
+],
+[
+"Eptura",
+"Device Hub",
+"eptura-device-hub"
+],
+[
+"Evoko",
+"Naso-panel",
+"evoko-naso-panel"
+],
+[
+"Evoko",
+"Evoko Home-server",
+"evoko-home-server"
+],
+[
+"Evoko",
+"Liso",
+"evoko-liso"
+],
+[
+"Humly",
+"Humly rumsbokning",
+"humly-rumsbokning"
+],
+[
+"Joan",
+"Joan-enheter",
+"joan-enheter"
+],
+[
+"Sefos",
+"SEFOS",
+"sefos"
+],
+[
+"Inera",
+"Video- och distansmöte",
+"inera-video-och-distansmote"
+],
+[
+"Visualised",
+"MeetID",
+"visualised-meetid"
+],
+[
+"Mividas",
+"Mividas-schemaläggning",
+"mividas-schemalaggning"
+],
+[
+"AVer",
+"HUB30 och HUB35 EXT35 KIT",
+"aver-hub30-och-hub35-ext35-kit"
+],
+[
+"AVer",
+"MT500",
+"aver-mt500"
+],
+[
+"AVer",
+"UE1",
+"aver-ue1"
+],
+[
+"AVer",
+"CAM520 Pro3",
+"aver-cam520-pro3"
+],
+[
+"AVer",
+"CAM570",
+"aver-cam570"
+],
+[
+"AVer",
+"VB350",
+"aver-vb350"
+],
+[
+"AVer",
+"VB130",
+"aver-vb130"
+],
+[
+"Owl Labs",
+"Meeting Owl",
+"owl-labs-meeting-owl"
+],
+[
+"Axis",
+"AXIS OS 13 (aktivt spår)",
+"axis-os-13-aktivt-spar"
+],
+[
+"Axis",
+"AXIS OS 12.11 (LTS 2026)",
+"axis-os-12-11-lts-2026"
+],
+[
+"Axis",
+"AXIS OS 11.11 (LTS 2024)",
+"axis-os-11-11-lts-2024"
+],
+[
+"Bose Professional",
+"Videobar VB1",
+"bose-professional-videobar-vb1"
+],
+[
+"Bose Professional",
+"Videobar VB-S",
+"bose-professional-videobar-vb-s"
+],
+[
+"Yamaha",
+"ADECIA",
+"yamaha-adecia"
+],
+[
+"Yamaha",
+"RM-CG",
+"yamaha-rm-cg"
+],
+[
+"Yamaha",
+"RM-TT",
+"yamaha-rm-tt"
+],
+[
+"Yamaha",
+"RM-WAP (basstation för RM-W)",
+"yamaha-rm-wap-basstation-for-rm-w"
+],
+[
+"Yamaha",
+"RM-CR",
+"yamaha-rm-cr"
+],
+[
+"Yamaha",
+"VXC2P",
+"yamaha-vxc2p"
+],
+[
+"Yamaha",
+"VXL1-16P (linjehögtalare, Dante/PoE)",
+"yamaha-vxl1-16p-linjehogtalare-dante-poe"
+],
+[
+"Yamaha",
+"CS-800 och CS-500",
+"yamaha-cs-800-och-cs-500"
+],
+[
+"Yamaha",
+"DME7, DME5 och DME3",
+"yamaha-dme7-dme5-och-dme3"
+],
+[
+"Yamaha",
+"MRX7-D, MTX5-D och MTX3",
+"yamaha-mrx7-d-mtx5-d-och-mtx3"
+],
+[
+"Yamaha",
+"SWP1",
+"yamaha-swp1"
+],
+[
+"Yamaha",
+"SWP2",
+"yamaha-swp2"
+],
+[
+"Yamaha",
+"SWR2100P-5G",
+"yamaha-swr2100p-5g"
+],
+[
+"Yamaha",
+"SWR2100P-10G",
+"yamaha-swr2100p-10g"
+],
+[
+"Yamaha",
+"SWR2310",
+"yamaha-swr2310"
+],
+[
+"Yamaha",
+"SWR2311P-10G",
+"yamaha-swr2311p-10g"
+],
+[
+"Yamaha",
+"SWX2210P",
+"yamaha-swx2210p"
+],
+[
+"Yamaha",
+"SWX2310P",
+"yamaha-swx2310p"
+],
+[
+"Yamaha",
+"SWX2320",
+"yamaha-swx2320"
+],
+[
+"Yamaha",
+"SWX2322P",
+"yamaha-swx2322p"
+],
+[
+"Yamaha",
+"SWX3220",
+"yamaha-swx3220"
+],
+[
+"Yamaha",
+"YVC-1000",
+"yamaha-yvc-1000"
+],
+[
+"Yamaha",
+"YVC-330",
+"yamaha-yvc-330"
+],
+[
+"Yamaha",
+"YVC-300",
+"yamaha-yvc-300"
+],
+[
+"Yamaha",
+"YVC-200",
+"yamaha-yvc-200"
+],
+[
+"Yamaha",
+"CS-700",
+"yamaha-cs-700"
+],
+[
+"Yamaha",
+"PC-D-serien",
+"yamaha-pc-d-serien"
+],
+[
+"Yamaha",
+"XMS-serien",
+"yamaha-xms-serien"
+],
+[
+"Yamaha",
+"XMV-serien",
+"yamaha-xmv-serien"
+],
+[
+"Yamaha",
+"MCP1",
+"yamaha-mcp1"
+],
+[
+"Yamaha",
+"MCP2",
+"yamaha-mcp2"
+],
+[
+"Yamaha",
+"PGM1",
+"yamaha-pgm1"
+],
+[
+"Yamaha",
+"EXi8 och EXo8",
+"yamaha-exi8-och-exo8"
+],
+[
+"Neat Pulse",
+"Neat Pulse",
+"neat-pulse"
+],
+[
+"Poly Lens",
+"Poly Lens",
+"poly-lens"
+],
+[
+"Logitech Sync",
+"Logitech Sync",
+"logitech-sync"
+],
+[
+"Cisco Control Hub",
+"Cisco Control Hub",
+"cisco-control-hub"
+],
+[
+"Crestron XiO Cloud",
+"Crestron XiO Cloud",
+"crestron-xio-cloud"
+],
+[
+"Yealink YMCS",
+"Yealink YMCS",
+"yealink-ymcs"
+],
+[
+"Yealink YDMP",
+"Yealink YDMP",
+"yealink-ydmp"
+],
+[
+"Pexip Control Center",
+"Pexip Control Center",
+"pexip-control-center"
+],
+[
+"Jabra Xpress",
+"Jabra Xpress",
+"jabra-xpress"
+],
+[
+"Q-SYS Reflect",
+"Q-SYS Reflect",
+"q-sys-reflect"
+],
+[
+"Teams Pro Management",
+"Teams Rooms Pro Management",
+"teams-pro-management-teams-rooms-pro-management"
+],
+[
+"Clevertouch",
+"Pro Series 3",
+"clevertouch-pro-series-3"
+],
+[
+"Clevertouch",
+"Impact Lux (1 och 2)",
+"clevertouch-impact-lux-1-och-2"
+],
+[
+"Clevertouch",
+"UX Pro Edge",
+"clevertouch-ux-pro-edge"
+],
+[
+"Newline",
+"Elara Elite (26QELT)",
+"newline-elara-elite-26qelt"
+],
+[
+"Newline",
+"Elara Elite (26Q)",
+"newline-elara-elite-26q"
+],
+[
+"Newline",
+"Elara Pro (23QCA+)",
+"newline-elara-pro-23qca-plus"
+],
+[
+"Newline",
+"CA (23QCA)",
+"newline-ca-23qca"
+],
+[
+"Newline",
+"AS (23QAS)",
+"newline-as-23qas"
+],
+[
+"Newline",
+"Lyra Pro (23QA)",
+"newline-lyra-pro-23qa"
+],
+[
+"Newline",
+"Lyra (21Q 4 GB)",
+"newline-lyra-21q-4-gb"
+],
+[
+"Newline",
+"Lyra (21Q 8 GB)",
+"newline-lyra-21q-8-gb"
+],
+[
+"Newline",
+"Elara (22Q)",
+"newline-elara-22q"
+],
+[
+"Newline",
+"Vega Pro (Z24)",
+"newline-vega-pro-z24"
+],
+[
+"Newline",
+"Vega (22Z)",
+"newline-vega-22z"
+],
+[
+"Newline",
+"DV One+ (DV24Plus)",
+"newline-dv-one-plus-dv24plus"
+],
+[
+"Newline",
+"STV+ (STV24Plus)",
+"newline-stv-plus-stv24plus"
+],
+[
+"Newline",
+"DSX (DSX26)",
+"newline-dsx-dsx26"
+],
+[
+"Newline",
+"XRT (XRT26)",
+"newline-xrt-xrt26"
+],
+[
+"Newline",
+"C-serien (C23)",
+"newline-c-serien-c23"
+],
+[
+"Newline",
+"S-serien (S23)",
+"newline-s-serien-s23"
+],
+[
+"Newline",
+"S-serien (S26)",
+"newline-s-serien-s26"
+],
+[
+"Newline",
+"RS+ (19RS)",
+"newline-rs-plus-19rs"
+],
+[
+"Newline",
+"Naos+ (21IP)",
+"newline-naos-plus-21ip"
+],
+[
+"Newline",
+"Naos (20UP)",
+"newline-naos-20up"
+],
+[
+"Newline",
+"Atlas (20ER)",
+"newline-atlas-20er"
+],
+[
+"Newline",
+"Mira (20HO)",
+"newline-mira-20ho"
+],
+[
+"Newline",
+"Flex (AIO2721)",
+"newline-flex-aio2721"
+],
+[
+"Newline",
+"OPS EDLA (3588)",
+"newline-ops-edla-3588"
+],
+[
+"Newline",
+"OPS EDLA (WB7611A)",
+"newline-ops-edla-wb7611a"
+],
+[
+"Newline",
+"Q Ultra-serien",
+"newline-q-ultra-serien"
+],
+[
+"Newline",
+"NT+-serien",
+"newline-nt-plus-serien"
+],
+[
+"Newline",
+"NT-serien",
+"newline-nt-serien"
+],
+[
+"Newline",
+"RS-serien",
+"newline-rs-serien"
+],
+[
+"Newline",
+"VN-serien",
+"newline-vn-serien"
+],
+[
+"Newline",
+"X6/X8/X9-serien",
+"newline-x6-x8-x9-serien"
+],
+[
+"Philips",
+"Collaboration Display och E-Line",
+"philips-collaboration-display-och-e-line"
+],
+[
+"Allsee",
+"Interaktiva skärmar och digital skyltning",
+"allsee-interaktiva-skarmar-och-digital-skyltning"
+],
+[
+"Yealink",
+"MTouch Plus / E2 / MShare E2",
+"yealink-mtouch-plus-e2-mshare-e2"
+],
+[
+"Yealink",
+"MTouch Plus-MB",
+"yealink-mtouch-plus-mb"
+],
+[
+"Yealink",
+"MTouch Plus-EXT",
+"yealink-mtouch-plus-ext"
+],
+[
+"Yealink",
+"CTP25",
+"yealink-ctp25"
+],
+[
+"Yealink",
+"CTP18",
+"yealink-ctp18"
+],
+[
+"Yealink",
+"RoomPanel Plus E2",
+"yealink-roompanel-plus-e2"
+],
+[
+"Yealink",
+"RoomPanel E2",
+"yealink-roompanel-e2"
+],
+[
+"Yealink",
+"MeetingDisplay",
+"yealink-meetingdisplay"
+],
+[
+"Yealink",
+"RoomCast E2",
+"yealink-roomcast-e2"
+],
+[
+"Yealink",
+"RoomSensor Pro",
+"yealink-roomsensor-pro"
+],
+[
+"Yealink",
+"RoomSensor",
+"yealink-roomsensor"
+],
+[
+"Norsk Helsenett",
+"Videotjänster för vården",
+"norsk-helsenett-videotjanster-for-varden"
+],
+[
+"MedCom VDX",
+"Videoknudepunktet (VDX)",
+"medcom-vdx-videoknudepunktet-vdx"
+],
+[
+"AMX",
+"MUSE-kontroller",
+"amx-muse-kontroller"
+],
+[
+"Extron",
+"UCS SR 501",
+"extron-ucs-sr-501"
+],
+[
+"Extron",
+"UCS T 503",
+"extron-ucs-t-503"
+],
+[
+"Netgear",
+"GSM4210PD, GSM4210PX, GSM4212P, GSM4212PX, GSM4212UX, XSM4216F och MSM4214X",
+"netgear-gsm4210pd-gsm4210px-gsm4212p-gsm4212px-gsm4212ux-xsm4216f-och-msm4214x"
+],
+[
+"Netgear",
+"GSM4230P, GSM4230PX, GSM4230UP, GSM4248P, GSM4248PX och GSM4248UX",
+"netgear-gsm4230p-gsm4230px-gsm4230up-gsm4248p-gsm4248px-och-gsm4248ux"
+],
+[
+"Netgear",
+"CSM4316, GSM4328, GSM4352, MSM4310, MSM4320, MSM4328F, MSM4332, MSM4352, VSM4320C, XSM4316, XSM4324, XSM4328CV, XSM4328FV, XSM4340CV, XSM4340FV, XSM4340V, XSM4344C och XSM4344FC",
+"netgear-csm4316-gsm4328-gsm4352-msm4310-msm4320-msm4328f-msm4332-msm4352-vsm4320c-xsm4316-xsm4324-xsm4328cv-xsm4328fv-xsm4340cv-xsm4340fv-xsm4340v-xsm4344c-och-xsm4344fc"
+],
+[
+"Sennheiser DeviceHub",
+"Sennheiser DeviceHub",
+"sennheiser-devicehub"
+],
+[
+"Biamp SageVue",
+"Biamp SageVue",
+"biamp-sagevue-2"
+],
+[
+"ShureCloud",
+"ShureCloud",
+"shurecloud"
+],
+[
+"Biamp Workplace",
+"Biamp Workplace",
+"biamp-workplace"
+],
+[
+"Sennheiser",
+"EW-DX EM 2, EM 2 Dante och EM 4 Dante",
+"sennheiser-ew-dx-em-2-em-2-dante-och-em-4-dante"
+],
+[
+"Sennheiser",
+"EW-DX SKM, SKM-S, SK och TS",
+"sennheiser-ew-dx-skm-skm-s-sk-och-ts"
+],
+[
+"Sennheiser",
+"CHG 70N-C och CHG 70N",
+"sennheiser-chg-70n-c-och-chg-70n"
+],
+[
+"Sennheiser",
+"SpeechLine DW: Multi-Channel Receiver och Rack Receiver",
+"sennheiser-speechline-dw-multi-channel-receiver-och-rack-receiver"
+],
+[
+"Sennheiser",
+"SpeechLine DW: Bodypack, Handheld, Tablestand och Boundary",
+"sennheiser-speechline-dw-bodypack-handheld-tablestand-och-boundary"
+],
+[
+"Sennheiser",
+"Digital 6000: EM 6000",
+"sennheiser-digital-6000-em-6000"
+],
+[
+"Logitech",
+"RoomMate",
+"logitech-roommate"
+],
+[
+"Logitech",
+"Tap IP",
+"logitech-tap-ip"
+],
+[
+"Logitech",
+"Tap IP 2",
+"logitech-tap-ip-2"
+],
+[
+"Logitech",
+"MeetUp 2",
+"logitech-meetup-2"
+],
+[
+"Logitech",
+"Tap Scheduler",
+"logitech-tap-scheduler"
+],
+[
+"Logitech",
+"Tap Scheduler 2",
+"logitech-tap-scheduler-2"
+],
+[
+"Logitech",
+"Sight",
+"logitech-sight"
+],
+[
+"Logitech",
+"Logi Dock Flex",
+"logitech-logi-dock-flex"
+],
+[
+"Logitech",
+"Rally Bar No-Radio",
+"logitech-rally-bar-no-radio"
+],
+[
+"Logitech",
+"Rally AI Camera",
+"logitech-rally-ai-camera"
+]
+]
