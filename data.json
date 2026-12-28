@@ -3895,20 +3895,29 @@
    "m": "Poly",
    "st": "auto",
    "chip": "Hämtad från källan",
-   "title": "Poly Studio X32, X52, X72 och G62: brist i Qualcomms grafikdrivrutin (CVSS 7,8)",
-   "html": "CVE-2026-21385. HP anger 4.7.51 som lägsta rättade version. <a href=\"https://support.hp.com/us-en/document/ish_15192934-15193000-16/HPSBPY04106\">HP HPSBPY04106</a>",
+   "title": "Poly Studio X32, X52, X72 och G62: brist i grafikdrivrutinen (CVSS 7,8), rättad version inte verifierad",
+   "html": "CVE-2026-21385. Kontrollera installerad version mot HP:s säkerhetsbulletin. HP anger 4.7.51 som rättad version, men AVradar har inte kunnat verifiera den i HP:s release notes. Kontrollera därför rätt version direkt hos HP. <a href=\"https://support.hp.com/us-en/document/ish_15192934-15193000-16/HPSBPY04106\">HP HPSBPY04106</a>",
    "detail": {
     "happened": "CVE-2026-21385 (CVSS 7,8): ett minnesfel i grafikdrivrutinen kan ge en angripare åtkomst till skyddat minne.",
     "sources": [
      {
       "label": "HP HPSBPY04106",
       "url": "https://support.hp.com/us-en/document/ish_15192934-15193000-16/HPSBPY04106"
+     },
+     {
+      "label": "HP: release notes Poly VideoOS 4.x",
+      "url": "https://support.hp.com/us-en/document/ish_9727185-9645022-16"
+     },
+     {
+      "label": "CISA: kända angrepp",
+      "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog"
      }
     ],
-    "actionBy": "källa",
+    "actionBy": "avradar",
     "date": "Uppdaterad 21 dec 2026",
     "affects": "Poly Studio X32, X52, X72 och G62.",
-    "action": "HP anger 4.7.51 som lägsta rättade version."
+    "action": "Kontrollera installerad version mot HP:s säkerhetsbulletin. HP anger 4.7.51 som rättad version, men AVradar har inte kunnat verifiera den i HP:s release notes. Kontrollera därför rätt version direkt hos HP.",
+    "meaning": "Bulletinens revision 2 (21 dec) nämner PolyOS 5.1, men tabellen anger ingen 5.x-version. För 5.x kan AVradar inte avgöra läget. CISA listar CVE-2026-21385 som utnyttjad sedan 3 mars 2026; listan säger inget om just Poly-enheter."
    }
   },
   {
@@ -3929,6 +3938,98 @@
     "date": "Uppdaterad 28 jul 2026",
     "affects": "Poly-enheter på Android: PolyOS, TCOS, CCX och Trio C60.",
     "action": "Uppdatera till PolyOS 4.7.0, TCOS 6.7.0, CCX 9.4.0 eller Trio C60 9.4.0, eller senare."
+   }
+  },
+  {
+   "m": "Poly",
+   "st": "auto",
+   "chip": "Hämtad från källan",
+   "title": "Poly video och telefoner: brist i typsnittsbiblioteket FreeType (CVSS 8,1)",
+   "html": "CVE-2025-27363 kan ge kodkörning på Poly-enheter som bygger på Android. CISA har FreeType-sårbarheten på sin lista över aktivt utnyttjade sårbarheter. Det innebär inte att CISA har bekräftat angrepp mot Poly-enheter. <a href=\"https://support.hp.com/us-en/document/ish_12946700-12946704-16/HPSBPY04038\">HP HPSBPY04038</a>",
+   "detail": {
+    "date": "29 aug 2025",
+    "happened": "CVE-2025-27363 (CVSS 8,1, hög): en brist i typsnittsbiblioteket FreeType kan ge körning av godtycklig kod.",
+    "affects": "Poly video- och telefonienheter på Android: videokodekar, touchkontrollerna, CCX-telefoner och Trio C60.",
+    "meaning": "CISA har FreeType-sårbarheten på sin lista över aktivt utnyttjade sårbarheter. Det innebär inte att CISA har bekräftat angrepp mot Poly-enheter.",
+    "action": "Videokodekar: PolyOS 4.6 (4.x) eller 5.0 (5.x), eller senare inom samma gren. Touchkontroller: TCOS 6.6 eller 7.0. CCX och Trio C60: PVOS 9.2.0.",
+    "sources": [
+     {
+      "label": "HP HPSBPY04038",
+      "url": "https://support.hp.com/us-en/document/ish_12946700-12946704-16/HPSBPY04038"
+     },
+     {
+      "label": "CISA: kända angrepp",
+      "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog"
+     }
+    ],
+    "actionBy": "källa"
+   }
+  },
+  {
+   "m": "Poly",
+   "st": "auto",
+   "chip": "Hämtad från källan",
+   "title": "Poly video: känsliga uppgifter kan hamna i loggfil (CVSS 8,1)",
+   "html": "CVE-2025-14432 gäller när enheten konfigurerats via Microsoft Teams Admin Center. <a href=\"https://support.hp.com/us-en/document/ish_13612310-13612332-16/HPSBPY04080\">HP HPSBPY04080</a>",
+   "detail": {
+    "date": "Uppdaterad 2 sep 2026",
+    "happened": "CVE-2025-14432 (CVSS 8,1, hög): när en administratör ändrar enhetens inställningar via Microsoft Teams Admin Center kan känsliga uppgifter skrivas till loggfilen.",
+    "affects": "Poly G7500, Studio X30, X32, X50, X52, X70, X72, G62 samt TC8 och TC10.",
+    "meaning": "Loggfilen kan bara läsas med administratörsbehörighet. Ändringar via provisioneringsserver eller enhetens webbgränssnitt berörs inte. Bulletinen säger inget om PolyOS 5.x.",
+    "action": "4.x: PolyOS 4.6.1-444242 eller senare inom 4.x. TC8 och TC10: TCOS 6.6.1-7001859. Tills dess: ändra inställningar via provisioneringsserver eller webbgränssnitt.",
+    "sources": [
+     {
+      "label": "HP HPSBPY04080",
+      "url": "https://support.hp.com/us-en/document/ish_13612310-13612332-16/HPSBPY04080"
+     }
+    ],
+    "actionBy": "källa"
+   }
+  },
+  {
+   "m": "Poly",
+   "st": "auto",
+   "chip": "Hämtad från källan",
+   "title": "Poly videokonferens: möjlig fjärrkörning av kod (CVSS 7,5)",
+   "html": "CVE-2024-9579 kan inte utnyttjas ensam utan kräver en kedjad attack. <a href=\"https://support.hp.com/us-en/document/ish_11536495-11536533-16/HPSBPY03900\">HP HPSBPY03900</a>",
+   "detail": {
+    "date": "4 nov 2024",
+    "happened": "CVE-2024-9579 (CVSS 7,5, hög): firmwaren kontrollerar inte indata tillräckligt, vilket kan ge fjärrkörning av kod.",
+    "affects": "Poly G7500, Studio X30, X50, X70, X52, G62 samt TC8 och TC10.",
+    "meaning": "Kan inte utnyttjas ensam utan kräver en kedjad attack. Bulletinen säger inget om PolyOS 5.x.",
+    "action": "4.x: PolyOS 4.3.2 eller senare inom 4.x. TC8 och TC10: 6.3.2 eller senare. HP anger ingen tillfällig lösning.",
+    "sources": [
+     {
+      "label": "HP HPSBPY03900",
+      "url": "https://support.hp.com/us-en/document/ish_11536495-11536533-16/HPSBPY03900"
+     }
+    ],
+    "actionBy": "källa"
+   }
+  },
+  {
+   "m": "Poly Lens",
+   "st": "auto",
+   "chip": "Hämtad från källan",
+   "title": "Poly Lens Desktop (programvara för Windows): rättighetshöjning (CVSS 7,3)",
+   "html": "CVE-2025-43491 gäller datorappen på Windows, inte enheternas firmware. <a href=\"https://support.hp.com/us-en/document/ish_12979589-12979615-16/HPSBPY04048\">HP HPSBPY04048</a>",
+   "detail": {
+    "date": "9 sep 2025",
+    "happened": "CVE-2025-43491 (CVSS 7,3, hög): filsystemet kan ändras på ett sätt som ger SYSTEM-behörighet.",
+    "affects": "Produkt: Poly Lens Desktop. Plattform: Windows.",
+    "meaning": "Det är en brist i datorprogrammet, inte i enheternas firmware. HP Poly Studio Desktop har senare ersatt Lens-appen.",
+    "action": "Rättad version: 2.3. Uppdatera datorappen till 2.3 eller senare.",
+    "sources": [
+     {
+      "label": "HP HPSBPY04048",
+      "url": "https://support.hp.com/us-en/document/ish_12979589-12979615-16/HPSBPY04048"
+     },
+     {
+      "label": "HP: Studio Desktop ersätter Lens-appen",
+      "url": "https://h30434.www3.hp.com/t5/Poly-Video-Conferencing-Knowledge-Base/Software-HP-Poly-Studio-Desktop-HP-Poly-Studio-Room-or-HP/ta-p/9572032"
+     }
+    ],
+    "actionBy": "källa"
    }
   },
   {
