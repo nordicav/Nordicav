@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28",
+ "updated": "2026-12-29",
  "vendors": [
   [
    "Hårdvara",
@@ -649,16 +649,16 @@
    "g": "hw",
    "m": "Lenovo",
    "who": "Lenovo<small>ThinkSmart Core Gen 2, Core, Hub 3 och Tiny (BIOS)</small>",
-   "ver": "Core Gen 2: BIOS M5JKT1BA",
+   "ver": "Core Gen 2: BIOS M5JKT1CA",
    "verNote": "Hub 3: M6VKT0FA. Tiny Kit: M5MKT0EA. Core (första generationen): M4CKT23A, 25 dec 2026",
-   "date": "11 dec 2026",
+   "date": "28 dec 2026",
    "dateNote": "",
    "st": "auto",
-   "src": "<a href=\"https://smartsupport.lenovo.com/se/sv/products/smart/smart-collaboration/thinksmart-core-gen-2-teams/downloads/ds572540\">Lenovo, Core Gen 2</a>, <a href=\"https://smartsupport.lenovo.com/se/sv/products/smart/smart-collaboration/thinksmart-hub-3/downloads/ds583679\">Hub 3</a>, <a href=\"https://smartsupport.lenovo.com/se/sv/products/smart/smart-collaboration/thinksmart-tiny-kit/downloads/ds569839\">Tiny Kit</a>, <a href=\"https://download.lenovo.com/consumer/iot/m5jjy1busa.html\">Readme Core Gen 2</a>, <a href=\"https://download.lenovo.com/consumer/iot/m6vj90fusa.html\">Readme Hub 3</a>, <a href=\"https://download.lenovo.com/consumer/iot/m4cj923usa.html\">Readme Core</a>",
+   "src": "<a href=\"https://smartsupport.lenovo.com/se/sv/products/smart/smart-collaboration/thinksmart-core-gen-2-teams/downloads/ds572540\">Lenovo, Core Gen 2</a>, <a href=\"https://smartsupport.lenovo.com/se/sv/products/smart/smart-collaboration/thinksmart-hub-3/downloads/ds583679\">Hub 3</a>, <a href=\"https://smartsupport.lenovo.com/se/sv/products/smart/smart-collaboration/thinksmart-tiny-kit/downloads/ds569839\">Tiny Kit</a>, <a href=\"https://download.lenovo.com/consumer/iot/m5jjy1cusa.html\">Readme Core Gen 2</a>, <a href=\"https://download.lenovo.com/consumer/iot/m6vj90fusa.html\">Readme Hub 3</a>, <a href=\"https://download.lenovo.com/consumer/iot/m4cj923usa.html\">Readme Core</a>",
    "sum": [
     [
      "sak",
-     "Core Gen 2, BIOS 1.27 (M5JKT1BA): säkerhetsförbättring för LEN-221020 och LEN-222322."
+     "Core Gen 2, BIOS 1.28 (M5JKT1CA, 28 dec): säkerhetsförbättring för LEN-228464, LEN-231054 och LEN-231055. Nytt stöd för MIPI-firmware via Windows Firmware Update."
     ],
     [
      "fix",
@@ -2216,6 +2216,14 @@
  ],
  "releases": [
   {
+   "m": "Lenovo",
+   "text": "ThinkSmart Core Gen 2 BIOS M5JKT1CA",
+   "sort": "2026-12-28",
+   "date": "28 dec 2026",
+   "st": "auto",
+   "url": "https://smartsupport.lenovo.com/se/sv/products/smart/smart-collaboration/thinksmart-core-gen-2-teams/downloads/ds572540"
+  },
+  {
    "m": "Yamaha",
    "text": "Nätverksswitchar: SWP2 V2.03.27, SWR2310 V2.04.23, SWR2311P-10G och SWX2310P V2.02.36, SWX2320 V2.05.23, SWX2322P V2.06.23, SWX3220 V4.02.23",
    "sort": "2026-12-24",
@@ -3721,6 +3729,27 @@
       "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog"
      }
     ]
+   }
+  },
+  {
+   "m": "Lenovo",
+   "st": "auto",
+   "chip": "Hämtad från källan",
+   "title": "Lenovo ThinkSmart Core Gen 2: BIOS 1.28 med säkerhetsrättningar",
+   "html": "BIOS 1.28 (M5JKT1CA), 28 dec 2026, anger en förbättring mot LEN-228464, LEN-231054 och LEN-231055. <a href=\"https://download.lenovo.com/consumer/iot/m5jjy1cusa.html\" rel=\"noopener\">Lenovos readme</a>",
+   "detail": {
+    "date": "28 dec 2026",
+    "happened": "Lenovo har släppt BIOS 1.28 (M5JKT1CA) för ThinkSmart Core Gen 2. Readme-filen anger en förbättring mot säkerhetssårbarheterna LEN-228464, LEN-231054 och LEN-231055.",
+    "affects": "ThinkSmart Core Gen 2. Readme-filen anger inte vilka äldre BIOS-versioner som är sårbara.",
+    "action": "Uppdatera ThinkSmart Core Gen 2 till BIOS 1.28 (M5JKT1CA) för att få säkerhetsrättningarna.",
+    "sources": [
+     {
+      "label": "Lenovo: readme för ThinkSmart Core Gen 2 BIOS",
+      "url": "https://download.lenovo.com/consumer/iot/m5jjy1cusa.html"
+     }
+    ],
+    "actionBy": "avradar",
+    "meaning": "BIOS 1.28 innehåller säkerhetsrättningar för ThinkSmart Core Gen 2. Allvarlighetsgraden har vi inte kontrollerat."
    }
   },
   {
@@ -5908,8 +5937,8 @@
    "kind": "Rumsdator",
    "stream": "lenovo-thinksmart",
    "m": "Lenovo",
-   "ver": "BIOS M5JKT1BA",
-   "date": "11 dec 2026",
+   "ver": "BIOS M5JKT1CA",
+   "date": "28 dec 2026",
    "src": "<a href=\"https://smartsupport.lenovo.com/se/sv/products/smart/smart-collaboration/thinksmart-core-gen-2-teams/downloads/ds572540\">Lenovo, BIOS</a>"
   },
   {

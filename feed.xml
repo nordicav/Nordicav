@@ -2,7 +2,14 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
 <title>AVradar mötesrum: alla släpp</title>
 <id>tag:radar,2026:releases</id>
+<updated>2026-12-29T00:00:00Z</updated>
+<entry>
+<title>Lenovo: ThinkSmart Core Gen 2 BIOS M5JKT1CA</title>
+<id>tag:radar,2026:Lenovo:ThinkSmart Core Gen 2 BIOS M5JKT1CA:2026-12-28</id>
 <updated>2026-12-28T00:00:00Z</updated>
+<link href="https://smartsupport.lenovo.com/se/sv/products/smart/smart-collaboration/thinksmart-core-gen-2-teams/downloads/ds572540"/>
+<summary>28 dec 2026. Automatiskt hämtad.</summary>
+</entry>
 <entry>
 <title>Lenovo: ThinkSmart Core BIOS M4CKT23A</title>
 <id>tag:radar,2026:Lenovo:ThinkSmart Core BIOS M4CKT23A:2026-12-25</id>
