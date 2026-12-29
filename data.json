@@ -4787,8 +4787,8 @@
  },
  "eolStatus": {
   "eosann": "Utfasning aviserad",
-  "eos": "End of sale",
-  "eol": "Support upphör eller har upphört",
+  "eos": "End of Sale (EOS)",
+  "eol": "End of Support",
   "cert": "Plattformscertifiering löper ut"
  },
  "eol": [

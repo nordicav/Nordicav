@@ -62,7 +62,7 @@ EN = {
     'Version inte läst för just den här produkten': 'Version not read for this particular product', 'Versionshistorik': 'Version history',
     'Listan är inte komplett: äldre versioner och produkter vi inte har läst saknas.': 'The list is not complete: older versions and products we have not read are missing.',
     '%s, tillagd i CISA:s lista över utnyttjade sårbarheter %s': '%s, added to CISA\'s list of exploited vulnerabilities %s', 'CISA KEV hämtad %s.': 'CISA KEV retrieved %s.',
-    'Nyheter från tillverkaren': 'News from the manufacturer', 'Utgående produkter': 'End-of-life products',
+    'Nyheter från tillverkaren': 'News from the manufacturer', 'Utgående produkter': 'Discontinued products', 'End of Sale (EOS): produkten säljs inte längre. Det betyder inte automatiskt att supporten har upphört. End of Life (EOL): produktens livscykel är avslutad. Tillverkarens support och underhåll kan ha upphört. End of Support: supporten upphör eller har upphört.': 'End of Sale (EOS): the product is no longer sold. This does not automatically mean support has ended. End of Life (EOL): the product lifecycle has ended. The manufacturer’s support and maintenance may have ended. End of Support: support is ending or has ended.',
     'Leverantörer av mötesrumsutrustning: firmware och release notes | AVradar': 'Meeting room equipment vendors: firmware and release notes | AVradar',
     'Alla leverantörer i AVradar: videobars, kameror, ljud, styrsystem, plattformar, rumsbokning och hanteringsverktyg, med senaste kända firmware.': 'All vendors in AVradar: video bars, cameras, audio, control systems, platforms, room booking and management tools, with the latest known firmware.',
     'Programvara': 'Software', '%s: versioner och produkter': '%s: versions and products', '%s versioner och release notes | AVradar': '%s versions and release notes | AVradar',
@@ -297,7 +297,7 @@ def jump_links(page):
     ids = [('Datastatus', 'status', 'Datastatus', 'Data status'), ('Viktiga händelser i korthet', 'handelser', 'Händelser', 'Events'),
            ('Senaste versioner%s', 'versioner', 'Versioner', 'Versions'), ('Produkter och deras firmware', 'produkter', 'Produkter', 'Products'),
            ('Versionshistorik', 'historik', 'Historik', 'History'), ('Säkerhet', 'sakerhet', 'Säkerhet', 'Security'),
-           ('Nyheter från tillverkaren', 'nyheter', 'Nyheter', 'News'), ('Utgående produkter', 'utgaende', 'Utgående', 'End of life')]
+           ('Nyheter från tillverkaren', 'nyheter', 'Nyheter', 'News'), ('Utgående produkter', 'utgaende', 'Utgående', 'Discontinued')]
     found = []
 
     def mark(m):
@@ -679,7 +679,7 @@ def vendor_page(k):
             o.append('<li><b>%s</b><span class="small">%s %s</span></li>' % (esc(tr(u['product'])), esc(tr(u['note'])), tr(u['src'])))
         o.append('</ul></div></section>')
     if eol:
-        o.append('<section><h2>%s</h2><div class="card"><ul class="plain">' % _('Utgående produkter'))
+        o.append('<section><h2>%s</h2><p class="small">%s</p><div class="card"><ul class="plain">' % (_('Utgående produkter'), _('End of Sale (EOS): produkten säljs inte längre. Det betyder inte automatiskt att supporten har upphört. End of Life (EOL): produktens livscykel är avslutad. Tillverkarens support och underhåll kan ha upphört. End of Support: supporten upphör eller har upphört.')))
         for e in eol:
             o.append('<li><b>%s</b><span class="small">%s %s</span></li>' % (esc('; '.join(tr(x) for x in e['items'])), esc(tr(e['note'])), tr(e.get('src', ''))))
         o.append('</ul></div></section>')

@@ -10,6 +10,7 @@ Gäller all data och all text, även det som skrivs av AI och nattliga jobb.
 
 ## Ordval
 - Skriv "End of sale", inte "Slutsåld" eller "Slutsålda", även i svenska texter (ägaren 28 dec 2026). Gamla rader i historikloggen ändras inte.
+- Livscykelstatus skrivs på engelska på alla fyra språken: "End of Sale (EOS)", "End of Life (EOL)", "End of Support". Förklaringen skrivs på sidans språk (ägaren 29 dec 2026). Kalla inget End of Life utan att källan gör det.
 
 ## Källkedjan: rådata, källa, tolkning, åtgärd
 - Varje påstående och rekommendation ska gå att spåra till en exakt källänk. Öppna länken och se att uppgiften står där.
