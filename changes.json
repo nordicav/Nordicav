@@ -1,20 +1,12 @@
 {
- "date": "2026-12-28",
+ "date": "2026-12-29",
  "checked": 86,
  "changes": [
   {
-   "key": "sennheiser-devicehub",
-   "vendor": "Sennheiser DeviceHub",
-   "url": "https://docs.cloud.sennheiser.com/en-us/devicehub/release-notes.html",
-   "first_run": true
-  },
-  {
-   "key": "vdx",
-   "vendor": "MedCom VDX",
-   "url": "https://medcom.dk/systemforvaltning/videoknudepunktet-vdx/",
-   "added": [
-    "Kontakt"
-   ],
+   "key": "poly-security",
+   "vendor": "Poly",
+   "url": "https://support.hp.com/us-en/security-bulletins",
+   "added": [],
    "removed": []
   }
  ],

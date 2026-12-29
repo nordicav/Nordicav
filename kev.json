@@ -1,9 +1,9 @@
 {
- "fetched_at": "2026-12-28",
+ "fetched_at": "2026-12-29",
  "source": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
- "catalog_version": "2026.12.23",
- "catalog_released": "2026-12-23T17:48:01.4745Z",
- "total_entries": 1867,
+ "catalog_version": "2026.12.28",
+ "catalog_released": "2026-12-28T18:50:03.3861Z",
+ "total_entries": 1870,
  "filter": "Leverantör och produkt, se refresh/refresh_kev.py",
  "clean": [
   "Neat",
@@ -103,6 +103,15 @@
    "in": false
   },
   "CVE-2026-124953": {
+   "in": false
+  },
+  "CVE-2026-124954": {
+   "in": false
+  },
+  "CVE-2026-124955": {
+   "in": false
+  },
+  "CVE-2026-124956": {
    "in": false
   },
   "CVE-2026-126714": {

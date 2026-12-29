@@ -1,6 +1,6 @@
 {
  "vertical": "av",
- "updated": "2026-12-28",
+ "updated": "2026-12-29",
  "events": [
   {
    "id": "bd711555ddda",
@@ -11,6 +11,16 @@
    "title": "Zoom Rooms: nyheter i release noten 28 dec",
    "url": "https://support.zoom.com/hc/en/article?id=zm_kb&sysparm_article=KB0063542",
    "status": "news"
+  },
+  {
+   "id": "600037648ab8",
+   "type": "firmware",
+   "vendor_id": "lenovo",
+   "product_ids": [],
+   "date": "2026-12-28",
+   "title": "ThinkSmart Core Gen 2 BIOS M5JKT1CA",
+   "url": "https://smartsupport.lenovo.com/se/sv/products/smart/smart-collaboration/thinksmart-core-gen-2-teams/downloads/ds572540",
+   "check": "source"
   },
   {
    "id": "8ae3340920a0",
@@ -2340,6 +2350,16 @@
    "date": null,
    "title": "Cisco RoomOS: två medelhöga sårbarheter i augusti 2026",
    "url": "https://www.cisco.com/c/en/us/support/docs/csa/cisco-sa-roomos-bof-vTMANZgu.html",
+   "check": "source"
+  },
+  {
+   "id": "c9f0e16c797c",
+   "type": "security",
+   "vendor_id": "lenovo",
+   "product_ids": [],
+   "date": null,
+   "title": "Lenovo ThinkSmart Core Gen 2: BIOS 1.28 med säkerhetsrättningar",
+   "url": "https://download.lenovo.com/consumer/iot/m5jjy1cusa.html",
    "check": "source"
   },
   {
