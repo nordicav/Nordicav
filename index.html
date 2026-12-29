@@ -3,12 +3,12 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="description" content="Firmware, säkerhetslarm, event och produktnyheter för proffs inom videokonferens och AV. Följ Cisco, Neat, Poly, Logitech, Crestron, Shure och fler på ett ställe.">
+<meta name="description" content="Firmware, security alerts, events and product news for video conferencing and AV professionals. Follow Cisco, Neat, Poly, Logitech, Crestron, Shure and more in one place.">
 <link rel="canonical" href="https://avradar.org/">
 <!-- Cloudflare Web Analytics --><script src="/stat.js" defer></script><!-- End Cloudflare Web Analytics -->
-<meta property="og:type" content="website"><meta property="og:locale" content="sv_SE"><meta property="og:site_name" content="AVradar"><meta property="og:title" content="AVradar: firmware, säkerhet och nyheter för mötesrum"><meta property="og:description" content="Firmware, säkerhetslarm, event och produktnyheter för proffs inom videokonferens och AV. Följ Cisco, Neat, Poly, Logitech, Crestron, Shure och fler på ett ställe."><meta property="og:url" content="https://avradar.org/">
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebSite", "name": "AVradar", "url": "https://avradar.org/", "inLanguage": "sv", "description": "Firmware, säkerhetslarm, event och produktnyheter för proffs inom videokonferens och AV. Följ Cisco, Neat, Poly, Logitech, Crestron, Shure och fler på ett ställe."}</script>
-<title>AVradar: firmware, säkerhet och nyheter för mötesrum</title>
+<meta property="og:type" content="website"><meta property="og:locale" content="en_GB"><meta property="og:locale:alternate" content="sv_SE"><meta property="og:locale:alternate" content="de_DE"><meta property="og:locale:alternate" content="fr_FR"><meta property="og:site_name" content="AVradar"><meta property="og:title" content="AVradar: firmware, security and news for meeting rooms"><meta property="og:description" content="Firmware, security alerts, events and product news for video conferencing and AV professionals. Follow Cisco, Neat, Poly, Logitech, Crestron, Shure and more in one place."><meta property="og:url" content="https://avradar.org/">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebSite", "name": "AVradar", "url": "https://avradar.org/", "inLanguage": ["en", "sv", "de", "fr"], "description": "Firmware, security alerts, events and product news for video conferencing and AV professionals. Follow Cisco, Neat, Poly, Logitech, Crestron, Shure and more in one place."}</script>
+<title>AVradar: firmware, security and news for meeting rooms</title>
 <meta name="claude:search" content="Svensk nyhets- och verktygssida för tekniker som underhåller videokonferensutrustning och mötesrum. Visar firmware per tillverkare och i datumordning, sårbarheter som utnyttjas enligt CISA, jämförelse av videobars, ISE-förberedelser och en egen vy som sparas i webbläsaren. Liknar en branschtidning kombinerad med en patchradar.">
 <meta name="claude:viewport-fit-sides" content="cover">
 <link rel="stylesheet" href="/fonts.css">
@@ -459,6 +459,9 @@ window.AVI={lang:'sv',m:null,ready:null};
       L=s||(/\/leverantor\/en\//.test(r)?'en':/\/leverantor\//.test(r)||b?'sv':'en')}}catch(e){}
   if(!/^(sv|en|de|fr)$/.test(L))L='en';
   AVI.lang=L;document.documentElement.lang=L;
+  /* Sidans statiska metadata är på engelska (den läses av länkförhandsvisningar). Här sätts titel och beskrivning på besökarens språk. */
+  var META={"sv": ["AVradar: firmware, säkerhet och nyheter för mötesrum", "Firmware, säkerhetslarm, event och produktnyheter för proffs inom videokonferens och AV. Följ Cisco, Neat, Poly, Logitech, Crestron, Shure och fler på ett ställe.", "sv_SE"], "en": ["AVradar: firmware, security and news for meeting rooms", "Firmware, security alerts, events and product news for video conferencing and AV professionals. Follow Cisco, Neat, Poly, Logitech, Crestron, Shure and more in one place.", "en_GB"], "de": ["AVradar: Firmware, Sicherheit und Neuigkeiten für Besprechungsräume", "Firmware, Sicherheitswarnungen, Events und Produktneuheiten für Profis in Videokonferenz und AV. Verfolgen Sie Cisco, Neat, Poly, Logitech, Crestron, Shure und mehr an einem Ort.", "de_DE"], "fr": ["AVradar : firmware, sécurité et actualités pour les salles de réunion", "Firmware, alertes de sécurité, événements et nouveautés produits pour les pros de la visioconférence et de l’AV. Suivez Cisco, Neat, Poly, Logitech, Crestron, Shure et d’autres au même endroit.", "fr_FR"]}[L];document.title=META[0];
+  [['meta[name=description]',META[1]],['meta[property="og:title"]',META[0]],['meta[property="og:description"]',META[1]],['meta[property="og:locale"]',META[2]]].forEach(function(x){var e=document.querySelector(x[0]);if(e)e.setAttribute('content',x[1])});
   var KEY=['jan','feb','mar','apr','maj','jun','jul','aug','sep','okt','nov','dec'];
   var NAMES={sv:KEY,
     en:['Jan','Feb','Mar','Apr','May','Jun','Jul','Aug','Sep','Oct','Nov','Dec'],
