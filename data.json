@@ -8396,17 +8396,10 @@
    "kind": "Tillbehör",
    "stream": null,
    "m": "Yealink",
-   "note": "Firmware enligt Yealinks produktsida.",
-   "src": "<a href=\"https://support.yealink.com/docs/ctp25/ctp25-311-320-0-122-firmware-release-note-for-meetingbar-a40-a50-meetingboard-pro/9088b26773954faf8fafdee9b550289d\">Yealink release note</a>",
-   "ver": "311.320.0.122",
-   "date": "14 sep 2026",
-   "conflict": {
-    "text": "Security advisory anger 311.320.0.137 som rättad version. Den versionen kunde inte verifieras i Yealinks aktuella firmwarelista.",
-    "listed": "311.320.0.122",
-    "fixed": "311.320.0.137",
-    "url": "https://www.yealink.com/en/trust-center/security-bulletins/arbitrary-file-read-and-write-vulnerability-in-file-transfer-of-yealink-devices",
-    "extra": "Bulletinen har en egen nedladdningslänk till versionen."
-   }
+   "note": "Versionen kommer från Yealinks säkerhetsbulletin. Firmwarelistan visade ännu 311.320.0.122 den 30 dec 2026.",
+   "src": "<a href=\"https://www.yealink.com/en/trust-center/security-bulletins/arbitrary-file-read-and-write-vulnerability-in-file-transfer-of-yealink-devices\">Yealinks säkerhetsbulletin</a> · <a href=\"https://support.yealink.com/manager/support/v2/file/download/code/6917fa9f9a5d4005b34d0a1fe44b9883\">Ladda ner 311.320.0.137 (direktlänk)</a>",
+   "ver": "311.320.0.137",
+   "date": "Inget datum registrerat"
   },
   {
    "name": "CTP18",
@@ -9050,8 +9043,8 @@
     }
    ],
    "happened": "Bland annat kan filer läsas och skrivas över (CVSS 9,6) och kommandon köras via enhetens Wi-Fi-accesspunkt (CVSS 8,8).",
-   "affects": "A40 före 289.320.0.106 och CTP25 före 311.320.0.137. AVradar har 289.320.0.106 och 311.320.0.122 registrerade.",
-   "meaning": "CTP25-versionen som AVradar har registrerad berörs enligt Yealink. A40 visas med den rättade versionen. En A40 med äldre firmware berörs.",
+   "affects": "A40 före 289.320.0.106 och CTP25 före 311.320.0.137. AVradar har de rättade versionerna registrerade.",
+   "meaning": "A40 och CTP25 visas med de rättade versionerna. En enhet med äldre firmware berörs.",
    "action": "Uppdatera till A40 289.320.0.106 och CTP25 311.320.0.137 via länkarna i Yealinks bulletin.",
    "card": {
     "severity": "Kritisk · CVSS 9,6 · publicerad 15 dec, uppdaterad 22 dec",

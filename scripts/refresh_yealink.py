@@ -132,6 +132,8 @@ def apply_periph(d, hits, today):
             p = dict(name=name, kind='Tillbehör', stream=None, m='Yealink', note='Firmware enligt Yealinks produktsida.',
                      src='<a href="https://support.yealink.com/categories/video-conferencing-product/01985e29c13c770bbc41c9e7fed61696">Yealink Support</a>')
             d['products'].append(p)
+        # Säkerhetsbulletinen kan ange en nyare version än produktsidan. Skriv aldrig tillbaka en äldre.
+        if p.get('ver') and num(ver) < num(p['ver']): continue
         p.update(ver=ver, date=sv_date(iso), src=note_link(url))
     return new
 
