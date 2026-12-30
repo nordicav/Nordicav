@@ -1,7 +1,27 @@
 {
  "vertical": "av",
- "updated": "2026-12-29",
+ "updated": "2026-12-30",
  "events": [
+  {
+   "id": "715ba6f0acc9",
+   "type": "firmware",
+   "vendor_id": "shure",
+   "product_ids": [],
+   "date": "2026-12-29",
+   "title": "IntelliMix Bar Pro Kit 1.6.0",
+   "url": "https://www.shure.com/en-US/support/downloads/software-firmware-archive/imxbpk",
+   "check": "source"
+  },
+  {
+   "id": "16dc113d01a6",
+   "type": "firmware",
+   "vendor_id": "shure",
+   "product_ids": [],
+   "date": "2026-12-29",
+   "title": "Discovery 2.8.19 och Update Utility 2.8.19",
+   "url": "https://www.shure.com/en-US/support/downloads/software-firmware-archive",
+   "check": "source"
+  },
   {
    "id": "bd711555ddda",
    "type": "product",
@@ -20,6 +40,16 @@
    "date": "2026-12-28",
    "title": "ThinkSmart Core Gen 2 BIOS M5JKT1CA",
    "url": "https://smartsupport.lenovo.com/se/sv/products/smart/smart-collaboration/thinksmart-core-gen-2-teams/downloads/ds572540",
+   "check": "source"
+  },
+  {
+   "id": "1aca46ff3fec",
+   "type": "firmware",
+   "vendor_id": "zoom",
+   "product_ids": [],
+   "date": "2026-12-28",
+   "title": "Zoom Rooms och Rooms Controller 7.3.0",
+   "url": "https://support.zoom.com/hc/en/article?id=zm_kb&sysparm_article=KB0063542",
    "check": "source"
   },
   {
@@ -549,9 +579,9 @@
    "check": "source"
   },
   {
-   "id": "7416ebb72e81",
+   "id": "bfd3c3da7d68",
    "type": "security",
-   "vendor_id": "neat",
+   "vendor_id": "yealink",
    "product_ids": [],
    "date": "2026-12-09",
    "title": "CVE-2026-142748 .NET Framework: aktivt utnyttjad",
@@ -2159,6 +2189,16 @@
    "check": "source"
   },
   {
+   "id": "e6ba5b7e46ce",
+   "type": "security",
+   "vendor_id": "yealink",
+   "product_ids": [],
+   "date": null,
+   "title": "Yealink YDMP använder den sårbara Java-komponenten (Java4Shell, CVE-2026-114938)",
+   "url": "https://www.yealink.com/en/hub/security-statement/yealink-security-statement-regarding-cve2026114938",
+   "check": "source"
+  },
+  {
    "id": "e425de760f69",
    "type": "security",
    "vendor_id": "humly",
@@ -2567,6 +2607,16 @@
    "status": "eos"
   },
   {
+   "id": "7e15a0de4caf",
+   "type": "security",
+   "vendor_id": "neat",
+   "product_ids": [],
+   "date": null,
+   "title": "Neat: NGINX2Shell påverkar inte Neat",
+   "url": "https://support.neat.no/article/security-advisory-november-2026-neat-statement-on-the-nginx2shell-vulnerabilities/",
+   "check": "source"
+  },
+  {
    "id": "7bbb92837a2a",
    "type": "security",
    "vendor_id": "yealink",
@@ -2615,6 +2665,16 @@
    "title": "Webex DX80: eol",
    "url": "https://www.cisco.com/c/en/us/support/collaboration-endpoints/spark-board/series.html",
    "status": "eol"
+  },
+  {
+   "id": "68b7b1434f69",
+   "type": "security",
+   "vendor_id": "yealink",
+   "product_ids": [],
+   "date": null,
+   "title": "Yealink: NemesIIS (CVE-2026-142748) berör inga Yealink-produkter i fabriksutförande",
+   "url": "https://www.yealink.com/en/hub/security-statement/Yealink-security-statement-regarding-cve2026142748",
+   "check": "source"
   },
   {
    "id": "663b01432ae7",
@@ -2667,6 +2727,16 @@
    "title": "MeetingEye 800, 600, 400 Pro och 400: eos",
    "url": "https://support.yealink.com/categories/video-conferencing-product/01985e29c13c770bbc41c9e7fed61696",
    "status": "eos"
+  },
+  {
+   "id": "5cbdbd2ba15b",
+   "type": "security",
+   "vendor_id": "neat",
+   "product_ids": [],
+   "date": null,
+   "title": "Neat: Java4Shell (CVE-2026-114938) påverkar inte Neat",
+   "url": "https://support.neat.no/article/security-advisory-november-2026-neat-statement-on-the-java4shell-vulnerability/",
+   "check": "source"
   },
   {
    "id": "5badb6065e3b",
@@ -2788,6 +2858,16 @@
    "date": null,
    "title": "Poly PrivateConnect: kritiska NGINX-sårbarheter (CVSS 9,2)",
    "url": "https://support.hp.com/us-en/document/ish_16075328-16075321-16/HPSBPY04170",
+   "check": "source"
+  },
+  {
+   "id": "3f96a9930681",
+   "type": "security",
+   "vendor_id": "yealink",
+   "product_ids": [],
+   "date": null,
+   "title": "Yealink: Brotli-sårbarheten (CVE-2026-111497) berör inga Yealink-produkter",
+   "url": "https://www.yealink.com/en/hub/security-statement/yealink-security-statement-regarding-cve2026111497",
    "check": "source"
   },
   {

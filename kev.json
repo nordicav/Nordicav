@@ -1,9 +1,9 @@
 {
- "fetched_at": "2026-12-29",
+ "fetched_at": "2026-12-30",
  "source": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
- "catalog_version": "2026.12.28",
- "catalog_released": "2026-12-28T18:50:03.3861Z",
- "total_entries": 1870,
+ "catalog_version": "2026.12.29",
+ "catalog_released": "2026-12-29T17:48:43.0698Z",
+ "total_entries": 1874,
  "filter": "Leverantör och produkt, se refresh/refresh_kev.py",
  "clean": [
   "Neat",
@@ -86,6 +86,9 @@
    "in": true,
    "added": "2026-10-27",
    "product": "Google Brotli"
+  },
+  "CVE-2026-114938": {
+   "in": false
   },
   "CVE-2026-122116": {
    "in": false
@@ -229,7 +232,7 @@
    "ransom": "Unknown"
   },
   {
-   "m": "Neat",
+   "m": "Yealink",
    "vendor": "Microsoft",
    "product": ".NET Framework",
    "cve": "CVE-2026-142748",

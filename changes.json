@@ -1,5 +1,5 @@
 {
- "date": "2026-12-29",
+ "date": "2026-12-30",
  "checked": 86,
  "changes": [
   {
@@ -8,6 +8,47 @@
    "url": "https://support.hp.com/us-en/security-bulletins",
    "added": [],
    "removed": []
+  },
+  {
+   "key": "yealink-statements",
+   "vendor": "Yealink",
+   "url": "https://www.yealink.com/en/trust-center/resources",
+   "added": [
+    "12/29/2026",
+    "Yealink Security Statement Regarding CVE-2026-111497",
+    "Yealink Security Statement Regarding CVE-2026-114938",
+    "Yealink Security Statement Regarding CVE-2026-142748"
+   ],
+   "removed": [
+    "05/30/2025",
+    "06/24/2025",
+    "09/03/2024",
+    "12/06/2022"
+   ]
+  },
+  {
+   "key": "gobright",
+   "vendor": "GoBright",
+   "url": "https://gobright.com/help-center/release-notes-updates/",
+   "added": [
+    "Release December, 21st:",
+    "Release December, 24th:",
+    "Release December, 28th:"
+   ],
+   "removed": [
+    "RELEASE NOTES NOVEMBER 2026:",
+    "Release December, 2nd:",
+    "Release November, 22nd:"
+   ]
+  },
+  {
+   "key": "vdx",
+   "vendor": "MedCom VDX",
+   "url": "https://medcom.dk/systemforvaltning/videoknudepunktet-vdx/",
+   "added": [],
+   "removed": [
+    "Kontakt"
+   ]
   }
  ],
  "unreadable": {
