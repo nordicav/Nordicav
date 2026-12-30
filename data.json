@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29",
+ "updated": "2026-12-30",
  "vendors": [
   [
    "Hårdvara",
@@ -961,20 +961,24 @@
    "g": "pl",
    "m": "Zoom",
    "who": "Zoom Rooms<small>Rooms Controller för Windows, macOS, Linux och Android</small>",
-   "ver": "Controller 7.2.6",
-   "verNote": "Windows och macOS. Linux: 7.2.0 (28 sep 2026). Zoom Rooms-klienten: 7.2.6 (30 nov 2026)",
-   "date": "30 nov 2026",
+   "ver": "Controller 7.3.0",
+   "verNote": "Windows, macOS, Linux och Android. Zoom Rooms-klienten: 7.3.0 (28 dec 2026). Mobilversionerna kan dröja några dagar i appbutikerna",
+   "date": "28 dec 2026",
    "dateNote": "",
    "st": "auto",
-   "src": "<a href=\"https://developers.zoom.us/changelog/zoom-rooms-controller/\">Zoom developer changelog</a>, <a href=\"https://support.zoom.com/hc/en/article?id=zm_kb&sysparm_article=KB0063542\">Zoom Rooms release notes</a>",
+   "src": "<a href=\"https://developers.zoom.us/changelog/zoom-rooms-controller/\">Zoom developer changelog</a>, <a href=\"https://support.zoom.com/hc/en/article?id=zm_kb&sysparm_article=KB0063542\">Zoom Rooms release notes</a>, <a href=\"https://developers.zoom.us/changelog/zoom-rooms-controller/windows/7.3.0\">Controller 7.3.0 för Windows</a>",
    "sum": [
     [
-     "fix",
-     "Zoom Rooms 7.2.6 (30 nov): mindre felrättningar, och säkerhetsförbättringar för iPad."
+     "drift",
+     "7.3.0: Zoom Rooms Controller på iPhone ger efter inloggning bara åtkomst till inställningarna och kan inte längre användas som mötesenhet. iPad och Android påverkas inte."
+    ],
+    [
+     "drift",
+     "Rum med Custom AV Dante påslaget måste konfigureras om och startas om. SDK:n för Rooms Controller har brytande ändringar för lokala nätverksljudenheter."
     ],
     [
      "nytt",
-     "Nytt i 7.2.0 (sep): fler inställningar i konfigurationsprofiler, omstart av rumsdatorer och styrpaneler från webbportalen och förenklat val av kameraläge."
+     "Advanced Dante (upp till 8 in- och 32 utkanaler), fast inramning för Intelligent Director, daglig automatisk omstart och en översikt över hur rummen används."
     ]
    ],
    "reviewed": false
@@ -1071,17 +1075,25 @@
    "id": "shure-designer",
    "g": "au",
    "m": "Shure",
-   "who": "Shure<small>Designer (konfigurationsprogram)<br>IntelliMix Room 6.11.1 (19 nov), IntelliMix Bar Pro Kit 1.5.0 (9 nov)</small>",
+   "who": "Shure<small>Designer (konfigurationsprogram)<br>IntelliMix Room 6.11.1 (19 nov), IntelliMix Bar Pro Kit 1.6.0 (29 dec)</small>",
    "ver": "Designer 6.11.2",
    "verNote": "",
    "date": "16 dec 2026",
    "dateNote": "",
    "st": "auto",
-   "src": "Läst direkt från Shures arkiv 21 dec. <a href=\"https://www.shure.com/en-US/support/downloads/software-firmware-archive\">Shure software</a>, <a href=\"https://www.shure.com/en-US/support/downloads/software-firmware-archive/designer\">Shure Designer release notes</a>",
+   "src": "Läst direkt från Shures arkiv 21 dec. <a href=\"https://www.shure.com/en-US/support/downloads/software-firmware-archive\">Shure software</a>, <a href=\"https://www.shure.com/en-US/support/downloads/software-firmware-archive/designer\">Shure Designer release notes</a>, <a href=\"https://www.shure.com/en-US/support/downloads/software-firmware-archive/imxbpk\">IntelliMix Bar Pro Kit release notes</a>",
    "sum": [
     [
      "fix",
      "6.11.2: mindre prestandaförbättringar och felrättningar, bland annat för antalet rum online och för lösenord och kryptering på macOS."
+    ],
+    [
+     "nytt",
+     "IntelliMix Bar Pro Kit 1.6.0 (29 dec): Shures Dante-tillbehör på expansionsportarna, bland annat MXA320, upptäcks och konfigureras automatiskt. Värd- och domännamn kan anges."
+    ],
+    [
+     "fix",
+     "IntelliMix Bar Pro Kit 1.6.0: rättar bland annat att ljudet ibland spelades upp i vissa LG-skärmar och att bildingången inte valdes via CEC efter omstart."
     ]
    ],
    "reviewed": false
@@ -2215,6 +2227,30 @@
   }
  ],
  "releases": [
+  {
+   "m": "Shure",
+   "text": "IntelliMix Bar Pro Kit 1.6.0",
+   "sort": "2026-12-29",
+   "date": "29 dec 2026",
+   "st": "auto",
+   "url": "https://www.shure.com/en-US/support/downloads/software-firmware-archive/imxbpk"
+  },
+  {
+   "m": "Shure",
+   "text": "Discovery 2.8.19 och Update Utility 2.8.19",
+   "sort": "2026-12-29",
+   "date": "29 dec 2026",
+   "st": "auto",
+   "url": "https://www.shure.com/en-US/support/downloads/software-firmware-archive"
+  },
+  {
+   "m": "Zoom",
+   "text": "Zoom Rooms och Rooms Controller 7.3.0",
+   "sort": "2026-12-28",
+   "date": "28 dec 2026",
+   "st": "auto",
+   "url": "https://support.zoom.com/hc/en/article?id=zm_kb&sysparm_article=KB0063542"
+  },
   {
    "m": "Lenovo",
    "text": "ThinkSmart Core Gen 2 BIOS M5JKT1CA",
@@ -3901,6 +3937,76 @@
    "m": "Yealink",
    "st": "auto",
    "chip": "Hämtad från källan",
+   "title": "Yealink YDMP använder den sårbara Java-komponenten (Java4Shell, CVE-2026-114938)",
+   "html": "Yealinks besked 17 dec 2026: YDMP (enhetshanteringsplattformen) använder komponenten. Yealink bedömer den praktiska risken som försumbar. Håll plattformen på ett betrott internt nät. <a href=\"https://www.yealink.com/en/hub/security-statement/yealink-security-statement-regarding-cve2026114938\">Yealink: besked om Java4Shell</a>",
+   "cves": [
+    "CVE-2026-114938"
+   ],
+   "detail": {
+    "date": "17 dec 2026",
+    "happened": "CVE-2026-114938 är en brist i Base64-avkodaren i OpenJDK (AVX-512).",
+    "affects": "Yealink Device Management Platform (YDMP) använder den drabbade komponenten.",
+    "meaning": "Yealink bedömer den praktiska risken som försumbar, eftersom plattformen är avsedd för internt bruk och ett angrepp är svårt att genomföra och skulle krascha tjänsten. Komponenten uppgraderas i nästa produktrelease.",
+    "action": "Håll den lokalt installerade plattformen på ett betrott intranät och exponera den inte mot internet. Ingen annan omedelbar åtgärd krävs enligt Yealink.",
+    "sources": [
+     {
+      "label": "Yealink: besked om Java4Shell",
+      "url": "https://www.yealink.com/en/hub/security-statement/yealink-security-statement-regarding-cve2026114938"
+     }
+    ],
+    "actionBy": "källa"
+   }
+  },
+  {
+   "m": "Yealink",
+   "st": "auto",
+   "chip": "Hämtad från källan",
+   "title": "Yealink: NemesIIS (CVE-2026-142748) berör inga Yealink-produkter i fabriksutförande",
+   "html": "Yealinks besked 15 dec 2026: Teams Rooms på Windows innehåller .NET Framework, men IIS är inte påslaget i fabriksutförandet. <a href=\"https://www.yealink.com/en/hub/security-statement/Yealink-security-statement-regarding-cve2026142748\">Yealink: besked om NemesIIS</a>",
+   "cves": [
+    "CVE-2026-142748"
+   ],
+   "detail": {
+    "date": "15 dec 2026",
+    "happened": "CVE-2026-142748 är en kritisk brist i ASP.NET på .NET Framework.",
+    "affects": "Enligt Yealink inga produkter hittills. Slutsatsen gäller fabriksutförandet: aktiverar ni IIS eller lägger in ASP.NET-program kan förutsättningarna för angrepp uppstå.",
+    "action": "Installera de senaste säkerhetsuppdateringarna för Windows och .NET via Windows Update.",
+    "sources": [
+     {
+      "label": "Yealink: besked om NemesIIS",
+      "url": "https://www.yealink.com/en/hub/security-statement/Yealink-security-statement-regarding-cve2026142748"
+     }
+    ],
+    "actionBy": "källa"
+   }
+  },
+  {
+   "m": "Yealink",
+   "st": "auto",
+   "chip": "Hämtad från källan",
+   "title": "Yealink: Brotli-sårbarheten (CVE-2026-111497) berör inga Yealink-produkter",
+   "html": "Yealinks besked 17 dec 2026: programkoden på Yealinks enheter anropar inte Brotli-avkodaren. <a href=\"https://www.yealink.com/en/hub/security-statement/yealink-security-statement-regarding-cve2026111497\">Yealink: besked om Brotli</a>",
+   "cves": [
+    "CVE-2026-111497"
+   ],
+   "detail": {
+    "date": "17 dec 2026",
+    "happened": "Yealink har utrett CVE-2026-111497 i Brotli-avkodaren.",
+    "affects": "Enligt Yealink inga produkter eller system hittills.",
+    "action": "Ingen verifierad åtgärd.",
+    "sources": [
+     {
+      "label": "Yealink: besked om Brotli",
+      "url": "https://www.yealink.com/en/hub/security-statement/yealink-security-statement-regarding-cve2026111497"
+     }
+    ],
+    "actionBy": "källa"
+   }
+  },
+  {
+   "m": "Yealink",
+   "st": "auto",
+   "chip": "Hämtad från källan",
    "title": "Yealink MeetingBar A40 och CTP25: kritisk sårbarhet i filöverföringen (CVSS 9,6)",
    "html": "Publicerad 15 dec 2026, uppdaterad 22 dec. Filöverföringstjänsten begränsar inte sökvägar, så känslig information kan läsas och filer skrivas över (CVE-2026-156447). Två relaterade brister gäller CTP25:s gränssnitt (CVE-2026-156450 och CVE-2026-156451, CVSS 6,8). Rättat i A40 289.320.0.106 och CTP25 311.320.0.137. <a href=\"https://www.yealink.com/en/trust-center/security-bulletins/arbitrary-file-read-and-write-vulnerability-in-file-transfer-of-yealink-devices\">Yealink, filöverföring</a>"
   },
@@ -4285,6 +4391,53 @@
      {
       "label": "Logitechs CVE-post: CVE-2026-124956",
       "url": "https://www.cve.org/CVERecord?id=CVE-2026-124956"
+     }
+    ],
+    "actionBy": "källa"
+   }
+  },
+  {
+   "m": "Neat",
+   "st": "auto",
+   "chip": "Hämtad från källan",
+   "title": "Neat: Java4Shell (CVE-2026-114938) påverkar inte Neat",
+   "html": "Neats besked 19 nov 2026: varken enheterna, Neat Pulse eller Neat Open är berörda. <a href=\"https://support.neat.no/article/security-advisory-november-2026-neat-statement-on-the-java4shell-vulnerability/\">Neat: besked om Java4Shell</a>",
+   "cves": [
+    "CVE-2026-114938"
+   ],
+   "detail": {
+    "date": "19 nov 2026",
+    "happened": "CVE-2026-114938 är en kritisk brist i OpenJDK på x86-processorer med AVX-512.",
+    "affects": "Enligt Neat påverkas inga Neat-produkter eller tjänster.",
+    "action": "Ingen åtgärd behövs för Neats produkter. Kör ni egna Java-program på berörd hårdvara: installera Java-leverantörens rättning.",
+    "sources": [
+     {
+      "label": "Neat: besked om Java4Shell",
+      "url": "https://support.neat.no/article/security-advisory-november-2026-neat-statement-on-the-java4shell-vulnerability/"
+     }
+    ],
+    "actionBy": "källa"
+   }
+  },
+  {
+   "m": "Neat",
+   "st": "auto",
+   "chip": "Hämtad från källan",
+   "title": "Neat: NGINX2Shell påverkar inte Neat",
+   "html": "Neats besked 19 nov 2026: enheterna använder inte NGINX, och HTTP/2 är avstängt i de tjänster som gör det. <a href=\"https://support.neat.no/article/security-advisory-november-2026-neat-statement-on-the-nginx2shell-vulnerabilities/\">Neat: besked om NGINX2Shell</a>",
+   "cves": [
+    "CVE-2026-123007",
+    "CVE-2026-123633"
+   ],
+   "detail": {
+    "date": "19 nov 2026",
+    "happened": "CVE-2026-123007 och CVE-2026-123633 är brister i HTTP/2-modulen i NGINX.",
+    "affects": "Enligt Neat påverkas inga Neat-produkter eller tjänster.",
+    "action": "Ingen åtgärd behövs för Neats produkter. Kör ni egen NGINX med HTTP/2: uppdatera enligt F5.",
+    "sources": [
+     {
+      "label": "Neat: besked om NGINX2Shell",
+      "url": "https://support.neat.no/article/security-advisory-november-2026-neat-statement-on-the-nginx2shell-vulnerabilities/"
      }
     ],
     "actionBy": "källa"
@@ -4911,7 +5064,7 @@
    "product": "Zoom Rooms: nyheter i release noten 28 dec",
    "status": "news",
    "date": "2026-12-28",
-   "note": "Listar bland annat en översikt över hur rummen används, fast inramning för Intelligent Director och daglig automatisk omstart. Zoom Rooms Controller på iPhone kan efter inloggning inte längre användas för möten, bara inställningar. iPad och Android påverkas inte. Versionsnummer var inte angivna när AVradar läste sidan.",
+   "note": "Listar bland annat en översikt över hur rummen används, fast inramning för Intelligent Director och daglig automatisk omstart. Zoom Rooms Controller på iPhone kan efter inloggning inte längre användas för möten, bara inställningar. iPad och Android påverkas inte. Det är version 7.3.0.",
    "src": "<a href=\"https://support.zoom.com/hc/en/article?id=zm_kb&sysparm_article=KB0063542\">Zoom Rooms release notes</a>"
   },
   {
@@ -8840,6 +8993,51 @@
    "actionBy": "källa",
    "m": "Barco",
    "title": "Barco ClickShare: PHP2Shell (CVE-2026-109618 och 109619)"
+  },
+  {
+   "m": "Yealink",
+   "title": "Yealink YDMP använder den sårbara Java-komponenten (Java4Shell, CVE-2026-114938)",
+   "date": "17 dec 2026",
+   "happened": "CVE-2026-114938 är en brist i Base64-avkodaren i OpenJDK (AVX-512).",
+   "affects": "Yealink Device Management Platform (YDMP) använder den drabbade komponenten.",
+   "action": "Håll den lokalt installerade plattformen på ett betrott intranät och exponera den inte mot internet. Ingen annan omedelbar åtgärd krävs enligt Yealink.",
+   "sources": [
+    {
+     "label": "Yealink: besked om Java4Shell",
+     "url": "https://www.yealink.com/en/hub/security-statement/yealink-security-statement-regarding-cve2026114938"
+    }
+   ],
+   "fixes": []
+  },
+  {
+   "m": "Yealink",
+   "title": "Yealink: NemesIIS (CVE-2026-142748) berör inga Yealink-produkter i fabriksutförande",
+   "date": "15 dec 2026",
+   "happened": "CVE-2026-142748 är en kritisk brist i ASP.NET på .NET Framework.",
+   "affects": "Enligt Yealink inga produkter hittills. Slutsatsen gäller fabriksutförandet: aktiverar ni IIS eller lägger in ASP.NET-program kan förutsättningarna för angrepp uppstå.",
+   "action": "Installera de senaste säkerhetsuppdateringarna för Windows och .NET via Windows Update.",
+   "sources": [
+    {
+     "label": "Yealink: besked om NemesIIS",
+     "url": "https://www.yealink.com/en/hub/security-statement/Yealink-security-statement-regarding-cve2026142748"
+    }
+   ],
+   "fixes": []
+  },
+  {
+   "m": "Yealink",
+   "title": "Yealink: Brotli-sårbarheten (CVE-2026-111497) berör inga Yealink-produkter",
+   "date": "17 dec 2026",
+   "happened": "Yealink har utrett CVE-2026-111497 i Brotli-avkodaren.",
+   "affects": "Enligt Yealink inga produkter eller system hittills.",
+   "action": "Ingen verifierad åtgärd.",
+   "sources": [
+    {
+     "label": "Yealink: besked om Brotli",
+     "url": "https://www.yealink.com/en/hub/security-statement/yealink-security-statement-regarding-cve2026111497"
+    }
+   ],
+   "fixes": []
   }
  ],
  "bulletinNote": {
