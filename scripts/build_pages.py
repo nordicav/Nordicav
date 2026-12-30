@@ -62,7 +62,7 @@ EN = {
     'Version inte läst för just den här produkten': 'Version not read for this particular product', 'Versionshistorik': 'Version history',
     'Listan är inte komplett: äldre versioner och produkter vi inte har läst saknas.': 'The list is not complete: older versions and products we have not read are missing.',
     '%s, tillagd i CISA:s lista över utnyttjade sårbarheter %s': '%s, added to CISA\'s list of exploited vulnerabilities %s', 'CISA KEV hämtad %s.': 'CISA KEV retrieved %s.',
-    'Nyheter från tillverkaren': 'News from the manufacturer', 'Utgående produkter': 'Discontinued products', 'End of Sale (EOS): produkten säljs inte längre. Det betyder inte automatiskt att supporten har upphört. End of Life (EOL): produktens livscykel är avslutad. Tillverkarens support och underhåll kan ha upphört. End of Support: supporten upphör eller har upphört.': 'End of Sale (EOS): the product is no longer sold. This does not automatically mean support has ended. End of Life (EOL): the product lifecycle has ended. The manufacturer’s support and maintenance may have ended. End of Support: support is ending or has ended.',
+    'Nyheter från tillverkaren': 'News from the manufacturer', 'Utgående produkter': 'Discontinued products', 'Ladda ner rättad firmware (direktlänk från Yealinks bulletin)': 'Download the fixed firmware (direct link from Yealink’s bulletin)', 'End of Sale (EOS): produkten säljs inte längre. Det betyder inte automatiskt att supporten har upphört. End of Life (EOL): produktens livscykel är avslutad. Tillverkarens support och underhåll kan ha upphört. End of Support: supporten upphör eller har upphört.': 'End of Sale (EOS): the product is no longer sold. This does not automatically mean support has ended. End of Life (EOL): the product lifecycle has ended. The manufacturer’s support and maintenance may have ended. End of Support: support is ending or has ended.',
     'Leverantörer av mötesrumsutrustning: firmware och release notes | AVradar': 'Meeting room equipment vendors: firmware and release notes | AVradar',
     'Alla leverantörer i AVradar: videobars, kameror, ljud, styrsystem, plattformar, rumsbokning och hanteringsverktyg, med senaste kända firmware.': 'All vendors in AVradar: video bars, cameras, audio, control systems, platforms, room booking and management tools, with the latest known firmware.',
     'Programvara': 'Software', '%s: versioner och produkter': '%s: versions and products', '%s versioner och release notes | AVradar': '%s versions and release notes | AVradar',
@@ -289,7 +289,7 @@ def foot():
 
 
 def conflict_box(c):
-    return '<div class="cfl"><b>%s</b>%s %s <a href="%s" rel="noopener">Bulletin</a></div>' % (_('Att se upp med'), esc(tr(c['text'])), esc(tr(c.get('extra', ''))), esc(c['url']))
+    return '<div class="cfl"><b>%s</b>%s %s <a href="%s" rel="noopener">Bulletin</a>%s</div>' % (_('Att se upp med'), esc(tr(c['text'])), esc(tr(c.get('extra', ''))), esc(c['url']), fix_link(c.get('fixed')))
 
 
 def jump_links(page):
@@ -451,13 +451,19 @@ def exact_source(p):
     return tr(p.get('src', ''))
 
 
+def fix_link(fixed):
+    """Direktlänk till den rättade filen, bara när bulletinen själv har den."""
+    u = next((a.get('download') for a in D.get('advisories', []) if a['fixed'] == fixed), None)
+    return '<span class="ln"><a href="%s" rel="noopener">%s</a></span>' % (esc(u), esc(_('Ladda ner rättad firmware (direktlänk från Yealinks bulletin)'))) if u else ''
+
+
 def affected_box(listed, fixed, extra=''):
     """Registrerad version som ligger före den version bulletinen anger som rättad. Firmwaredata ändras aldrig."""
     seen = any(fixed in x['text'] for x in D['releases'] if not x['text'].startswith('Avisering:'))
     note = '' if seen else '<span class="ln">%s</span>' % esc(_('AVradar har ännu inte verifierat %s i Yealinks publika firmwarekälla eller release notes.') % fixed)
     return ('<div class="aff"><b><span aria-hidden="true">🔴</span> %s</b><span class="ln">%s <strong>%s</strong></span><span class="ln">%s <strong>%s</strong></span>%s%s</div>') % (
         esc(_('Registrerad version berörs enligt Yealinks säkerhetsbulletin.')), esc(_('Registrerad firmware:')), esc(listed),
-        esc(_('Åtgärdad version enligt bulletin:')), esc(fixed), note, extra)
+        esc(_('Åtgärdad version enligt bulletin:')), esc(fixed), note + fix_link(fixed), extra)
 
 
 def warned(w):
