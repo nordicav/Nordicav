@@ -8,6 +8,7 @@ import json, os, re, html, datetime
 import sys
 import build_products
 import build_dates
+import pilot_yealink
 
 root = os.path.join(os.path.dirname(os.path.abspath(__file__)), '..')
 D = json.load(open(os.path.join(root, 'data.json'), encoding='utf-8'))
@@ -729,7 +730,10 @@ def vendor_page(k):
         o.append('</ul></div></section>')
     o.append(build_dates.vendor_section(sys.modules[__name__], k))
     o.append(foot())
-    return ''.join(o), bool(read), (latest['_d'] if latest else None), anynew, (tr(latest['ver']) if latest else '')
+    html = ''.join(o)
+    if k == 'Yealink':  # pilot: firmware först, detaljer hopfällda
+        html = pilot_yealink.build(sys.modules[__name__], html, checks, rows, prods)
+    return html, bool(read), (latest['_d'] if latest else None), anynew, (tr(latest['ver']) if latest else '')
 
 
 PRODUCT_PATHS = []
@@ -748,7 +752,7 @@ def build_lang(lang):
     for g, lst in D['vendors']:
         for k, _lab in lst:
             page, idx, dt, nw, ver = vendor_page(k)
-            page = jump_links(page)
+            page = page if k == 'Yealink' else jump_links(page)
             d = os.path.join(out, slug(k))
             os.makedirs(d, exist_ok=True)
             open(os.path.join(d, 'index.html'), 'w', encoding='utf-8').write(page)
