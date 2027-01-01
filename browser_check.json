@@ -1,6 +1,6 @@
 {
  "aver-vb350": {
-  "checked": "2026-12-30",
+  "checked": "2027-01-01",
   "ok": true,
   "lines": [
    "Software/Firmware",
@@ -47,7 +47,7 @@
   "added": []
  },
  "barco-minimum": {
-  "checked": "2026-12-30",
+  "checked": "2027-01-01",
   "ok": true,
   "lines": [
    "v4.3.0.54 11-08-2026 √ √",
@@ -66,7 +66,7 @@
   "added": []
  },
  "barco-security": {
-  "checked": "2026-12-30",
+  "checked": "2027-01-01",
   "ok": true,
   "lines": [
    "What ClickShare devices are affected by PHP vulnerabilities CVE-2026-109618 and CVE-2026-109619?",
@@ -77,7 +77,7 @@
   "added": []
  },
  "biamp-camera-controller": {
-  "checked": "2026-12-30",
+  "checked": "2027-01-01",
   "ok": true,
   "lines": [
    "1.11.1",
@@ -87,7 +87,7 @@
   "added": []
  },
  "biamp-parle": {
-  "checked": "2026-12-30",
+  "checked": "2027-01-01",
   "ok": true,
   "lines": [
    "1.10.1",
@@ -98,7 +98,7 @@
   "added": []
  },
  "biamp-tesira": {
-  "checked": "2026-12-30",
+  "checked": "2027-01-01",
   "ok": true,
   "lines": [
    "Tesira 5.8.0",
@@ -109,7 +109,7 @@
   "added": []
  },
  "clevertouch": {
-  "checked": "2026-12-30",
+  "checked": "2027-01-01",
   "ok": true,
   "lines": [
    "Clevertouch | IMPACT LUX | Firmware Release Notes - 06/01/2026",
@@ -121,7 +121,7 @@
   "added": []
  },
  "eptura-screens": {
-  "checked": "2026-12-30",
+  "checked": "2027-01-01",
   "ok": true,
   "lines": [
    "General availability: Rolled out in batches starting December 24, 2026",
@@ -134,7 +134,7 @@
   "added": []
  },
  "evoko-home": {
-  "checked": "2026-12-30",
+  "checked": "2027-01-01",
   "ok": true,
   "lines": [
    "2.9.1",
@@ -144,7 +144,7 @@
   "added": []
  },
  "evoko-naso": {
-  "checked": "2026-12-30",
+  "checked": "2027-01-01",
   "ok": true,
   "lines": [
    "4.0.116",
@@ -154,24 +154,16 @@
   "added": []
  },
  "extron-firmware": {
-  "checked": "2026-12-30",
+  "checked": "2027-01-01",
   "ok": true,
   "lines": [
    "22 Dec 2026 | UCS SR 501",
-   "22 Dec 2026 | UCS T 503",
-   "01 Dec 2026 | IPL EXP Power Series",
-   "01 Dec 2026 | IPL EXP I/O Series",
-   "01 Dec 2026 | IPCP Pro Q xi Series",
-   "01 Dec 2026 | IPCP Pro xi Series",
-   "01 Dec 2026 | TLI Pro 201",
-   "01 Dec 2026 | TLP Pro 1225, TLP Pro 1525, and TLP Pro 1725",
-   "01 Dec 2026 | TLP Pro 1230WTG",
-   "01 Dec 2026 | TLP Pro 1535T and TLP Pro 1535M"
+   "22 Dec 2026 | UCS T 503"
   ],
   "added": []
  },
  "extron-security": {
-  "checked": "2026-12-30",
+  "checked": "2027-01-01",
   "ok": true,
   "lines": [
    "PHP2Shell Vulnerabilities (CVE-2026-109618 and CVE-2026-109619)",
@@ -181,7 +173,7 @@
   "added": []
  },
  "extron-software": {
-  "checked": "2026-12-30",
+  "checked": "2027-01-01",
   "ok": true,
   "lines": [
    "09 Dec 2026 | PCS"
@@ -189,22 +181,25 @@
   "added": []
  },
  "lenovo-thinksmart": {
-  "checked": "2026-12-30",
+  "checked": "2027-01-01",
   "ok": true,
   "lines": [
    "DS542392 | v26.10.1.5 | 2026-12-01 | Lenovo ThinkSmart Management Service",
    "DS546666 | M2XKT2FA | 2026-04-28 | BIOS update for Windows 10 IoT (64-bit), Windows 11 IoT (64-bit) - ThinkSmart Hub Teams, T",
    "DS551423 | M4CKT23A | 2026-12-25 | BIOS update for Windows 10 IoT (64-bit) , Windows 11 IoT (64-bit) - ThinkSmart Core",
    "DS559879 | M4QKT20A | 2026-09-14 | Bios for Windows IoT 10 (64-bit) - ThinkSmart One/One Pro",
+   "DS568250 | v9.3.6.2 | 2026-03-11 | Firmware Updater Utility - ThinkSmart Bar 180",
+   "DS569839 | M5MKT0EA | 2026-12-11 | Bios - ThinkSmart Tiny Kit, ThinkSmart Tiny for Logi, ThinkSmart Tiny Kit for Partners",
    "DS572540 | M5JKT1CA | 2026-12-28 | Bios for Windows 11 IOT (64-bit) - Think Smart Core Gen 2 Series",
    "DS583679 | M6VKT0FA | 2026-12-11 | Bios for Windows 11 IOT (64-bit) - ThinkSmart Hub 3"
   ],
   "added": [
-   "DS583679 | M6VKT0FA | 2026-12-11 | Bios for Windows 11 IOT (64-bit) - ThinkSmart Hub 3"
+   "DS568250 | v9.3.6.2 | 2026-03-11 | Firmware Updater Utility - ThinkSmart Bar 180",
+   "DS569839 | M5MKT0EA | 2026-12-11 | Bios - ThinkSmart Tiny Kit, ThinkSmart Tiny for Logi, ThinkSmart Tiny Kit for Partners"
   ]
  },
  "poly-4x": {
-  "checked": "2026-12-30",
+  "checked": "2027-01-01",
   "ok": true,
   "lines": [
    "[Software] Studio G62 & Studio X32, Studio X52 and Studio X72 PolyOS 5.1.0",
@@ -217,7 +212,7 @@
   "added": []
  },
  "qsys-security": {
-  "checked": "2026-12-30",
+  "checked": "2027-01-01",
   "ok": true,
   "lines": [
    "https://insights.acuitybrands.com/psirt/hardcoded-authorization-secrets",
@@ -239,7 +234,7 @@
   "added": []
  },
  "jabra-vbs50": {
-  "checked": "2026-12-30",
+  "checked": "2027-01-01",
   "ok": true,
   "lines": [
    "7.13.0"
@@ -268,7 +263,7 @@
   "added": []
  },
  "barco-clickshare": {
-  "checked": "2026-12-30",
+  "checked": "2027-01-01",
   "ok": true,
   "lines": [
    "=== This release provides improved user experiences, increased flexibility, security, and additional features.=== === feature changes in the 2.27.3 release ==="
@@ -276,7 +271,7 @@
   "added": []
  },
  "biamp-sagevue": {
-  "checked": "2026-12-30",
+  "checked": "2027-01-01",
   "ok": true,
   "lines": [
    "2.4.2",
@@ -287,7 +282,7 @@
   "added": []
  },
  "biamp-workplace": {
-  "checked": "2026-12-30",
+  "checked": "2027-01-01",
   "ok": true,
   "lines": [
    "v5.6.0",
@@ -296,5 +291,11 @@
    "v5.2.0"
   ],
   "added": []
+ },
+ "vdx": {
+  "checked": "2027-01-01",
+  "ok": false,
+  "added": [],
+  "error": "Sidan har flyttat: medcom.dk leder nu till digitalsundheddanmark.dk"
  }
 }
