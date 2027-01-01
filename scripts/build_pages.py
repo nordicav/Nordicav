@@ -774,6 +774,8 @@ def build():
         if '<!--VLINKS-->' in s:
             s = re.sub(r'<!--VLINKS-->.*?<!--/VLINKS-->', lambda m: links, s, flags=re.S)
         open(ip, 'w', encoding='utf-8').write(s)
+        import build_start
+        build_start.build(root)
     print('Byggde %d leverantörssidor, %d indexerbara.' % (len(info), sum(1 for v in info.values() if v[0])))
     # testsidan Min utrustning: ett fel här får inte stoppa den vanliga uppdateringen (sidan visar då sitt äldre datum)
     try:

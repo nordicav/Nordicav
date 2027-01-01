@@ -28,6 +28,8 @@ jobs:
         run: python scripts/build_feed.py
       - name: Bygg leverantörssidor
         run: python scripts/build_pages.py
+      - name: Kontrollera förinläst startsida   # stoppar sparandet om den inte stämmer med data.json
+        run: python scripts/static_check.py
       - name: Bygg händelselista
         continue-on-error: true   # får inte stoppa den vanliga uppdateringen
         run: python scripts/build_events.py
