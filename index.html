@@ -179,9 +179,11 @@ th small{display:block;font-weight:400;color:var(--muted);font-size:12px}
 .ev .d{display:block}
 .vfx{display:none}
 .vpanel{background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:14px}
-.vpanel input[type=search]{width:100%;min-height:44px;padding:8px 12px;border:1px solid var(--line);border-radius:10px;background:var(--bg);color:var(--ink);font:inherit;margin-bottom:10px}
+#vsearch{display:block;width:100%;min-height:44px;padding:8px 12px;border:1px solid var(--line);border-radius:10px;background:var(--bg);color:var(--ink);font:inherit;margin-bottom:10px}
 .vpanel .pick{max-height:52vh;overflow:auto;margin-top:0;grid-template-columns:1fr}
 .vpanel .vdone{margin-top:12px;width:100%}
+#vsearch{margin-bottom:10px}
+#vf button[aria-pressed="true"]:not([data-f="alla"]):not([data-f="min"])::after{content:"×";content:"×" / "";margin-left:7px;opacity:.85}
 .vlinks .vlist{columns:2 180px;column-gap:24px;list-style:none;margin:10px 0 0;padding:0}
 .vlinks .vlist li{padding:3px 0;break-inside:avoid}
 .vl{font-size:12px;display:inline-block;margin-top:4px}
@@ -336,8 +338,8 @@ h1{font-size:23px;line-height:1.2}
     </div>
     <div class="q"><input type="search" id="q" placeholder="Sök produkt, version eller CVE" aria-label="Sök"><button type="button" class="tb" id="dgb">Veckosammanfattning</button></div>
     <div class="filters" id="vf" role="group" aria-label="Filtrera på tillverkare"></div>
-    <div class="vfx"><p class="minev"><b><span>Mina leverantörer</span><span id="mine-n"></span></b><span id="mine-s">Välj vilka leverantörer du vill följa.</span></p><button type="button" class="tb" id="vfx" aria-expanded="false" aria-controls="vpanel">Välj leverantörer</button></div>
-    <div class="vpanel" id="vpanel" hidden><input type="search" id="vsearch" placeholder="Sök leverantör" aria-label="Sök leverantör"><div id="mp" class="pick"></div><button type="button" class="tb vdone" id="vdone">Klar</button></div>
+    <div class="vfx"><p class="minev"><b><span>Mina leverantörer</span><span id="mine-n"></span></b><span id="mine-s">Välj vilka leverantörer du vill följa.</span></p><input type="search" id="vsearch" placeholder="Sök leverantör" aria-label="Sök leverantör" autocomplete="off"><button type="button" class="tb" id="vfx" aria-expanded="false" aria-controls="vpanel">Välj leverantörer</button></div>
+    <div class="vpanel" id="vpanel" hidden><div id="mp" class="pick"></div><button type="button" class="tb vdone" id="vdone">Klar</button></div>
     <div id="dgw" hidden><textarea id="dg" readonly aria-label="Veckosammanfattning"></textarea><div class="tools"><button type="button" class="tb" id="dgc">Kopiera</button></div></div>
   </section>
 
@@ -845,10 +847,15 @@ window.AVI={lang:'sv',m:null,ready:null};
       autoOpen=false;
     }
     (function(){var x=document.getElementById('vfx'),pn=document.getElementById('vpanel'),se=document.getElementById('vsearch');
-      function open(o){pn.hidden=!o;x.setAttribute('aria-expanded',o?'true':'false');if(o)se.focus()}
+      function filt(){var q=se.value.trim().toLowerCase();Array.prototype.forEach.call(mp.children,function(d){var any=false;Array.prototype.forEach.call(d.querySelectorAll('label'),function(l){var m=!q||l.textContent.toLowerCase().indexOf(q)>-1;l.hidden=!m;if(m)any=true});d.hidden=!any})}
+      function open(o){pn.hidden=!o;x.setAttribute('aria-expanded',o?'true':'false');if(o)se.focus();else{se.value='';filt()}}
+      se.addEventListener('focus',function(){if(pn.hidden)open(true)});
+      se.addEventListener('click',function(){if(pn.hidden)open(true)});
+      se.addEventListener('keydown',function(e){if(e.key==='Escape')open(false)});
+      mp.addEventListener('change',function(){if(se.value){se.value='';filt()}});
       x.addEventListener('click',function(){open(pn.hidden)});
       document.getElementById('vdone').addEventListener('click',function(){open(false);x.focus()});
-      se.addEventListener('input',function(){var q=se.value.trim().toLowerCase();Array.prototype.forEach.call(mp.children,function(d){var any=false;Array.prototype.forEach.call(d.querySelectorAll('label'),function(l){var m=!q||l.textContent.toLowerCase().indexOf(q)>-1;l.hidden=!m;if(m)any=true});d.hidden=!any})});
+      se.addEventListener('input',function(){if(pn.hidden)open(true);filt()});
       window.vfxCount=function(){x.textContent=mine.length?'Ändra urval':'Välj leverantörer'};window.vfxCount()})();
     buildBar();buildMine();buildIse();
     sv('radar.seen',D.updated);
