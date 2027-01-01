@@ -2,7 +2,14 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
 <title>AVradar mötesrum: alla släpp</title>
 <id>tag:radar,2026:releases</id>
-<updated>2026-12-31T00:00:00Z</updated>
+<updated>2027-01-01T00:00:00Z</updated>
+<entry>
+<title>Kramer: KDS-17EN-SW2-WP 2.4.15</title>
+<id>tag:radar,2026:Kramer:KDS-17EN-SW2-WP 2.4.15:2026-12-30</id>
+<updated>2026-12-30T00:00:00Z</updated>
+<link href="https://k.kramerav.com/support/downloads.asp"/>
+<summary>30 dec 2026. Automatiskt hämtad.</summary>
+</entry>
 <entry>
 <title>Shure: IntelliMix Bar Pro Kit 1.6.0</title>
 <id>tag:radar,2026:Shure:IntelliMix Bar Pro Kit 1.6.0:2026-12-29</id>

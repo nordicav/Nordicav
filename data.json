@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31",
+ "updated": "2027-01-01",
  "vendors": [
   [
    "Hårdvara",
@@ -648,15 +648,15 @@
    "date": "28 dec 2026",
    "dateNote": "",
    "st": "auto",
-   "src": "<a href=\"https://smartsupport.lenovo.com/se/sv/products/smart/smart-collaboration/thinksmart-core-gen-2-teams/downloads/ds572540\">Lenovo, Core Gen 2</a>, <a href=\"https://smartsupport.lenovo.com/se/sv/products/smart/smart-collaboration/thinksmart-hub-3/downloads/ds583679\">Hub 3</a>, <a href=\"https://smartsupport.lenovo.com/se/sv/products/smart/smart-collaboration/thinksmart-tiny-kit/downloads/ds569839\">Tiny Kit</a>, <a href=\"https://download.lenovo.com/consumer/iot/m5jjy1cusa.html\">Readme Core Gen 2</a>, <a href=\"https://download.lenovo.com/consumer/iot/m6vj90fusa.html\">Readme Hub 3</a>, <a href=\"https://download.lenovo.com/consumer/iot/m4cj923usa.html\">Readme Core</a>",
+   "src": "<a href=\"https://smartsupport.lenovo.com/se/sv/products/smart/smart-collaboration/thinksmart-core-gen-2-teams/downloads/ds572540\">Lenovo, Core Gen 2</a>, <a href=\"https://smartsupport.lenovo.com/se/sv/products/smart/smart-collaboration/thinksmart-hub-3/downloads/ds583679\">Hub 3</a>, <a href=\"https://smartsupport.lenovo.com/se/sv/products/smart/smart-collaboration/thinksmart-tiny-kit/downloads/ds569839\">Tiny Kit</a>, <a href=\"https://download.lenovo.com/consumer/iot/m5jjy1cusa.html\">Readme Core Gen 2</a>, <a href=\"https://download.lenovo.com/consumer/iot/m6vj90fusa.html\">Readme Hub 3</a>, <a href=\"https://download.lenovo.com/consumer/iot/m4cj923usa.html\">Readme Core</a>, <a href=\"https://download.lenovo.com/consumer/iot/m5mj90eusa.html\">Readme Tiny Kit</a>",
    "sum": [
     [
      "sak",
-     "Core Gen 2, BIOS 1.28 (M5JKT1CA, 28 dec): säkerhetsförbättring för LEN-228464, LEN-231054 och LEN-231055. Nytt stöd för MIPI-firmware via Windows Firmware Update."
+     "Core Gen 2, BIOS 1.28 (M5JKT1CA, 28 dec): säkerhetsförbättring för LEN-228464, LEN-231054 och LEN-231055. Nytt stöd för MIPI-firmware via Windows Firmware Update. Tiny Kit, BIOS 1.14 (M5MKT0EA): säkerhetsförbättring för CVE-2026-97631 och CVE-2026-90483."
     ],
     [
      "fix",
-     "Hub 3, BIOS 1.15: bättre pekrespons i BIOS och rättningar för bland annat SSD-radering och USB-portar. Tiny Kits release note är inte läst."
+     "Hub 3, BIOS 1.15: bättre pekrespons i BIOS och rättningar för bland annat SSD-radering och USB-portar."
     ],
     [
      "sak",
@@ -2221,6 +2221,14 @@
   }
  ],
  "releases": [
+  {
+   "m": "Kramer",
+   "text": "KDS-17EN-SW2-WP 2.4.15",
+   "sort": "2026-12-30",
+   "date": "30 dec 2026",
+   "st": "auto",
+   "url": "https://k.kramerav.com/support/downloads.asp"
+  },
   {
    "m": "Shure",
    "text": "IntelliMix Bar Pro Kit 1.6.0",
@@ -3801,6 +3809,27 @@
     ],
     "actionBy": "avradar",
     "meaning": "BIOS 1.35 innehåller säkerhetsrättningar för ThinkSmart Core. Allvarlighetsgraden har vi inte kontrollerat."
+   }
+  },
+  {
+   "m": "Lenovo",
+   "st": "auto",
+   "chip": "Hämtad från källan",
+   "title": "Lenovo ThinkSmart Tiny Kit: BIOS 1.14 med säkerhetsrättningar",
+   "html": "BIOS 1.14 (M5MKT0EA) anger en förbättring mot CVE-2026-97631 och CVE-2026-90483. <a href=\"https://download.lenovo.com/consumer/iot/m5mj90eusa.html\" rel=\"noopener\">Lenovos readme</a>",
+   "detail": {
+    "date": "9 nov 2026",
+    "happened": "Lenovo har släppt BIOS 1.14 (M5MKT0EA) för ThinkSmart Tiny Kit. Readme-filen anger en förbättring mot säkerhetssårbarheterna CVE-2026-97631 och CVE-2026-90483. Readme anger utgivningsdatum 9 nov 2026, nedladdningslistan 11 dec 2026.",
+    "affects": "ThinkSmart Tiny Kit. Readme-filen anger inte vilka äldre BIOS-versioner som är sårbara.",
+    "action": "Uppdatera ThinkSmart Tiny Kit till BIOS 1.14 (M5MKT0EA) för att få säkerhetsrättningen.",
+    "sources": [
+     {
+      "label": "Lenovo: readme för ThinkSmart Tiny Kit BIOS",
+      "url": "https://download.lenovo.com/consumer/iot/m5mj90eusa.html"
+     }
+    ],
+    "actionBy": "avradar",
+    "meaning": "BIOS 1.14 innehåller en säkerhetsrättning för ThinkSmart Tiny Kit. Allvarlighetsgraden har vi inte kontrollerat."
    }
   },
   {
@@ -7237,11 +7266,11 @@
    "src": "<a href=\"https://help.qsys.com/Content/Q-Sys_Designer/QDS_Release_Notes.htm\">Q-SYS release notes</a>"
   },
   {
-   "name": "KDS-17EN, KDS-17EN-SW2, KDS-17DEC och KDS-17-LITE",
+   "name": "KDS-17EN, KDS-17EN-SW2, KDS-17EN-SW2-WP, KDS-17DEC och KDS-17-LITE",
    "kind": "AV över IP",
    "stream": "kramer-av",
    "ver": "2.4.15",
-   "date": "20 till 22 dec 2026",
+   "date": "20 till 30 dec 2026",
    "m": "Kramer",
    "src": "<a href=\"https://k.kramerav.com/support/downloads.asp\">Kramer nedladdningar</a>"
   },
