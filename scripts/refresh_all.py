@@ -134,11 +134,11 @@ SOURCES += [
 
 # Säker video, offentlig sektor och vård.
 NHN = 'https://www.nhn.no/tjenester/video'
-VDX = 'https://medcom.dk/systemforvaltning/videoknudepunktet-vdx/'
+VDX = 'https://www.digitalsundheddanmark.dk/infrastruktur-og-sikkerhed/videoknudepunktet/'
 SOURCES += [
  ('nhn-video', 'Norsk Helsenett', NHN, lines(r'/\S/', 40, 4, 'main h1, main h2, main h3, main p')),
  ('nhn-join', 'Norsk Helsenett', NHN + '/for-fastleger/virtuelle-moterom-join.nhn.no-til-fastleger-og-avtalespesialister-utfases', lines(r'/\S/', 30, 4, 'main h1, main h2, main h3, main p')),
- ('vdx', 'MedCom VDX', VDX, lines(r'/\S/', 50, 4, '.entry-content h2, .entry-content h3, .entry-content p, .entry-content li')),
+ ('vdx', 'MedCom VDX', VDX, lines(r'/\S/', 50, 4, 'main h1, main h2, main h3, main p, main li')),
  ('visio-releases', 'Visio', 'https://github.com/suitenumerique/meet/releases',
   "(async()=>{const x=await fetch('/suitenumerique/meet/releases.atom').then(r=>{if(!r.ok)throw new Error('HTTP '+r.status);return r.text()});const d=new DOMParser().parseFromString(x,'text/xml');return [...d.querySelectorAll('entry')].slice(0,5).map(e=>e.querySelector('updated').textContent.slice(0,10)+' | '+e.querySelector('title').textContent.trim()).join('\\n')})()"),
  ('opentalk', 'OpenTalk', 'https://docs.opentalk.eu/releases/',

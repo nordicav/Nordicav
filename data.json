@@ -2058,7 +2058,7 @@
    "date": "–",
    "dateNote": "",
    "st": "warn",
-   "src": "<a href=\"https://medcom.dk/systemforvaltning/videoknudepunktet-vdx/\">MedCom, Videoknudepunktet</a>, <a href=\"https://medcom.dk/systemforvaltning/videoknudepunktet-vdx/infrastruktur/\">infrastruktur</a>",
+   "src": "<a href=\"https://www.digitalsundheddanmark.dk/infrastruktur-og-sikkerhed/videoknudepunktet/\">Digital Sundhed Danmark, Videoknudepunktet</a>",
    "sum": null,
    "reviewed": false,
    "nover": true
@@ -3816,20 +3816,31 @@
    "st": "auto",
    "chip": "Hämtad från källan",
    "title": "Lenovo ThinkSmart Tiny Kit: BIOS 1.14 med säkerhetsrättningar",
-   "html": "BIOS 1.14 (M5MKT0EA) anger en förbättring mot CVE-2026-97631 och CVE-2026-90483. <a href=\"https://download.lenovo.com/consumer/iot/m5mj90eusa.html\" rel=\"noopener\">Lenovos readme</a>",
+   "html": "BIOS 1.14 (M5MKT0EA) anger en förbättring mot CVE-2026-97631 och CVE-2026-90483. <a href=\"https://download.lenovo.com/consumer/iot/m5mj90eusa.html\" rel=\"noopener\">Lenovos readme</a>. CVSS 4.0: 9,5 (kritisk) för CVE-2026-97631 – enligt <a href=\"https://app.opencve.io/cve/CVE-2026-97631\" rel=\"noopener\">OpenCVE</a> (extern källa, inte Lenovo).",
    "detail": {
     "date": "9 nov 2026",
     "happened": "Lenovo har släppt BIOS 1.14 (M5MKT0EA) för ThinkSmart Tiny Kit. Readme-filen anger en förbättring mot säkerhetssårbarheterna CVE-2026-97631 och CVE-2026-90483. Readme anger utgivningsdatum 9 nov 2026, nedladdningslistan 11 dec 2026.",
     "affects": "ThinkSmart Tiny Kit. Readme-filen anger inte vilka äldre BIOS-versioner som är sårbara.",
     "action": "Uppdatera ThinkSmart Tiny Kit till BIOS 1.14 (M5MKT0EA) för att få säkerhetsrättningen.",
+    "external": [
+     {
+      "label": "Allvarlighetsgrad",
+      "text": "CVSS 4.0: 9,5 (kritisk) – enligt OpenCVE. Gäller CVE-2026-97631. Värdet kommer inte från Lenovo. För CVE-2026-90483 har vi inte kontrollerat allvarlighetsgraden."
+     }
+    ],
     "sources": [
      {
       "label": "Lenovo: readme för ThinkSmart Tiny Kit BIOS",
       "url": "https://download.lenovo.com/consumer/iot/m5mj90eusa.html"
+     },
+     {
+      "label": "OpenCVE: CVE-2026-97631",
+      "url": "https://app.opencve.io/cve/CVE-2026-97631",
+      "type": "extern"
      }
     ],
     "actionBy": "avradar",
-    "meaning": "BIOS 1.14 innehåller en säkerhetsrättning för ThinkSmart Tiny Kit. Allvarlighetsgraden har vi inte kontrollerat."
+    "meaning": "BIOS 1.14 innehåller en säkerhetsrättning för ThinkSmart Tiny Kit."
    }
   },
   {

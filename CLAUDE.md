@@ -18,6 +18,12 @@ Gäller all data och all text, även det som skrivs av AI och nattliga jobb.
 - Gäller en rättning flera versionsserier anges alla, inte bara en.
 - En release note kan visa att en produkt fått en säkerhetsfix, men den bevisar inte att produkten är listad som berörd i CVE-posten. Håll isär de två. Nämner bara release noten produkten skriver vi det, och om en äldre version är berörd är ”Kan inte avgöras” tills CVE-posten eller en annan tydlig uppgift från tillverkaren kopplar dem.
 
+## Källtyper (ägaren 1 jan 2027)
+- Tillverkarens egna sidor är primärkälla. Bara de får stå som "enligt källan" i Vad har hänt, Berör och Åtgärd för en tillverkarpost.
+- Externa källor (till exempel OpenCVE och NVD) får användas när de tillför något, men anges alltid som externa och presenteras aldrig som tillverkarens uppgift. Uppgiften står i `detail.external` (label, text) och källan i `sources` efter tillverkarens, med `"type": "extern"`.
+- CISA KEV hålls isär från båda (`"type": "cisa-kev"`). Övriga: `"cisa"` och `"cve"` (CVE-registret). Varje källa som inte är tillverkarens egen ska ha `type`.
+- Skriv vem värdet kommer från, till exempel "CVSS 4.0: 9,5 (kritisk) – enligt OpenCVE".
+
 ## Leverantörsmallen (Cisco är referens)
 Vad har hänt, Berör, Vad betyder det, Åtgärd, Källa (fältet `detail` i data.json).
 Mallen gäller alla leverantörssidor. Skriv `detail` först när källorna är lästa.

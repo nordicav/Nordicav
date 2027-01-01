@@ -588,6 +588,9 @@ window.AVI={lang:'sv',m:null,ready:null};
       a.appendChild(p);maBlocks(o,a);nt.appendChild(a);
     });
 
+    /* källor som inte är tillverkarens egna märks ut (samma regel som i scripts/build_pages.py) */
+    function srcTag(a,s){var u=s.url||'',k=s.type||(/^https:\/\/(www\.)?cisa\.gov\/known-exploited/.test(u)?'cisa-kev':/^https:\/\/(www\.)?cisa\.gov\//.test(u)?'cisa':/^https:\/\/(www\.cve\.org|cveawg\.mitre\.org)\//.test(u)?'cve':/^https:\/\/(nvd\.nist\.gov|app\.opencve\.io)\//.test(u)?'extern':'');
+      var t={'cisa-kev':'CISA KEV',cisa:'CISA',cve:AVI.t('CVE-registret'),extern:AVI.t('extern källa')}[k];a.appendChild(document.createTextNode(s.label));if(t){var f=document.createDocumentFragment();f.appendChild(a);f.appendChild(document.createTextNode(' ('+t+')'));return f}return a}
     /* viktigast att känna till: handplockat urval, varje post har egen källa */
     var keyAll=false,keyw=document.getElementById('keyw'),keyl=document.getElementById('keyl'),keyBtn=document.getElementById('keymore');
     (D.key||[]).forEach(function(o){
@@ -599,12 +602,12 @@ window.AVI={lang:'sv',m:null,ready:null};
         bx.appendChild(el('h4',null,'Åtgärd'));bx.appendChild(el('p',null,c.action));
         if(c.effects){bx.appendChild(el('h4',null,'Vad kan hända?'));var ul=el('ul','fx');c.effects.forEach(function(x){var i=el('li');i.appendChild(el('b',null,x[0]));i.appendChild(document.createTextNode(': '));i.appendChild(el('span',null,x[1]));ul.appendChild(i)});bx.appendChild(ul)}
         if(c.note){var w=el('div','srcnote');w.appendChild(el('b',null,'Viktig källanmärkning'));w.appendChild(el('p',null,c.note));bx.appendChild(w)}
-        var sp=el('p');sp.appendChild(el('span',null,'Källa'));sp.appendChild(document.createTextNode(': '));o.sources.forEach(function(x,n){if(n)sp.appendChild(document.createTextNode(' · '));var l=el('a',null,x.label);l.href=x.url;l.rel='noopener';sp.appendChild(l)});bx.appendChild(sp);
+        var sp=el('p');sp.appendChild(el('span',null,'Källa'));sp.appendChild(document.createTextNode(': '));o.sources.forEach(function(x,n){if(n)sp.appendChild(document.createTextNode(' · '));var l=el('a');l.href=x.url;l.rel='noopener';sp.appendChild(srcTag(l,x))});bx.appendChild(sp);
         dt.appendChild(bx);li.appendChild(dt);keyl.appendChild(li);return}
       [['Vad har hänt?',o.happened,'Okänt'],['Berör',o.affects,'Okänt'],['Vad betyder det?',o.meaning,'Ingen bedömning'],['Åtgärd',o.action,'Ingen verifierad åtgärd']].forEach(function(x){
         dl.appendChild(el('dt',null,x[0]));dl.appendChild(el('dd',x[1]?null:'no',x[1]||x[2]))});
       dl.appendChild(el('dt',null,'Källa'));var dd=el('dd');
-      o.sources.forEach(function(s,n){if(n)dd.appendChild(document.createTextNode(', '));var a=el('a',null,s.label);a.href=s.url;a.rel='noopener';dd.appendChild(a)});
+      o.sources.forEach(function(s,n){if(n)dd.appendChild(document.createTextNode(', '));var a=el('a');a.href=s.url;a.rel='noopener';dd.appendChild(srcTag(a,s))});
       dl.appendChild(dd);dt.appendChild(dl);li.appendChild(dt);keyl.appendChild(li);
     });
     keyw.hidden=!(D.key||[]).length;
@@ -630,7 +633,7 @@ window.AVI={lang:'sv',m:null,ready:null};
         var d=el('details');d.appendChild(el('summary',null,'Berör och åtgärd'));
         [['Berör',o.affects||AVI.t('Okänt')],['Åtgärd',o.action],['Notera',o.card.note]].forEach(function(x){if(!x[1])return;var p=el('p');p.appendChild(el('strong',null,x[0]));p.appendChild(document.createTextNode(': '));p.appendChild(document.createTextNode(x[1]));d.appendChild(p)});
         li.appendChild(d);var src=el('p','src');src.appendChild(el('span',null,'Källa:'));src.appendChild(document.createTextNode(' '));
-        o.sources.forEach(function(x,n){if(n)src.appendChild(document.createTextNode(' · '));var a=el('a',null,x.label);a.href=x.url;a.rel='noopener';src.appendChild(a)});
+        o.sources.forEach(function(x,n){if(n)src.appendChild(document.createTextNode(' · '));var a=el('a');a.href=x.url;a.rel='noopener';src.appendChild(srcTag(a,x))});
         li.appendChild(src);l.appendChild(li)})}
 
     /* säkerhet */

@@ -76,7 +76,7 @@ Utöver listan hämtar egna skript: CISA KEV, Shure, Yealink och Newline.
 | Jabra | jabra-panacast50 | https://www.jabra.com/support/release-notes/release-note-jabra-panacast-50 |
 | Norsk Helsenett | nhn-video | https://www.nhn.no/tjenester/video |
 | Norsk Helsenett | nhn-join | https://www.nhn.no/tjenester/video/for-fastleger/virtuelle-moterom-join.nhn.no-til-fastleger-og-avtalespesialister-utfases |
-| MedCom VDX | vdx | https://medcom.dk/systemforvaltning/videoknudepunktet-vdx/ |
+| MedCom VDX | vdx | https://www.digitalsundheddanmark.dk/infrastruktur-og-sikkerhed/videoknudepunktet/ |
 | Visio | visio-releases | https://github.com/suitenumerique/meet/releases |
 | OpenTalk | opentalk | https://docs.opentalk.eu/releases/ |
 | alfaview | alfaview | https://support.alfaview.com/en/release-notes/ |

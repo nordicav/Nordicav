@@ -78,7 +78,7 @@ EN = {
     'AVradar har ännu inte verifierat %s hos Samsung.': 'AVradar has not yet verified %s with Samsung.',
     'Senaste Windows-version: <b>%s</b>%s. AVradar har läst %d av %d spår för %s. %s': 'Latest Windows version: <b>%s</b>%s. AVradar has read %d of %d release tracks for %s. %s',
     '%s: senaste Windows-version %s%s. Produkter, firmware, release notes, säkerhetsläge och nyheter samlade för tekniker.': '%s: latest Windows version %s%s. Products, firmware, release notes, security status and news collected for technicians.', 'Registrerad version berörs enligt Yealinks säkerhetsbulletin.': "The recorded version is affected according to Yealink's security bulletin.",
-    'Registrerad firmware:': 'Recorded firmware:', 'Åtgärdad version enligt bulletin:': 'Fixed version per bulletin:', 'Berörs enligt Yealinks säkerhetsbulletin': "Affected per Yealink's security bulletin",
+    'extern källa': 'external source', 'CVE-registret': 'CVE registry', 'Registrerad firmware:': 'Recorded firmware:', 'Åtgärdad version enligt bulletin:': 'Fixed version per bulletin:', 'Berörs enligt Yealinks säkerhetsbulletin': "Affected per Yealink's security bulletin",
     'AVradar har ännu inte verifierat %s i Yealinks publika firmwarekälla eller release notes.': "AVradar has not yet verified %s in Yealink's public firmware source or release notes.",
     'Uppgifterna är inte tillräckligt samstämmiga för att vi ska ersätta firmwareversionen automatiskt.': 'The information is not consistent enough for us to replace the firmware version automatically.', 'Yealinks firmwaresida': 'Yealink firmware page', 'Yealinks release note': 'Yealink release note', 'Nej, källorna är inte samstämmiga': 'No, the sources do not agree', 'Går versionerna ihop?': 'Do the versions agree?', 'Går bulletiner och firmware ihop?': 'Do the bulletins and firmware agree?',
     'Berört enligt bulletin': 'Affected per bulletin', 'Fixad enligt bulletin': 'Fixed per bulletin', 'Registrerad i AVradar': 'Recorded in AVradar', 'Aviseringar från tillverkaren': 'Notices from the manufacturer',
@@ -381,6 +381,21 @@ def coverage(k):
 # leverantörer som testar den nya mallen (händelser med fakta och bedömning åtskilda, sammanslagen historik)
 
 
+def source_kind(s):
+    """Märkning för källor som inte är tillverkarens egna. Fältet type i data går före adressen."""
+    u = s.get('url', '')
+    kind = s.get('type') or ('cisa-kev' if re.match(r'https://(www\.)?cisa\.gov/known-exploited', u) else
+                             'cisa' if re.match(r'https://(www\.)?cisa\.gov/', u) else
+                             'cve' if re.match(r'https://(www\.cve\.org|cveawg\.mitre\.org)/', u) else
+                             'extern' if re.match(r'https://(nvd\.nist\.gov|app\.opencve\.io)/', u) else '')
+    return {'cisa-kev': 'CISA KEV', 'cisa': 'CISA', 'cve': _('CVE-registret'), 'extern': _('extern källa')}.get(kind, '')
+
+
+def source_link(s):
+    tag = source_kind(s)
+    return '<a href="%s" rel="noopener">%s</a>%s' % (esc(s['url']), esc(tr(s['label'])), ' (%s)' % esc(tag) if tag else '')
+
+
 def event(title, d):
     """En händelse. Regel (CLAUDE.md): hellre tomt än fel. Saknas underlag skrivs det ut, inget gissas."""
     if not d.get('sources'):
@@ -391,15 +406,17 @@ def event(title, d):
         small = '<small>%s</small>' % who if text else ''
         value = esc(tr(text)) if text else '<span class="empty">%s</span>' % missing
         return '<dt%s>%s%s</dt><dd%s>%s</dd>' % (c, label, small, c, value)
-    src = ', '.join('<a href="%s" rel="noopener">%s</a>' % (esc(s['url']), esc(tr(s['label']))) for s in d['sources'])
+    src = ', '.join(source_link(s) for s in d['sources'])
+    # uppgifter från andra än tillverkaren står på egna rader
+    ext = ''.join('<dt>%s<small>%s</small></dt><dd>%s</dd>' % (esc(tr(e['label'])), esc(_('extern källa')), esc(tr(e['text']))) for e in d.get('external', []))
     judged = bool(d.get('meaning')) and d.get('actionBy') != 'källa'
-    return '<li><b>%s</b>%s<dl class="ev">%s%s%s%s<dt>%s</dt><dd>%s</dd></dl></li>' % (
+    return '<li><b>%s</b>%s<dl class="ev">%s%s%s%s%s<dt>%s</dt><dd>%s</dd></dl></li>' % (
         esc(tr(title)), ('<span class="small">%s</span>' % esc(tr(d['date']))) if d.get('date') else '',
         row(_('Vad har hänt?'), _('enligt källan'), d.get('happened'), _('Okänt')),
         row(_('Berör'), _('enligt källan'), d.get('affects'), _('Okänt')),
         row(_('Vad betyder det?'), _('AVradars bedömning'), d.get('meaning'), _('Ingen bedömning'), True),
         row(_('Åtgärd'), _('AVradars förslag') if judged else _('enligt källan'), d.get('action'), _('Ingen verifierad åtgärd'), judged),
-        _('Källa'), src)
+        ext, _('Källa'), src)
 
 
 def history(rels, prev):
