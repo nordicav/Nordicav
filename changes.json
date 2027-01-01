@@ -1,28 +1,13 @@
 {
- "date": "2026-12-31",
+ "date": "2027-01-01",
  "checked": 86,
  "changes": [
   {
-   "key": "kramer-latest",
-   "vendor": "Kramer",
-   "url": "https://k.kramerav.com/support/downloads.asp",
-   "added": [
-    "12/30/2026 KDS-17EN-SW2-WP Version: 2.4.15"
-   ],
-   "removed": [
-    "12/22/2026 KDS-17-LITE Version: 2.4.15"
-   ]
-  },
-  {
-   "key": "zoom-controller",
-   "vendor": "Zoom",
-   "url": "https://developers.zoom.us/changelog/zoom-rooms-controller/",
-   "added": [
-    "Version 7.3.0"
-   ],
-   "removed": [
-    "Version 7.1.0"
-   ]
+   "key": "poly-security",
+   "vendor": "Poly",
+   "url": "https://support.hp.com/us-en/security-bulletins",
+   "added": [],
+   "removed": []
   }
  ],
  "unreadable": {
@@ -46,6 +31,6 @@
   "eptura-screens": "HTTP 403 (bot-kontroll eller blockering)",
   "clevertouch": "HTTP 403 (bot-kontroll eller blockering)",
   "barco-minimum": "HTTP 403 (bot-kontroll eller blockering)",
-  "vdx": "Page.goto: Timeout 60000ms exceeded.\nCall log:\n  - navigating to \"https://medcom.dk/systemforvaltning/videoknudepunktet-vdx/\", waiting until \"domcontentloaded\"\n"
+  "vdx": "tomt svar"
  }
 }

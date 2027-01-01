@@ -1,7 +1,17 @@
 {
  "vertical": "av",
- "updated": "2026-12-31",
+ "updated": "2027-01-01",
  "events": [
+  {
+   "id": "8a4d03fa8087",
+   "type": "firmware",
+   "vendor_id": "kramer",
+   "product_ids": [],
+   "date": "2026-12-30",
+   "title": "KDS-17EN-SW2-WP 2.4.15",
+   "url": "https://k.kramerav.com/support/downloads.asp",
+   "check": "source"
+  },
   {
    "id": "715ba6f0acc9",
    "type": "firmware",
@@ -2624,6 +2634,16 @@
    "date": null,
    "title": "Yealink UVC40 E2: avlyssning möjlig efter fysisk åtkomst (CVSS 6,1)",
    "url": "https://www.yealink.com/en/trust-center/security-bulletins/yealink-uvc40-e2-physical-access-via-usb-interface-allows-extraction-of-sensitive-data-and-root-privilege-acquisition",
+   "check": "source"
+  },
+  {
+   "id": "7a5c043dc191",
+   "type": "security",
+   "vendor_id": "lenovo",
+   "product_ids": [],
+   "date": null,
+   "title": "Lenovo ThinkSmart Tiny Kit: BIOS 1.14 med säkerhetsrättningar",
+   "url": "https://download.lenovo.com/consumer/iot/m5mj90eusa.html",
    "check": "source"
   },
   {

@@ -1,9 +1,9 @@
 {
- "fetched_at": "2026-12-31",
+ "fetched_at": "2027-01-01",
  "source": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
- "catalog_version": "2026.12.30",
- "catalog_released": "2026-12-30T15:51:05.4745Z",
- "total_entries": 1882,
+ "catalog_version": "2026.12.31",
+ "catalog_released": "2026-12-31T16:00:17.7836Z",
+ "total_entries": 1883,
  "filter": "Leverantör och produkt, se refresh/refresh_kev.py",
  "clean": [
   "Neat",
@@ -217,6 +217,12 @@
    "product": "Cisco Expressway Series"
   },
   "CVE-2026-7865": {
+   "in": false
+  },
+  "CVE-2026-90483": {
+   "in": false
+  },
+  "CVE-2026-97631": {
    "in": false
   }
  },

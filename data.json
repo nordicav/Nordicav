@@ -441,7 +441,7 @@
    "ver": "323.320.0.71",
    "date": "14 sep 2026",
    "st": "auto",
-   "checked": "2026-12-31",
+   "checked": "2027-01-01",
    "src": "<a href=\"https://support.yealink.com/products/video-conferencing-product/a50/01985e4ea57d76d7899799496b921616?resourceType=1\">Yealinks firmwaresida för MeetingBar A50</a>",
    "sum": [
     [
@@ -459,7 +459,7 @@
    "ver": "289.320.0.106",
    "date": "Inget datum registrerat",
    "st": "auto",
-   "checked": "2026-12-31",
+   "checked": "2027-01-01",
    "src": "<a href=\"https://www.yealink.com/en/trust-center/security-bulletins/arbitrary-file-read-and-write-vulnerability-in-file-transfer-of-yealink-devices\">Yealinks säkerhetsbulletin</a> · <a href=\"https://support.yealink.com/manager/support/v2/file/download/code/2b6decb7b9244a5f9ea11bd4cddfc007\">Ladda ner 289.320.0.106 (direktlänk)</a>",
    "sum": [
     [
@@ -482,7 +482,7 @@
    "ver": "133.320.0.140",
    "date": "9 feb 2026",
    "st": "auto",
-   "checked": "2026-12-31",
+   "checked": "2027-01-01",
    "src": "<a href=\"https://support.yealink.com/products/video-conferencing-product/a30/01985e4c9d3576ed8e923e95813377d7?resourceType=1\">Yealinks firmwaresida för MeetingBar A30</a>, <a href=\"https://support.yealink.com/docs/a30/meetingbar-a30-133-320-0-140-firmware-release-note/8b8dded6388e459e91aec6860232d9d0\">Release note</a>",
    "sum": [
     [
@@ -508,7 +508,7 @@
    "ver": "346.320.0.32",
    "date": "6 mar 2026",
    "st": "auto",
-   "checked": "2026-12-31",
+   "checked": "2027-01-01",
    "src": "<a href=\"https://support.yealink.com/products/video-conferencing-product/a25/019a32de9c8a7c0cb54706fcc49122c9?resourceType=1\">Yealinks firmwaresida för MeetingBar A25</a>",
    "sum": [
     [
@@ -526,7 +526,7 @@
    "ver": "278.320.0.86",
    "date": "15 apr 2026",
    "st": "auto",
-   "checked": "2026-12-31",
+   "checked": "2027-01-01",
    "src": "<a href=\"https://support.yealink.com/products/video-conferencing-product/a10/01985e3e58687013a5ed54b491a27638?resourceType=1\">Yealinks firmwaresida för MeetingBar A10</a>, <a href=\"https://support.yealink.com/docs/a10/meetingbar-a10-278-320-0-86-firmware-release-note/3c83923087cc4589bc3f14f6e655ecac\">Release note</a>",
    "sum": [
     [
@@ -544,7 +544,7 @@
    "ver": "331.320.0.64",
    "date": "18 sep 2026",
    "st": "auto",
-   "checked": "2026-12-31",
+   "checked": "2027-01-01",
    "src": "<a href=\"https://support.yealink.com/docs/meetingboard-pro/meetingboard-pro-331-320-0-64-firmware-release-note/ccad99a50eb24584b43b5cac9eb5ba03\">Yealink release note</a>",
    "sum": [
     [
@@ -579,7 +579,7 @@
    "ver": "280.320.0.130",
    "date": "10 okt 2026",
    "st": "auto",
-   "checked": "2026-12-31",
+   "checked": "2027-01-01",
    "src": "<a href=\"https://support.yealink.com/products/video-conferencing-product/m500/01985e4f62d6777086e03c87624c7a09?resourceType=1\">Yealinks firmwaresida för MeetingEye 500</a>, <a href=\"https://support.yealink.com/docs/m500/meetingeye-500-280-320-0-130-firmware-release-note/6a0aab5c481d4c5eaa8a161becaf5ede\">Release note</a>",
    "sum": [
     [

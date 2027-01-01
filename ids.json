@@ -1746,6 +1746,10 @@
   "sennheiser-digital-6000-em-6000": {
    "vendor": "sennheiser",
    "name": "Digital 6000: EM 6000"
+  },
+  "kramer-kds-17en-kds-17en-sw2-kds-17en-sw2-wp-kds-17dec-och-kds-17-lite": {
+   "vendor": "kramer",
+   "name": "KDS-17EN, KDS-17EN-SW2, KDS-17EN-SW2-WP, KDS-17DEC och KDS-17-LITE"
   }
  }
 }
