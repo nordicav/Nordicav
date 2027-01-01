@@ -49,7 +49,7 @@ jobs:
           git config user.name "radar-bot"
           git config user.email "radar-bot@users.noreply.github.com"
           git add data.json kev.json feed.xml watch.json changes.json index.html sitemap.xml robots.txt leverantor provenance.json source_health.json
-          for f in ids.json events.json history/log.jsonl min-utrustning/index.html; do if [ -f $f ]; then git add $f; fi; done
+          for f in ids.json events.json history/log.jsonl min-utrustning/index.html support-end-dates/index.html support-end-dates/en/index.html; do if [ -f $f ]; then git add $f; fi; done
           if git diff --cached --quiet; then echo "Inget nytt"; else git commit -m "Automatisk uppdatering $(date -u +%F)"
             if ! git push; then
               # Har main flyttats under körningen? Gör då om allt från det nya läget, högst 3 försök.

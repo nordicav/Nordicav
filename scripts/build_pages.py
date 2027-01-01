@@ -7,6 +7,7 @@ Sidor för leverantörer där ingen version är läst får noindex så att sökm
 import json, os, re, html, datetime
 import sys
 import build_products
+import build_dates
 
 root = os.path.join(os.path.dirname(os.path.abspath(__file__)), '..')
 D = json.load(open(os.path.join(root, 'data.json'), encoding='utf-8'))
@@ -260,25 +261,29 @@ LANGJS = ("<script>(function(){var d=document,l=d.documentElement.lang,s=null;tr
           "if(a)try{localStorage.setItem('lang',a.getAttribute('hreflang'))}catch(x){}})})()</script>")
 
 
-def head(title, desc, path, robots=None, ld=None, depth=2, index=False, up='../'):
+def head(title, desc, path, robots=None, ld=None, depth=2, index=False, up='../', alt=None, css=None):
     rel = '../' * depth
     url = BASE + path
     sub = path.replace('leverantor/en/', '').replace('leverantor/', '')
     other = 'leverantor/' + ('' if LANG == 'en' else 'en/') + sub
+    sv_path, en_path = alt or ('leverantor/' + sub, 'leverantor/en/' + sub)
+    if alt:
+        other = sv_path if LANG == 'en' else en_path
     h = ['<!doctype html><html lang="%s"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">' % LANG,
          '<title>%s</title>' % esc(title), '<meta name="description" content="%s">' % esc(desc),
          '<link rel="canonical" href="%s">' % esc(url),
-         '<link rel="alternate" hreflang="sv" href="%sleverantor/%s"><link rel="alternate" hreflang="en" href="%sleverantor/en/%s">' % (BASE, sub, BASE, sub)]
+         '<link rel="alternate" hreflang="sv" href="%s%s"><link rel="alternate" hreflang="en" href="%s%s">' % (BASE, sv_path, BASE, en_path)]
     if robots:
         h.append('<meta name="robots" content="%s">' % robots)
     h += ['<meta property="og:type" content="website"><meta property="og:locale" content="%s"><meta property="og:site_name" content="AVradar">' % ('en_GB' if LANG == 'en' else 'sv_SE'),
           '<meta property="og:title" content="%s"><meta property="og:description" content="%s"><meta property="og:url" content="%s">' % (esc(title), esc(desc), esc(url)),
           '<link rel="alternate" type="application/atom+xml" title="%s" href="%sfeed.xml">' % (_('AVradar, nya releaser'), rel),
-          '<link rel="stylesheet" href="/fonts.css"><link rel="stylesheet" href="%ssida.css">' % ('../' * (depth - 1))]
+          '<link rel="stylesheet" href="/fonts.css"><link rel="stylesheet" href="%s">' % (css or '../' * (depth - 1) + 'sida.css')]
     if ld:
         h.append('<script type="application/ld+json">%s</script>' % json.dumps(ld, ensure_ascii=False).replace('<', '\\u003c'))
     h.append(STATS)
-    h.append(LANGJS)
+    # sidor utanför leverantor/ har ingen automatisk språkvidarekoppling (den skulle ladda om i en slinga)
+    h.append(LANGJS if not alt else "<script>document.addEventListener('click',function(e){var a=e.target.closest&&e.target.closest('header a[hreflang]');if(a)try{localStorage.setItem('lang',a.getAttribute('hreflang'))}catch(x){}})</script>")
     h.append('</head><body>')
     menu = [(rel + '#vy', 'My Radar' if LANG == 'en' else 'Min Radar'), (rel + '#sakerhet', _('Säkerhet')), (rel + '#firmware', 'Firmware'),
             (rel + '#kommande', 'News' if LANG == 'en' else 'Nyheter'), (rel + '#event', 'Events' if LANG == 'en' else 'Event'),
@@ -722,6 +727,7 @@ def vendor_page(k):
         for e in eol:
             o.append('<li><b>%s</b><span class="small">%s %s</span></li>' % (esc('; '.join(tr(x) for x in e['items'])), esc(tr(e['note'])), tr(e.get('src', ''))))
         o.append('</ul></div></section>')
+    o.append(build_dates.vendor_section(sys.modules[__name__], k))
     o.append(foot())
     return ''.join(o), bool(read), (latest['_d'] if latest else None), anynew, (tr(latest['ver']) if latest else '')
 
@@ -748,6 +754,7 @@ def build_lang(lang):
             open(os.path.join(d, 'index.html'), 'w', encoding='utf-8').write(page)
             info[k] = (idx, dt, nw, ver)
     PRODUCT_PATHS.extend(build_products.build(sys.modules[__name__]))
+    PRODUCT_PATHS.extend(build_dates.build(sys.modules[__name__]))
     # leverantörsindex
     o = [head(_('Leverantörer av mötesrumsutrustning: firmware och release notes | AVradar'),
               _('Alla leverantörer i AVradar: videobars, kameror, ljud, styrsystem, plattformar, rumsbokning och hanteringsverktyg, med senaste kända firmware.'), base, None,
