@@ -92,6 +92,7 @@ EN = {
 
 
 EN.update({
+    'Rättelser och tips:': 'Corrections and tips:',
     'Statistik: vi räknar anonymt besök och sidvisningar med Cloudflare Web Analytics. Inga cookies.': 'Statistics: we count visits and page views anonymously with Cloudflare Web Analytics. No cookies.',
     '%s är en molntjänst som uppdateras av leverantören. Det finns ingen version att installera för själva tjänsten.': '%s is a cloud service updated by the vendor. There is no version to install for the service itself.',
     '%s: molntjänst för mötesrum. Uppdateras av leverantören.': '%s: cloud service for meeting rooms. Updated by the vendor.',
@@ -285,7 +286,7 @@ def head(title, desc, path, robots=None, ld=None, depth=2, index=False):
 
 
 def foot():
-    return ('<p class="fine">%s</p><p class="fine">%s</p></main></body></html>' % (_('Uppgifterna är hämtade från tillverkarnas publika sidor och sammanfattningarna är AI-skrivna och inte granskade. Läs alltid tillverkarens egen release note innan du uppdaterar. AVradar tar med professionell mötesrumsutrustning, inte konsumentprodukter. Data uppdaterad %s.') % sd(UPD), _('Statistik: vi räknar anonymt besök och sidvisningar med Cloudflare Web Analytics. Inga cookies.')))
+    return ('<p class="fine">%s <span class="mail" data-u="info" data-d="avradar.org">info [at] avradar.org</span></p><p class="fine">%s</p><p class="fine">%s</p><script src="/mail.js" defer></script></main></body></html>' % (_('Rättelser och tips:'), _('Uppgifterna är hämtade från tillverkarnas publika sidor och sammanfattningarna är AI-skrivna och inte granskade. Läs alltid tillverkarens egen release note innan du uppdaterar. AVradar tar med professionell mötesrumsutrustning, inte konsumentprodukter. Data uppdaterad %s.') % sd(UPD), _('Statistik: vi räknar anonymt besök och sidvisningar med Cloudflare Web Analytics. Inga cookies.')))
 
 
 def conflict_box(c):
