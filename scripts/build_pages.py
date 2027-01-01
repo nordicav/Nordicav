@@ -5,6 +5,8 @@ Uppdaterar också länklistan och titeln i index.html. Använder bara standardbi
 Svenska sidor ligger i leverantor/, engelska i leverantor/en/. Översättningen tas ur i18n/en.json (data) och EN nedan (mallens egna texter).
 Sidor för leverantörer där ingen version är läst får noindex så att sökmotorer inte ser tomma sidor."""
 import json, os, re, html, datetime
+import sys
+import build_products
 
 root = os.path.join(os.path.dirname(os.path.abspath(__file__)), '..')
 D = json.load(open(os.path.join(root, 'data.json'), encoding='utf-8'))
@@ -92,6 +94,8 @@ EN = {
 
 
 EN.update({
+    'Firmwareversioner för Yealink MeetingBar %s, %s: källänkar, release notes och säkerhetsbulletiner.': 'Firmware versions for Yealink MeetingBar %s, %s: source links, release notes and security bulletins.',
+    'och': 'and',
     'Rättelser och tips:': 'Corrections and tips:',
     'Statistik: vi räknar anonymt besök och sidvisningar med Cloudflare Web Analytics. Inga cookies.': 'Statistics: we count visits and page views anonymously with Cloudflare Web Analytics. No cookies.',
     '%s är en molntjänst som uppdateras av leverantören. Det finns ingen version att installera för själva tjänsten.': '%s is a cloud service updated by the vendor. There is no version to install for the service itself.',
@@ -256,7 +260,7 @@ LANGJS = ("<script>(function(){var d=document,l=d.documentElement.lang,s=null;tr
           "if(a)try{localStorage.setItem('lang',a.getAttribute('hreflang'))}catch(x){}})})()</script>")
 
 
-def head(title, desc, path, robots=None, ld=None, depth=2, index=False):
+def head(title, desc, path, robots=None, ld=None, depth=2, index=False, up='../'):
     rel = '../' * depth
     url = BASE + path
     sub = path.replace('leverantor/en/', '').replace('leverantor/', '')
@@ -278,7 +282,7 @@ def head(title, desc, path, robots=None, ld=None, depth=2, index=False):
     h.append('</head><body>')
     menu = [(rel + '#vy', 'My Radar' if LANG == 'en' else 'Min Radar'), (rel + '#sakerhet', _('Säkerhet')), (rel + '#firmware', 'Firmware'),
             (rel + '#kommande', 'News' if LANG == 'en' else 'Nyheter'), (rel + '#event', 'Events' if LANG == 'en' else 'Event'),
-            ('' if index else '../', _('Leverantörer')), (rel + 'om/' + ('?lang=en' if LANG == 'en' else ''), 'About AVradar' if LANG == 'en' else 'Om AVradar')]
+            ('' if index else up, _('Leverantörer')), (rel + 'om/' + ('?lang=en' if LANG == 'en' else ''), 'About AVradar' if LANG == 'en' else 'Om AVradar')]
     h.append('<header class="bar"><div class="wrap"><a class="logo" href="%s" aria-label="%s"><span aria-hidden="true">AV</span><span class="rd" aria-hidden="true">radar</span><i aria-hidden="true">.</i><small aria-hidden="true">org</small></a>'
              '<nav aria-label="%s">%s<a href="%s%s" hreflang="%s">%s</a></nav></div></header><main class="wrap">'
              % (rel, _('AVradar, startsidan'), _('Huvudmeny'), ''.join('<a href="%s">%s</a>' % m for m in menu), rel, other, 'sv' if LANG == 'en' else 'en', 'Svenska' if LANG == 'en' else 'English'))
@@ -542,6 +546,15 @@ def vendor_page(k):
     else:
         desc = (_('%s: produkter och versioner. AVradar har ännu inte läst någon version.') if software(k, rows) else
                 _('%s: produkter och firmware för mötesrum. AVradar har ännu inte läst någon version från tillverkaren.')) % name
+    if k == 'Yealink':
+        # modellerna folk söker på ska synas i titel och beskrivning
+        models = [p['name'] for p, _s, _r in build_products.products(sys.modules[__name__])]
+        if models:
+            short = ', '.join(m.replace('MeetingBar ', '') for m in models if m.startswith('MeetingBar '))
+            other = [m for m in models if not m.startswith('MeetingBar ')]
+            title = 'Yealink firmware: MeetingBar %s, %s | AVradar' % (short, ', '.join(other))
+            desc = (_('Firmwareversioner för Yealink MeetingBar %s, %s: källänkar, release notes och säkerhetsbulletiner.')
+                    % (short, (' ' + _('och') + ' ').join(other)))
     base = 'leverantor/en/' if LANG == 'en' else 'leverantor/'
     path = base + slug(k) + '/'
     ld = {'@context': 'https://schema.org', '@type': 'BreadcrumbList', 'itemListElement': [
@@ -665,6 +678,8 @@ def vendor_page(k):
             elif p.get('conflict'):
                 ver += conflict_box(p['conflict'])
             kind = '' if grouped and p.get('kind') == group else '<div class="small">%s</div>' % esc(tr(p['kind']))
+            if k == 'Yealink':
+                kind += build_products.link(sys.modules[__name__], p['name'])
             o.append('<li><div class="row2"><div><b>%s</b>%s</div><div>%s</div></div></li>' % (esc(tr(p['name'])), kind, ver))
         o.append('</ul></div></section>')
     # historik
@@ -711,6 +726,9 @@ def vendor_page(k):
     return ''.join(o), bool(read), (latest['_d'] if latest else None), anynew, (tr(latest['ver']) if latest else '')
 
 
+PRODUCT_PATHS = []
+
+
 def build_lang(lang):
     global LANG
     LANG = lang
@@ -729,6 +747,7 @@ def build_lang(lang):
             os.makedirs(d, exist_ok=True)
             open(os.path.join(d, 'index.html'), 'w', encoding='utf-8').write(page)
             info[k] = (idx, dt, nw, ver)
+    PRODUCT_PATHS.extend(build_products.build(sys.modules[__name__]))
     # leverantörsindex
     o = [head(_('Leverantörer av mötesrumsutrustning: firmware och release notes | AVradar'),
               _('Alla leverantörer i AVradar: videobars, kameror, ljud, styrsystem, plattformar, rumsbokning och hanteringsverktyg, med senaste kända firmware.'), base, None,
@@ -753,11 +772,13 @@ def build_lang(lang):
 
 def build():
     global LANG
+    del PRODUCT_PATHS[:]
     info = build_lang('sv')
     build_lang('en')
     LANG = 'sv'
     # sitemap och robots
     urls = [(BASE, UPD), (BASE + 'om/', UPD), (BASE + 'utbildning/', UPD)] + [(BASE + b + x, UPD) for b in ('leverantor/', 'leverantor/en/') for x in [''] + [slug(k) + '/' for k, v in info.items() if v[0]]]
+    urls += [(BASE + p, UPD) for p in PRODUCT_PATHS]
     sm = '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' + ''.join(
         '<url><loc>%s</loc><lastmod>%s</lastmod></url>\n' % (esc(u), m) for u, m in urls) + '</urlset>\n'
     open(os.path.join(root, 'sitemap.xml'), 'w', encoding='utf-8').write(sm)
