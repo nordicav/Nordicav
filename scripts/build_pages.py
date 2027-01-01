@@ -8,7 +8,7 @@ import json, os, re, html, datetime
 import sys
 import build_products
 import build_dates
-import pilot_yealink
+import vendor_layout
 
 root = os.path.join(os.path.dirname(os.path.abspath(__file__)), '..')
 D = json.load(open(os.path.join(root, 'data.json'), encoding='utf-8'))
@@ -301,39 +301,6 @@ def foot():
 
 def conflict_box(c):
     return '<div class="cfl"><b>%s</b>%s %s <a href="%s" rel="noopener">Bulletin</a>%s</div>' % (_('Att se upp med'), esc(tr(c['text'])), esc(tr(c.get('extra', ''))), esc(c['url']), fix_link(c.get('fixed')))
-
-
-def jump_links(page):
-    """Genvägar inom en lång leverantörssida: en länk per avsnitt, i sidans ordning."""
-    ids = [('Datastatus', 'status', 'Datastatus', 'Data status'), ('Viktiga händelser i korthet', 'handelser', 'Händelser', 'Events'),
-           ('Senaste versioner%s', 'versioner', 'Versioner', 'Versions'), ('Produkter och deras firmware', 'produkter', 'Produkter', 'Products'),
-           ('Versionshistorik', 'historik', 'Historik', 'History'), ('Säkerhet', 'sakerhet', 'Säkerhet', 'Security'),
-           ('Nyheter från tillverkaren', 'nyheter', 'Nyheter', 'News'), ('Utgående produkter', 'utgaende', 'Utgående', 'Discontinued')]
-    found = []
-
-    def mark(m):
-        title = m.group(1)
-        for sv, anchor, short_sv, short_en in ids:
-            if title.startswith(EN.get(sv, sv).split('%')[0] if LANG == 'en' else sv.split('%')[0]) and anchor not in [f[0] for f in found]:
-                found.append((anchor, short_en if LANG == 'en' else short_sv))
-                return '<section id="%s"><h2>%s</h2>' % (anchor, title)
-        return m.group(0)
-
-    page = re.sub(r'<section(?: id="[^"]*")?><h2>(.*?)</h2>', mark, page)
-    # datastatus sist på sidan: viktig, men inte det första besökaren söker
-    status = re.search(r'<section id="status">.*?</section>', page, re.S)
-    if status:
-        page = page[:status.start()] + page[status.end():]
-        foot_at = page.rindex('</main>')
-        foot_at = page.rindex('</section>', 0, foot_at) + len('</section>')
-        page = page[:foot_at] + status.group(0) + page[foot_at:]
-    if len(found) < 3:
-        return page
-    # datastatus sist i raden: besökaren söker oftast innehållet
-    found.sort(key=lambda x: x[0] == 'status')
-    nav = '<nav class="jump" aria-label="%s">%s</nav>' % ('On this page' if LANG == 'en' else 'På sidan', ''.join('<a href="#%s">%s</a>' % f for f in found))
-    end = page.index('</section>', page.index('<h1')) + len('</section>')
-    return page[:end] + nav + page[end:]
 
 
 def software(k, rows):
@@ -731,8 +698,7 @@ def vendor_page(k):
     o.append(build_dates.vendor_section(sys.modules[__name__], k))
     o.append(foot())
     html = ''.join(o)
-    if k == 'Yealink':  # pilot: firmware först, detaljer hopfällda
-        html = pilot_yealink.build(sys.modules[__name__], html, checks, rows, prods)
+    html = vendor_layout.build(sys.modules[__name__], html, k, checks, rows, prods)
     return html, bool(read), (latest['_d'] if latest else None), anynew, (tr(latest['ver']) if latest else '')
 
 
@@ -752,7 +718,6 @@ def build_lang(lang):
     for g, lst in D['vendors']:
         for k, _lab in lst:
             page, idx, dt, nw, ver = vendor_page(k)
-            page = page if k == 'Yealink' else jump_links(page)
             d = os.path.join(out, slug(k))
             os.makedirs(d, exist_ok=True)
             open(os.path.join(d, 'index.html'), 'w', encoding='utf-8').write(page)
