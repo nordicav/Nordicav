@@ -1,17 +1,18 @@
 {
- "date": "2027-01-01",
+ "date": "2027-01-02",
  "checked": 86,
  "changes": [
   {
-   "key": "poly-security",
-   "vendor": "Poly",
-   "url": "https://support.hp.com/us-en/security-bulletins",
-   "added": [],
-   "removed": []
+   "key": "vdx",
+   "vendor": "MedCom VDX",
+   "url": "https://www.digitalsundheddanmark.dk/infrastruktur-og-sikkerhed/videoknudepunktet/",
+   "first_run": true
   }
  ],
  "unreadable": {
   "poly-4x": "HTTP 403 (bot-kontroll eller blockering)",
+  "mividas-core": "Page.evaluate: Execution context was destroyed, most likely because of a navigation.",
+  "mividas-portal": "Page.evaluate: Execution context was destroyed, most likely because of a navigation.",
   "qsys-security": "HTTP 403 (bot-kontroll eller blockering)",
   "jabra-vbs50": "tomt svar",
   "biamp-camera-controller": "HTTP 403 (bot-kontroll eller blockering)",
@@ -30,7 +31,6 @@
   "extron-security": "tomt svar",
   "eptura-screens": "HTTP 403 (bot-kontroll eller blockering)",
   "clevertouch": "HTTP 403 (bot-kontroll eller blockering)",
-  "barco-minimum": "HTTP 403 (bot-kontroll eller blockering)",
-  "vdx": "tomt svar"
+  "barco-minimum": "HTTP 403 (bot-kontroll eller blockering)"
  }
 }
