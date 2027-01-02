@@ -9,6 +9,7 @@ import sys
 import build_products
 import build_dates
 import vendor_layout
+import variant_b
 
 root = os.path.join(os.path.dirname(os.path.abspath(__file__)), '..')
 D = json.load(open(os.path.join(root, 'data.json'), encoding='utf-8'))
@@ -699,6 +700,10 @@ def vendor_page(k):
     o.append(foot())
     html = ''.join(o)
     html = vendor_layout.build(sys.modules[__name__], html, k, checks, rows, prods)
+    if k == 'Yealink':  # designpilot Variant B
+        html = variant_b.build(sys.modules[__name__], html, checks, rows, prods)
+    else:
+        html = variant_b.build_generic(sys.modules[__name__], html, k)
     return html, bool(read), (latest['_d'] if latest else None), anynew, (tr(latest['ver']) if latest else '')
 
 
