@@ -4139,6 +4139,11 @@
      {
       "label": "HP HPSBPY04132",
       "url": "https://support.hp.com/us-en/document/ish_15328146-15328162-16/HPSBPY04132"
+     },
+     {
+      "label": "CISA: kända angrepp",
+      "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
+      "type": "cisa-kev"
      }
     ],
     "actionBy": "källa",
@@ -4493,6 +4498,11 @@
      {
       "label": "Neat: säkerhetsbesked om Brotli",
       "url": "https://support.neat.no/article/security-advisory-november-2026-brotli-decoder-vulnerability-cve-2026-111497-affecting-neat-devices/"
+     },
+     {
+      "label": "CISA: kända angrepp",
+      "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
+      "type": "cisa-kev"
      }
     ],
     "actionBy": "källa"
@@ -4705,6 +4715,11 @@
      {
       "label": "Crestron-meddelande: CVE-2026-142748",
       "url": "https://www.crestron.com/Security?advisory=CVE-2026-142748:%20.NET%20Framework%20Remote%20Code%20Execution%20Vulnerability"
+     },
+     {
+      "label": "CISA: kända angrepp",
+      "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
+      "type": "cisa-kev"
      }
     ],
     "actionBy": "källa"
@@ -4854,6 +4869,11 @@
      {
       "label": "Smartsign: CVE-2026-142748",
       "url": "https://docs.smartsign.se/blog/2026/12/10/security/smartsign-response-to-cve-2026-142748"
+     },
+     {
+      "label": "CISA: kända angrepp",
+      "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
+      "type": "cisa-kev"
      }
     ],
     "actionBy": "källa"
@@ -8990,6 +9010,11 @@
     {
      "label": "Crestron Security",
      "url": "https://www.crestron.com/Security"
+    },
+    {
+     "label": "CISA: kända angrepp",
+     "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
+     "type": "cisa-kev"
     }
    ],
    "actionBy": "källa",
@@ -9010,6 +9035,11 @@
     {
      "label": "Barco: CX-50 firmware",
      "url": "https://www.barco.com/en/support/software/R3306680"
+    },
+    {
+     "label": "CISA: kända angrepp",
+     "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
+     "type": "cisa-kev"
     }
    ],
    "actionBy": "källa",
